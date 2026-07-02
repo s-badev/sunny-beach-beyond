@@ -87,8 +87,8 @@ export function ThenNow() {
       <SectionBackground
         image={archiveImage}
         position="center 46%"
-        imageClassName="opacity-34 sepia-[0.26] saturate-[0.72] contrast-[0.94]"
-        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.86)_0%,rgba(255,251,241,0.74)_44%,rgba(244,235,213,0.82)_100%),linear-gradient(108deg,rgba(255,248,226,0.72),rgba(255,255,255,0.18)_50%,rgba(216,176,111,0.16)),radial-gradient(circle_at_18%_24%,rgba(114,88,61,0.14),transparent_18rem)]"
+        imageClassName="opacity-52 sepia-[0.3] saturate-[0.82] contrast-[1.02]"
+        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.68)_0%,rgba(255,251,241,0.56)_44%,rgba(244,235,213,0.7)_100%),linear-gradient(108deg,rgba(255,248,226,0.5),rgba(255,255,255,0.08)_50%,rgba(216,176,111,0.22)),radial-gradient(circle_at_18%_24%,rgba(114,88,61,0.18),transparent_18rem)]"
       />
       <div className="grain absolute inset-0 opacity-18" aria-hidden="true" />
       <div className="section-inner">
