@@ -5,6 +5,18 @@ import { LANGUAGE_STORAGE_KEY, translatePhrase, type Language } from './translat
 const textOriginals = new WeakMap<Text, string>()
 const translatedAttributes = ['aria-label', 'alt', 'placeholder', 'title']
 
+function otherLanguage(language: Language): Language {
+  return language === 'bg' ? 'en' : 'bg'
+}
+
+function isKnownTranslation(currentValue: string, originalValue: string, language: Language) {
+  return (
+    currentValue === originalValue ||
+    currentValue === translatePhrase(originalValue, language) ||
+    currentValue === translatePhrase(originalValue, otherLanguage(language))
+  )
+}
+
 function storedLanguage(): Language {
   if (typeof window === 'undefined') return 'en'
 
@@ -12,9 +24,11 @@ function storedLanguage(): Language {
 }
 
 function translateTextNode(node: Text, language: Language) {
-  const original = textOriginals.get(node) ?? node.nodeValue ?? ''
+  const currentValue = node.nodeValue ?? ''
+  const storedOriginal = textOriginals.get(node)
+  const original = storedOriginal && isKnownTranslation(currentValue, storedOriginal, language) ? storedOriginal : currentValue
 
-  if (!textOriginals.has(node)) {
+  if (storedOriginal !== original) {
     textOriginals.set(node, original)
   }
 
@@ -31,10 +45,17 @@ function translateElementAttributes(element: Element, language: Language) {
     if (!currentValue) continue
 
     const dataAttribute = `data-i18n-original-${attribute}`
-    const originalValue = element.getAttribute(dataAttribute) ?? currentValue
+    const storedOriginal = element.getAttribute(dataAttribute)
+    const originalValue = storedOriginal && isKnownTranslation(currentValue, storedOriginal, language) ? storedOriginal : currentValue
 
-    element.setAttribute(dataAttribute, originalValue)
-    element.setAttribute(attribute, translatePhrase(originalValue, language))
+    if (storedOriginal !== originalValue) {
+      element.setAttribute(dataAttribute, originalValue)
+    }
+
+    const nextValue = translatePhrase(originalValue, language)
+    if (currentValue !== nextValue) {
+      element.setAttribute(attribute, nextValue)
+    }
   }
 }
 
@@ -96,7 +117,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     apply()
 
     const observer = new MutationObserver((mutations) => {
-      if (mutations.every((mutation) => mutation.type === 'characterData')) return
+      if (mutations.length === 0) return
       apply()
     })
 

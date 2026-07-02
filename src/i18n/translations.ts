@@ -718,6 +718,7 @@ export const bgTranslations: Record<string, string> = {
     'Използвай първо зона, после категория. Самото разстояние не казва целия летен ритъм.',
   'Coastal explorer': 'Крайбрежен изследовател',
   'Burgas Bay': 'Бургаски залив',
+  'No stop selected.': 'Няма избрана спирка.',
   'Sunny Beach strip': 'Ивицата на Слънчев бряг',
   'South beach': 'Южен плаж',
   'Start with one place.': 'Започни с едно място.',
@@ -913,6 +914,17 @@ export const bgTranslations: Record<string, string> = {
     'Използвай го, когато ритъмът на деня пасва на плана, не само защото пинът изглежда близо.',
   'Same-day fit': 'Подходящо за същия ден',
   'Add one stop to start shaping the day.': 'Добави една спирка, за да започнеш да оформяш маршрута.',
+  'This stop is already part of the route sketch.': 'Тази спирка вече е част от скицата на маршрута.',
+  'Route sketch is full; adding this place keeps the latest four stops.':
+    'Скицата на маршрута е пълна; добавянето на това място пази последните четири спирки.',
+  'Adding another place replaces the oldest stop, keeping the route lightweight.':
+    'Добавянето на още едно място заменя най-старата спирка, за да остане маршрутът лек.',
+  'Add up to four stops, then open each place in Google Maps for exact directions.':
+    'Добави до четири спирки, после отвори всяко място в Google Maps за точни указания.',
+  'night route': 'нощен маршрут',
+  'history walk': 'историческа разходка',
+  'marina day': 'ден около марината',
+  'beach day': 'плажен ден',
   'Route line': 'Линия на маршрута',
   'Transport check': 'Проверка на транспорта',
   'Pair this with late food or a direct return plan. Do not leave transport vague after the loud stops.':
