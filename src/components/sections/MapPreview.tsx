@@ -189,10 +189,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
       <SectionBackground
         image={sunnyBeachPanorama}
         position="center 52%"
-        imageClassName="opacity-78 saturate-[1.1] contrast-[1.04]"
-        overlay="bg-[linear-gradient(180deg,rgba(243,251,248,0.5)_0%,rgba(230,245,242,0.2)_52%,rgba(255,248,232,0.5)_100%),linear-gradient(115deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_50%,rgba(223,246,237,0.34)),radial-gradient(circle_at_78%_14%,rgba(255,255,255,0.28),transparent_20rem)]"
+        imageClassName="opacity-48 saturate-[0.98] contrast-[1.01]"
+        overlay="bg-[linear-gradient(180deg,rgba(243,251,248,0.76)_0%,rgba(230,245,242,0.62)_52%,rgba(255,248,232,0.76)_100%),linear-gradient(115deg,rgba(255,255,255,0.76),rgba(255,255,255,0.34)_50%,rgba(223,246,237,0.5)),radial-gradient(circle_at_78%_14%,rgba(255,255,255,0.34),transparent_20rem)]"
       />
-      <div className="grain absolute inset-0 opacity-35" aria-hidden="true" />
+      <div className="grain absolute inset-0 opacity-16" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.7fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
@@ -205,11 +205,11 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
         </motion.div>
 
         <motion.div
-          className="mt-9 overflow-hidden rounded-[1.75rem] border border-white/70 bg-white/54 shadow-[0_32px_90px_rgba(9,58,82,0.14)] backdrop-blur"
+          className="mt-9 overflow-hidden rounded-[1.25rem] border border-[color:var(--sand-deep)]/18 bg-[color:var(--paper-soft)]/94 shadow-[0_16px_42px_rgba(73,52,31,0.08)]"
           variants={fadeUp}
         >
           <div className="grid min-w-0 gap-0 lg:grid-cols-[19rem_minmax(0,1fr)] xl:grid-cols-[20.5rem_minmax(0,1fr)_21rem]">
-            <aside className="min-w-0 border-b border-[color:var(--border)]/75 bg-white/62 p-4 sm:p-5 lg:border-b-0 lg:border-r">
+            <aside className="min-w-0 border-b border-[color:var(--border)]/75 bg-white/88 p-4 sm:p-5 lg:border-b-0 lg:border-r">
               <div className="rounded-[1.35rem] border border-[color:var(--border)]/70 bg-white/78 p-3 shadow-soft">
                 <div className="flex items-center gap-3 rounded-2xl bg-[color:var(--foam)] px-3 py-2.5 text-sm font-semibold text-[color:var(--sea-deep)]">
                   <Search size={16} aria-hidden="true" />
@@ -375,7 +375,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
               </div>
             </aside>
 
-            <div className="flex min-w-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.42),rgba(223,246,237,0.36))] p-3 sm:p-5 xl:p-6">
+            <div className="flex min-w-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.78),rgba(223,246,237,0.62))] p-3 sm:p-5 xl:p-6">
               <div className="map-canvas min-h-full flex-1">
                 <svg className="absolute inset-0 z-10 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
                   <path d="M27 2 C 33 12, 36 23, 34 34 C 32 47, 41 57, 44 68 C 48 80, 42 89, 36 98" fill="none" stroke="rgba(255,248,226,0.92)" strokeWidth="1.25" />
@@ -481,7 +481,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
               </div>
             </div>
 
-            <aside className="min-w-0 border-t border-[color:var(--border)]/75 bg-white/64 p-4 sm:p-5 lg:col-span-2 xl:col-span-1 xl:border-l xl:border-t-0">
+            <aside className="min-w-0 border-t border-[color:var(--border)]/75 bg-white/88 p-4 sm:p-5 lg:col-span-2 xl:col-span-1 xl:border-l xl:border-t-0">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activePlace?.id ?? 'empty-map-result'}

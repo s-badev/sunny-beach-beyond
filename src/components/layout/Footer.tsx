@@ -38,11 +38,11 @@ export function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-[#05233a] px-5 py-16 text-white sm:px-8 sm:py-20 lg:py-24">
       <div
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-44 saturate-[1.14] contrast-[1.04]"
+        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-34 saturate-[1.02] contrast-[1.02]"
         style={{ backgroundImage: `url(${nightlifeImage})` }}
         aria-hidden="true"
       />
-      <div className="absolute inset-0 z-0 bg-[#05233a]/62" aria-hidden="true" />
+      <div className="absolute inset-0 z-0 bg-[#05233a]/72" aria-hidden="true" />
       <div className="absolute inset-0 z-0 bg-[linear-gradient(180deg,rgba(234,246,242,0.14)_0%,rgba(5,35,58,0.28)_18%,rgba(5,35,58,0.58)_58%,rgba(3,17,31,0.78)_100%)]" aria-hidden="true" />
       <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_16%_0%,rgba(32,199,189,0.28),transparent_24rem),radial-gradient(circle_at_86%_16%,rgba(240,111,97,0.17),transparent_22rem),linear-gradient(115deg,rgba(3,31,49,0.58),rgba(6,59,91,0.22)_48%,rgba(3,31,49,0.62))]" aria-hidden="true" />
       <div className="grain absolute inset-0 z-0 opacity-10" aria-hidden="true" />
@@ -61,7 +61,7 @@ export function Footer() {
             <p className="mt-5 max-w-lg text-base font-medium leading-8 text-white/72 sm:text-lg">
               {t('A personal digital travel guide for Sunny Beach, Nessebar, Sveti Vlas and Elenite, built around local notes, routes, maps and archive-style memories.')}
             </p>
-            <div className="mt-7 rounded-[1.35rem] border border-white/12 bg-white/7 p-4 shadow-[0_22px_60px_rgba(0,0,0,0.18)] backdrop-blur">
+            <div className="mt-7 rounded-[1.1rem] border border-white/12 bg-white/10 p-4 shadow-[0_18px_46px_rgba(0,0,0,0.16)]">
               <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white/50">{t('Project note')}</p>
               <p className="mt-2 text-sm font-semibold leading-6 text-white/78">
                 {t('Built as a calm, practical coastal companion: part local guide, part route planner, part postcard archive.')}
@@ -91,7 +91,7 @@ export function Footer() {
             <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-white/48">{t('Coordinates')}</p>
             <div className="mt-5 grid gap-3">
               {coastNotes.map((note) => (
-                <p key={note} className="rounded-[1rem] border border-white/10 bg-white/7 px-3.5 py-3 text-sm font-semibold leading-5 text-white/76">
+                <p key={note} className="rounded-[0.9rem] border border-white/10 bg-white/10 px-3.5 py-3 text-sm font-semibold leading-5 text-white/78">
                   {t(note)}
                 </p>
               ))}

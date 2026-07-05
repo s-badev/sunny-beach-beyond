@@ -267,7 +267,7 @@ function RouteSelectorCard({ routeItem, index, isSelected, onSelect }: { routeIt
       aria-pressed={isSelected}
       aria-label={`Select ${routeItem.title}`}
       className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border p-0 text-left shadow-soft ${
-        isSelected ? 'border-[color:var(--coral)]/56 bg-white/88 ring-2 ring-[color:var(--coral)]/14' : 'border-white/72 bg-white/64 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--coral)]/48 bg-white/94 ring-2 ring-[color:var(--coral)]/12' : 'border-[color:var(--sand-deep)]/16 bg-white/86 hover:bg-white'
       }`}
     >
       <div className="route-cinema-strip border-b border-white/64 p-4">
@@ -312,10 +312,10 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
       <SectionBackground
         image={vlasMarinaImage}
         position="center 50%"
-        imageClassName="opacity-80 saturate-[1.12] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(234,246,242,0.54)_0%,rgba(255,248,232,0.24)_46%,rgba(246,251,248,0.56)_100%),radial-gradient(circle_at_18%_18%,rgba(255,255,255,0.34),transparent_21rem),linear-gradient(100deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_52%,rgba(223,246,237,0.38))]"
+        imageClassName="opacity-50 saturate-[0.98] contrast-[1.01]"
+        overlay="bg-[linear-gradient(180deg,rgba(234,246,242,0.76)_0%,rgba(255,248,232,0.64)_46%,rgba(246,251,248,0.78)_100%),radial-gradient(circle_at_18%_18%,rgba(255,255,255,0.36),transparent_21rem),linear-gradient(100deg,rgba(255,255,255,0.76),rgba(255,255,255,0.34)_52%,rgba(223,246,237,0.5))]"
       />
-      <div className="grain absolute inset-0 opacity-25" aria-hidden="true" />
+      <div className="grain absolute inset-0 opacity-16" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.76fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
@@ -329,7 +329,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-white/58 shadow-[0_32px_90px_rgba(9,58,82,0.13)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[1.25rem] border border-[color:var(--sand-deep)]/18 bg-[color:var(--paper-soft)]/94 shadow-[0_16px_42px_rgba(73,52,31,0.08)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,1.12fr)_minmax(20rem,0.88fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -338,7 +338,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 10 }}
                 transition={{ duration: 0.24 }}
-                className="min-w-0 border-b border-[color:var(--border)]/70 bg-white/52 p-4 xl:border-b-0 xl:border-r"
+                className="min-w-0 border-b border-[color:var(--border)]/70 bg-white/78 p-4 xl:border-b-0 xl:border-r"
               >
                 <div className="route-cinema-hero rounded-[1.35rem] border border-white/68 p-4 text-white shadow-soft sm:p-5">
                   <div className="relative z-10 grid gap-5 lg:grid-cols-[0.76fr_1.24fr] lg:items-end">
@@ -354,7 +354,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                       <h3 className="mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedRouteItem.title}</h3>
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/76">{selectedGuide.style} / start at {selectedGuide.start}</p>
                     </div>
-                    <div className="rounded-[1.15rem] border border-white/20 bg-white/16 p-4 backdrop-blur">
+                    <div className="rounded-[1.15rem] border border-white/24 bg-[color:var(--night)]/36 p-4">
                       <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Why this route works</p>
                       <p className="mt-2 text-sm font-medium leading-6 text-white/86">{selectedGuide.whyWorks}</p>
                     </div>
@@ -378,7 +378,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.58),rgba(255,255,255,0.62))] p-4">
+            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.78),rgba(255,255,255,0.86))] p-4">
               <div className="grid gap-2.5 sm:grid-cols-2">
                 {([
                   ['Duration', selectedRouteItem.duration, Timer],
@@ -441,7 +441,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
           </div>
         </motion.div>
 
-        <motion.div className="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-3" variants={staggerContainer}>
+        <motion.div className="mt-5 grid gap-4 md:grid-cols-2 xl:grid-cols-3" variants={staggerContainer}>
           {routes.map((routeItem, index) => (
             <RouteSelectorCard
               key={routeItem.id}

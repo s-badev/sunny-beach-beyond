@@ -68,8 +68,8 @@ export function Nav() {
       : 'Отвори навигационното меню'
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-30 bg-[linear-gradient(180deg,rgba(246,251,248,0.94),rgba(246,251,248,0.76)_72%,rgba(246,251,248,0))] px-2 pb-2 pt-2 backdrop-blur-sm sm:px-5 lg:pb-3">
-      <nav className="glass mx-auto flex min-w-0 max-w-7xl items-center justify-between gap-2 rounded-full px-2.5 py-2 shadow-soft ring-1 ring-white/35 sm:gap-3 lg:px-3 lg:py-1.5" aria-label={language === 'en' ? 'Primary navigation' : 'Основна навигация'}>
+    <header ref={headerRef} className="sticky top-0 z-30 bg-[linear-gradient(180deg,rgba(255,248,232,0.96),rgba(246,251,248,0.82)_72%,rgba(246,251,248,0))] px-2 pb-2 pt-2 backdrop-blur-sm sm:px-5 lg:pb-3">
+      <nav className="glass mx-auto flex min-w-0 max-w-7xl items-center justify-between gap-2 rounded-full px-2.5 py-2 shadow-[0_10px_28px_rgba(73,52,31,0.08)] ring-1 ring-[color:var(--sand-deep)]/10 sm:gap-3 lg:px-3 lg:py-1.5" aria-label={language === 'en' ? 'Primary navigation' : 'Основна навигация'}>
         <Link to="/" className="interactive-control group flex min-w-0 flex-1 items-center gap-2.5 rounded-full pr-1 text-[color:var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--turquoise)] lg:flex-none lg:pr-2">
           <span className="relative grid size-9 shrink-0 place-items-center rounded-full bg-[color:var(--sea-deep)] text-white shadow-glow transition group-hover:bg-[color:var(--sea)]">
             <Compass size={16} strokeWidth={2.2} aria-hidden="true" />
@@ -86,7 +86,7 @@ export function Nav() {
               className={({ isActive }) =>
                 `interactive-control shrink-0 rounded-full px-2.5 py-1.5 transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--turquoise)] xl:px-3 ${
                   isActive
-                    ? 'bg-[color:var(--sea-deep)] !text-white shadow-glow hover:!text-white focus-visible:!text-white active:!text-white'
+                    ? 'bg-[color:var(--sea-deep)] !text-white shadow-[0_8px_20px_rgba(6,59,91,0.16)] hover:!text-white focus-visible:!text-white active:!text-white'
                     : 'hover:!translate-y-[-1px] hover:!scale-105 hover:bg-[color:var(--sea-deep)] hover:!text-white hover:shadow-[0_8px_22px_rgba(9,58,82,0.14)]'
                 }`
               }

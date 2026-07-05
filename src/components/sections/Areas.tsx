@@ -258,7 +258,7 @@ function AreaSelectorCard({
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
           {area.tags.map((tag) => (
-            <span key={tag} className="rounded-full border border-[color:var(--border)] bg-white/54 px-3 py-1 text-xs font-bold text-[color:var(--sea-deep)]">
+            <span key={tag} className="rounded-full border border-[color:var(--border)] bg-white/82 px-3 py-1 text-xs font-bold text-[color:var(--sea-deep)]">
               {tag}
             </span>
           ))}
@@ -278,11 +278,11 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
       <SectionBackground
         image={vlasMarinaImage}
         position="center 44%"
-        imageClassName="opacity-78 saturate-[1.1] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(223,246,237,0.54)_0%,rgba(246,251,248,0.24)_44%,rgba(223,246,237,0.52)_100%),linear-gradient(105deg,rgba(255,255,255,0.56),rgba(255,255,255,0.12)_48%,rgba(255,248,232,0.36)),radial-gradient(circle_at_76%_16%,rgba(255,255,255,0.28),transparent_18rem)]"
+        imageClassName="opacity-52 saturate-[0.98] contrast-[1.01]"
+        overlay="bg-[linear-gradient(180deg,rgba(223,246,237,0.72)_0%,rgba(246,251,248,0.58)_44%,rgba(223,246,237,0.72)_100%),linear-gradient(105deg,rgba(255,255,255,0.74),rgba(255,255,255,0.28)_48%,rgba(255,248,232,0.52)),radial-gradient(circle_at_76%_16%,rgba(255,255,255,0.34),transparent_18rem)]"
       />
-      <div className="absolute -right-32 top-16 size-96 rounded-full bg-[color:var(--turquoise)]/18 blur-3xl" aria-hidden="true" />
-      <div className="absolute -left-36 bottom-8 size-80 rounded-full bg-[color:var(--sand)]/42 blur-3xl" aria-hidden="true" />
+      <div className="absolute -right-32 top-16 size-96 rounded-full bg-[color:var(--turquoise)]/10 blur-3xl" aria-hidden="true" />
+      <div className="absolute -left-36 bottom-8 size-80 rounded-full bg-[color:var(--sand)]/28 blur-3xl" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.78fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
@@ -296,7 +296,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-10 overflow-hidden rounded-[2rem] border border-white/76 bg-white/54 p-3 shadow-soft backdrop-blur md:p-4" variants={fadeUp}>
+        <motion.div className="mt-10 overflow-hidden rounded-[1.35rem] border border-[color:var(--sand-deep)]/18 bg-[color:var(--paper-soft)]/94 p-3 shadow-soft md:p-4" variants={fadeUp}>
           <div className="grid gap-4 xl:grid-cols-[1.48fr_0.92fr] xl:items-stretch">
             <div className="grid min-w-0 gap-4 lg:grid-cols-[0.8fr_1fr]">
               <div className="area-zone-map relative min-h-[25rem] overflow-hidden rounded-[1.55rem] border border-white/55 bg-[color:var(--sea-deep)] text-white shadow-[0_24px_60px_rgba(4,47,70,0.18)] sm:min-h-[28rem] lg:min-h-full">
@@ -341,7 +341,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.25, ease: 'easeOut' }}
-                  className="panel-sheen min-w-0 rounded-[1.55rem] border border-[color:var(--turquoise)]/28 bg-white/78 p-5 shadow-[0_22px_54px_rgba(4,47,70,0.1)] sm:p-6"
+                  className="panel-sheen min-w-0 rounded-[1.15rem] border border-[color:var(--turquoise)]/24 bg-white/92 p-5 shadow-[0_16px_38px_rgba(4,47,70,0.08)] sm:p-6"
                 >
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-[color:var(--turquoise)]/13 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
@@ -379,7 +379,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                     <p className="mt-3 border-t border-white/70 pt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{selectedGuide.route}</p>
                   </div>
 
-                  <div className="mt-4 rounded-[1.25rem] border border-[color:var(--turquoise)]/22 bg-white/58 p-4">
+                  <div className="mt-4 rounded-[1.25rem] border border-[color:var(--turquoise)]/22 bg-white/86 p-4">
                     <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
                       <Sun className="size-4" aria-hidden="true" />
                       Local takeaway
@@ -391,7 +391,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
               </AnimatePresence>
             </div>
 
-            <aside className="min-w-0 rounded-[1.55rem] border border-white/78 bg-[color:var(--foam)]/76 p-5 shadow-[0_18px_44px_rgba(4,47,70,0.08)] sm:p-6">
+            <aside className="min-w-0 rounded-[1.15rem] border border-[color:var(--border)]/70 bg-[color:var(--foam)]/88 p-5 shadow-[0_14px_34px_rgba(4,47,70,0.07)] sm:p-6">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <p className="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--coral)]">Decision indicators</p>

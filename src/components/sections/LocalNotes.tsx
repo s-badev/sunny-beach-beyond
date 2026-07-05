@@ -199,7 +199,7 @@ function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
       aria-pressed={isSelected}
       aria-label={`Select local note ${note.title}`}
       className={`interactive-card active-rail field-note-card group min-w-0 overflow-hidden rounded-[1.25rem] border p-0 text-left shadow-soft ${
-        isSelected ? 'border-[color:var(--coral)]/48 bg-white/86 ring-2 ring-[color:var(--coral)]/14' : 'border-white/72 bg-white/62 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--coral)]/42 bg-white/94 ring-2 ring-[color:var(--coral)]/12' : 'border-[color:var(--sand-deep)]/16 bg-white/86 hover:bg-white'
       }`}
     >
       <div className="field-note-strip border-b border-white/64 p-4">
@@ -242,10 +242,10 @@ export function LocalNotes() {
       <SectionBackground
         image={sunnyBeachPanorama}
         position="center 48%"
-        imageClassName="opacity-76 saturate-[1.12] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.48)_0%,rgba(246,251,248,0.22)_52%,rgba(234,246,242,0.5)_100%),linear-gradient(102deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_48%,rgba(223,246,237,0.36)),radial-gradient(circle_at_18%_18%,rgba(255,248,226,0.32),transparent_20rem)]"
+        imageClassName="opacity-48 saturate-[0.98] contrast-[1.01]"
+        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.78)_0%,rgba(246,251,248,0.64)_52%,rgba(234,246,242,0.78)_100%),linear-gradient(102deg,rgba(255,255,255,0.76),rgba(255,255,255,0.34)_48%,rgba(223,246,237,0.5)),radial-gradient(circle_at_18%_18%,rgba(255,248,226,0.34),transparent_20rem)]"
       />
-      <div className="grain absolute inset-0 opacity-25" aria-hidden="true" />
+      <div className="grain absolute inset-0 opacity-16" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.76fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
@@ -259,7 +259,7 @@ export function LocalNotes() {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-white/58 shadow-[0_32px_90px_rgba(9,58,82,0.13)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[1.25rem] border border-[color:var(--sand-deep)]/18 bg-[color:var(--paper-soft)]/94 shadow-[0_16px_42px_rgba(73,52,31,0.08)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,1.05fr)_minmax(20rem,0.95fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -270,7 +270,7 @@ export function LocalNotes() {
                 transition={{ duration: 0.24 }}
                 className="field-guide-paper min-w-0 border-b border-[color:var(--border)]/70 p-4 sm:p-5 xl:border-b-0 xl:border-r"
               >
-                <div className="relative overflow-hidden rounded-[1.35rem] border border-[color:var(--sand-deep)]/20 bg-white/72 p-4 shadow-soft sm:p-5">
+                <div className="relative overflow-hidden rounded-[1rem] border border-[color:var(--sand-deep)]/20 bg-white/92 p-4 shadow-soft sm:p-5">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex items-center gap-2 rounded-full bg-[color:var(--coral)]/10 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
                       <MapPinned size={13} aria-hidden="true" />
@@ -299,7 +299,7 @@ export function LocalNotes() {
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.58),rgba(255,255,255,0.62))] p-4 sm:p-5">
+            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.78),rgba(255,255,255,0.86))] p-4 sm:p-5">
               <div className="rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
                 <div className="flex items-center justify-between gap-3">
                   <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Decision layer</p>
@@ -345,7 +345,7 @@ export function LocalNotes() {
           </div>
         </motion.div>
 
-        <motion.div className="mt-5 grid gap-3 md:grid-cols-2 xl:grid-cols-3" variants={staggerContainer}>
+        <motion.div className="mt-5 grid gap-4 md:grid-cols-2 xl:grid-cols-3" variants={staggerContainer}>
           {localNotes.map((note) => (
             <NoteCard
               key={note.id}
