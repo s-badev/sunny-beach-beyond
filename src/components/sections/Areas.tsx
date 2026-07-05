@@ -22,13 +22,6 @@ import { SectionBackground } from '../ui/SectionBackground'
 import { SectionIntro } from '../ui/SectionIntro'
 import { SectionLabel } from '../ui/SectionLabel'
 
-const areaVisuals: Record<string, string> = {
-  'Sunny Beach': 'area-visual-sunny',
-  Nessebar: 'area-visual-nessebar',
-  'Sveti Vlas': 'area-visual-sveti-vlas',
-  Elenite: 'area-visual-elenite',
-}
-
 type AreaMetric = {
   label: string
   value: number
@@ -225,45 +218,49 @@ function AreaSelectorCard({
       aria-pressed={isSelected}
       aria-label={`Select ${area.name} area guide`}
       data-active={isSelected}
-      className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border bg-white/84 text-left shadow-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--coral)] ${
-        isSelected ? 'border-[color:var(--coral)]/65 bg-white ring-2 ring-[color:var(--coral)]/16' : 'border-white/70 hover:border-[color:var(--turquoise)]/45'
+      className={`field-ledger-row interactive-control grid w-full min-w-0 gap-4 px-4 py-4 text-left transition-colors sm:px-5 lg:grid-cols-[6.5rem_minmax(14rem,0.8fr)_minmax(18rem,1fr)_minmax(15rem,0.8fr)] lg:items-center ${
+        isSelected ? 'bg-[color:var(--foam)]/70' : 'bg-[color:var(--paper-soft)]/72 hover:bg-white/74'
       }`}
     >
-      <div className={`area-card-strip relative h-24 overflow-hidden ${areaVisuals[area.name]}`}>
-        <div className="absolute inset-0 grain opacity-28" aria-hidden="true" />
-        <div className="absolute left-4 top-4 rounded-full bg-white/20 px-3 py-1 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur">
-          Area {String(index + 1).padStart(2, '0')}
-        </div>
-        {isSelected && (
-          <div className="absolute right-4 top-4 inline-flex items-center gap-1 rounded-full bg-[color:var(--ink)]/72 px-2.5 py-1 text-xs font-bold text-white backdrop-blur">
-            <BadgeCheck className="size-3.5" aria-hidden="true" />
-            Active
-          </div>
-        )}
-      </div>
-      <div className="p-4 sm:p-5">
-        <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">{guide.personality}</p>
-        <h3 className="mt-2 font-serif text-2xl text-[color:var(--ink)]">{area.name}</h3>
-        <p className="mt-1 font-semibold text-[color:var(--sea-deep)]">{area.subtitle}</p>
-        <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{area.description}</p>
-        <div className="mt-4 grid gap-2">
-          <p className="rounded-2xl border border-white/80 bg-white/64 px-3 py-2 text-sm leading-5 text-[color:var(--ink)]">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--sea-deep)]/62">Best for</span>
-            <span className="mt-1 block font-bold">{guide.bestFor}</span>
-          </p>
-          <p className="rounded-2xl border border-[color:var(--sand)]/80 bg-[color:var(--sand)]/28 px-3 py-2 text-sm leading-5 text-[color:var(--ink)]">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--coral)]">Avoid if</span>
-            <span className="mt-1 block font-semibold">{guide.avoidIf}</span>
-          </p>
-        </div>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {area.tags.map((tag) => (
-            <span key={tag} className="rounded-full border border-[color:var(--border)] bg-white/54 px-3 py-1 text-xs font-bold text-[color:var(--sea-deep)]">
-              {tag}
-            </span>
-          ))}
-        </div>
-      </div>
+      <span className="flex items-center gap-3">
+        <span className={`grid size-10 shrink-0 place-items-center rounded-[0.35rem] border ${
+          isSelected ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white' : 'border-[color:var(--sea-deep)]/18 bg-white/62 text-[color:var(--sea-deep)]'
+        }`}>
+          {isSelected ? <BadgeCheck className="size-4" aria-hidden="true" /> : <MapPinned className="size-4" aria-hidden="true" />}
+        </span>
+        <span>
+          <span className="block font-mono text-[0.64rem] font-bold uppercase tracking-[0.16em] text-[color:var(--sand-deep)]">Area Entry</span>
+          <span className="mt-1 block font-serif text-2xl leading-none text-[color:var(--ink)]">No. {String(index + 1).padStart(3, '0')}</span>
+        </span>
+      </span>
+
+      <span className="min-w-0">
+        <span className="font-mono text-[0.64rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/60">{guide.personality}</span>
+        <span className="mt-1 block font-serif text-2xl leading-tight text-[color:var(--ink)]">{area.name}</span>
+        <span className="mt-1 block text-sm font-bold leading-5 text-[color:var(--sea-deep)]">{area.subtitle}</span>
+      </span>
+
+      <span className="grid gap-2">
+        <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-white/58 px-3 py-2">
+          <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">When to choose it</span>
+          <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{guide.bestFor}</span>
+        </span>
+        <span className="rounded-[0.4rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/22 px-3 py-2">
+          <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--coral)]">When to avoid it</span>
+          <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{guide.avoidIf}</span>
+        </span>
+      </span>
+
+      <span className="grid gap-2">
+        <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--paper)]/70 px-3 py-2">
+          <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">Movement note</span>
+          <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{guide.transport}</span>
+        </span>
+        <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-white/58 px-3 py-2">
+          <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">Nearby logic</span>
+          <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{guide.route}</span>
+        </span>
+      </span>
     </motion.button>
   )
 }
@@ -274,24 +271,22 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
   const selectedIndex = areas.findIndex((area) => area.id === selectedAreaItem.id)
 
   return (
-    <MotionSection id="areas" className="section-shell overflow-hidden bg-[color:var(--foam)]/45">
+    <MotionSection id="areas" className="section-shell field-guide-section overflow-hidden">
       <SectionBackground
         image={vlasMarinaImage}
         position="center 44%"
         imageClassName="opacity-78 saturate-[1.1] contrast-[1.03]"
         overlay="bg-[linear-gradient(180deg,rgba(223,246,237,0.54)_0%,rgba(246,251,248,0.24)_44%,rgba(223,246,237,0.52)_100%),linear-gradient(105deg,rgba(255,255,255,0.56),rgba(255,255,255,0.12)_48%,rgba(255,248,232,0.36)),radial-gradient(circle_at_76%_16%,rgba(255,255,255,0.28),transparent_18rem)]"
       />
-      <div className="absolute -right-32 top-16 size-96 rounded-full bg-[color:var(--turquoise)]/18 blur-3xl" aria-hidden="true" />
-      <div className="absolute -left-36 bottom-8 size-80 rounded-full bg-[color:var(--sand)]/42 blur-3xl" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.78fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Areas</SectionLabel>
             <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
-              Choose the right coast, not just the nearest hotel.
+              Area entries for choosing the right coast.
             </h2>
           </div>
-          <SectionIntro label="Decision guide">
+          <SectionIntro label="Area entries">
             Sunny Beach, Nessebar, Sveti Vlas, and Elenite may sit close together, but each one changes the whole rhythm of a trip. Use this area guide to compare beach access, nightlife, transport, quietness, and first-day fit before choosing where to stay.
           </SectionIntro>
         </motion.div>
@@ -427,7 +422,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
           </div>
         </motion.div>
 
-        <motion.div className="mt-5 grid gap-4 md:grid-cols-2 xl:grid-cols-4" variants={staggerContainer}>
+        <motion.div className="field-ledger mt-5" variants={staggerContainer}>
           {areas.map((area, index) => (
             <AreaSelectorCard
               key={area.id}

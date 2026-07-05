@@ -321,11 +321,11 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
           <div>
             <SectionLabel>Local Routes</SectionLabel>
             <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
-              Cinematic routes for the kind of day you want.
+              Charted routes for the kind of day you want.
             </h2>
           </div>
-          <SectionIntro label="Itinerary lens">
-            Pick a local itinerary by pace, transport, timing and the mistake you want to avoid before the coast gets busy.
+          <SectionIntro label="Charted route ledger">
+            Pick an observed route by pace, transport, timing, distance feel and the mistake you want to avoid before the coast gets busy.
           </SectionIntro>
         </motion.div>
 
@@ -345,7 +345,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
                         <span className="rounded-full bg-white/18 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
-                          Route / {String(selectedIndex + 1).padStart(2, '0')}
+                          Charted route / {String(selectedIndex + 1).padStart(2, '0')}
                         </span>
                         <span className="rounded-full bg-[color:var(--coral)] px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.11em] text-white shadow-coral">
                           {selectedGuide.mood}
@@ -355,7 +355,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/76">{selectedGuide.style} / start at {selectedGuide.start}</p>
                     </div>
                     <div className="rounded-[1.15rem] border border-white/20 bg-white/16 p-4 backdrop-blur">
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Why this route works</p>
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Observed route note</p>
                       <p className="mt-2 text-sm font-medium leading-6 text-white/86">{selectedGuide.whyWorks}</p>
                     </div>
                   </div>
@@ -364,7 +364,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                 <div className="mt-4 rounded-[1.35rem] border border-[color:var(--border)]/72 bg-white/82 p-4 shadow-soft sm:p-5">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Route storyboard</p>
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Route ribbon</p>
                       <p className="mt-1 text-sm leading-6 text-[color:var(--muted-foreground)]">{selectedGuide.flowNote}</p>
                     </div>
                     <span className="rounded-full bg-[color:var(--foam)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">{selectedRouteItem.stops.length} stops</span>
@@ -383,7 +383,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                 {([
                   ['Duration', selectedRouteItem.duration, Timer],
                   ['Best time', selectedRouteItem.bestTime, Clock3],
-                  ['Area', selectedRouteItem.area, Compass],
+                  ['Coordinates', selectedRouteItem.area, Compass],
                   ['Style', selectedGuide.style, Sparkles],
                 ] satisfies [string, string, LucideIcon][]).map(([label, value, Icon]) => (
                   <MetaChip key={label} icon={Icon} label={label} value={value} />

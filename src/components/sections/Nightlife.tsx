@@ -317,7 +317,7 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
   const selectedPlan = nightPlans[selectedItem.id]
 
   return (
-    <MotionSection id="nightlife" className="section-shell overflow-hidden bg-[radial-gradient(circle_at_18%_12%,rgba(32,199,189,0.16),transparent_24rem),radial-gradient(circle_at_82%_20%,rgba(240,111,97,0.14),transparent_22rem),linear-gradient(150deg,#071a2d,#04111f_62%,#082c46)] text-white">
+    <MotionSection id="nightlife" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#111e27_0%,#0b1720_56%,#17242a_100%)] text-white">
       <SectionBackground
         image={nightlifeImage}
         position="center 46%"
@@ -325,21 +325,20 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
         overlay="bg-[radial-gradient(circle_at_18%_20%,rgba(32,199,189,0.18),transparent_22rem),radial-gradient(circle_at_82%_16%,rgba(240,111,97,0.18),transparent_24rem),linear-gradient(180deg,rgba(3,17,31,0.62)_0%,rgba(3,17,31,0.42)_42%,rgba(4,17,31,0.72)_100%),linear-gradient(110deg,rgba(3,17,31,0.78),rgba(7,26,45,0.26)_48%,rgba(3,17,31,0.68))]"
       />
       <div className="grain absolute inset-0 opacity-12" aria-hidden="true" />
-      <div className="nightlife-glow absolute left-1/4 top-16 size-72 rounded-full bg-[color:var(--coral)]/12 blur-3xl" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.75fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Nightlife</SectionLabel>
             <h2 className="text-balance font-serif text-4xl font-semibold leading-tight sm:text-5xl">
-              A cinematic evening guide for the coast after dark.
+              Nocturnal observations for the coast after dark.
             </h2>
           </div>
-          <SectionIntro label="Evening guide" tone="dark">
-            Choose the night by mood, noise, transport and how you want the evening to end, from sunset cocktails to south-side club energy.
+          <SectionIntro label="Nocturnal log" tone="dark">
+            Choose the night by time, venue type, noise, return route and how you want the evening to end.
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/12 bg-white/7 shadow-[0_32px_90px_rgba(0,0,0,0.28)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[0.65rem] border border-white/12 bg-white/[0.045] shadow-[0_18px_48px_rgba(0,0,0,0.22)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,1.08fr)_minmax(20rem,0.92fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -348,34 +347,34 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 8 }}
                 transition={{ duration: 0.24 }}
-                className="min-w-0 border-b border-white/10 bg-white/5 p-4 xl:border-b-0 xl:border-r"
+                className="min-w-0 border-b border-white/10 bg-white/[0.035] p-4 xl:border-b-0 xl:border-r"
               >
-                <div className="nightlife-cinema-hero rounded-[1.35rem] border border-white/14 p-4 shadow-glow sm:p-5">
+                <div className="nightlife-cinema-hero rounded-[0.55rem] border border-white/14 p-4 sm:p-5">
                   <div className="relative z-10 grid gap-5 lg:grid-cols-[0.8fr_1.2fr] lg:items-end">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-full bg-white/14 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/80 backdrop-blur">
-                          Evening plan
+                        <span className="rounded-[0.35rem] border border-white/16 bg-white/8 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/80">
+                          Nocturnal entry
                         </span>
-                        <span className="rounded-full bg-[color:var(--coral)] px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.11em] text-white shadow-coral">
+                        <span className="rounded-[0.35rem] bg-[color:var(--coral)] px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.11em] text-white">
                           {selectedPlan.mood}
                         </span>
                       </div>
                       <h3 className="mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedItem.title}</h3>
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/74">{selectedPlan.bestArea} / {selectedPlan.startTime}</p>
                     </div>
-                    <div className="rounded-[1.15rem] border border-white/16 bg-white/12 p-4 backdrop-blur">
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral-soft)]">Why this works</p>
+                    <div className="rounded-[0.5rem] border border-white/16 bg-white/10 p-4">
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Observation note</p>
                       <p className="mt-2 text-sm font-medium leading-6 text-white/84">{selectedPlan.whyWorks}</p>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-4 rounded-[1.35rem] border border-white/10 bg-white/8 p-4 shadow-soft sm:p-5">
+                <div className="mt-4 rounded-[0.55rem] border border-white/10 bg-white/[0.055] p-4 shadow-soft sm:p-5">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral-soft)]">Night flow</p>
-                      <p className="mt-1 text-sm leading-6 text-white/72">A compact rhythm for how the evening usually moves.</p>
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Time-stamped route</p>
+                      <p className="mt-1 text-sm leading-6 text-white/72">Start calm, end only as loud as the return route can support.</p>
                     </div>
                     <span className="rounded-full bg-white/10 px-3 py-1.5 text-[0.72rem] font-bold text-white/76">{selectedPlan.energyLabel}</span>
                   </div>
@@ -388,13 +387,13 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.06),rgba(255,255,255,0.025))] p-4">
+            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.055),rgba(255,255,255,0.025))] p-4">
               <div className="grid gap-2.5 sm:grid-cols-2">
                 {([
-                  ['Best time', selectedPlan.startTime, Clock],
+                  ['Timestamp', selectedPlan.startTime, Clock],
                   ['Area', selectedPlan.bestArea, Compass],
                   ['Mood', selectedPlan.mood, Sparkles],
-                  ['Transport', selectedPlan.transportNote, Navigation],
+                  ['Return route', selectedPlan.transportNote, Navigation],
                 ] satisfies [string, string, LucideIcon][]).map(([label, value, Icon]) => (
                   <InfoTile key={label} icon={Icon} label={label} value={value} />
                 ))}
@@ -410,7 +409,7 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
 
               <div className="mt-3 rounded-[1.25rem] border border-white/10 bg-white/7 p-4 shadow-soft">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white/66">Night indicators</p>
+                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white/66">Noise indicators</p>
                   <span className="rounded-full bg-white/9 px-2.5 py-1 text-[0.68rem] font-bold text-white/68">Decision layer</span>
                 </div>
                 <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -437,7 +436,7 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
                 <div className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)]/18 bg-[color:var(--turquoise)]/10 px-3 py-2.5">
                   <span className="inline-flex items-center gap-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--turquoise)]">
                     <Navigation size={13} aria-hidden="true" />
-                    Return plan
+                    Return route note
                   </span>
                   <p className="mt-1.5 text-sm font-semibold leading-6 text-white/84">{selectedPlan.returnPlan}</p>
                 </div>

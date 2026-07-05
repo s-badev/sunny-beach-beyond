@@ -1,5 +1,5 @@
 import { AnimatePresence, motion } from 'framer-motion'
-import { AlertTriangle, BadgeCheck, Clock3, Compass, Footprints, Gauge, Navigation, ShieldCheck, Sun, Users, Waves, type LucideIcon } from 'lucide-react'
+import { BadgeCheck, Clock3, Compass, Footprints, Gauge, Navigation, ShieldCheck, Sun, Users, Waves, type LucideIcon } from 'lucide-react'
 import beachfrontImage from '../../assets/section-backgrounds/sunny-beach-beachfront.png'
 import { beaches } from '../../data/beaches'
 import { fadeUp, MotionSection, staggerContainer } from '../ui/motion'
@@ -209,7 +209,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
   const selectedMetrics = selectedBeachDetails.metrics
 
   return (
-    <MotionSection id="beaches" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#fff8e8_0%,#f3fbf8_46%,#eaf6f2_100%)]">
+    <MotionSection id="beaches" className="section-shell field-guide-section overflow-hidden">
       <SectionBackground
         image={beachfrontImage}
         position="center 48%"
@@ -222,11 +222,11 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
           <div>
             <SectionLabel>Beaches</SectionLabel>
             <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
-              A beach atlas for choosing the right day.
+              Coastal ledger for choosing the right shoreline.
             </h2>
           </div>
-          <SectionIntro label="Beach atlas">
-            Compare the coast by mood, access, crowd, calm and what each shoreline is actually good for.
+          <SectionIntro label="Coastal ledger">
+            Compare each shoreline by field number, local verdict, crowd, calm, access, family fit, best time and after-beach plan.
           </SectionIntro>
         </motion.div>
 
@@ -349,7 +349,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
           </div>
         </motion.div>
 
-        <motion.div className="mt-4 grid gap-3 md:grid-cols-2 xl:grid-cols-3" variants={staggerContainer}>
+        <motion.div className="field-ledger mt-5" variants={staggerContainer}>
           {beaches.map((beach, index) => {
             const isSelected = selectedBeach === beach.id
             const detail = beachDetails[beach.id]
@@ -359,68 +359,63 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 key={beach.id}
                 type="button"
                 variants={fadeUp}
-                whileHover={{ y: -4 }}
-                whileTap={{ scale: 0.99 }}
                 onClick={() => onSelectBeach(beach.id)}
                 data-active={isSelected}
                 aria-pressed={isSelected}
                 aria-label={`Select ${beach.name}`}
-                className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border p-0 text-left shadow-soft ${
+                className={`field-ledger-row interactive-control grid w-full min-w-0 gap-4 px-4 py-4 text-left transition-colors sm:px-5 lg:grid-cols-[6.5rem_minmax(13rem,0.85fr)_minmax(16rem,1.35fr)_minmax(14rem,0.9fr)] lg:items-center ${
                   isSelected
-                    ? 'border-[color:var(--turquoise)]/70 bg-white/88 ring-2 ring-[color:var(--turquoise)]/18'
-                    : 'border-white/72 bg-white/64 hover:bg-white/78'
+                    ? 'bg-[color:var(--foam)]/70'
+                    : 'bg-[color:var(--paper-soft)]/70 hover:bg-white/74'
                 }`}
               >
-                <div className="beach-card-shore h-24 border-b border-white/66 p-4">
-                  <div className="relative z-10 flex items-start justify-between gap-3">
-                    <span className="rounded-full bg-white/76 px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
-                      Beach / {String(index + 1).padStart(2, '0')}
+                <span className="flex items-center gap-3">
+                  <span className={`grid size-10 shrink-0 place-items-center rounded-[0.35rem] border ${
+                    isSelected ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white' : 'border-[color:var(--sea-deep)]/18 bg-white/60 text-[color:var(--sea-deep)]'
+                  }`}>
+                    {isSelected ? <BadgeCheck size={17} aria-hidden="true" /> : <Waves size={17} aria-hidden="true" />}
+                  </span>
+                  <span>
+                    <span className="block font-mono text-[0.64rem] font-bold uppercase tracking-[0.16em] text-[color:var(--sand-deep)]">Field Entry</span>
+                    <span className="mt-1 block font-serif text-2xl leading-none text-[color:var(--ink)]">No. {String(index + 1).padStart(3, '0')}</span>
+                  </span>
+                </span>
+
+                <span className="min-w-0">
+                  <span className="font-mono text-[0.64rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/60">{beach.area}</span>
+                  <span className="mt-1 block font-serif text-2xl leading-tight text-[color:var(--ink)]">{beach.name}</span>
+                  <span className="mt-1 block text-sm font-bold leading-5 text-[color:var(--sea-deep)]">{detail.atlasLabel} / {beach.bestFor}</span>
+                </span>
+
+                <span className="grid gap-3 sm:grid-cols-2">
+                  {([
+                    ['Crowd', `${detail.metrics.crowd.value}/100`, detail.crowd],
+                    ['Calm', `${detail.metrics.calm.value}/100`, detail.metrics.calm.note],
+                    ['Access', `${detail.metrics.access.value}/100`, detail.transport],
+                    ['Family fit', `${detail.metrics.family.value}/100`, detail.metrics.family.note],
+                  ] satisfies [string, string, string][]).map(([label, value, note]) => (
+                    <span key={label} className="min-w-0 border-l border-[color:var(--sea-deep)]/12 pl-3">
+                      <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">{label}</span>
+                      <span className="mt-0.5 block text-sm font-bold leading-5 text-[color:var(--ink)]">{value}</span>
+                      <span className="mt-0.5 block text-xs font-medium leading-4 text-[color:var(--muted-foreground)]">{note}</span>
                     </span>
-                    <span className={`grid size-10 shrink-0 place-items-center rounded-full border border-white/72 transition ${
-                      isSelected ? 'bg-[color:var(--turquoise)] text-[color:var(--night)] shadow-glow' : 'bg-white/62 text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
-                    }`}>
-                      {isSelected ? <BadgeCheck size={18} aria-hidden="true" /> : <Waves size={18} aria-hidden="true" />}
-                    </span>
-                  </div>
-                </div>
+                  ))}
+                </span>
 
-                <div className="p-5 sm:p-6">
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-[color:var(--sea-deep)] px-3 py-1.5 text-[0.7rem] font-bold leading-none text-white">{detail.atlasLabel}</span>
-                    <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.7rem] font-bold leading-none text-[color:var(--sea-deep)]">{beach.area}</span>
-                  </div>
-
-                  <h3 className="mt-4 font-serif text-[1.8rem] leading-tight text-[color:var(--ink)]">{beach.name}</h3>
-                  <p className="mt-3 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{beach.bestFor}</p>
-                  <p className="mt-3 leading-7 text-[color:var(--muted-foreground)]">{beach.description}</p>
-
-                  <div className="mt-4 grid grid-cols-2 gap-2">
-                    <div className="rounded-[1rem] bg-[color:var(--foam)]/68 px-3 py-2">
-                      <p className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Energy</p>
-                      <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{detail.energy}</p>
-                    </div>
-                    <div className="rounded-[1rem] bg-[color:var(--background)]/76 px-3 py-2">
-                      <p className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Calm</p>
-                      <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{detail.metrics.calm.value}/100</p>
-                    </div>
-                  </div>
-
-                  <div className="mt-4 rounded-[1rem] border border-[color:var(--coral)]/16 bg-[color:var(--coral-soft)]/24 px-3 py-2.5">
-                    <span className="flex items-center gap-2 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--coral)]">
-                      <AlertTriangle size={13} aria-hidden="true" />
-                      Avoid if
-                    </span>
-                    <p className="mt-1.5 text-sm font-medium leading-6 text-[color:var(--ink)]">{detail.avoidIf}</p>
-                  </div>
-
-                  <div className="mt-4 flex flex-wrap gap-1.5">
-                    {beach.tags.map((tag) => (
-                      <span key={tag} className="rounded-full border border-white/80 bg-white/62 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
+                <span className="grid gap-2">
+                  <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-white/58 px-3 py-2">
+                    <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">Best observed at</span>
+                    <span className="mt-1 block text-sm font-bold leading-5 text-[color:var(--ink)]">{detail.bestTime}</span>
+                  </span>
+                  <span className="rounded-[0.4rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/22 px-3 py-2">
+                    <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--coral)]">Avoid if</span>
+                    <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{detail.avoidIf}</span>
+                  </span>
+                  <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--paper)]/70 px-3 py-2">
+                    <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">After-beach plan</span>
+                    <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{detail.nextMove}</span>
+                  </span>
+                </span>
               </motion.button>
             )
           })}

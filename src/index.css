@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6fbf8;
-  --foreground: #1f2f35;
-  --card: #ffffff;
-  --muted: #e9f3ef;
-  --muted-foreground: #607178;
-  --border: #d7e4df;
-  --sea-deep: #063b5b;
-  --sea: #087996;
-  --turquoise: #20c7bd;
-  --foam: #dff6ed;
-  --sand: #f2d9aa;
-  --paper: #fff8e8;
-  --paper-soft: #fffbf1;
-  --sand-deep: #c89447;
-  --coral: #f06f61;
-  --coral-soft: #ffd6cf;
-  --night: #071a2d;
-  --ink: #10242d;
+  --background: #f4ead6;
+  --foreground: #243136;
+  --card: #fffaf0;
+  --muted: #e6ded0;
+  --muted-foreground: #6b675e;
+  --border: #d7cbb8;
+  --sea-deep: #073f4d;
+  --sea: #0d6b74;
+  --turquoise: #4aa49a;
+  --foam: #dcebe1;
+  --sand: #e8c985;
+  --paper: #fff6df;
+  --paper-soft: #fffaf0;
+  --sand-deep: #a87934;
+  --coral: #c96b43;
+  --coral-soft: #efd0b7;
+  --night: #111e27;
+  --ink: #18282e;
   --nav-offset: 9.75rem;
 
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -51,9 +51,11 @@ body {
   margin: 0;
   overflow-x: hidden;
   background:
-    radial-gradient(circle at top left, rgba(32, 199, 189, 0.2), transparent 32rem),
-    radial-gradient(circle at 86% 22%, rgba(240, 111, 97, 0.13), transparent 28rem),
-    linear-gradient(180deg, #f6fbf8 0%, #fff8e8 46%, #eef8f5 100%);
+    linear-gradient(90deg, rgba(24, 40, 46, 0.035) 1px, transparent 1px),
+    linear-gradient(rgba(24, 40, 46, 0.026) 1px, transparent 1px),
+    radial-gradient(circle at 12% 8%, rgba(232, 201, 133, 0.26), transparent 25rem),
+    linear-gradient(180deg, #f4ead6 0%, #fff6df 46%, #ece0ca 100%);
+  background-size: 34px 34px, 34px 34px, auto, auto;
 }
 
 a {
@@ -86,21 +88,21 @@ select {
 }
 
 .glass {
-  border: 1px solid rgba(255, 255, 255, 0.7);
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.82), rgba(255, 251, 241, 0.56));
-  backdrop-filter: blur(16px);
+  border: 1px solid rgba(24, 40, 46, 0.14);
+  background: rgba(255, 250, 240, 0.9);
+  backdrop-filter: blur(8px);
 }
 
 .shadow-soft {
-  box-shadow: 0 18px 42px rgba(9, 58, 82, 0.09);
+  box-shadow: 0 12px 28px rgba(65, 47, 26, 0.08);
 }
 
 .shadow-glow {
-  box-shadow: 0 18px 46px rgba(32, 199, 189, 0.2);
+  box-shadow: 0 14px 30px rgba(7, 63, 77, 0.12);
 }
 
 .shadow-coral {
-  box-shadow: 0 18px 45px rgba(240, 111, 97, 0.38);
+  box-shadow: 0 14px 30px rgba(201, 107, 67, 0.22);
 }
 
 .grain {
@@ -246,16 +248,16 @@ select {
   z-index: -1;
   border-radius: inherit;
   background:
-    linear-gradient(135deg, rgba(255, 255, 255, 0.55), transparent 40%),
-    radial-gradient(circle at 82% 10%, rgba(32, 199, 189, 0.1), transparent 11rem),
-    radial-gradient(circle at 12% 92%, rgba(240, 111, 97, 0.08), transparent 10rem);
+    linear-gradient(135deg, rgba(255, 250, 240, 0.5), transparent 42%),
+    linear-gradient(90deg, rgba(24, 40, 46, 0.045) 1px, transparent 1px);
+  background-size: auto, 28px 100%;
   opacity: 0;
   transition: opacity 260ms ease;
 }
 
 .interactive-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 22px 54px rgba(9, 58, 82, 0.12);
+  box-shadow: 0 16px 34px rgba(65, 47, 26, 0.11);
 }
 
 .interactive-card:active {
@@ -794,11 +796,50 @@ select {
 
 .field-guide-paper {
   background:
-    linear-gradient(90deg, rgba(200, 148, 71, 0.12) 0 1px, transparent 1px),
-    linear-gradient(rgba(6, 59, 91, 0.05) 0 1px, transparent 1px),
-    radial-gradient(circle at 12% 18%, rgba(242, 217, 170, 0.42), transparent 9rem),
-    linear-gradient(145deg, rgba(255, 248, 226, 0.72), rgba(255, 255, 255, 0.54));
+    linear-gradient(90deg, rgba(168, 121, 52, 0.1) 0 1px, transparent 1px),
+    linear-gradient(rgba(7, 63, 77, 0.045) 0 1px, transparent 1px),
+    radial-gradient(circle at 12% 18%, rgba(232, 201, 133, 0.34), transparent 9rem),
+    linear-gradient(145deg, rgba(255, 246, 223, 0.86), rgba(255, 250, 240, 0.7));
   background-size: 30px 100%, 100% 26px, auto, auto;
+}
+
+.field-guide-section {
+  background:
+    linear-gradient(90deg, rgba(24, 40, 46, 0.035) 1px, transparent 1px),
+    linear-gradient(rgba(24, 40, 46, 0.026) 1px, transparent 1px),
+    linear-gradient(180deg, var(--paper-soft), var(--paper));
+  background-size: 32px 32px, 32px 32px, auto;
+}
+
+.field-panel {
+  border: 1px solid rgba(24, 40, 46, 0.14);
+  border-radius: 0.55rem;
+  background: rgba(255, 250, 240, 0.86);
+  box-shadow: 0 12px 30px rgba(65, 47, 26, 0.07);
+}
+
+.field-ledger {
+  overflow: hidden;
+  border: 1px solid rgba(24, 40, 46, 0.14);
+  border-radius: 0.55rem;
+  background: rgba(255, 250, 240, 0.9);
+}
+
+.field-ledger-row {
+  border-top: 1px solid rgba(24, 40, 46, 0.12);
+}
+
+.field-ledger-row:first-child {
+  border-top: 0;
+}
+
+.chart-paper {
+  background:
+    linear-gradient(90deg, rgba(255, 250, 240, 0.12) 1px, transparent 1px),
+    linear-gradient(rgba(255, 250, 240, 0.12) 1px, transparent 1px),
+    radial-gradient(ellipse at 70% 30%, rgba(255, 250, 240, 0.12), transparent 24rem),
+    linear-gradient(135deg, #073f4d, #0d6b74);
+  background-size: 36px 36px, 36px 36px, auto, auto;
 }
 
 .field-note-card {

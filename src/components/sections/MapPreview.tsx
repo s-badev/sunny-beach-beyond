@@ -197,10 +197,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
         <motion.div className="grid gap-8 lg:grid-cols-[0.7fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Map</SectionLabel>
-            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight sm:text-5xl">Interactive coast preview.</h2>
+            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight sm:text-5xl">Chart-like coast preview.</h2>
           </div>
-          <SectionIntro label="Planning tool">
-            Filter the coastal map by area or category, save up to four stops, and open Google Maps when you want real-world directions.
+          <SectionIntro label="Coastal chart">
+            Filter the coastal chart by area or category, save up to four stops, and open Google Maps when you want real-world directions.
           </SectionIntro>
         </motion.div>
 
@@ -229,7 +229,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                 </div>
 
                 <div className="mt-4 rounded-[1.15rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/72 p-3">
-                  <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Current view</p>
+                  <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Current chart</p>
                   <p className="mt-1.5 text-sm font-bold text-[color:var(--ink)]">{currentViewLabel}</p>
                   <p className="mt-1 text-xs leading-5 text-[color:var(--muted-foreground)]">
                     {visiblePlacesLabel}
@@ -340,7 +340,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
               <div className="mt-4 grid gap-3">
                 <div className="rounded-[1.15rem] border border-[color:var(--border)]/70 bg-white/76 p-3 shadow-soft">
-                  <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Map legend</p>
+                  <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Chart legend</p>
                   <div className="mt-3 grid gap-2 text-xs font-semibold text-[color:var(--ink)]">
                     <div className="flex items-center gap-2">
                       <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[color:var(--coral)] text-white">
@@ -376,7 +376,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
             </aside>
 
             <div className="flex min-w-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.42),rgba(223,246,237,0.36))] p-3 sm:p-5 xl:p-6">
-              <div className="map-canvas min-h-full flex-1">
+                <div className="map-canvas chart-paper min-h-full flex-1">
                 <svg className="absolute inset-0 z-10 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
                   <path d="M27 2 C 33 12, 36 23, 34 34 C 32 47, 41 57, 44 68 C 48 80, 42 89, 36 98" fill="none" stroke="rgba(255,248,226,0.92)" strokeWidth="1.25" />
                   <path d="M33 3 C 42 15, 45 30, 43 43 C 41 57, 52 68, 59 79 C 64 87, 64 94, 60 100" fill="none" stroke="rgba(255,255,255,0.48)" strokeDasharray="3 4" strokeWidth="0.62" />
@@ -403,10 +403,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
                 <div className="absolute left-4 right-4 top-4 z-20 flex flex-wrap items-center gap-2 sm:left-5 sm:right-auto sm:top-5">
                   <span className="rounded-full bg-[color:var(--coral)] px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white shadow-coral">
-                    Coastal explorer
+                    Coastal chart
                   </span>
                   <span className="rounded-full border border-white/30 bg-white/24 px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur">
-                    Burgas Bay
+                    42.7 N / 27.7 E
                   </span>
                 </div>
 
@@ -468,7 +468,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
                 <div className="absolute inset-x-4 bottom-4 z-20 rounded-[1.15rem] border border-white/22 bg-[color:var(--night)]/36 p-3 text-white shadow-soft backdrop-blur sm:left-auto sm:right-5 sm:w-[18rem]">
                   <div className="flex items-center justify-between gap-3">
-                    <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-white/62">Map readout</p>
+                    <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-white/62">Chart readout</p>
                     <span className="rounded-full bg-white/16 px-2 py-0.5 text-[0.68rem] font-bold text-white/78">{pinsLabel}</span>
                   </div>
                   <p className="mt-2 text-sm font-semibold leading-5 text-white">
@@ -559,7 +559,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                 <div className="flex items-center justify-between gap-3">
                   <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--sea-deep)]/62">
                     <GitBranch size={13} aria-hidden="true" />
-                    Route sketch
+                    Observed route
                   </p>
                   <span className={`rounded-full px-2.5 py-1 text-[0.68rem] font-bold ${routeIsFull ? 'bg-[color:var(--coral-soft)] text-[color:var(--ink)]' : 'bg-[color:var(--foam)] text-[color:var(--sea-deep)]'}`}>
                     {selectedStops.length}/4
@@ -601,7 +601,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                           {selectedStops.length} stops / {routeMood}
                         </span>
                         <br />
-                        {routeIsFull ? 'Adding another place replaces the oldest stop, keeping the route lightweight.' : 'Add up to four stops, then open each place in Google Maps for exact directions.'}
+                        {routeIsFull ? 'Adding another place replaces the oldest stop, keeping the observed route lightweight.' : 'Add up to four stops, then open each place in Google Maps for exact directions.'}
                       </div>
                     </motion.div>
                   ) : (

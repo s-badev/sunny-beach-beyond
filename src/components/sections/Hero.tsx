@@ -1,86 +1,135 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { ArrowRight, Compass, MapPinned, MousePointer2 } from 'lucide-react'
+import { ArrowRight, BookOpen, Compass, MapPinned } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import heroImage from '../../assets/sunny-beach-hero.png'
+import { useLanguage } from '../../i18n/useLanguage'
+import { EditorialDivider, FieldGuideLabel, FieldNote, ImageCaption } from '../ui/FieldGuide'
 
-const heroStats = [
-  ['4 zones', 'one coast'],
-  ['20 years', 'local rhythm'],
-  ['map + routes', 'built in'],
+const tocLinks = [
+  { to: '/vibes', label: 'Vibes', note: 'Mood compass' },
+  { to: '/areas', label: 'Areas', note: 'Area entries' },
+  { to: '/beaches', label: 'Beaches', note: 'Coastal ledger' },
+  { to: '/nightlife', label: 'Nightlife', note: 'Nocturnal log' },
+  { to: '/notes', label: 'Notes', note: 'Field notes' },
+  { to: '/map', label: 'Map', note: 'Chart preview' },
+  { to: '/places', label: 'Places', note: 'Place entries' },
+  { to: '/routes', label: 'Routes', note: 'Charted routes' },
+  { to: '/archive', label: 'Archive', note: 'Specimen drawer' },
+]
+
+const fieldStats = [
+  ['42.695 N', '27.710 E'],
+  ['04 zones', 'Sunny Beach to Elenite'],
+  ['09 chapters', 'practical coast index'],
 ]
 
 export function Hero() {
   const prefersReducedMotion = useReducedMotion()
+  const { t } = useLanguage()
 
   return (
-    <section id="hero" className="relative min-h-[100svh] overflow-hidden px-4 pb-14 pt-32 text-white sm:px-8 sm:pb-20 sm:pt-28 lg:pb-24">
-      <motion.img
-        src={heroImage}
-        alt="Sunny Beach coastline"
-        className="absolute inset-0 z-0 h-full w-full object-cover"
-        style={{ objectPosition: 'center center' }}
-        animate={prefersReducedMotion ? undefined : { scale: [1.01, 1.028, 1.01] }}
-        transition={{ duration: 22, repeat: Infinity, ease: 'easeInOut' }}
-      />
-      <div className="absolute inset-0 z-0 bg-[linear-gradient(104deg,rgba(7,26,45,0.58)_0%,rgba(7,26,45,0.36)_35%,rgba(7,26,45,0.08)_68%,rgba(7,26,45,0.12)_100%)]" />
-      <div className="absolute inset-x-0 bottom-0 z-0 h-96 bg-[linear-gradient(180deg,transparent,rgba(7,26,45,0.52))]" aria-hidden="true" />
-      <div className="absolute inset-0 z-0 bg-[radial-gradient(circle_at_21%_46%,rgba(7,26,45,0.32),transparent_25rem),radial-gradient(circle_at_78%_24%,rgba(242,217,170,0.18),transparent_20rem)]" aria-hidden="true" />
-      <div className="grain absolute inset-0 z-0 opacity-10" aria-hidden="true" />
-      <div className="absolute inset-x-0 top-0 z-0 h-36 bg-[linear-gradient(180deg,rgba(7,26,45,0.32),transparent)]" aria-hidden="true" />
-
-      <div className="relative mx-auto flex min-h-[calc(100svh-12rem)] w-full min-w-0 max-w-7xl items-center sm:min-h-[calc(100svh-10rem)]">
+    <section id="hero" className="field-guide-section relative min-h-[calc(100svh-4.25rem)] overflow-hidden px-4 pb-12 pt-24 text-[color:var(--ink)] sm:px-8 sm:pb-16 sm:pt-28">
+      <div className="grain absolute inset-0 opacity-18" aria-hidden="true" />
+      <div className="section-inner">
         <motion.div
-          className="relative w-full min-w-0 max-w-4xl pt-4 drop-shadow-[0_18px_45px_rgba(0,0,0,0.36)] sm:pt-8"
-          initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
+          className="grid min-h-[calc(100svh-10rem)] gap-8 lg:grid-cols-[minmax(0,0.96fr)_minmax(22rem,0.74fr)] lg:items-center"
+          initial={prefersReducedMotion ? false : { opacity: 0, y: 16 }}
           animate={prefersReducedMotion ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="absolute -inset-x-6 -inset-y-5 -z-10 rounded-[2rem] bg-[radial-gradient(circle_at_28%_44%,rgba(7,26,45,0.58),rgba(7,26,45,0.26)_42%,transparent_72%)] blur-xl" aria-hidden="true" />
-          <p className="mb-5 inline-flex w-fit items-center gap-2 rounded-full border border-white/14 bg-white/10 px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--coral-soft)] backdrop-blur">
-            <Compass size={14} aria-hidden="true" />
-            Coastal Bulgaria field guide
-          </p>
-          <h1 className="max-w-full text-balance font-serif text-[2.65rem] font-semibold leading-[0.92] sm:text-7xl lg:text-7xl xl:text-8xl">
-            Sunny Beach
-            <span className="block text-[color:var(--sand)]">&amp; Beyond.</span>
-          </h1>
-          <p className="mt-6 max-w-2xl text-pretty text-base leading-7 text-white/80 sm:mt-7 sm:text-lg sm:leading-8">
-            A cinematic local guide to beaches, nightlife, old-town walks, marina evenings and the small coastal decisions that shape a better summer.
-          </p>
-          <div className="mt-8 grid max-w-2xl gap-2 rounded-[1.35rem] border border-white/14 bg-white/10 p-2 backdrop-blur sm:grid-cols-3">
-            {heroStats.map(([value, label]) => (
-              <div key={value} className="rounded-2xl border border-white/10 bg-[color:var(--night)]/18 px-3 py-2.5">
-                <p className="font-serif text-xl leading-none text-white">{value}</p>
-                <p className="mt-1 font-mono text-[0.62rem] uppercase tracking-[0.14em] text-white/58">{label}</p>
+          <div className="min-w-0">
+            <div className="flex flex-wrap items-center gap-3">
+              <FieldGuideLabel number="Field Entry No. 001">Coastal Bulgaria field guide</FieldGuideLabel>
+              <FieldGuideLabel>Summer edition / Black Sea</FieldGuideLabel>
+            </div>
+
+            <h1 className="mt-7 max-w-5xl text-balance font-serif text-[3rem] font-semibold leading-[0.94] text-[color:var(--ink)] sm:text-7xl lg:text-8xl">
+              Sunny Beach
+              <span className="block text-[color:var(--sea-deep)]">&amp; Beyond.</span>
+            </h1>
+
+            <p className="mt-6 max-w-2xl text-pretty text-lg font-semibold leading-8 text-[color:var(--sea-deep)]/82">
+              A calm field guide to beaches, areas, routes, nightlife, local notes and archive fragments along the Bulgarian Black Sea coast.
+            </p>
+
+            <div className="mt-7 grid gap-2 border-y border-[color:var(--sea-deep)]/14 py-4 sm:grid-cols-3">
+              {fieldStats.map(([value, label]) => (
+                <div key={value} className="min-w-0">
+                  <p className="font-serif text-2xl leading-none text-[color:var(--ink)]">{value}</p>
+                  <p className="mt-1 font-mono text-[0.64rem] font-bold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">{label}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-7 grid gap-4 lg:grid-cols-[minmax(0,0.8fr)_minmax(16rem,0.55fr)]">
+              <FieldNote label="Local Verdict">
+                Start with the day rhythm, not the postcard. Noise, shade, transport and timing matter more than distance on a summer coast.
+              </FieldNote>
+              <div className="field-panel p-4">
+                <p className="inline-flex items-center gap-2 font-mono text-[0.66rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sand-deep)]">
+                  <Compass size={14} aria-hidden="true" />
+                  Coordinates
+                </p>
+                <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--muted-foreground)]">
+                  Burgas Bay field notes, observed between Sunny Beach, Nessebar, Sveti Vlas and Elenite.
+                </p>
               </div>
-            ))}
+            </div>
+
+            <nav className="mt-8" aria-label={t('Primary navigation')}>
+              <div className="flex items-center gap-4">
+                <p className="font-mono text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[color:var(--coral)]">Coastal ledger</p>
+                <EditorialDivider />
+              </div>
+              <div className="field-ledger mt-3 grid sm:grid-cols-3">
+                {tocLinks.map((link, index) => (
+                  <Link key={link.to} to={link.to} className="field-ledger-row group flex min-w-0 items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-[color:var(--foam)]/58 sm:[&:nth-child(-n+3)]:border-t-0 sm:[&:not(:nth-child(3n+1))]:border-l sm:[&:not(:nth-child(3n+1))]:border-l-[color:var(--sea-deep)]/12">
+                    <span className="min-w-0">
+                      <span className="font-mono text-[0.64rem] font-bold uppercase tracking-[0.13em] text-[color:var(--sand-deep)]">
+                        {String(index + 1).padStart(2, '0')}
+                      </span>
+                      <span className="mt-1 block font-serif text-xl leading-tight text-[color:var(--ink)]">{link.label}</span>
+                      <span className="mt-0.5 block truncate text-xs font-semibold text-[color:var(--muted-foreground)]">{link.note}</span>
+                    </span>
+                    <ArrowRight size={15} className="shrink-0 text-[color:var(--sea-deep)] transition group-hover:translate-x-1" aria-hidden="true" />
+                  </Link>
+                ))}
+              </div>
+            </nav>
           </div>
-          <div className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row">
-            <Link to="/vibes" className="group interactive-control inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/24 bg-[color:var(--sea-deep)] px-6 py-3.5 text-center text-sm font-extrabold text-white shadow-[0_18px_42px_rgba(3,17,31,0.36)] ring-1 ring-white/12 transition duration-300 hover:-translate-y-1 hover:border-white/32 hover:bg-[color:var(--sea)] hover:text-white hover:shadow-[0_22px_52px_rgba(3,17,31,0.42)] focus-visible:text-white active:text-white sm:w-auto">
-              <span>Choose Your Vibe</span>
-              <ArrowRight className="text-white transition group-hover:translate-x-1" size={17} aria-hidden="true" />
-            </Link>
-            <Link to="/map" className="group interactive-control inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/24 bg-white/10 px-6 py-3.5 text-center text-sm font-bold text-white backdrop-blur transition duration-300 hover:-translate-y-1 hover:border-white/40 hover:bg-white/18 hover:shadow-glow sm:w-auto">
-              <MapPinned className="transition group-hover:-translate-y-0.5" size={17} aria-hidden="true" />
-              Open Interactive Map
-            </Link>
-          </div>
-          <Link to="/vibes" className="interactive-control mt-7 inline-flex items-center gap-3 rounded-full border border-white/14 bg-white/8 px-3.5 py-2 text-sm font-semibold text-white/76 backdrop-blur hover:bg-white/12 hover:text-white sm:hidden">
-            <MousePointer2 size={15} aria-hidden="true" />
-            Continue the guide
-          </Link>
+
+          <aside className="min-w-0">
+            <div className="field-panel p-3">
+              <div className="relative overflow-hidden rounded-[0.45rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--sea-deep)]">
+                <motion.img
+                  src={heroImage}
+                  alt="Sunny Beach coastline"
+                  className="aspect-[4/5] w-full object-cover opacity-95 saturate-[0.92]"
+                  style={{ objectPosition: 'center center' }}
+                  animate={prefersReducedMotion ? undefined : { scale: [1.002, 1.018, 1.002] }}
+                  transition={{ duration: 24, repeat: Infinity, ease: 'easeInOut' }}
+                />
+                <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,63,77,0.02),rgba(7,63,77,0.18))]" aria-hidden="true" />
+                <div className="absolute left-4 top-4 rounded-[0.35rem] border border-white/26 bg-[color:var(--night)]/36 px-3 py-1.5 font-mono text-[0.62rem] font-bold uppercase tracking-[0.14em] text-white backdrop-blur-sm">
+                  Observed Coastline
+                </div>
+              </div>
+              <ImageCaption>Plate 01 / Sunny Beach coastline / use as orientation, not as a booking promise.</ImageCaption>
+            </div>
+
+            <div className="mt-4 grid grid-cols-2 gap-3">
+              <Link to="/map" className="interactive-control field-panel flex items-center gap-3 p-4 text-[color:var(--ink)] hover:bg-[color:var(--foam)]/62">
+                <MapPinned size={18} className="text-[color:var(--sea-deep)]" aria-hidden="true" />
+                <span className="text-sm font-bold leading-5">Open chart map</span>
+              </Link>
+              <Link to="/beaches" className="interactive-control field-panel flex items-center gap-3 p-4 text-[color:var(--ink)] hover:bg-[color:var(--foam)]/62">
+                <BookOpen size={18} className="text-[color:var(--sea-deep)]" aria-hidden="true" />
+                <span className="text-sm font-bold leading-5">Read the ledger</span>
+              </Link>
+            </div>
+          </aside>
         </motion.div>
       </div>
-      <Link to="/vibes" className="absolute bottom-5 left-1/2 z-10 hidden -translate-x-1/2 flex-col items-center gap-2 rounded-full px-3 py-2 text-white/72 transition hover:bg-white/8 hover:text-white sm:flex">
-        <span className="font-mono text-[0.62rem] uppercase tracking-[0.2em]">Continue the guide</span>
-        <span className="relative h-8 w-px overflow-hidden rounded-full bg-white/24">
-          <motion.span
-            className="absolute left-0 top-0 h-3 w-px rounded-full bg-white/80"
-            animate={prefersReducedMotion ? undefined : { y: [0, 20, 0], opacity: [0.2, 1, 0.2] }}
-            transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
-          />
-        </span>
-      </Link>
     </section>
   )
 }

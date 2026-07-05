@@ -4,6 +4,64 @@ export type LocalizedText = string | { en: string; bg: string }
 export const LANGUAGE_STORAGE_KEY = 'sunny-beach-language'
 
 export const bgTranslations: Record<string, string> = {
+  'Field Entry': 'Полеви запис',
+  'Field Entry No. 001': 'Полеви запис № 001',
+  'Summer edition / Black Sea': 'Лятно издание / Черно море',
+  'A calm field guide to beaches, areas, routes, nightlife, local notes and archive fragments along the Bulgarian Black Sea coast.':
+    'Спокоен полеви гид за плажове, зони, маршрути, нощен живот, местни бележки и архивни фрагменти по българското Черноморие.',
+  'Local Verdict': 'Локален извод',
+  'Start with the day rhythm, not the postcard. Noise, shade, transport and timing matter more than distance on a summer coast.':
+    'Започни с ритъма на деня, не с картичката. Шумът, сянката, транспортът и времето са по-важни от разстоянието по летния бряг.',
+  'Burgas Bay field notes, observed between Sunny Beach, Nessebar, Sveti Vlas and Elenite.':
+    'Полеви бележки от Бургаския залив, наблюдавани между Слънчев бряг, Несебър, Свети Влас и Елените.',
+  'Coastal ledger': 'Крайбрежен регистър',
+  'Nocturnal log': 'Нощен дневник',
+  'Chart preview': 'Картографски преглед',
+  'Place entries': 'Записи за места',
+  'Charted routes': 'Картографирани маршрути',
+  'Specimen drawer': 'Архивно чекмедже',
+  'Observed Coastline': 'Наблюдаван бряг',
+  'Open chart map': 'Отвори картата',
+  'Read the ledger': 'Прочети регистъра',
+  'Coastal ledger for choosing the right shoreline.': 'Крайбрежен регистър за избор на правилния плаж.',
+  'Compare each shoreline by field number, local verdict, crowd, calm, access, family fit, best time and after-beach plan.':
+    'Сравни всеки плаж по полеви номер, локален извод, тълпи, спокойствие, достъп, семейна пригодност, най-добро време и план след плажа.',
+  'Best observed at': 'Най-добре се усеща',
+  'Area Entry': 'Запис за зона',
+  'Area entries for choosing the right coast.': 'Записи за зони, с които да избереш правилния бряг.',
+  'When to choose it': 'Кога да го избереш',
+  'When to avoid it': 'Кога да го избегнеш',
+  'Movement note': 'Бележка за придвижване',
+  'Nearby logic': 'Логика наблизо',
+  'Nocturnal observations for the coast after dark.': 'Нощни наблюдения за крайбрежието след залез.',
+  'Choose the night by time, venue type, noise, return route and how you want the evening to end.':
+    'Избери вечерта според часа, типа място, шума, обратния маршрут и начина, по който искаш да завърши.',
+  'Nocturnal entry': 'Нощен запис',
+  'Observation note': 'Бележка от наблюдение',
+  'Time-stamped route': 'Маршрут по часове',
+  'Start calm, end only as loud as the return route can support.':
+    'Започни спокойно и завърши толкова шумно, колкото позволява обратният маршрут.',
+  Timestamp: 'Час',
+  'Return route': 'Обратен маршрут',
+  'Noise indicators': 'Индикатори за шум',
+  'Return route note': 'Бележка за връщане',
+  'Charted routes for the kind of day you want.': 'Картографирани маршрути за деня, който искаш.',
+  'Charted route ledger': 'Регистър на картографирани маршрути',
+  'Pick an observed route by pace, transport, timing, distance feel and the mistake you want to avoid before the coast gets busy.':
+    'Избери наблюдаван маршрут според темпо, транспорт, време, усещане за разстояние и грешката, която искаш да избегнеш преди брегът да се натовари.',
+  'Charted route': 'Картографиран маршрут',
+  'Observed route note': 'Бележка за наблюдаван маршрут',
+  'Route ribbon': 'Лента на маршрута',
+  'Chart-like coast preview.': 'Картографски преглед на брега.',
+  'Coastal chart': 'Крайбрежна карта',
+  'Filter the coastal chart by area or category, save up to four stops, and open Google Maps when you want real-world directions.':
+    'Филтрирай крайбрежната карта по зона или категория, запази до четири спирки и отвори Google Maps за реални упътвания.',
+  'Current chart': 'Текуща карта',
+  'Chart legend': 'Легенда на картата',
+  'Chart readout': 'Прочит на картата',
+  'Observed route': 'Наблюдаван маршрут',
+  'Adding another place replaces the oldest stop, keeping the observed route lightweight.':
+    'Добавянето на ново място заменя най-старата спирка, за да остане наблюдаваният маршрут лек.',
   'Sunny Beach & Beyond': 'Слънчев бряг и отвъд',
   'Sunny Beach & Beyond.': 'Слънчев бряг и отвъд.',
   '& Beyond.': 'и отвъд.',
