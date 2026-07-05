@@ -7,6 +7,7 @@ import { RouteTransition } from './components/layout/RouteTransition'
 import { ScrollToTop } from './components/navigation/ScrollToTop'
 import { GuideCommand } from './components/ui/GuideCommand'
 import { PlaceDetailDrawer } from './components/ui/PlaceDetailDrawer'
+import { CursorTrail } from './components/ui/CursorTrail'
 import { areas } from './data/areas'
 import { beaches } from './data/beaches'
 import { pageMeta } from './data/pageMeta'
@@ -100,6 +101,7 @@ function App() {
   return (
     <>
       <ScrollToTop />
+      <CursorTrail />
       <Nav />
       <GuideCommand
         selectedStops={selectedStops}

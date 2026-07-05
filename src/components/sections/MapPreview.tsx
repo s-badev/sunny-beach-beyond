@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { AlertTriangle, Check, Compass, ExternalLink, GitBranch, MapPin, Plus, RotateCcw, Search, ShieldCheck, X } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import sunnyBeachPanorama from '../../assets/section-backgrounds/sunny-beach-day-panorama.png'
@@ -106,6 +106,7 @@ function getNextMove(place: Place) {
 }
 
 export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, onAddStop, onRemoveStop }: MapPreviewProps) {
+  const prefersReducedMotion = useReducedMotion()
   const [selectedArea, setSelectedArea] = useState<AreaFilter>('All')
   const [selectedCategory, setSelectedCategory] = useState<CategoryFilter>('All')
   const [addedPlaceId, setAddedPlaceId] = useState<string | null>(null)
@@ -394,9 +395,9 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       strokeLinejoin="round"
                       strokeDasharray="5 5"
                       strokeWidth="1.15"
-                      initial={{ pathLength: 0, opacity: 0 }}
+                      initial={prefersReducedMotion ? false : { pathLength: 0, opacity: 0 }}
                       animate={{ pathLength: 1, opacity: 1 }}
-                      transition={{ duration: 0.55, ease: 'easeOut' }}
+                      transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
                     />
                   )}
                 </svg>
@@ -451,9 +452,14 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                         <MapPin size={17} aria-hidden="true" />
                       </span>
                       {isStop && (
-                        <span className="absolute -right-1 -top-1 grid size-5 place-items-center rounded-full border border-white bg-[color:var(--night)] font-mono text-[0.6rem] font-bold text-white">
+                        <motion.span
+                          initial={prefersReducedMotion ? false : { opacity: 0, scale: 0.72 }}
+                          animate={{ opacity: 1, scale: 1 }}
+                          transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.22, ease: 'easeOut' }}
+                          className="absolute -right-1 -top-1 grid size-5 place-items-center rounded-full border border-white bg-[color:var(--night)] font-mono text-[0.6rem] font-bold text-white"
+                        >
                           {selectedStops.findIndex((stop) => stop.id === place.id) + 1}
-                        </span>
+                        </motion.span>
                       )}
                       <span
                         className={`pointer-events-none absolute left-1/2 top-[calc(100%+0.45rem)] max-w-[8rem] -translate-x-1/2 rounded-full border border-white/24 bg-[color:var(--night)]/72 px-2.5 py-1 text-center text-[0.68rem] font-bold leading-tight text-white shadow-soft backdrop-blur transition ${

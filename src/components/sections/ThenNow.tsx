@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Archive, BadgeCheck, Camera, Clock3, Layers, MapPinned, Stamp } from 'lucide-react'
 import { useState } from 'react'
 import archiveImage from '../../assets/section-backgrounds/sunny-beach-archive.png'
@@ -72,6 +72,7 @@ const archiveBadgeLabels: Record<string, string> = {
 }
 
 export function ThenNow() {
+  const prefersReducedMotion = useReducedMotion()
   const [archiveMode, setArchiveMode] = useState<ArchiveMode>('then')
   const [selectedArchiveId, setSelectedArchiveId] = useState(archiveEntries[0].id)
   const selectedArchive = archiveEntries.find((entry) => entry.id === selectedArchiveId) ?? archiveEntries[0]
@@ -133,8 +134,8 @@ export function ThenNow() {
                       key={mode}
                       type="button"
                       onClick={() => chooseArchiveMode(mode)}
-                      whileHover={{ y: -3 }}
-                      whileTap={{ scale: 0.99 }}
+                      whileHover={prefersReducedMotion ? undefined : { y: -3 }}
+                      whileTap={prefersReducedMotion ? undefined : { scale: 0.99 }}
                       data-active={isActive}
                       aria-pressed={isActive}
                       className={`interactive-card archive-museum-artifact group min-h-[17rem] rounded-[0.8rem] border p-4 text-left ${
@@ -227,7 +228,7 @@ export function ThenNow() {
           </span>
         </motion.div>
 
-        <motion.div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" variants={staggerContainer}>
+        <motion.div className="contact-sheet mt-4 grid gap-3 pt-3 pb-3 sm:grid-cols-2 lg:grid-cols-4" variants={staggerContainer}>
           {archiveEntries.map((entry) => {
             const isActive = selectedArchiveId === entry.id
             const story = archiveStories[entry.id]
@@ -237,18 +238,18 @@ export function ThenNow() {
                 key={entry.id}
                 type="button"
                 variants={fadeUp}
-                whileHover={{ y: -4 }}
-                whileTap={{ scale: 0.99 }}
+                whileHover={prefersReducedMotion ? undefined : { y: -4 }}
+                whileTap={prefersReducedMotion ? undefined : { scale: 0.99 }}
                 onClick={() => setSelectedArchiveId(entry.id)}
                 data-active={isActive}
                 aria-pressed={isActive}
                 aria-label={`Select archive entry ${entry.title}`}
-                className={`interactive-card active-rail archive-timeline-card group relative min-w-0 overflow-hidden rounded-[0.7rem] border p-5 pl-6 text-left ${
+                className={`interactive-card active-rail archive-timeline-card archive-specimen-card group relative min-w-0 overflow-hidden rounded-[0.7rem] border p-5 pl-6 text-left ${
                   isActive ? 'border-[color:var(--sea-deep)]/38 bg-[color:var(--paper-soft)]/94 ring-1 ring-[color:var(--sea-deep)]/12' : 'border-[color:var(--sand-deep)]/20 bg-[color:var(--paper-soft)]/72 hover:border-[color:var(--sand-deep)]/38 hover:bg-[color:var(--paper-soft)]/90'
                 }`}
               >
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-[0.35rem] border border-[color:var(--sand-deep)]/28 bg-white/86 px-3 py-1 font-mono text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)] transition group-hover:border-[color:var(--sea-deep)]/34">
+                  <span className="rounded-[0.35rem] border border-[color:var(--sand-deep)]/28 bg-white/86 px-3 py-1 font-mono text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)] transition group-hover:border-[color:var(--sea-deep)]/34 group-hover:bg-[color:var(--sand)]/70">
                     {archiveBadgeLabels[entry.id]}
                   </span>
                   <span className="rounded-[0.35rem] border border-[color:var(--sand-deep)]/24 bg-[color:var(--sand)]/58 px-3 py-1 font-mono text-[0.64rem] font-bold leading-none text-[color:var(--ink)]">
@@ -261,6 +262,11 @@ export function ThenNow() {
                 <p className="mt-4 rounded-[0.5rem] border border-[color:var(--sand-deep)]/18 bg-white/48 px-3 py-2 text-sm font-medium leading-6 text-[color:var(--ink)]">
                   {story.changed}
                 </p>
+                <div className="archive-caption-reveal mt-3">
+                  <p className="rounded-[0.45rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--foam)]/34 px-3 py-2 font-mono text-[0.62rem] font-semibold uppercase leading-5 tracking-[0.13em] text-[color:var(--sea-deep)]/72">
+                    Specimen caption / {entry.year} / {story.mood}
+                  </p>
+                </div>
               </motion.button>
             )
           })}

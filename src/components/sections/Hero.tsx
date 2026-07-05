@@ -1,9 +1,9 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import { motion, useReducedMotion, type Variants } from 'framer-motion'
 import { ArrowRight, BookOpen, Compass, MapPinned } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import heroImage from '../../assets/sunny-beach-hero.png'
 import { useLanguage } from '../../i18n/useLanguage'
-import { EditorialDivider, FieldGuideLabel, FieldNote, ImageCaption } from '../ui/FieldGuide'
+import { FieldGuideLabel, FieldNote, ImageCaption } from '../ui/FieldGuide'
 
 const tocLinks = [
   { to: '/vibes', label: 'Vibes', note: 'Mood compass' },
@@ -25,7 +25,24 @@ const fieldStats = [
 
 export function Hero() {
   const prefersReducedMotion = useReducedMotion()
-  const { t } = useLanguage()
+  const { language, t } = useLanguage()
+  const titleLines = language === 'bg' ? [['Слънчев', 'бряг'], ['и', 'отвъд.']] : [['Sunny', 'Beach'], ['&', 'Beyond.']]
+  const titleContainer: Variants = {
+    show: {
+      transition: {
+        staggerChildren: 0.09,
+        delayChildren: 0.12,
+      },
+    },
+  }
+  const titleWord: Variants = {
+    hidden: { opacity: 0, y: '0.72em' },
+    show: {
+      opacity: 1,
+      y: 0,
+      transition: { duration: 0.72, ease: [0.22, 1, 0.36, 1] as const },
+    },
+  }
 
   return (
     <section id="hero" className="field-guide-section relative min-h-[calc(100svh-4.25rem)] overflow-hidden px-4 pb-12 pt-24 text-[color:var(--ink)] sm:px-8 sm:pb-16 sm:pt-28">
@@ -43,10 +60,27 @@ export function Hero() {
               <FieldGuideLabel>Summer edition / Black Sea</FieldGuideLabel>
             </div>
 
-            <h1 className="mt-7 max-w-5xl text-balance font-serif text-[3rem] font-semibold leading-[0.94] text-[color:var(--ink)] sm:text-7xl lg:text-8xl">
-              Sunny Beach
-              <span className="block text-[color:var(--sea-deep)]">&amp; Beyond.</span>
-            </h1>
+            <motion.h1
+              className="monograph-title mt-7 max-w-5xl text-balance font-serif text-[3rem] font-semibold leading-[0.94] text-[color:var(--ink)] sm:text-7xl lg:text-8xl"
+              aria-label={language === 'bg' ? 'Слънчев бряг и отвъд.' : 'Sunny Beach & Beyond.'}
+              initial={prefersReducedMotion ? false : 'hidden'}
+              animate="show"
+              variants={titleContainer}
+            >
+              {titleLines.map((line, lineIndex) => (
+                <span key={line.join(' ')} className={`block overflow-hidden ${lineIndex === 1 ? 'text-[color:var(--sea-deep)]' : ''}`}>
+                  {line.map((word, wordIndex) => (
+                    <motion.span
+                      key={`${word}-${wordIndex}`}
+                      className="inline-block pr-[0.18em]"
+                      variants={prefersReducedMotion ? undefined : titleWord}
+                    >
+                      {word}
+                    </motion.span>
+                  ))}
+                </span>
+              ))}
+            </motion.h1>
 
             <p className="mt-6 max-w-2xl text-pretty text-lg font-semibold leading-8 text-[color:var(--sea-deep)]/82">
               A calm field guide to beaches, areas, routes, nightlife, local notes and archive fragments along the Bulgarian Black Sea coast.
@@ -79,9 +113,9 @@ export function Hero() {
             <nav className="mt-8" aria-label={t('Primary navigation')}>
               <div className="flex items-center gap-4">
                 <p className="font-mono text-[0.68rem] font-bold uppercase tracking-[0.18em] text-[color:var(--coral)]">Coastal ledger</p>
-                <EditorialDivider />
+                <span className="monograph-divider h-px flex-1 text-[color:var(--sea-deep)]" aria-hidden="true" />
               </div>
-              <div className="field-ledger mt-3 grid sm:grid-cols-3">
+              <div className="field-ledger contact-sheet mt-3 grid pt-3 pb-3 sm:grid-cols-3">
                 {tocLinks.map((link, index) => (
                   <Link key={link.to} to={link.to} className="field-ledger-row group flex min-w-0 items-center justify-between gap-3 px-4 py-3 transition-colors hover:bg-[color:var(--foam)]/58 sm:[&:nth-child(-n+3)]:border-t-0 sm:[&:not(:nth-child(3n+1))]:border-l sm:[&:not(:nth-child(3n+1))]:border-l-[color:var(--sea-deep)]/12">
                     <span className="min-w-0">

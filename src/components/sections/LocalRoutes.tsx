@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { AlertTriangle, BadgeCheck, Camera, Clock3, Compass, Footprints, Moon, Route as RouteIcon, Sparkles, Timer, Users, type LucideIcon } from 'lucide-react'
 import vlasMarinaImage from '../../assets/section-backgrounds/vlas-marina.png'
 import { routes } from '../../data/routes'
@@ -219,18 +219,26 @@ function MetaChip({ icon: Icon, label, value }: { icon: LucideIcon; label: strin
   )
 }
 
-function StoryboardStep({ stop, note, index, total }: { stop: string; note: string; index: number; total: number }) {
+function StoryboardStep({ stop, note, index, total, prefersReducedMotion }: { stop: string; note: string; index: number; total: number; prefersReducedMotion: boolean }) {
   const isFirst = index === 0
   const isLast = index === total - 1
 
   return (
     <motion.li
-      initial={{ opacity: 0, x: -8 }}
+      initial={prefersReducedMotion ? false : { opacity: 0, x: -8 }}
       animate={{ opacity: 1, x: 0 }}
-      transition={{ duration: 0.24, delay: index * 0.035 }}
+      transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.24, delay: index * 0.045 }}
       className="relative grid gap-3 rounded-[1.1rem] border border-[color:var(--border)]/68 bg-white/72 px-3.5 py-3 sm:grid-cols-[2.25rem_1fr]"
     >
-      {!isLast && <span className="absolute left-[1.56rem] top-11 hidden h-[calc(100%+0.85rem)] w-px bg-[linear-gradient(180deg,var(--coral),rgba(32,199,189,0.42))] sm:block" aria-hidden="true" />}
+      {!isLast && (
+        <motion.span
+          className="absolute left-[1.56rem] top-11 hidden h-[calc(100%+0.85rem)] w-px origin-top bg-[linear-gradient(180deg,var(--coral),rgba(32,199,189,0.42))] sm:block"
+          initial={prefersReducedMotion ? false : { scaleY: 0 }}
+          animate={{ scaleY: 1 }}
+          transition={prefersReducedMotion ? { duration: 0 } : { duration: 0.45, delay: index * 0.06 + 0.12, ease: [0.22, 1, 0.36, 1] }}
+          aria-hidden="true"
+        />
+      )}
       <span className={`relative z-10 grid size-9 place-items-center rounded-full border font-mono text-[0.72rem] font-bold ${
         isFirst
           ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white'
@@ -303,6 +311,7 @@ function RouteSelectorCard({ routeItem, index, isSelected, onSelect }: { routeIt
 }
 
 export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: LocalRoutesProps) {
+  const prefersReducedMotion = Boolean(useReducedMotion())
   const selectedRouteItem = routes.find((routeItem) => routeItem.id === selectedRoute) ?? routes[0]
   const selectedGuide = routeGuides[selectedRouteItem.id]
   const selectedIndex = routes.findIndex((routeItem) => routeItem.id === selectedRouteItem.id)
@@ -371,7 +380,14 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                   </div>
                   <ol className="mt-4 grid gap-3">
                     {selectedRouteItem.stops.map((stop, stopIndex) => (
-                      <StoryboardStep key={stop} stop={stop} note={selectedGuide.steps[stopIndex] ?? selectedGuide.flowNote} index={stopIndex} total={selectedRouteItem.stops.length} />
+                      <StoryboardStep
+                        key={stop}
+                        stop={stop}
+                        note={selectedGuide.steps[stopIndex] ?? selectedGuide.flowNote}
+                        index={stopIndex}
+                        total={selectedRouteItem.stops.length}
+                        prefersReducedMotion={prefersReducedMotion}
+                      />
                     ))}
                   </ol>
                 </div>
