@@ -250,7 +250,7 @@ export function LocalNotes() {
         <motion.div className="grid gap-8 lg:grid-cols-[0.76fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Local Notes</SectionLabel>
-            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
+            <h2 className="premium-serif text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
               Insider field notes for small decisions that matter.
             </h2>
           </div>

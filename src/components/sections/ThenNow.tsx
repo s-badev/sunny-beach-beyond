@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Archive, BadgeCheck, Camera, Clock3, Layers, MapPinned, Stamp } from 'lucide-react'
 import { useState } from 'react'
 import archiveImage from '../../assets/section-backgrounds/sunny-beach-archive.png'
@@ -72,6 +72,7 @@ const archiveBadgeLabels: Record<string, string> = {
 }
 
 export function ThenNow() {
+  const prefersReducedMotion = useReducedMotion()
   const [archiveMode, setArchiveMode] = useState<ArchiveMode>('then')
   const [selectedArchiveId, setSelectedArchiveId] = useState(archiveEntries[0].id)
   const selectedArchive = archiveEntries.find((entry) => entry.id === selectedArchiveId) ?? archiveEntries[0]
@@ -95,7 +96,7 @@ export function ThenNow() {
         <motion.div className="grid gap-8 lg:grid-cols-[0.78fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Archive</SectionLabel>
-            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
+            <h2 className="premium-serif text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
               A digital postcard museum for a changing coast.
             </h2>
           </div>
@@ -133,7 +134,7 @@ export function ThenNow() {
                       key={mode}
                       type="button"
                       onClick={() => chooseArchiveMode(mode)}
-                      whileHover={{ y: -3 }}
+                      whileHover={prefersReducedMotion ? undefined : { y: -3, rotate: mode === 'then' ? -0.35 : 0.35 }}
                       whileTap={{ scale: 0.99 }}
                       data-active={isActive}
                       aria-pressed={isActive}
@@ -187,7 +188,7 @@ export function ThenNow() {
                     </span>
                   </div>
 
-                  <h3 className="mt-4 max-w-3xl font-serif text-3xl leading-tight text-[color:var(--ink)] sm:text-4xl">{selectedArchive.title}</h3>
+                  <h3 className="premium-serif mt-4 max-w-3xl font-serif text-3xl leading-tight text-[color:var(--ink)] sm:text-4xl">{selectedArchive.title}</h3>
                   <p className="mt-2 max-w-2xl text-base font-semibold leading-7 text-[color:var(--sea-deep)]">{selectedArchive.subtitle}</p>
                   <p className="mt-3 max-w-3xl leading-7 text-[color:var(--muted-foreground)]">{selectedArchive.description}</p>
 
@@ -228,7 +229,7 @@ export function ThenNow() {
         </motion.div>
 
         <motion.div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4" variants={staggerContainer}>
-          {archiveEntries.map((entry) => {
+          {archiveEntries.map((entry, index) => {
             const isActive = selectedArchiveId === entry.id
             const story = archiveStories[entry.id]
 
@@ -237,7 +238,7 @@ export function ThenNow() {
                 key={entry.id}
                 type="button"
                 variants={fadeUp}
-                whileHover={{ y: -4 }}
+                whileHover={prefersReducedMotion ? undefined : { y: -4, rotate: index % 2 === 0 ? -0.25 : 0.25 }}
                 whileTap={{ scale: 0.99 }}
                 onClick={() => setSelectedArchiveId(entry.id)}
                 data-active={isActive}
@@ -260,6 +261,9 @@ export function ThenNow() {
                 <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{entry.description}</p>
                 <p className="mt-4 rounded-[0.5rem] border border-[color:var(--sand-deep)]/18 bg-white/48 px-3 py-2 text-sm font-medium leading-6 text-[color:var(--ink)]">
                   {story.changed}
+                </p>
+                <p className="archive-caption-reveal mt-3 text-xs font-semibold leading-5 text-[color:var(--muted-foreground)]">
+                  <span>{story.note}</span>
                 </p>
               </motion.button>
             )

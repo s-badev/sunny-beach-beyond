@@ -221,7 +221,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
         <motion.div className="grid gap-8 lg:grid-cols-[0.78fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Beaches</SectionLabel>
-            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
+            <h2 className="premium-serif text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
               Coastal ledger for choosing the right shoreline.
             </h2>
           </div>
@@ -363,13 +363,13 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 data-active={isSelected}
                 aria-pressed={isSelected}
                 aria-label={`Select ${beach.name}`}
-                className={`field-ledger-row interactive-control grid w-full min-w-0 gap-4 px-4 py-4 text-left transition-colors sm:px-5 lg:grid-cols-[6.5rem_minmax(13rem,0.85fr)_minmax(16rem,1.35fr)_minmax(14rem,0.9fr)] lg:items-center ${
+                className={`field-ledger-row field-register-row interactive-control grid w-full min-w-0 text-left transition-colors ${
                   isSelected
                     ? 'bg-[color:var(--foam)]/70'
                     : 'bg-[color:var(--paper-soft)]/70 hover:bg-white/74'
                 }`}
               >
-                <span className="flex items-center gap-3">
+                <span className="field-register-number flex items-center gap-3">
                   <span className={`grid size-10 shrink-0 place-items-center rounded-[0.35rem] border ${
                     isSelected ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white' : 'border-[color:var(--sea-deep)]/18 bg-white/60 text-[color:var(--sea-deep)]'
                   }`}>
@@ -381,13 +381,13 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                   </span>
                 </span>
 
-                <span className="min-w-0">
+                <span className="field-register-title min-w-0">
                   <span className="font-mono text-[0.64rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/60">{beach.area}</span>
                   <span className="mt-1 block font-serif text-2xl leading-tight text-[color:var(--ink)]">{beach.name}</span>
                   <span className="mt-1 block text-sm font-bold leading-5 text-[color:var(--sea-deep)]">{detail.atlasLabel} / {beach.bestFor}</span>
                 </span>
 
-                <span className="grid gap-3 sm:grid-cols-2">
+                <span className="field-register-metrics grid gap-3 sm:grid-cols-2">
                   {([
                     ['Crowd', `${detail.metrics.crowd.value}/100`, detail.crowd],
                     ['Calm', `${detail.metrics.calm.value}/100`, detail.metrics.calm.note],
@@ -402,16 +402,16 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                   ))}
                 </span>
 
-                <span className="grid gap-2">
-                  <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-white/58 px-3 py-2">
+                <span className="field-register-verdict grid gap-2">
+                  <span className="field-register-note">
                     <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">Best observed at</span>
                     <span className="mt-1 block text-sm font-bold leading-5 text-[color:var(--ink)]">{detail.bestTime}</span>
                   </span>
-                  <span className="rounded-[0.4rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/22 px-3 py-2">
+                  <span className="field-register-note field-register-note-warn">
                     <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--coral)]">Avoid if</span>
                     <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{detail.avoidIf}</span>
                   </span>
-                  <span className="rounded-[0.4rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--paper)]/70 px-3 py-2">
+                  <span className="field-register-note">
                     <span className="block font-mono text-[0.6rem] font-bold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/60">After-beach plan</span>
                     <span className="mt-1 block text-sm font-semibold leading-5 text-[color:var(--ink)]">{detail.nextMove}</span>
                   </span>

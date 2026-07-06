@@ -172,6 +172,72 @@ select {
     "liga" 1;
 }
 
+.premium-serif {
+  font-family: "Cormorant Garamond", "EB Garamond", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+  font-feature-settings:
+    "kern" 1,
+    "liga" 1;
+  letter-spacing: 0;
+}
+
+.monograph-image-plate {
+  position: relative;
+  overflow: hidden;
+}
+
+.monograph-image {
+  transform: scale(1);
+  transform-origin: center;
+  transition:
+    transform 1300ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 500ms ease,
+    filter 500ms ease;
+  will-change: transform;
+}
+
+.monograph-image-plate:hover .monograph-image,
+.monograph-image-plate:focus-within .monograph-image,
+.group:hover .monograph-image,
+.group:focus-visible .monograph-image {
+  transform: scale(1.018);
+}
+
+.photo-frame-shell img {
+  transform: scale(1);
+  transition:
+    transform 1300ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 500ms ease,
+    filter 500ms ease;
+}
+
+.group:hover .photo-frame-shell img,
+.group:focus-visible .photo-frame-shell img,
+.photo-frame-shell:hover img {
+  transform: scale(1.022);
+}
+
+.cursor-trail {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  overflow: hidden;
+}
+
+.cursor-trail-dot {
+  position: absolute;
+  left: var(--trail-x);
+  top: var(--trail-y);
+  width: var(--trail-size);
+  height: var(--trail-size);
+  border-radius: 999px;
+  background:
+    radial-gradient(circle, rgba(232, 201, 133, 0.74) 0 30%, rgba(168, 121, 52, 0.34) 45%, transparent 72%);
+  box-shadow: 0 0 10px rgba(168, 121, 52, 0.14);
+  transform: translate(-50%, -50%) scale(1);
+  animation: cursor-trail-fade 560ms ease-out forwards;
+}
+
 @media (max-width: 639px) {
   .section-shell {
     padding-top: 4rem;
@@ -508,8 +574,8 @@ select {
   opacity: 0.74;
   transform: scale(1);
   transition:
-    opacity 320ms ease,
-    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 520ms ease,
+    transform 1200ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .guide-photo-slot::after {
@@ -533,8 +599,8 @@ select {
 .interactive-card:hover .guide-photo-slot::before,
 .interactive-card:focus-visible .guide-photo-slot::before,
 .guide-photo-slot:hover::before {
-  opacity: 0.95;
-  transform: scale(1.045) translateY(-0.18rem);
+  opacity: 0.88;
+  transform: scale(1.018) translateY(-0.06rem);
 }
 
 .guide-action-row {
@@ -820,17 +886,204 @@ select {
 
 .field-ledger {
   overflow: hidden;
-  border: 1px solid rgba(24, 40, 46, 0.14);
+  border-top: 1px solid rgba(24, 40, 46, 0.16);
+  border-bottom: 1px solid rgba(24, 40, 46, 0.16);
+  border-right: 0;
+  border-left: 0;
   border-radius: 0.55rem;
-  background: rgba(255, 250, 240, 0.9);
+  background: rgba(255, 250, 240, 0.68);
 }
 
 .field-ledger-row {
-  border-top: 1px solid rgba(24, 40, 46, 0.12);
+  border-top: 1px solid rgba(24, 40, 46, 0.105);
 }
 
 .field-ledger-row:first-child {
   border-top: 0;
+}
+
+.field-register-row {
+  grid-template-columns: minmax(6.5rem, 0.46fr) minmax(12rem, 0.9fr) minmax(17rem, 1.35fr) minmax(15rem, 0.95fr);
+  column-gap: 1rem;
+  row-gap: 0.75rem;
+  align-items: start;
+  min-height: 0;
+}
+
+.field-register-row > * {
+  min-width: 0;
+  padding: 0.82rem 0;
+}
+
+.field-register-row > *:first-child {
+  padding-left: 1rem;
+}
+
+.field-register-row > *:last-child {
+  padding-right: 1rem;
+}
+
+.field-register-number,
+.field-register-title,
+.field-register-metrics,
+.field-register-verdict {
+  align-self: start;
+}
+
+.field-register-note {
+  display: block;
+  border-top: 1px solid rgba(7, 63, 77, 0.12);
+  background: transparent;
+  padding: 0.46rem 0 0;
+}
+
+.field-register-note-warn {
+  border-top-color: rgba(201, 107, 67, 0.26);
+  background: transparent;
+}
+
+.place-field-entry {
+  grid-template-columns: minmax(6.5rem, 0.42fr) minmax(17rem, 1.24fr) minmax(13rem, 0.82fr) minmax(15rem, 0.92fr);
+  column-gap: 1rem;
+  row-gap: 0.75rem;
+  align-items: start;
+  min-height: 0;
+}
+
+.place-field-entry > * {
+  min-width: 0;
+  padding: 0.88rem 0;
+}
+
+.place-field-entry > *:first-child {
+  padding-left: 1rem;
+}
+
+.place-field-entry > *:last-child {
+  padding-right: 1rem;
+}
+
+.places-feature {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(65, 47, 26, 0.075);
+}
+
+.places-feature::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(168, 121, 52, 0.08) 0 1px, transparent 1px),
+    linear-gradient(rgba(7, 63, 77, 0.045) 0 1px, transparent 1px),
+    radial-gradient(circle at 18% 18%, rgba(232, 201, 133, 0.22), transparent 12rem);
+  background-size: 30px 100%, 100% 26px, auto;
+  opacity: 0.72;
+}
+
+.places-feature-meta > div,
+.places-practical-note > div {
+  min-width: 0;
+}
+
+.places-index-grid {
+  align-items: stretch;
+}
+
+.place-guide-entry {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-shadow: none;
+}
+
+.place-guide-entry::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(168, 121, 52, 0.08) 0 1px, transparent 1px),
+    linear-gradient(rgba(7, 63, 77, 0.04) 0 1px, transparent 1px),
+    radial-gradient(circle at 12% 12%, rgba(232, 201, 133, 0.18), transparent 8rem);
+  background-size: 30px 100%, 100% 24px, auto;
+  opacity: 0.72;
+}
+
+.place-guide-entry::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0.18rem;
+  background: linear-gradient(180deg, rgba(201, 107, 67, 0.72), rgba(74, 164, 154, 0.34));
+  opacity: 0;
+  transition: opacity 180ms ease;
+}
+
+.place-guide-entry:hover::after,
+.place-guide-entry:focus-visible::after,
+.place-guide-entry[data-active="true"]::after {
+  opacity: 1;
+}
+
+.place-guide-kicker {
+  min-width: 0;
+}
+
+.place-guide-facts > span {
+  min-width: 0;
+}
+
+.scenario-slip {
+  box-shadow: none;
+  background-image:
+    linear-gradient(90deg, rgba(168, 121, 52, 0.08) 0 1px, transparent 1px),
+    linear-gradient(rgba(7, 63, 77, 0.04) 0 1px, transparent 1px);
+  background-size: 30px 100%, 100% 24px;
+}
+
+@media (max-width: 1023px) {
+  .field-register-row,
+  .place-field-entry {
+    grid-template-columns: minmax(7rem, 0.38fr) minmax(0, 1fr);
+    min-height: 0;
+  }
+
+  .field-register-row > *:first-child,
+  .place-field-entry > *:first-child {
+    padding-left: 1rem;
+  }
+
+  .field-register-metrics,
+  .field-register-verdict {
+    grid-column: 2;
+    border-top: 1px solid rgba(24, 40, 46, 0.08);
+    padding-top: 0.75rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .field-register-row,
+  .place-field-entry {
+    grid-template-columns: 1fr;
+  }
+
+  .field-register-row > *,
+  .place-field-entry > * {
+    padding: 0.78rem 0.9rem;
+  }
+
+  .field-register-row > * + *,
+  .place-field-entry > * + * {
+    border-top: 1px solid rgba(24, 40, 46, 0.09);
+  }
+
+  .field-register-metrics,
+  .field-register-verdict {
+    grid-column: auto;
+  }
 }
 
 .chart-paper {
@@ -954,6 +1207,13 @@ select {
     linear-gradient(90deg, rgba(255, 248, 226, 0.08) 1px, transparent 1px),
     radial-gradient(circle at 72% 18%, rgba(255, 255, 255, 0.24), transparent 8rem);
   background-size: 28px 28px, 28px 28px, auto;
+  transform: scale(1);
+  transition: transform 1300ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.archive-museum-artifact:hover::after,
+.archive-museum-artifact:focus-visible::after {
+  transform: scale(1.018);
 }
 
 .archive-museum-then {
@@ -1292,6 +1552,37 @@ select {
   opacity: 0.72;
 }
 
+.archive-timeline-card:hover span:first-child,
+.archive-timeline-card:focus-visible span:first-child,
+.archive-timeline-card[data-active="true"] span:first-child {
+  border-color: rgba(7, 63, 77, 0.34);
+  background: rgba(255, 250, 240, 0.98);
+}
+
+.archive-caption-reveal {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transform: translateY(0.25rem);
+  transition:
+    grid-template-rows 520ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 420ms ease,
+    transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.archive-caption-reveal > span {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.archive-timeline-card:hover .archive-caption-reveal,
+.archive-timeline-card:focus-visible .archive-caption-reveal,
+.archive-timeline-card[data-active="true"] .archive-caption-reveal {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  transform: translateY(0);
+}
+
 .archive-timeline-card > * {
   position: relative;
 }
@@ -1375,7 +1666,30 @@ select {
   }
 }
 
+@keyframes cursor-trail-fade {
+  0% {
+    opacity: 0.72;
+    transform: translate(-50%, -50%) scale(0.72);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -54%) scale(1.45);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .cursor-trail {
+    display: none;
+  }
+
+  .monograph-image,
+  .photo-frame-shell img,
+  .archive-museum-artifact::after {
+    transform: none !important;
+    will-change: auto;
+  }
+
   *,
   *::before,
   *::after {
@@ -1383,5 +1697,11 @@ select {
     animation-duration: 0.001ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+  }
+}
+
+@media (pointer: coarse) {
+  .cursor-trail {
+    display: none;
   }
 }

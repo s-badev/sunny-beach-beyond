@@ -1,13 +1,13 @@
-import { motion, type Variants } from 'framer-motion'
+import { motion, useReducedMotion, type Variants } from 'framer-motion'
 import type { ComponentPropsWithoutRef, ReactNode } from 'react'
 
 /* eslint-disable react-refresh/only-export-components */
 export const fadeUp: Variants = {
-  hidden: { opacity: 0, y: 24 },
+  hidden: { opacity: 0, y: 18 },
   show: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] },
+    transition: { duration: 0.62, ease: [0.22, 1, 0.36, 1] },
   },
 }
 
@@ -26,8 +26,16 @@ type MotionSectionProps = ComponentPropsWithoutRef<typeof motion.section> & {
 }
 
 export function MotionSection({ children, ...props }: MotionSectionProps) {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
-    <motion.section initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.18 }} variants={fadeUp} {...props}>
+    <motion.section
+      initial={prefersReducedMotion ? false : 'hidden'}
+      whileInView={prefersReducedMotion ? undefined : 'show'}
+      viewport={{ once: true, amount: 0.18 }}
+      variants={prefersReducedMotion ? undefined : fadeUp}
+      {...props}
+    >
       {children}
     </motion.section>
   )

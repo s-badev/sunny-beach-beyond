@@ -31,7 +31,7 @@ export function PageHeader({ meta, variant = 'full' }: PageHeaderProps) {
         <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--coral)]">
           {pageStamp}
         </p>
-        <h1 className="mt-3 font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
+        <h1 className="premium-serif mt-3 font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
           {meta.title[language]}
         </h1>
         <p className="mt-4 max-w-3xl text-base font-semibold leading-8 text-[color:var(--sea-deep)]/78">

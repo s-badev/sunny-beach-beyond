@@ -200,7 +200,7 @@ export function HomePage() {
           <motion.div className="grid gap-7 border-b border-[color:var(--sea-deep)]/16 pb-9 lg:grid-cols-[0.9fr_0.75fr] lg:items-end lg:pb-12" variants={fadeUp}>
             <div className="max-w-4xl">
               <SectionLabel>{language === 'bg' ? 'Начало' : 'Start Here'}</SectionLabel>
-              <h2 className="mt-4 text-balance font-serif text-4xl font-semibold leading-[1.03] text-[color:var(--ink)] sm:text-5xl lg:text-6xl">
+              <h2 className="premium-serif mt-4 text-balance font-serif text-4xl font-semibold leading-[1.03] text-[color:var(--ink)] sm:text-5xl lg:text-6xl">
                 {language === 'bg' ? 'Личен вход към българското Черноморие.' : 'A personal entrance to the Bulgarian coast.'}
               </h2>
               <p className="mt-5 max-w-2xl text-pretty text-lg font-semibold leading-8 text-[color:var(--sea-deep)]/84">
@@ -227,12 +227,12 @@ export function HomePage() {
                     to={card.to}
                     className="interactive-card group flex min-h-full flex-col overflow-hidden rounded-lg border border-[color:var(--sea-deep)]/14 bg-[color:var(--paper-soft)] shadow-[0_16px_38px_rgba(73,52,31,0.08)] hover:border-[color:var(--sea-deep)]/28"
                   >
-                    <span className="relative block aspect-[16/9] w-full overflow-hidden bg-[color:var(--sea-deep)]">
+                    <span className="monograph-image-plate relative block aspect-[16/9] w-full overflow-hidden bg-[color:var(--sea-deep)]">
                       {image ? (
                         <img
                           src={image}
                           alt=""
-                          className="h-full w-full object-cover opacity-82 saturate-[0.92] transition duration-500 group-hover:scale-[1.035]"
+                          className="monograph-image h-full w-full object-cover opacity-82 saturate-[0.92]"
                           loading="lazy"
                         />
                       ) : null}
@@ -269,10 +269,10 @@ export function HomePage() {
                     to={card.to}
                     className="interactive-card group grid min-h-full gap-4 rounded-lg border border-[color:var(--sea-deep)]/12 bg-[color:var(--paper-soft)]/90 p-4 shadow-[0_12px_28px_rgba(73,52,31,0.06)] hover:border-[color:var(--sea-deep)]/26 sm:grid-cols-[5.5rem_1fr] sm:p-5"
                   >
-                    <span className="relative block h-24 overflow-hidden rounded-md border border-[color:var(--sea-deep)]/10 bg-[color:var(--foam)] sm:h-full">
+                      <span className="monograph-image-plate relative block h-24 overflow-hidden rounded-md border border-[color:var(--sea-deep)]/10 bg-[color:var(--foam)] sm:h-full">
                       {image ? (
                         <span
-                          className="absolute inset-0 bg-cover bg-center opacity-76 saturate-[0.88] transition duration-500 group-hover:scale-[1.04]"
+                          className="monograph-image absolute inset-0 bg-cover bg-center opacity-76 saturate-[0.88]"
                           style={{ backgroundImage: `url(${image})` }}
                           aria-hidden="true"
                         />
@@ -308,7 +308,7 @@ export function HomePage() {
                   <p className="font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--coral-soft)]">
                     {language === 'bg' ? 'Започни оттук' : 'Start with these'}
                   </p>
-                  <h3 className="mt-3 max-w-md font-serif text-3xl leading-tight text-white sm:text-4xl">
+                  <h3 className="premium-serif mt-3 max-w-md font-serif text-3xl leading-tight text-white sm:text-4xl">
                     {language === 'bg' ? 'Четири бързи входа според деня.' : 'Four quick entries for the day.'}
                   </h3>
                 </div>

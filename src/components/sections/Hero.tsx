@@ -1,4 +1,4 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import { motion, useReducedMotion, type Variants } from 'framer-motion'
 import { ArrowRight, BookOpen, Compass, MapPinned } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import heroImage from '../../assets/sunny-beach-hero.png'
@@ -23,9 +23,30 @@ const fieldStats = [
   ['09 chapters', 'practical coast index'],
 ]
 
+const titleReveal: Variants = {
+  hidden: {},
+  show: {
+    transition: {
+      staggerChildren: 0.08,
+      delayChildren: 0.14,
+    },
+  },
+}
+
+const titleWordReveal: Variants = {
+  hidden: { opacity: 0, y: '0.42em' },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.62, ease: [0.22, 1, 0.36, 1] },
+  },
+}
+
 export function Hero() {
   const prefersReducedMotion = useReducedMotion()
-  const { t } = useLanguage()
+  const { language, t } = useLanguage()
+  const titleLines = language === 'bg' ? [['Слънчев', 'бряг'], ['и', 'отвъд.']] : [['Sunny', 'Beach'], ['&', 'Beyond.']]
+  const titleLabel = titleLines.map((line) => line.join(' ')).join(' ')
 
   return (
     <section id="hero" className="field-guide-section relative min-h-[calc(100svh-4.25rem)] overflow-hidden px-4 pb-12 pt-24 text-[color:var(--ink)] sm:px-8 sm:pb-16 sm:pt-28">
@@ -43,10 +64,23 @@ export function Hero() {
               <FieldGuideLabel>Summer edition / Black Sea</FieldGuideLabel>
             </div>
 
-            <h1 className="mt-7 max-w-5xl text-balance font-serif text-[3rem] font-semibold leading-[0.94] text-[color:var(--ink)] sm:text-7xl lg:text-8xl">
-              Sunny Beach
-              <span className="block text-[color:var(--sea-deep)]">&amp; Beyond.</span>
-            </h1>
+            <motion.h1
+              className="premium-serif mt-7 max-w-5xl text-balance font-serif text-[3rem] font-semibold leading-[0.94] text-[color:var(--ink)] sm:text-7xl lg:text-8xl"
+              aria-label={titleLabel}
+              initial={prefersReducedMotion ? false : 'hidden'}
+              animate={prefersReducedMotion ? undefined : 'show'}
+              variants={titleReveal}
+            >
+              {titleLines.map((line, lineIndex) => (
+                <span key={line.join('-')} className={`block ${lineIndex === 1 ? 'text-[color:var(--sea-deep)]' : ''}`}>
+                  {line.map((word) => (
+                    <motion.span key={word} className="mr-[0.18em] inline-block last:mr-0" variants={titleWordReveal}>
+                      {word}
+                    </motion.span>
+                  ))}
+                </span>
+              ))}
+            </motion.h1>
 
             <p className="mt-6 max-w-2xl text-pretty text-lg font-semibold leading-8 text-[color:var(--sea-deep)]/82">
               A calm field guide to beaches, areas, routes, nightlife, local notes and archive fragments along the Bulgarian Black Sea coast.
@@ -100,15 +134,18 @@ export function Hero() {
 
           <aside className="min-w-0">
             <div className="field-panel p-3">
-              <div className="relative overflow-hidden rounded-[0.45rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--sea-deep)]">
-                <motion.img
-                  src={heroImage}
-                  alt="Sunny Beach coastline"
-                  className="aspect-[4/5] w-full object-cover opacity-95 saturate-[0.92]"
-                  style={{ objectPosition: 'center center' }}
-                  animate={prefersReducedMotion ? undefined : { scale: [1.002, 1.018, 1.002] }}
-                  transition={{ duration: 24, repeat: Infinity, ease: 'easeInOut' }}
-                />
+              <div className="monograph-image-plate relative overflow-hidden rounded-[0.45rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--sea-deep)]">
+                <motion.div
+                  animate={prefersReducedMotion ? undefined : { scale: [1, 1.008, 1] }}
+                  transition={{ duration: 10.5, repeat: Infinity, ease: 'easeInOut' }}
+                >
+                  <img
+                    src={heroImage}
+                    alt="Sunny Beach coastline"
+                    className="monograph-image aspect-[4/5] w-full object-cover opacity-95 saturate-[0.92]"
+                    style={{ objectPosition: 'center center' }}
+                  />
+                </motion.div>
                 <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,63,77,0.02),rgba(7,63,77,0.18))]" aria-hidden="true" />
                 <div className="absolute left-4 top-4 rounded-[0.35rem] border border-white/26 bg-[color:var(--night)]/36 px-3 py-1.5 font-mono text-[0.62rem] font-bold uppercase tracking-[0.14em] text-white backdrop-blur-sm">
                   Observed Coastline

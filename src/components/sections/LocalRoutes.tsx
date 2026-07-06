@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { AlertTriangle, BadgeCheck, Camera, Clock3, Compass, Footprints, Moon, Route as RouteIcon, Sparkles, Timer, Users, type LucideIcon } from 'lucide-react'
 import vlasMarinaImage from '../../assets/section-backgrounds/vlas-marina.png'
 import { routes } from '../../data/routes'
@@ -220,6 +220,7 @@ function MetaChip({ icon: Icon, label, value }: { icon: LucideIcon; label: strin
 }
 
 function StoryboardStep({ stop, note, index, total }: { stop: string; note: string; index: number; total: number }) {
+  const prefersReducedMotion = useReducedMotion()
   const isFirst = index === 0
   const isLast = index === total - 1
 
@@ -230,7 +231,15 @@ function StoryboardStep({ stop, note, index, total }: { stop: string; note: stri
       transition={{ duration: 0.24, delay: index * 0.035 }}
       className="relative grid gap-3 rounded-[1.1rem] border border-[color:var(--border)]/68 bg-white/72 px-3.5 py-3 sm:grid-cols-[2.25rem_1fr]"
     >
-      {!isLast && <span className="absolute left-[1.56rem] top-11 hidden h-[calc(100%+0.85rem)] w-px bg-[linear-gradient(180deg,var(--coral),rgba(32,199,189,0.42))] sm:block" aria-hidden="true" />}
+      {!isLast && (
+        <motion.span
+          className="absolute left-[1.56rem] top-11 hidden h-[calc(100%+0.85rem)] w-px origin-top bg-[linear-gradient(180deg,var(--coral),rgba(32,199,189,0.42))] sm:block"
+          initial={prefersReducedMotion ? false : { scaleY: 0, opacity: 0 }}
+          animate={prefersReducedMotion ? undefined : { scaleY: 1, opacity: 1 }}
+          transition={{ duration: 0.62, delay: 0.08 + index * 0.06, ease: [0.22, 1, 0.36, 1] }}
+          aria-hidden="true"
+        />
+      )}
       <span className={`relative z-10 grid size-9 place-items-center rounded-full border font-mono text-[0.72rem] font-bold ${
         isFirst
           ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white'
@@ -254,13 +263,14 @@ function StoryboardStep({ stop, note, index, total }: { stop: string; note: stri
 }
 
 function RouteSelectorCard({ routeItem, index, isSelected, onSelect }: { routeItem: LocalRoute; index: number; isSelected: boolean; onSelect: () => void }) {
+  const prefersReducedMotion = useReducedMotion()
   const guide = routeGuides[routeItem.id]
 
   return (
     <motion.button
       type="button"
       variants={fadeUp}
-      whileHover={{ y: -4 }}
+      whileHover={prefersReducedMotion ? undefined : { y: -3 }}
       whileTap={{ scale: 0.99 }}
       onClick={onSelect}
       data-active={isSelected}
@@ -320,7 +330,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
         <motion.div className="grid gap-8 lg:grid-cols-[0.76fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Local Routes</SectionLabel>
-            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
+            <h2 className="premium-serif text-balance font-serif text-4xl font-semibold leading-tight text-[color:var(--ink)] sm:text-5xl">
               Charted routes for the kind of day you want.
             </h2>
           </div>
@@ -351,7 +361,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                           {selectedGuide.mood}
                         </span>
                       </div>
-                      <h3 className="mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedRouteItem.title}</h3>
+                      <h3 className="premium-serif mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedRouteItem.title}</h3>
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/76">{selectedGuide.style} / start at {selectedGuide.start}</p>
                     </div>
                     <div className="rounded-[1.15rem] border border-white/20 bg-white/16 p-4 backdrop-blur">

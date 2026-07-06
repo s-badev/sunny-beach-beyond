@@ -1,4 +1,4 @@
-import { AnimatePresence, motion } from 'framer-motion'
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { AlertTriangle, BadgeCheck, Clock, Compass, Martini, Moon, Music, Navigation, Sparkles, Utensils, Waves, Zap, type LucideIcon } from 'lucide-react'
 import nightlifeImage from '../../assets/section-backgrounds/sunny-beach-nightlife.png'
 import { nightlife } from '../../data/nightlife'
@@ -254,6 +254,7 @@ function FlowStep({ label, note, index, total }: { label: string; note: string; 
 }
 
 function NightlifeCard({ item, isSelected, onSelect }: { item: NightlifeItem; isSelected: boolean; onSelect: () => void }) {
+  const prefersReducedMotion = useReducedMotion()
   const Icon = nightlifeIcons[item.id] ?? Music
   const plan = nightPlans[item.id]
 
@@ -261,7 +262,7 @@ function NightlifeCard({ item, isSelected, onSelect }: { item: NightlifeItem; is
     <motion.button
       type="button"
       variants={fadeUp}
-      whileHover={{ y: -4 }}
+      whileHover={prefersReducedMotion ? undefined : { y: -3 }}
       whileTap={{ scale: 0.99 }}
       onClick={onSelect}
       data-active={isSelected}
@@ -329,7 +330,7 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
         <motion.div className="grid gap-8 lg:grid-cols-[0.75fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
             <SectionLabel>Nightlife</SectionLabel>
-            <h2 className="text-balance font-serif text-4xl font-semibold leading-tight sm:text-5xl">
+            <h2 className="premium-serif text-balance font-serif text-4xl font-semibold leading-tight sm:text-5xl">
               Nocturnal observations for the coast after dark.
             </h2>
           </div>
@@ -360,7 +361,7 @@ export function Nightlife({ selectedNightlife, onSelectNightlife }: NightlifePro
                           {selectedPlan.mood}
                         </span>
                       </div>
-                      <h3 className="mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedItem.title}</h3>
+                      <h3 className="premium-serif mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedItem.title}</h3>
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/74">{selectedPlan.bestArea} / {selectedPlan.startTime}</p>
                     </div>
                     <div className="rounded-[0.5rem] border border-white/16 bg-white/10 p-4">
