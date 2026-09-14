@@ -2,7 +2,7 @@
 
 **An interactive coastal travel guide for Sunny Beach, Nessebar, Sveti Vlas and Elenite — Bulgaria's southern Black Sea coast.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://REPLACE-WITH-YOUR-URL.netlify.app/)
+
 
 [![React](https://img.shields.io/badge/React-UI-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -17,20 +17,6 @@ and whether you're there for nightlife, history, or quiet evenings.
 This app presents the coast the way a local would explain it — as a set of connected
 areas with real trade-offs between them — through an editorial interface built around
 mood, area and route rather than a search box and a booking form.
-
----
-
-## 📸 Screenshots
-
-<!-- Replace these with real images. Put the files in docs/screenshots/ -->
-
-| Hero & vibe selector | Interactive map preview |
-| --- | --- |
-| ![Hero](docs/screenshots/hero.png) | ![Map](docs/screenshots/map.png) |
-
-| Beach zones | Then & Now archive |
-| --- | --- |
-| ![Beaches](docs/screenshots/beaches.png) | ![Archive](docs/screenshots/archive.png) |
 
 ---
 
