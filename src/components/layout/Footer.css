@@ -1,0 +1,39 @@
+.coast-footer {
+  border-top: 1px solid var(--navy-800);
+  background: var(--navy-950);
+  color: var(--cream-50);
+}
+
+.coast-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding-block: 40px;
+}
+
+.coast-footer__brand {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.coast-footer p,
+.coast-footer small {
+  margin: 6px 0 0;
+  color: var(--cream-100);
+  font-size: .8rem;
+}
+
+.coast-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.coast-footer :where(a):focus-visible {
+  outline: 3px solid var(--gold-500);
+  outline-offset: 4px;
+}

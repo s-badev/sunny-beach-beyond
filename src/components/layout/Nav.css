@@ -1,0 +1,122 @@
+.coast-nav {
+  position: sticky;
+  z-index: 30;
+  top: 0;
+  border-bottom: 1px solid var(--cream-100);
+  background: rgba(250, 247, 239, .97);
+  color: var(--navy-950);
+  backdrop-filter: blur(10px);
+}
+
+.coast-nav__bar {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  gap: 18px;
+}
+
+.coast-nav__brand {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 10px;
+  margin-right: auto;
+  font-size: .95rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.coast-nav__brand > span:last-child {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.coast-nav__mark {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--navy-950);
+  color: var(--cream-50);
+}
+
+.coast-nav__desktop,
+.coast-nav__languages {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.coast-nav__link,
+.coast-nav__languages button,
+.coast-nav__menu-button,
+.coast-nav__mobile-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: .875rem;
+  font-weight: 600;
+}
+
+.coast-nav__link[aria-current="page"],
+.coast-nav__mobile-link[aria-current="page"] {
+  background: var(--navy-950);
+  color: var(--white);
+}
+
+.coast-nav__languages {
+  gap: 0;
+  border: 1px solid var(--cream-100);
+  border-radius: 4px;
+}
+
+.coast-nav__languages button {
+  min-width: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--navy-950);
+  font-size: .75rem;
+}
+
+.coast-nav__languages button[aria-pressed="true"] {
+  background: var(--navy-950);
+  color: var(--white);
+}
+
+.coast-nav__menu-button {
+  display: none;
+  width: 44px;
+  border: 1px solid var(--cream-100);
+  background: var(--white);
+  color: var(--navy-950);
+}
+
+.coast-nav__mobile {
+  display: grid;
+  gap: 8px;
+  padding-block: 0 16px;
+}
+
+.coast-nav__mobile-link {
+  justify-content: flex-start;
+  border: 1px solid var(--cream-100);
+  background: var(--white);
+}
+
+.coast-nav :where(a, button):focus-visible {
+  outline: 3px solid var(--gold-700);
+  outline-offset: 3px;
+}
+
+@media (max-width: 767px) {
+  .coast-nav__bar { gap: 8px; }
+  .coast-nav__desktop { display: none; }
+  .coast-nav__menu-button { display: inline-flex; flex: 0 0 auto; }
+  .coast-nav__brand { font-size: .83rem; }
+}

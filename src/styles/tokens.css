@@ -1,0 +1,19 @@
+:root {
+  --navy-950: #082A3C;
+  --navy-800: #123F54;
+  --cream-50: #FAF7EF;
+  --cream-100: #F1E9D9;
+  --gold-500: #C5A164;
+  --gold-700: #79551F;
+  --ink: #172B35;
+  --sea-mist: #708D96;
+  --terracotta: #A75D46;
+  --white: #FFFFFF;
+  --gutter: clamp(20px, 4vw, 64px);
+  --section-y: clamp(64px, 8vw, 128px);
+  --motion-fast: 180ms;
+  --motion-base: 420ms;
+  --motion-reveal: 700ms;
+  --motion-hero: 900ms;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+}
