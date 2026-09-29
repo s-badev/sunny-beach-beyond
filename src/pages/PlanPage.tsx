@@ -61,10 +61,10 @@ export function PlanPage({ selectedStops, onRemoveStop }: Props) {
           <div className="guide-card__actions"><Link className="guide-page__link" to="/discover?view=places">{text('plan.findPlaces')}</Link></div>
         </section>
 
-        <section id="map" tabIndex={-1} className="guide-page__section guide-panel" aria-labelledby="plan-diagram-title">
+        <section id="map" tabIndex={-1} className="guide-page__section guide-map-note" aria-labelledby="plan-diagram-title">
           <h2 id="plan-diagram-title">{text('plan.diagramTitle')}</h2>
           <p>{text('plan.diagramNote')}</p>
-          <ol className="guide-schematic">{areaIds.map((id) => <li key={id}>{text(`area.${id}` as CopyKey)}</li>)}</ol>
+          <ul className="guide-map-note__areas">{areaIds.map((id) => <li key={id}>{text(`area.${id}` as CopyKey)}</li>)}</ul>
           <p>{text('plan.mapsUnavailable')}</p>
         </section>
         <section id="tips" tabIndex={-1} className="guide-page__section guide-panel" aria-labelledby="plan-tips-title">

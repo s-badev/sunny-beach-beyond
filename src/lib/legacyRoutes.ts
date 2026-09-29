@@ -1,5 +1,5 @@
 export const legacyRouteDestinations = {
-  '/vibes': '/plan#rhythm',
+  '/vibes': '/#rhythm',
   '/areas': '/discover?view=areas',
   '/beaches': '/discover?view=beaches',
   '/nightlife': '/discover?view=night',

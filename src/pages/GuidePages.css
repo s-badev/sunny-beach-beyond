@@ -208,12 +208,91 @@
 }
 
 .guide-page__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px 28px;
 }
 
-.guide-card,
+.guide-page__grid[data-count="1"] {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.guide-page__grid[data-count="3"] {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.guide-card {
+  flex: 0 1 calc((100% - 28px) / 2);
+  min-width: 0;
+  border-top: 2px solid var(--gold-500);
+  padding: 20px 4px 24px;
+}
+
+.guide-page__grid[data-count="1"] .guide-card,
+.guide-page__grid[data-count="3"] .guide-card {
+  flex-basis: 100%;
+}
+
+.guide-page__zero-count {
+  display: inline-grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  margin-left: 8px;
+  border-radius: 50%;
+  background: var(--cream-100);
+  color: var(--navy-950);
+  font-size: .75rem;
+  line-height: 1;
+}
+
+.guide-page__empty {
+  max-width: 900px;
+  margin-inline: auto;
+  border-top: 2px solid var(--gold-500);
+  padding: 24px 4px 12px;
+}
+
+.guide-page__empty h2 {
+  margin: 0;
+  color: var(--navy-950);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.guide-page__empty p {
+  max-width: 56ch;
+  margin: 12px 0 0;
+  line-height: 1.6;
+}
+
+.guide-page__empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.guide-page__empty-actions span {
+  opacity: .75;
+}
+
+@media (min-width: 1200px) {
+  .guide-page__grid[data-count="3"] {
+    max-width: none;
+  }
+
+  .guide-page__grid[data-count="3"] .guide-card {
+    flex-basis: calc((100% - 56px) / 3);
+  }
+}
+
 .guide-panel {
   border: 1px solid var(--cream-100);
   border-radius: 12px;
@@ -338,14 +417,32 @@
   font-weight: 600;
 }
 
-.guide-schematic {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 16px;
+.guide-map-note {
+  border-left: 4px solid var(--gold-500);
+  padding: 24px 28px;
+  background: var(--cream-100);
 }
 
-.guide-schematic li {
-  border-color: var(--sea-mist);
+.guide-map-note > h2 {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.guide-map-note > p {
+  max-width: 65ch;
+  margin: 12px 0 0;
+  line-height: 1.6;
+}
+
+.guide-map-note__areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  list-style: none;
+  margin: 16px 0;
+  padding: 0;
+  color: var(--navy-950);
+  font-weight: 700;
 }
 
 .guide-tips {
@@ -362,6 +459,10 @@
 }
 
 @media (max-width: 767px) {
+  .guide-page__grid .guide-card {
+    flex-basis: 100%;
+  }
+
   .guide-page__intro {
     padding-block: 48px 40px;
   }
@@ -370,13 +471,11 @@
     padding-top: 28px;
   }
 
-  .guide-page__grid,
   .guide-route-list,
   .guide-schematic {
     grid-template-columns: 1fr;
   }
 
-  .guide-card,
   .guide-panel {
     padding: 22px;
   }

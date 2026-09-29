@@ -30,6 +30,10 @@ function discoverUrl(view: DiscoverView, area: AreaId | 'all') {
   return `/discover?${params.toString()}`
 }
 
+function resultCount(count: number, language: 'bg' | 'en') {
+  return count + ' ' + (language === 'bg' ? (count === 1 ? 'резултат' : 'резултата') : (count === 1 ? 'result' : 'results'))
+}
+
 export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
   const [searchParams, setSearchParams] = useSearchParams()
   const [openEntry, setOpenEntry] = useState<string | null>(null)
@@ -44,6 +48,9 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
     ? searchGuideEntries(query)
     : discoverEntries.filter((entry) => entry.view === view && (area === 'all' || entry.areaId === area))
   const visibleResults = showAll ? results : results.slice(0, 6)
+  const countForView = (choice: DiscoverView) => discoverEntries.filter((entry) => entry.view === choice && (area === 'all' || entry.areaId === area)).length
+  const countForArea = (choice: AreaId | 'all') => discoverEntries.filter((entry) => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
+  const availableViews = discoverViews.filter((choice) => choice !== view && countForView(choice) > 0)
 
   function clearSearch() {
     const next = new URLSearchParams(searchParams)
@@ -86,42 +93,74 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
           </Link>
         </div>
         <nav className="guide-page__tabs" aria-label={text('discover.viewLabel')}>
-          {discoverViews.map((choice) => (
-            <Link
-              key={choice}
-              className="guide-page__tab"
-              to={discoverUrl(choice, area)}
-              aria-current={view === choice ? 'page' : undefined}
-              onClick={() => { setOpenEntry(null); setShowAll(false) }}
-            >
-              {text(`discover.${choice}` as CopyKey)}
-            </Link>
-          ))}
+          {discoverViews.map((choice) => {
+            const count = countForView(choice)
+            const label = text(('discover.' + choice) as CopyKey)
+            return (
+              <Link
+                key={choice}
+                className="guide-page__tab"
+                to={discoverUrl(choice, area)}
+                aria-current={view === choice ? 'page' : undefined}
+                aria-label={!query && count === 0 ? label + ', ' + resultCount(0, language) : undefined}
+                onClick={() => { setOpenEntry(null); setShowAll(false) }}
+              >
+                {label}
+                {!query && count === 0 && <span className="guide-page__zero-count" aria-hidden="true">0</span>}
+              </Link>
+            )
+          })}
         </nav>
         <p className="guide-page__label guide-page__filters-label">{text('discover.areaLabel')}</p>
         <nav className="guide-page__filters" aria-label={text('discover.areaLabel')}>
-          <Link className="guide-page__filter" to={discoverUrl(view, 'all')} aria-current={area === 'all' ? 'page' : undefined} onClick={() => { setOpenEntry(null); setShowAll(false) }}>
-            {text('discover.allAreas')}
-          </Link>
-          {areaIds.map((choice) => (
-            <Link key={choice} className="guide-page__filter" to={discoverUrl(view, choice)} aria-current={area === choice ? 'page' : undefined} onClick={() => { setOpenEntry(null); setShowAll(false) }}>
-              {text(`area.${choice}` as CopyKey)}
-            </Link>
-          ))}
+          {(['all', ...areaIds] as const).map((choice) => {
+            const count = countForArea(choice)
+            const label = choice === 'all' ? text('discover.allAreas') : text(('area.' + choice) as CopyKey)
+            return (
+              <Link
+                key={choice}
+                className="guide-page__filter"
+                to={discoverUrl(view, choice)}
+                aria-current={area === choice ? 'page' : undefined}
+                aria-label={!query && count === 0 ? label + ', ' + resultCount(0, language) : undefined}
+                onClick={() => { setOpenEntry(null); setShowAll(false) }}
+              >
+                {label}
+                {!query && count === 0 && <span className="guide-page__zero-count" aria-hidden="true">0</span>}
+              </Link>
+            )
+          })}
         </nav>
 
         {showStatus && routeStatus && <p className="guide-page__notice" role="status">{routeStatus}</p>}
         {selectedStops.length === 4 && <p className="guide-page__notice">{text('discover.limit')}</p>}
 
         {results.length === 0 ? (
-          <section className="guide-panel" aria-labelledby="discover-empty">
+          <section className="guide-page__empty" aria-labelledby="discover-empty">
             <h2 id="discover-empty">{text(query ? 'discover.searchEmptyTitle' : 'discover.emptyTitle')}</h2>
             <p>{text(query ? 'discover.searchEmptyBody' : 'discover.emptyBody')}</p>
-            <div className="guide-card__actions">{query ? <button type="button" className="guide-page__button" onClick={clearSearch}>{text('discover.clearSearch')}</button> : <Link className="guide-page__link" to={discoverUrl(view, 'all')}>{text('discover.clearArea')}</Link>}</div>
+            <div className="guide-page__empty-actions">
+              {query ? (
+                <button type="button" className="guide-page__button" onClick={clearSearch}>{text('discover.clearSearch')}</button>
+              ) : (
+                <>
+                  {area !== 'all' && (
+                    <Link className="guide-page__link" to={discoverUrl(view, 'all')}>
+                      {text('discover.clearArea')} <span>{resultCount(countForArea('all'), language)}</span>
+                    </Link>
+                  )}
+                  {availableViews.map((choice) => (
+                    <Link key={choice} className="guide-page__link guide-page__link--quiet" to={discoverUrl(choice, area)}>
+                      {text(('discover.' + choice) as CopyKey)} <span>{resultCount(countForView(choice), language)}</span>
+                    </Link>
+                  ))}
+                </>
+              )}
+            </div>
           </section>
         ) : (
           <>
-            <div className="guide-page__grid">
+            <div className="guide-page__grid" data-count={visibleResults.length}>
               {visibleResults.map((entry) => {
                 const isOpen = openEntry === entry.id
                 const isSaved = Boolean(entry.savePlace && selectedStops.some((stop) => stop.id === entry.savePlace?.id))

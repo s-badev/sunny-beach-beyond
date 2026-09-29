@@ -1,0 +1,105 @@
+import { motion, useReducedMotion } from 'framer-motion'
+import { ArrowUpRight } from 'lucide-react'
+import { useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
+import beachImage from '../../assets/optimized/coast-beach-1200.webp'
+import beachSmall from '../../assets/optimized/coast-beach-700.webp'
+import marinaImage from '../../assets/optimized/coast-marina-1300.webp'
+import marinaSmall from '../../assets/optimized/coast-marina-700.webp'
+import nessebarImage from '../../assets/optimized/coast-nessebar-1500.webp'
+import nessebarSmall from '../../assets/optimized/coast-nessebar-700.webp'
+import nightImage from '../../assets/optimized/coast-night-1300.webp'
+import nightSmall from '../../assets/optimized/coast-night-700.webp'
+import { useCopy } from '../../i18n/useCopy'
+import type { CopyKey } from '../../i18n/copy'
+import type { PlanRhythm } from '../../lib/guideContent'
+import './RhythmPicker.css'
+
+const rhythms: {
+  id: PlanRhythm
+  image: string
+  smallImage: string
+  width: number
+  height: number
+  discover: string
+}[] = [
+  { id: 'beach', image: beachImage, smallImage: beachSmall, width: 1200, height: 900, discover: '/discover?view=beaches&area=sunny-beach' },
+  { id: 'old-town', image: nessebarImage, smallImage: nessebarSmall, width: 1500, height: 643, discover: '/discover?view=places&area=nessebar' },
+  { id: 'sunset', image: marinaImage, smallImage: marinaSmall, width: 1300, height: 732, discover: '/discover?view=places&area=sveti-vlas' },
+  { id: 'night', image: nightImage, smallImage: nightSmall, width: 1300, height: 732, discover: '/discover?view=night&area=sunny-beach' },
+]
+
+export function RhythmPicker() {
+  const [selected, setSelected] = useState<PlanRhythm>('beach')
+  const buttons = useRef<(HTMLButtonElement | null)[]>([])
+  const reducedMotion = useReducedMotion()
+  const text = useCopy()
+  const active = rhythms.find((rhythm) => rhythm.id === selected) ?? rhythms[0]
+
+  function onArrowKey(event: React.KeyboardEvent<HTMLButtonElement>, index: number) {
+    const step = event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1
+      : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0
+    if (!step) return
+    event.preventDefault()
+    const next = (index + step + rhythms.length) % rhythms.length
+    setSelected(rhythms[next].id)
+    buttons.current[next]?.focus()
+  }
+
+  return (
+    <section id="rhythm" tabIndex={-1} className="rhythm-picker" aria-labelledby="rhythm-title" data-no-translate>
+      <div className="coast-container rhythm-picker__layout">
+        <div className="rhythm-picker__copy">
+          <p className="home-eyebrow">Sunny Beach & Beyond</p>
+          <h2 id="rhythm-title">{text('rhythm.title')}</h2>
+          <p className="rhythm-picker__intro">{text('rhythm.intro')}</p>
+          <div className="rhythm-picker__choices" role="group" aria-label={text('rhythm.title')}>
+            {rhythms.map((rhythm, index) => (
+              <button
+                key={rhythm.id}
+                ref={(node) => { buttons.current[index] = node }}
+                type="button"
+                className="rhythm-picker__choice coast-focus"
+                aria-pressed={selected === rhythm.id}
+                onClick={() => setSelected(rhythm.id)}
+                onKeyDown={(event) => onArrowKey(event, index)}
+              >
+                <span className="rhythm-picker__choice-number">{String(index + 1).padStart(2, '0')}</span>
+                <span className="rhythm-picker__choice-text">
+                  <strong>{text(`rhythm.${rhythm.id}` as CopyKey)}</strong>
+                  <span>{text(`rhythm.${rhythm.id}.body` as CopyKey)}</span>
+                </span>
+                <ArrowUpRight size={20} aria-hidden="true" />
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="rhythm-picker__visual">
+          <div className="rhythm-picker__image" aria-hidden="true">
+            {rhythms.map((rhythm) => (
+              <motion.img
+                key={rhythm.id}
+                src={rhythm.image}
+                srcSet={`${rhythm.smallImage} 700w, ${rhythm.image} ${rhythm.width}w`}
+                sizes="(min-width: 768px) 48vw, calc(100vw - 40px)"
+                width={rhythm.width}
+                height={rhythm.height}
+                alt=""
+                loading="lazy"
+                initial={false}
+                animate={{ opacity: selected === rhythm.id ? 1 : 0 }}
+                transition={{ duration: reducedMotion ? 0 : 0.38, ease: 'easeOut' }}
+                style={{ zIndex: selected === rhythm.id ? 1 : 0 }}
+              />
+            ))}
+          </div>
+          <div className="rhythm-picker__actions">
+            <span>{text(`rhythm.${selected}` as CopyKey)}</span>
+            <Link className="coast-focus" to={active.discover}>{text('rhythm.places')} <ArrowUpRight size={18} aria-hidden="true" /></Link>
+            <Link className="coast-focus" to={`/plan?rhythm=${selected}`}>{text('rhythm.plan')} <ArrowUpRight size={18} aria-hidden="true" /></Link>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}

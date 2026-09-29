@@ -25,7 +25,15 @@ export function ScrollToTop() {
       observer = new MutationObserver(focusTarget)
       observer.observe(document.body, { childList: true, subtree: true })
     }
-    return () => observer?.disconnect()
+    // RouteTransition can replace the newly focused section after its exit animation.
+    // Restore anchor focus only if that transition left focus on the document body.
+    const settleTimer = window.setTimeout(() => {
+      if (document.activeElement === document.body) focusTarget()
+    }, 650)
+    return () => {
+      observer?.disconnect()
+      window.clearTimeout(settleTimer)
+    }
   }, [pathname, hash])
 
   return null

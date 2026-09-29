@@ -1,0 +1,376 @@
+{
+  "combinations": [
+    {
+      "view": "Areas",
+      "area": "All areas",
+      "expected": 4,
+      "url": "/discover?view=areas",
+      "count": 4,
+      "empty": false
+    },
+    {
+      "view": "Areas",
+      "area": "Sunny Beach",
+      "expected": 1,
+      "url": "/discover?view=areas&area=sunny-beach",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Areas",
+      "area": "Nessebar",
+      "expected": 1,
+      "url": "/discover?view=areas&area=nessebar",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Areas",
+      "area": "Sveti Vlas",
+      "expected": 1,
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Areas",
+      "area": "Elenite",
+      "expected": 1,
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Beaches",
+      "area": "All areas",
+      "expected": 6,
+      "url": "/discover?view=beaches",
+      "count": 6,
+      "empty": false
+    },
+    {
+      "view": "Beaches",
+      "area": "Sunny Beach",
+      "expected": 3,
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "empty": false
+    },
+    {
+      "view": "Beaches",
+      "area": "Nessebar",
+      "expected": 1,
+      "url": "/discover?view=beaches&area=nessebar",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Beaches",
+      "area": "Sveti Vlas",
+      "expected": 1,
+      "url": "/discover?view=beaches&area=sveti-vlas",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Beaches",
+      "area": "Elenite",
+      "expected": 1,
+      "url": "/discover?view=beaches&area=elenite",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Places",
+      "area": "All areas",
+      "expected": 7,
+      "url": "/discover?view=places",
+      "count": 6,
+      "empty": false
+    },
+    {
+      "view": "Places",
+      "area": "Sunny Beach",
+      "expected": 3,
+      "url": "/discover?view=places&area=sunny-beach",
+      "count": 3,
+      "empty": false
+    },
+    {
+      "view": "Places",
+      "area": "Nessebar",
+      "expected": 2,
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "empty": false
+    },
+    {
+      "view": "Places",
+      "area": "Sveti Vlas",
+      "expected": 1,
+      "url": "/discover?view=places&area=sveti-vlas",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Places",
+      "area": "Elenite",
+      "expected": 1,
+      "url": "/discover?view=places&area=elenite",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Night",
+      "area": "All areas",
+      "expected": 4,
+      "url": "/discover?view=night",
+      "count": 4,
+      "empty": false
+    },
+    {
+      "view": "Night",
+      "area": "Sunny Beach",
+      "expected": 2,
+      "url": "/discover?view=night&area=sunny-beach",
+      "count": 2,
+      "empty": false
+    },
+    {
+      "view": "Night0",
+      "area": "Nessebar0",
+      "expected": 0,
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "empty": true
+    },
+    {
+      "view": "Night",
+      "area": "Sveti Vlas",
+      "expected": 1,
+      "url": "/discover?view=night&area=sveti-vlas",
+      "count": 1,
+      "empty": false
+    },
+    {
+      "view": "Night0",
+      "area": "Elenite0",
+      "expected": 0,
+      "url": "/discover?view=night&area=elenite",
+      "count": 0,
+      "empty": true
+    }
+  ],
+  "empty": [
+    {
+      "view": "night",
+      "area": "nessebar",
+      "links": [
+        {
+          "text": "Show all areas 4 results",
+          "href": "/discover?view=night"
+        },
+        {
+          "text": "Areas 1 result",
+          "href": "/discover?view=areas&area=nessebar"
+        },
+        {
+          "text": "Beaches 1 result",
+          "href": "/discover?view=beaches&area=nessebar"
+        },
+        {
+          "text": "Places 2 results",
+          "href": "/discover?view=places&area=nessebar"
+        }
+      ]
+    },
+    {
+      "view": "night",
+      "area": "elenite",
+      "links": [
+        {
+          "text": "Show all areas 4 results",
+          "href": "/discover?view=night"
+        },
+        {
+          "text": "Areas 1 result",
+          "href": "/discover?view=areas&area=elenite"
+        },
+        {
+          "text": "Beaches 1 result",
+          "href": "/discover?view=beaches&area=elenite"
+        },
+        {
+          "text": "Places 1 result",
+          "href": "/discover?view=places&area=elenite"
+        }
+      ]
+    }
+  ],
+  "navigation": {
+    "zero": {
+      "url": "http://127.0.0.1:4173/discover?view=night&area=nessebar",
+      "count": 0
+    },
+    "alternate": {
+      "url": "?view=places&area=nessebar",
+      "count": 2
+    },
+    "back": {
+      "url": "?view=night&area=nessebar",
+      "empty": true
+    },
+    "forward": {
+      "url": "?view=places&area=nessebar",
+      "count": 2
+    },
+    "refresh": {
+      "url": "?view=places&area=nessebar",
+      "count": 2
+    }
+  },
+  "details": {
+    "open": {
+      "expanded": "true",
+      "visible": true
+    },
+    "saved": "Open your plan · Saved stops: 1/4"
+  },
+  "saved": {
+    "counts": [
+      "Open your plan · Saved stops: 1/4",
+      "Open your plan · Saved stops: 2/4",
+      "Open your plan · Saved stops: 3/4",
+      "Open your plan · Saved stops: 4/4",
+      "Open your plan · Saved stops: 4/4",
+      "Open your plan · Saved stops: 4/4"
+    ],
+    "limit": {
+      "notice": true,
+      "disabled": 6
+    },
+    "plan": 4
+  },
+  "backToTop": [
+    {
+      "route": "/",
+      "top": {
+        "scrollY": 0,
+        "button": false
+      }
+    },
+    {
+      "route": "/",
+      "beforeThreshold": {
+        "scrollY": 899,
+        "button": false
+      }
+    },
+    {
+      "route": "/",
+      "afterThreshold": {
+        "scrollY": 901,
+        "label": "Към началото"
+      }
+    },
+    {
+      "route": "/",
+      "footer": {
+        "buttonBottom": 701,
+        "footerTop": 716.234375
+      }
+    },
+    {
+      "route": "/",
+      "reduced": {
+        "scrollY": 0,
+        "focus": "coast-nav__brand",
+        "button": false
+      }
+    },
+    {
+      "route": "/discover",
+      "top": {
+        "scrollY": 0,
+        "button": false
+      }
+    },
+    {
+      "route": "/discover",
+      "beforeThreshold": {
+        "scrollY": 899,
+        "button": false
+      }
+    },
+    {
+      "route": "/discover",
+      "afterThreshold": {
+        "scrollY": 901,
+        "label": "Към началото"
+      }
+    },
+    {
+      "route": "/discover",
+      "footer": {
+        "buttonBottom": 701,
+        "footerTop": 716.96875
+      }
+    },
+    {
+      "route": "/discover",
+      "reduced": {
+        "scrollY": 0,
+        "focus": "coast-nav__brand",
+        "button": false
+      }
+    },
+    {
+      "route": "/plan",
+      "top": {
+        "scrollY": 0,
+        "button": false
+      }
+    },
+    {
+      "route": "/plan",
+      "beforeThreshold": {
+        "scrollY": 899,
+        "button": false
+      }
+    },
+    {
+      "route": "/plan",
+      "afterThreshold": {
+        "scrollY": 901,
+        "label": "Към началото"
+      }
+    },
+    {
+      "route": "/plan",
+      "footer": {
+        "buttonBottom": 701,
+        "footerTop": 717.078125
+      }
+    },
+    {
+      "route": "/plan",
+      "reduced": {
+        "scrollY": 0,
+        "focus": "coast-nav__brand",
+        "button": false
+      }
+    }
+  ],
+  "focus": {
+    "className": "back-to-top",
+    "visible": true,
+    "outline": "3px"
+  },
+  "smooth": [
+    "smooth"
+  ],
+  "smoothTop": {
+    "scrollY": 0,
+    "focus": "coast-nav__brand"
+  }
+}

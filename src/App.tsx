@@ -1,6 +1,7 @@
 import { lazy, Suspense, useState } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { Footer } from './components/layout/Footer'
+import { BackToTop } from './components/navigation/BackToTop'
 import { Nav } from './components/layout/Nav'
 import { RouteTransition } from './components/layout/RouteTransition'
 import { ScrollToTop } from './components/navigation/ScrollToTop'
@@ -64,9 +65,10 @@ function App() {
 
   return (
     <>
+      <a className="skip-link" href="#main-content">{language === 'bg' ? 'Към основното съдържание' : 'Skip to main content'}</a>
       <ScrollToTop />
       <Nav />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <RouteTransition>
           <Suspense fallback={<div className="coast-container app-loading" role="status">{language === 'bg' ? 'Зареждане…' : 'Loading…'}</div>}>
             <Routes>
@@ -80,6 +82,7 @@ function App() {
         </RouteTransition>
       </main>
       <Footer />
+      <BackToTop />
     </>
   )
 }
