@@ -1,10 +1,11 @@
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { Link, useSearchParams } from 'react-router-dom'
+import { areaStories } from '../data/areaStories'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, localize, planForRhythm, planRhythms, planStops, readPlanRhythm } from '../lib/guideContent'
 import type { CopyKey } from '../i18n/copy'
-import { rhythmMedia } from './guideMedia'
+import { areaMedia, rhythmMedia } from './guideMedia'
 import './GuidePages.css'
 
 export function PlanPage() {
@@ -81,13 +82,28 @@ export function PlanPage() {
           </div>
         </section>
 
-        <section id="map" tabIndex={-1} className="guide-page__section guide-map-note" aria-labelledby="plan-diagram-title">
-          <div>
-            <h2 id="plan-diagram-title">{text('plan.diagramTitle')}</h2>
-            <p>{text('plan.diagramNote')}</p>
+        <section id="map" tabIndex={-1} className="guide-page__section guide-coast-links" aria-labelledby="plan-coast-title">
+          <div className="guide-coast-links__heading">
+            <h2 id="plan-coast-title">{text('plan.coastTitle')}</h2>
+            <p>{text('plan.coastIntro')}</p>
           </div>
-          <ul className="guide-map-note__areas">{areaIds.map((id) => <li key={id}><Link to={`/discover?view=areas&area=${id}`}>{text(`area.${id}` as CopyKey)}</Link></li>)}</ul>
-          <p className="guide-map-note__caution">{text('plan.mapsUnavailable')}</p>
+          <ul className="guide-coast-links__grid">
+            {areaIds.map((id) => {
+              const media = areaMedia[id]
+              return <li key={id}>
+                <Link className="guide-coast-links__link" to={`/discover?view=areas&area=${id}`} aria-describedby={`coast-desc-${id}`}>
+                  <img src={media.small} srcSet={`${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
+                    sizes="(min-width: 900px) 180px, (min-width: 768px) 28vw, 100px"
+                    width={media.width} height={media.height} loading="lazy" alt="" />
+                  <span className="guide-coast-links__text">
+                    <strong><span className="sr-only">{text('plan.openArea')}: </span>{text(`area.${id}` as CopyKey)}</strong>
+                    <span id={`coast-desc-${id}`}>{localize(areaStories[id].summary, language)}</span>
+                  </span>
+                  <span className="guide-coast-links__arrow" aria-hidden="true">{'\u2197'}</span>
+                </Link>
+              </li>
+            })}
+          </ul>
         </section>
         <section id="tips" tabIndex={-1} className="guide-page__section guide-practical" aria-labelledby="plan-tips-title">
           <h2 id="plan-tips-title">{text('plan.tipsTitle')}</h2>
