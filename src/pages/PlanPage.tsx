@@ -58,27 +58,34 @@ export function PlanPage() {
             </AnimatePresence>
           </div>
           <div className="guide-itinerary__content">
-            <p className="guide-page__label">{text('plan.example')}</p>
-            <h2 id="plan-example-title">{language === 'bg' ? plan.bgTitle : plan.route.title}</h2>
-            <p className="guide-itinerary__summary">{localize(plan.summary, language)}</p>
-            <h3>{text('plan.exampleStops')}</h3>
-            <motion.ol
+            <motion.div
               key={rhythm}
-              className="guide-route-list"
-              initial={reducedMotion ? false : 'hidden'}
-              animate="visible"
-              variants={{ visible: { transition: { staggerChildren: reducedMotion ? 0 : 0.04 } } }}
+              initial={reducedMotion ? false : { opacity: 0.72, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: reducedMotion ? 0 : 0.4, ease: 'easeOut' }}
             >
-              {planStops(plan, language).map((stop, index) => (
-                <motion.li key={`${plan.route.id}-${index}`} variants={{
-                  hidden: { opacity: reducedMotion ? 1 : 0, y: reducedMotion ? 0 : 8 },
-                  visible: { opacity: 1, y: 0, transition: { duration: reducedMotion ? 0 : 0.28 } },
-                }}>
-                  <span>{String(index + 1).padStart(2, '0')}</span>{stop}
-                </motion.li>
-              ))}
-            </motion.ol>
-            <p className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
+              <p className="guide-page__label">{text('plan.example')}</p>
+              <h2 id="plan-example-title">{language === 'bg' ? plan.bgTitle : plan.route.title}</h2>
+              <p className="guide-itinerary__summary">{localize(plan.summary, language)}</p>
+              <h3>{text('plan.exampleStops')}</h3>
+              <motion.ol
+                key={rhythm}
+                className="guide-route-list"
+                initial={reducedMotion ? false : 'hidden'}
+                animate="visible"
+                variants={{ visible: { transition: { staggerChildren: reducedMotion ? 0 : 0.04 } } }}
+              >
+                {planStops(plan, language).map((stop, index) => (
+                  <motion.li key={`${plan.route.id}-${index}`} variants={{
+                    hidden: { opacity: reducedMotion ? 1 : 0, y: reducedMotion ? 0 : 8 },
+                    visible: { opacity: 1, y: 0, transition: { duration: reducedMotion ? 0 : 0.28 } },
+                  }}>
+                    <span>{String(index + 1).padStart(2, '0')}</span>{stop}
+                  </motion.li>
+                ))}
+              </motion.ol>
+              <p className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
+            </motion.div>
           </div>
         </section>
 
@@ -91,13 +98,13 @@ export function PlanPage() {
             {areaIds.map((id) => {
               const media = areaMedia[id]
               return <li key={id}>
-                <Link className="guide-coast-links__link" to={`/discover?view=areas&area=${id}`} aria-describedby={`coast-desc-${id}`}>
+                <Link className="guide-coast-links__link" to={`/discover?view=areas&area=${id}`}>
                   <img src={media.small} srcSet={`${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
                     sizes="(min-width: 900px) 180px, (min-width: 768px) 28vw, 100px"
                     width={media.width} height={media.height} loading="lazy" alt="" />
                   <span className="guide-coast-links__text">
                     <strong><span className="sr-only">{text('plan.openArea')}: </span>{text(`area.${id}` as CopyKey)}</strong>
-                    <span id={`coast-desc-${id}`}>{localize(areaStories[id].summary, language)}</span>
+                    <span>{localize(areaStories[id].summary, language)}</span>
                   </span>
                   <span className="guide-coast-links__arrow" aria-hidden="true">{'\u2197'}</span>
                 </Link>

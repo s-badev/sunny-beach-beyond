@@ -82,7 +82,8 @@ export function DiscoverPage() {
   }
 
   return (
-    <div className="guide-page guide-page--discover" data-page-path="/discover" data-no-translate>
+    <div className="guide-page guide-page--discover" data-page-path="/discover" data-no-translate
+      onKeyDown={(event) => { if (event.key === 'Escape' && activeEntry) { event.preventDefault(); closeDetails() } }}>
       <header className="guide-page__intro">
         <div className="coast-container guide-page__intro-layout">
           <div><p className="guide-page__eyebrow">{text('discover.eyebrow')}</p>
@@ -215,7 +216,6 @@ export function DiscoverPage() {
                   <motion.section id="guide-detail-panel" ref={panelRef} tabIndex={-1}
                     className={`guide-detail guide-detail-panel${activeMedia ? '' : ' guide-detail-panel--text'}`}
                     aria-labelledby="guide-detail-title"
-                    onKeyDown={(event) => { if (event.key === 'Escape') { event.preventDefault(); closeDetails() } }}
                     initial={reducedMotion ? false : { opacity: 0, y: 10, height: 0 }}
                     animate={{ opacity: 1, y: 0, height: 'auto' }}
                     exit={{ opacity: 0, y: reducedMotion ? 0 : -8, height: 0, pointerEvents: 'none' }}
