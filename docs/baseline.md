@@ -569,3 +569,76 @@ The final exit checks after the source edits were npm.cmd run build **exit 0** (
 **Selected before/after captures.** Matching full-page views: [Plan sunset BG 390 before](creative-pass/plan-focused-before-sunset-bg-390.png) / [after](creative-pass/plan-refinement-after-sunset-bg-390.png); [Plan night EN 1440 before](creative-pass/plan-focused-before-night-en-1440.png) / [after](creative-pass/plan-refinement-after-night-en-1440.png); [Discover detail EN 390 before](creative-pass/plan-focused-before-discover-en-390.png) / [after](creative-pass/plan-refinement-discover-en-390.png). Only three new screenshots were retained. The two Plan after captures and the Discover after capture were visually inspected; the other widths and languages were checked programmatically in Chrome without new captures.
 
 **Limits and release block.** No screen reader, physical touch device, 200% zoom test, field Core Web Vitals p75, deployed redirect-status test or public-host check was performed in this task. Image source, photographer, exact location and website publication rights remain unverified, including the reused Elenite image. [Media credits](media-credits.md) block public release until the owner supplies source and rights evidence. After documentation checkpoint b281d6b, git status --short showed only the preserved untracked docs/HANDOFF.md; no tracked or staged changes remained.
+
+### Plan "A drink in the area" venues (2026-09-30 to 2026-10-01)
+
+**Scope and waiver.** A compact venue section was added to /plan immediately before "Continue along the coast". The checked-out docs/VISION.md still has no section 0.0 (D1-D6); for this task only, the owner waived that prerequisite. No D1-D6 decisions were invented and VISION.md is unchanged. The homepage and Phase 6 were not touched. The approved venues (2 / 1 / 2 / 2 by rhythm, LA PLAYA excluded) were used as given.
+
+**Takeover of the interrupted Codex edit.** A usage limit had stopped Codex, leaving uncommitted work: a complete src/data/planVenues.ts, four copy keys, a venue section in PlanPage.tsx and CSS. Each file was inspected rather than trusting the session summary, and the work was kept and corrected:
+- The Sale Marino English address "6 Zhana Chimbuleva St, Old Nessebar" was a transliteration that does not appear on the operator's site, so it was removed. The verified address is now shown exactly as published, in Bulgarian, marked lang="bg" in the English interface.
+- The Palm Beach and Funny Pub descriptions did not match the operators' wording and were changed.
+- The Maps link's accessible name did not start with its visible text, and the link opened a new tab without saying so. It is now a normal link.
+- The section root lacked data-no-translate; it has been added.
+- The KIMBO limitations now record the real access attempt.
+
+The grep for selectedStops, SavedStop, onAddStop, onRemoveStop and the saved-stop copy keys still finds nothing in src/.
+
+**Changed files.** src/data/planVenues.ts (new), src/i18n/copy.ts (plan.venuesTitle, plan.venuesNote, plan.openMaps, plan.mapsSearch in BG and EN), src/pages/PlanPage.tsx, src/pages/GuidePages.css. Verification: docs/creative-pass/verify-plan-venues.mjs, docs/creative-pass/plan-venues-verification.json and eight JPEG captures. Documentation: docs/baseline.md and docs/HANDOFF.md.
+
+**Sources.** Each recorded operator URL was opened once on 2026-09-30, about 23:50-23:58 local time (UTC+3). Each venue shows one original BG/EN sentence giving only its type and locality. No hours, prices, ratings, atmosphere, programmes, distances or itinerary claims are shown, and there are no venue photos. The Palm Beach page lists hours; they were deliberately not used.
+
+| Venue (displayed) | Primary source | Result | What it confirmed |
+|---|---|---|---|
+| Palm Beach Bar & Grill | [sunnybeachrestaurants.com/en/palm-beach-kontakti/](https://sunnybeachrestaurants.com/en/palm-beach-kontakti/) | opened | Name; "Bar & Grill"; "Sunny Beach Central Beach" |
+| Beach Bar KIMBO | [facebook.com/BeachBarKimbo](https://www.facebook.com/BeachBarKimbo) | **failed**: HTTP 400 error page (curl, 2026-09-30 20:58 UTC); it had also failed in an earlier session | Nothing from the operator |
+| Beach Bar KIMBO (secondary) | [Waze listing](https://www.waze.com/live-map/directions/bg/burgas/sunny-beach/beach-bar-kimbo?to=place.ChIJaUx8zhmfpkARETQE1KzWMmY) | opened, HTTP 200 | Listing name "Beach Bar KIMBO", Sunny Beach. Its street address is not operator-verified and is **not displayed**; neither is the search-indexed Glarus landmark. The candidate Google place ID is unverified. |
+| Sale Marino | [sale-marino.com](https://sale-marino.com/) | opened | "Sale Marino — Гастро бар в Стария Несебър"; address "ул. Жана Чимбулева 6, Стария Несебър 8231", published in Bulgarian only. It is displayed as ул. „Жана Чимбулева“ 6, Стария Несебър. |
+| NOTI Piano Bar | [marinadinevi.bg clubs and bars](https://www.marinadinevi.bg/en/services/clubs-bars/) | opened | Name; piano-bar venue "at Marina Dinevi" (Sveti Vlas) |
+| Soul Beach | [dineviresort.bg bars](https://dineviresort.bg/en/experiences/bars/) | opened | Beach venue in Sveti Vlas. The heading is styled "SOUL BEACH"; the Marina Dinevi page above lists it as "Soul Beach". |
+| The Funny Pub | [sunnybeachrestaurants.com/en/funny-pub/](https://sunnybeachrestaurants.com/en/funny-pub/) | opened | The page title reads "Funny Pub" and the body reads "The Funny Pub is a lively and fun restaurant in the heart of Sunny Beach", hence "Пъб-ресторант / A pub-restaurant". |
+| Bedroom Beach Club | [coyotegroup.org/venues/bedroom-beach/](https://coyotegroup.org/venues/bedroom-beach/) | opened | Name; beach club; "Sunny Beach Resort, Cacao Beach" |
+
+sunnybeachrestaurants.com is treated as the operator page for Palm Beach and The Funny Pub, as recorded in the earlier research. Whether it is the operator or a restaurant group's portal was not independently established. Current operation and seasonal opening were not verified for any venue.
+
+**Maps links.** Every link is a Google Maps search URL (`mapsKind: "search"`); none is presented as a verified pin. The visible text is "Open in Google Maps" / "Отвори в Google Maps". The accessible name starts with that text and names the search, for example "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг". There is no Maps script, API key or iframe.
+- https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria
+- https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria
+- https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria
+- https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria
+- https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria
+- https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria
+- https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria
+
+A plain curl of the KIMBO and Sale Marino URLs returned HTTP 200 from Google Maps ("Google Карти") after two redirects, with the query preserved. Google Maps builds its results with JavaScript, so the place each search resolves to was **not** checked. Only the URL construction and the fact that Google Maps accepts the request were verified.
+
+**Motion correction.** The frame-sampled check found that the Plan itinerary text never animated on a rhythm change, contradicting the "Coast section and motion" paragraph above. RouteTransition wraps the page in `AnimatePresence initial={false}`, and Framer Motion blocks `initial` for every motion element that remounts beneath it. The earlier check only sampled the final state, so it passed anyway. Only the photo, which has its own AnimatePresence, cross-faded.
+
+PlanPage now uses `useAnimate`: on each rhythm change the itinerary block and the venue list run keyframes from opacity 0.72 and y 8 px to 1 and 0 over 0.4 s, with the venues starting 0.08 s later, alongside the existing 0.4 s photo cross-fade. A newer rhythm, or a switch to reduced motion, completes any running animation first, so rapid changes settle on the latest state. The effect is skipped under reduced motion. The never-running per-stop stagger, which would have started stops at opacity 0, was removed.
+
+**Verification.** [verify-plan-venues.mjs](creative-pass/verify-plan-venues.mjs) ran against `vite preview` of the working-tree build on :4787, using the installed headless Chrome over CDP with DPR 1, 360 x 780 (mobile emulation) and 1440 x 900 viewports, and Google Fonts blocked. The final run passed **183/183** checks ([machine-readable results](creative-pass/plan-venues-verification.json)):
+- All four rhythms in BG and EN at 360 and 1440 px, loaded by URL parameter, showed the correct URL, active tab, venue count, names and order (2/1/2/2). Each showed the BG/EN title and note, data-no-translate, placement immediately before #map, and the correct locality or address. Each Maps link had the exact encoded URL, `data-maps-kind="search"`, no `target`, the exact visible text, an accessible name that starts with it, and a size of at least 44 x 44 px. There was no positive horizontal overflow.
+- Layout: at 1440 px, two venues sit in two equal columns (626 px each, same top, list height equal to the tallest item). One venue fills the row with no reserved space. At 360 px the venues stack at full width.
+- An unknown rhythm fell back to beach. Refresh on night, back to sunset and forward to night all passed. Five rapid clicks 30 ms apart settled on sunset with one photo, the sunset itinerary, and opacity 1 for photo, itinerary and venues.
+- Frame sampling after a change showed 29 of 49 frames animating, with minimum opacity 0.72 for the venues and 0.746 for the itinerary, ending at 1. Under emulated reduced motion, all 48 sampled frames showed the final state.
+- Pressing Tab from the last rhythm tab reached both beach Maps links in order, each with a 3 px solid :focus-visible outline.
+- BackToTop never overlapped a Maps link or footer control. At 360 px it was visible at all 6 sampled link positions. At 1440 px it was hidden while the links were in view, because the page was not yet scrolled past one viewport, so overlap with links there is untested. It did not overlap footer controls at either width.
+- The page contained no KIMBO street or Glarus text, no iframe, no Maps script and no API key.
+
+**Captures.** There are four matching pairs, eight JPEGs (quality 68, 332 KB in total). Each is clipped from the bottom of the itinerary to the "Continue along the coast" heading. The "before" images come from a real production build of a clean `git archive` of c6d1060 served on :4788; they are **not reconstructions**. Headings show a Georgia fallback in both before and after images because the runner blocks Google Fonts.
+- EN 1440 beach: [before](creative-pass/plan-venues-before-beach-en-1440.jpg) / [after](creative-pass/plan-venues-after-beach-en-1440.jpg)
+- EN 1440 old-town: [before](creative-pass/plan-venues-before-old-town-en-1440.jpg) / [after](creative-pass/plan-venues-after-old-town-en-1440.jpg)
+- BG 360 old-town: [before](creative-pass/plan-venues-before-old-town-bg-360.jpg) / [after](creative-pass/plan-venues-after-old-town-bg-360.jpg)
+- BG 360 night: [before](creative-pass/plan-venues-before-night-bg-360.jpg) / [after](creative-pass/plan-venues-after-night-bg-360.jpg)
+
+The EN 1440 beach, EN 1440 old-town and BG 360 night after images were visually inspected.
+
+**Exit checks.** Checks run after the last source edit: `npm.cmd run build` exit **0** (Vite 8.0.14; main JS 446.38 kB, no >500 kB warning), `npm.cmd run lint` exit **0**, `git diff --check` exit **0**, and the browser script exit **0**.
+
+**Uncertainties.**
+- KIMBO's operator page, its current operation and its exact pin are unverified.
+- The result each Maps search resolves to was not checked in a rendered browser.
+- Seasonal opening was not verified for any venue.
+- Not performed: screen reader, physical touch device, 200% zoom, 390 and 768 px widths for this section, and a deployed or public-host check.
+- The media-rights block on public release is unchanged.
+
+**Git status before the commit.** On `redesign-phase3` at c6d1060, level with origin: src/i18n/copy.ts, src/pages/GuidePages.css and src/pages/PlanPage.tsx were modified; src/data/planVenues.ts, docs/HANDOFF.md, the verification script and JSON, and the eight JPEGs were untracked. Git's LF-to-CRLF warnings are working-copy notices only. The commit was local only; nothing was pushed or deployed.
