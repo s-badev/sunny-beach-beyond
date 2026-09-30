@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
+import { CoastMark } from '../components/ui/CoastMark'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import {
@@ -61,11 +62,13 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
   }
 
   return (
-    <div className="guide-page" data-page-path="/discover" data-no-translate>
+    <div className="guide-page guide-page--discover" data-page-path="/discover" data-no-translate>
       <header className="guide-page__intro">
-        <div className="coast-container">
+        <div className="coast-container guide-page__intro-layout">
+          <div><p className="guide-page__eyebrow">{text('discover.eyebrow')}</p>
           <h1>{text('discover.title')}</h1>
-          <p>{text('discover.intro')}</p>
+          <p>{text('discover.intro')}</p></div>
+          <CoastMark className="guide-page__compass" />
         </div>
       </header>
       <div className="coast-container guide-page__body">
@@ -135,6 +138,7 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
         {showStatus && routeStatus && <p className="guide-page__notice" role="status">{routeStatus}</p>}
         {selectedStops.length === 4 && <p className="guide-page__notice">{text('discover.limit')}</p>}
 
+        <p className="guide-page__result-count" role="status">{resultCount(results.length, language)}</p>
         {results.length === 0 ? (
           <section className="guide-page__empty" aria-labelledby="discover-empty">
             <h2 id="discover-empty">{text(query ? 'discover.searchEmptyTitle' : 'discover.emptyTitle')}</h2>
@@ -167,7 +171,10 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
                 const title = entryTitle(entry, language)
                 return (
                   <article className="guide-card" key={entry.id}>
-                    <p className="guide-page__label">{entry.areaId ? text(`area.${entry.areaId}` as CopyKey) : text('discover.night')}</p>
+                    <div className="guide-card__masthead">
+                      <p className="guide-page__label">{entry.areaId ? text(`area.${entry.areaId}` as CopyKey) : text('discover.night')}</p>
+                      <CoastMark kind={entry.view} className="guide-card__mark" />
+                    </div>
                     <h2>{title}</h2>
                     <p>{localize(entry.summary, language)}</p>
                     <div className="guide-card__actions">
@@ -177,6 +184,11 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
                     </div>
                     <div id={`guide-detail-${entry.id}`} className="guide-detail" hidden={!isOpen}>
                       <p>{localize(entry.detail, language)}</p>
+                      {entry.areaStory && <>
+                        <h3>{text('discover.activities')}</h3>
+                        <ul>{entry.areaStory.activities.map((activity) => <li key={activity.en}>{localize(activity, language)}</li>)}</ul>
+                        <p><strong>{text('discover.goodFor')}:</strong> {localize(entry.areaStory.forWhom, language)}</p>
+                      </>}
                       <div className="guide-detail__actions">
                         {entry.savePlace && (
                           <button

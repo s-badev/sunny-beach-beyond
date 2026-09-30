@@ -1,0 +1,468 @@
+{
+  "checkedAt": "2026-09-30T10:19:45.715Z",
+  "widths": [
+    {
+      "width": 390,
+      "language": "bg",
+      "pass": true
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "pass": true
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "pass": true
+    }
+  ],
+  "passes": [
+    {
+      "width": 390,
+      "language": "bg",
+      "index": 0,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          ""
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "index": 1,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "index": 2,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "index": 3,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "index": 0,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "index": 1,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "index": 2,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "index": 3,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-700-DzHAKNVW.webp"
+        },
+        "mobile": [
+          "coast-day-700-DzHAKNVW.webp",
+          "coast-nessebar-700-BzFcor_u.webp",
+          "coast-marina-700-BSd0OzfG.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 0,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-1200-C2_pWoCN.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 1,
+      "state": {
+        "active": 1,
+        "visible": {
+          "i": 1,
+          "opacity": 1,
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 2,
+      "state": {
+        "active": 2,
+        "visible": {
+          "i": 2,
+          "opacity": 1,
+          "src": "coast-marina-1300-DgExj6WS.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 3,
+      "state": {
+        "active": 3,
+        "visible": {
+          "i": 3,
+          "opacity": 1,
+          "src": "coast-elenite-1200-Ctmo_do1.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 2,
+      "state": {
+        "active": 2,
+        "visible": {
+          "i": 2,
+          "opacity": 1,
+          "src": "coast-marina-1300-DgExj6WS.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 1,
+      "state": {
+        "active": 1,
+        "visible": {
+          "i": 1,
+          "opacity": 1,
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "index": 0,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-1200-C2_pWoCN.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 0,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-1200-C2_pWoCN.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 1,
+      "state": {
+        "active": 1,
+        "visible": {
+          "i": 1,
+          "opacity": 1,
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 2,
+      "state": {
+        "active": 2,
+        "visible": {
+          "i": 2,
+          "opacity": 1,
+          "src": "coast-marina-1300-DgExj6WS.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 3,
+      "state": {
+        "active": 3,
+        "visible": {
+          "i": 3,
+          "opacity": 1,
+          "src": "coast-elenite-1200-Ctmo_do1.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 2,
+      "state": {
+        "active": 2,
+        "visible": {
+          "i": 2,
+          "opacity": 1,
+          "src": "coast-marina-1300-DgExj6WS.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 1,
+      "state": {
+        "active": 1,
+        "visible": {
+          "i": 1,
+          "opacity": 1,
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "index": 0,
+      "state": {
+        "active": 0,
+        "visible": {
+          "i": 0,
+          "opacity": 1,
+          "src": "coast-day-1200-C2_pWoCN.webp"
+        },
+        "mobile": [
+          "coast-day-1200-C2_pWoCN.webp",
+          "coast-nessebar-1500-oJ6hZiVT.webp",
+          "coast-marina-1300-DgExj6WS.webp",
+          "coast-elenite-640-iRtXrSen.webp"
+        ],
+        "overflow": false
+      }
+    }
+  ],
+  "pass": true
+}

@@ -1,15 +1,13 @@
 .rhythm-picker {
   scroll-margin-top: 88px;
-  padding-block: var(--section-y);
+  padding-block: clamp(64px, 7vw, 100px) 56px;
   background: var(--cream-50);
 }
-
 .rhythm-picker__layout {
   display: grid;
   gap: clamp(32px, 5vw, 80px);
   align-items: center;
 }
-
 .home-eyebrow {
   margin: 0 0 16px;
   color: var(--gold-700);
@@ -18,7 +16,6 @@
   letter-spacing: .12em;
   text-transform: uppercase;
 }
-
 .rhythm-picker h2,
 .coast-chapters h2,
 .place-story h2,
@@ -28,72 +25,54 @@
   line-height: .95;
   letter-spacing: -.025em;
 }
-
 .rhythm-picker__intro {
   max-width: 42ch;
   margin: 20px 0 30px;
   color: var(--navy-800);
 }
-
 .rhythm-picker__choices {
   border-top: 1px solid var(--cream-100);
 }
-
 .rhythm-picker__choice {
   display: grid;
   width: 100%;
-  grid-template-columns: 32px minmax(0, 1fr) 24px;
+  grid-template-columns: 44px minmax(0, 1fr) 24px;
   gap: 14px;
   align-items: center;
   border: 0;
   border-bottom: 1px solid var(--cream-100);
-  padding: 18px 8px;
+  padding: 20px 0;
   background: transparent;
   color: var(--navy-950);
   cursor: pointer;
   text-align: left;
   transition: background-color var(--motion-fast) var(--ease-out), padding-inline var(--motion-fast) var(--ease-out);
 }
-
 .rhythm-picker__choice:hover,
 .rhythm-picker__choice[aria-pressed="true"] {
-  padding-inline: 16px;
-  background: var(--cream-100);
+  padding-inline: 8px;
+  background: transparent;
 }
-
 .rhythm-picker__choice[aria-pressed="true"] {
-  box-shadow: inset 4px 0 var(--gold-500);
+  border-bottom-color: var(--gold-700);
 }
-
-.rhythm-picker__choice-number {
-  align-self: start;
-  padding-top: 7px;
-  color: var(--gold-700);
-  font-size: .75rem;
-  font-weight: 700;
-}
-
 .rhythm-picker__choice-text {
   display: grid;
   gap: 3px;
 }
-
 .rhythm-picker__choice-text strong {
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: clamp(1.9rem, 2.5vw, 2.5rem);
   font-weight: 600;
   line-height: 1;
 }
-
 .rhythm-picker__choice-text span {
   font-size: .9rem;
   line-height: 1.45;
 }
-
 .rhythm-picker__visual {
   min-width: 0;
 }
-
 .rhythm-picker__image {
   position: relative;
   min-height: 340px;
@@ -101,7 +80,6 @@
   border-radius: 4px;
   background: var(--navy-800);
 }
-
 .rhythm-picker__image img {
   position: absolute;
   inset: 0;
@@ -109,7 +87,6 @@
   height: 100%;
   object-fit: cover;
 }
-
 .rhythm-picker__actions {
   display: flex;
   flex-wrap: wrap;
@@ -117,7 +94,6 @@
   align-items: center;
   padding-top: 20px;
 }
-
 .rhythm-picker__actions > span {
   margin-right: auto;
   color: var(--gold-700);
@@ -126,7 +102,6 @@
   letter-spacing: .1em;
   text-transform: uppercase;
 }
-
 .rhythm-picker__actions a {
   display: inline-flex;
   min-height: 44px;
@@ -137,34 +112,63 @@
   font-size: .95rem;
   font-weight: 700;
 }
-
 .rhythm-picker__actions a:hover {
   color: var(--gold-700);
 }
-
+.rhythm-picker__choice-number {
+  align-self: center;
+  padding-top: 0;
+  color: var(--gold-700);
+  font-size: .75rem;
+  font-weight: 700;
+  opacity: .55;
+  transition: opacity 180ms;
+}
+.rhythm-picker__choice[aria-pressed="true"] .rhythm-picker__choice-number {
+  opacity: 1;
+}
+.rhythm-picker__choice[aria-pressed="true"] .rhythm-picker__choice-text strong {
+  font-style: italic;
+}
+.rhythm-picker__choice[aria-pressed="true"] > svg {
+  transform: rotate(-35deg);
+}
+.rhythm-picker__choice > svg {
+  transition: transform 180ms;
+}
+.rhythm-picker[data-rhythm="night"] .rhythm-picker__visual {
+  background: var(--navy-950);
+}
+.rhythm-picker[data-rhythm="night"] .rhythm-picker__actions {
+  padding: 16px 20px 20px;
+}
+.rhythm-picker[data-rhythm="night"] .rhythm-picker__actions :is(a,span) {
+  color: var(--cream-50);
+}
 @media (min-width: 900px) {
   .rhythm-picker__layout {
     grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
   }
-
   .rhythm-picker__image {
-    min-height: 580px;
+    min-height: 540px;
   }
 }
-
 @media (max-width: 899px) {
   .rhythm-picker__image {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 3 / 2;
     min-height: 0;
   }
 }
-
 @media (max-width: 480px) {
   .rhythm-picker__choice {
     padding-block: 14px;
   }
-
   .rhythm-picker__actions > span {
     width: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rhythm-picker__choice, .rhythm-picker__choice-number, .rhythm-picker__choice > svg {
+    transition: none;
   }
 }

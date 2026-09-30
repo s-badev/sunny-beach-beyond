@@ -10,6 +10,8 @@ import marinaImage from '../../assets/optimized/coast-marina-1300.webp'
 import marinaSmall from '../../assets/optimized/coast-marina-700.webp'
 import nessebarImage from '../../assets/optimized/coast-nessebar-1500.webp'
 import nessebarSmall from '../../assets/optimized/coast-nessebar-700.webp'
+import { areaStories } from '../../data/areaStories'
+import { useLanguage } from '../../i18n/useLanguage'
 import { useCopy } from '../../i18n/useCopy'
 import type { CopyKey } from '../../i18n/copy'
 import type { AreaId } from '../../lib/guideContent'
@@ -37,6 +39,7 @@ export function CoastChapters() {
   const chapterRefs = useRef<(HTMLElement | null)[]>([])
   const reducedMotion = useReducedMotion()
   const text = useCopy()
+  const { language } = useLanguage()
 
   useEffect(() => {
     const desktop = window.matchMedia('(min-width: 768px)')
@@ -73,7 +76,7 @@ export function CoastChapters() {
       <div className="coast-container">
         <div className="coast-chapters__intro">
           <div>
-            <p className="home-eyebrow">Sunny Beach & Beyond</p>
+            <p className="home-eyebrow">{text('journey.coast')}</p>
             <h2 id="coast-chapters-title">{text('chapters.title')}</h2>
           </div>
           <p>{text('chapters.intro')}</p>
@@ -124,7 +127,8 @@ export function CoastChapters() {
                 </div>
                 <p className="coast-chapters__index">{String(index + 1).padStart(2, '0')} / 04</p>
                 <h3>{text(`area.${chapter.id}` as CopyKey)}</h3>
-                <p>{text(`chapters.${chapter.id}.body` as CopyKey)}</p>
+                <p>{areaStories[chapter.id].chapter[language]}</p>
+                {areaStories[chapter.id].fact && <p className="coast-chapters__fact">{areaStories[chapter.id].fact?.[language]}</p>}
                 <Link className="coast-focus coast-chapters__action" to={chapter.discover}>
                   {text(`chapters.${chapter.id}.action` as CopyKey)} <ArrowUpRight size={20} aria-hidden="true" />
                 </Link>

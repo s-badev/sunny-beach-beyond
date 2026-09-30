@@ -1,4 +1,5 @@
 import { areas } from '../data/areas'
+import { areaStories, type AreaStory } from '../data/areaStories'
 import { beaches } from '../data/beaches'
 import { guidePlaces } from '../data/experiences'
 import { nightlife } from '../data/nightlife'
@@ -47,6 +48,7 @@ export type DiscoverEntry = {
   bgTitle: string
   summary: LocalizedGuideText
   detail: LocalizedGuideText
+  areaStory?: AreaStory
   savePlace?: SavedStop
   planRhythm?: PlanRhythm
   searchTerms?: LocalizedGuideText
@@ -61,24 +63,19 @@ export function entryTitle(entry: DiscoverEntry, language: Language) {
 export const discoverEntries: readonly DiscoverEntry[] = [
   {
     id: 'area-sunny-beach', view: 'areas', areaId: 'sunny-beach', source: recordById(areas, 'sunny-beach'), bgTitle: 'Слънчев бряг',
-    summary: { en: 'A flexible base for beach time and busy evenings.', bg: 'Гъвкава база за плаж и оживени вечери.' },
-    detail: { en: 'Check where you stay along the long resort strip before judging walks and noise.', bg: 'Провери къде точно ще отседнеш по дългата курортна ивица, преди да прецениш разходките и шума.' },
+    summary: areaStories['sunny-beach'].summary, detail: areaStories['sunny-beach'].profile, areaStory: areaStories['sunny-beach'],
   },
   {
     id: 'area-nessebar', view: 'areas', areaId: 'nessebar', source: recordById(areas, 'nessebar'), bgTitle: 'Несебър',
-    summary: { en: 'Old streets and sea edges for a slower walk.', bg: 'Стари улици и морски гледки за по-бавна разходка.' },
-    detail: { en: 'The old-town approach and walking lanes can take longer in busy periods. Leave time to return.', bg: 'Подходът към стария град и разходката могат да отнемат повече време в натоварени периоди. Остави време за връщане.' },
-    planRhythm: 'old-town',
+    summary: areaStories.nessebar.summary, detail: areaStories.nessebar.profile, areaStory: areaStories.nessebar, planRhythm: 'old-town',
   },
   {
     id: 'area-sveti-vlas', view: 'areas', areaId: 'sveti-vlas', source: recordById(areas, 'sveti-vlas'), bgTitle: 'Свети Влас',
-    summary: { en: 'A calmer base with marina and bay views.', bg: 'По-спокойна база с гледки към марината и залива.' },
-    detail: { en: 'A good fit for a quieter evening; decide how you will return if you stay later.', bg: 'Подходящо място за по-тиха вечер; реши как ще се върнеш, ако останеш по-късно.' },
+    summary: areaStories['sveti-vlas'].summary, detail: areaStories['sveti-vlas'].profile, areaStory: areaStories['sveti-vlas'],
   },
   {
     id: 'area-elenite', view: 'areas', areaId: 'elenite', source: recordById(areas, 'elenite'), bgTitle: 'Елените',
-    summary: { en: 'A quieter northern edge for a stay-put day.', bg: 'По-тих северен край за ден без много придвижване.' },
-    detail: { en: 'Treat the trip as a planned day and check your return options before leaving.', bg: 'Планирай го като цял ден и провери връщането, преди да тръгнеш.' },
+    summary: areaStories.elenite.summary, detail: areaStories.elenite.profile, areaStory: areaStories.elenite,
   },
   {
     id: 'beach-central', view: 'beaches', areaId: 'sunny-beach', source: recordById(beaches, 'central-sunny-beach'), bgTitle: 'Централен плаж, Слънчев бряг',

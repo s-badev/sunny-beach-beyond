@@ -10,6 +10,7 @@ import nessebarImage from '../../assets/optimized/coast-nessebar-1500.webp'
 import nessebarSmall from '../../assets/optimized/coast-nessebar-700.webp'
 import nightImage from '../../assets/optimized/coast-night-1300.webp'
 import nightSmall from '../../assets/optimized/coast-night-700.webp'
+import { CoastMark } from '../ui/CoastMark'
 import { useCopy } from '../../i18n/useCopy'
 import type { CopyKey } from '../../i18n/copy'
 import type { PlanRhythm } from '../../lib/guideContent'
@@ -47,10 +48,10 @@ export function RhythmPicker() {
   }
 
   return (
-    <section id="rhythm" tabIndex={-1} className="rhythm-picker" aria-labelledby="rhythm-title" data-no-translate>
+    <section id="rhythm" tabIndex={-1} className="rhythm-picker" data-rhythm={selected} aria-labelledby="rhythm-title" data-no-translate>
       <div className="coast-container rhythm-picker__layout">
         <div className="rhythm-picker__copy">
-          <p className="home-eyebrow">Sunny Beach & Beyond</p>
+          <p className="home-eyebrow">{text('journey.start')}</p>
           <h2 id="rhythm-title">{text('rhythm.title')}</h2>
           <p className="rhythm-picker__intro">{text('rhythm.intro')}</p>
           <div className="rhythm-picker__choices" role="group" aria-label={text('rhythm.title')}>
@@ -64,7 +65,7 @@ export function RhythmPicker() {
                 onClick={() => setSelected(rhythm.id)}
                 onKeyDown={(event) => onArrowKey(event, index)}
               >
-                <span className="rhythm-picker__choice-number">{String(index + 1).padStart(2, '0')}</span>
+                <span className="rhythm-picker__choice-number"><CoastMark kind={rhythm.id} /></span>
                 <span className="rhythm-picker__choice-text">
                   <strong>{text(`rhythm.${rhythm.id}` as CopyKey)}</strong>
                   <span>{text(`rhythm.${rhythm.id}.body` as CopyKey)}</span>

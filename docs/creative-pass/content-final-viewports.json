@@ -1,0 +1,110 @@
+[
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 6290,
+    "h1": "Слънчев бряг. И отвъд.",
+    "words": 304
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2295,
+    "h1": "Открий брега.",
+    "words": 90
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2587,
+    "h1": "Подреди деня си.",
+    "words": 181
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 6218,
+    "h1": "Sunny Beach. And beyond.",
+    "words": 351
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2338,
+    "h1": "Discover the coast.",
+    "words": 101
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2414,
+    "h1": "Make a day of it.",
+    "words": 187
+  },
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 5350,
+    "h1": "Слънчев бряг. И отвъд.",
+    "words": 304
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1463,
+    "h1": "Открий брега.",
+    "words": 90
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1963,
+    "h1": "Подреди деня си.",
+    "words": 181
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 5290,
+    "h1": "Sunny Beach. And beyond.",
+    "words": 351
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1463,
+    "h1": "Discover the coast.",
+    "words": 101
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1938,
+    "h1": "Make a day of it.",
+    "words": 187
+  }
+]

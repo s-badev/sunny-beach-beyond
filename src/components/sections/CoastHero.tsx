@@ -18,9 +18,9 @@ export function CoastHero() {
     <section className="coast-hero" aria-labelledby="coast-hero-title" data-no-translate>
       <motion.div
         className="coast-hero__media"
-        initial={reducedMotion ? false : { scale: 1.035 }}
+        initial={reducedMotion ? false : { scale: 1.02 }}
         animate={reducedMotion ? undefined : { scale: 1 }}
-        transition={{ duration: 1.2, ease: easeOut }}
+        transition={{ duration: .9, ease: easeOut }}
       >
         <picture>
           <source media="(max-width: 639px)" srcSet={heroMobile} sizes="100vw" width={640} height={900} type="image/webp" />
@@ -39,13 +39,9 @@ export function CoastHero() {
       </motion.div>
       <div className="coast-hero__shade" aria-hidden="true" />
       <div className="coast-container coast-hero__content">
-        <motion.div
-          className="coast-hero__copy"
-          initial={reducedMotion ? false : { opacity: 0, y: 24 }}
-          animate={reducedMotion ? undefined : { opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: easeOut }}
-        >
-          <h1 id="coast-hero-title">{text('hero.title')}</h1>
+        <div className="coast-hero__copy">
+          <p className="coast-hero__eyebrow">{text('hero.eyebrow')}</p>
+          <h1 id="coast-hero-title">{text('hero.title')}{' '}<em>{text('hero.titleAccent')}</em></h1>
           <p>{text('hero.body')}</p>
           <div className="coast-hero__actions">
             <Link className="coast-focus coast-hero__action coast-hero__action--primary" to="/discover">
@@ -55,7 +51,7 @@ export function CoastHero() {
               {text('hero.plan')} <ArrowRight size={19} aria-hidden="true" />
             </Link>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   )

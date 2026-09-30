@@ -1,0 +1,1452 @@
+[
+  {
+    "width": 390,
+    "language": "bg",
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      }
+    ],
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+      "http://127.0.0.1:4173/assets/index-B-Rn-Gui.css",
+      "http://127.0.0.1:4173/assets/CoastMark-Bsr5AHyu.css",
+      "http://127.0.0.1:4173/assets/HomePage-C1iqGOgU.css"
+    ],
+    "fontResources": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+        "bytes": 1408,
+        "duration": 194.79999999701977
+      }
+    ],
+    "heading": "Слънчев бряг. И отвъд.",
+    "computedHeading": "\"Cormorant Garamond\", Georgia, serif",
+    "computedBody": "Inter, ui-sans-serif, system-ui, sans-serif"
+  },
+  {
+    "width": 390,
+    "language": "en",
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      }
+    ],
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+      "http://127.0.0.1:4173/assets/index-B-Rn-Gui.css",
+      "http://127.0.0.1:4173/assets/CoastMark-Bsr5AHyu.css",
+      "http://127.0.0.1:4173/assets/HomePage-C1iqGOgU.css"
+    ],
+    "fontResources": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtMmSq17w.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSo.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "bytes": 0,
+        "duration": 0
+      }
+    ],
+    "heading": "Sunny Beach. And beyond.",
+    "computedHeading": "\"Cormorant Garamond\", Georgia, serif",
+    "computedBody": "Inter, ui-sans-serif, system-ui, sans-serif"
+  },
+  {
+    "width": 1440,
+    "language": "bg",
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      }
+    ],
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+      "http://127.0.0.1:4173/assets/index-B-Rn-Gui.css",
+      "http://127.0.0.1:4173/assets/CoastMark-Bsr5AHyu.css",
+      "http://127.0.0.1:4173/assets/HomePage-C1iqGOgU.css"
+    ],
+    "fontResources": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtMmSq17w.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSo.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "bytes": 0,
+        "duration": 0
+      }
+    ],
+    "heading": "Слънчев бряг. И отвъд.",
+    "computedHeading": "\"Cormorant Garamond\", Georgia, serif",
+    "computedBody": "Inter, ui-sans-serif, system-ui, sans-serif"
+  },
+  {
+    "width": 1440,
+    "language": "en",
+    "faces": [
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "italic"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Cormorant Garamond",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "400",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "Inter",
+        "status": "loaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "500",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      },
+      {
+        "family": "JetBrains Mono",
+        "status": "unloaded",
+        "weight": "600",
+        "style": "normal"
+      }
+    ],
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+      "http://127.0.0.1:4173/assets/index-B-Rn-Gui.css",
+      "http://127.0.0.1:4173/assets/CoastMark-Bsr5AHyu.css",
+      "http://127.0.0.1:4173/assets/HomePage-C1iqGOgU.css"
+    ],
+    "fontResources": [
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtMmSq17w.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSo.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYrXtKgS4.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+        "bytes": 0,
+        "duration": 0
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+        "bytes": 0,
+        "duration": 0
+      }
+    ],
+    "heading": "Sunny Beach. And beyond.",
+    "computedHeading": "\"Cormorant Garamond\", Georgia, serif",
+    "computedBody": "Inter, ui-sans-serif, system-ui, sans-serif"
+  }
+]

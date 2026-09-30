@@ -1,0 +1,110 @@
+[
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 6400,
+    "h1": "Слънчев бряг. И отвъд.",
+    "words": 304
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2512,
+    "h1": "Открий брега.",
+    "words": 90
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2755,
+    "h1": "Подреди деня си.",
+    "words": 181
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 6157,
+    "h1": "Sunny Beach. And beyond.",
+    "words": 351
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2364,
+    "h1": "Discover the coast.",
+    "words": 101
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2537,
+    "h1": "Make a day of it.",
+    "words": 187
+  },
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 5956,
+    "h1": "Слънчев бряг. И отвъд.",
+    "words": 304
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 1497,
+    "h1": "Открий брега.",
+    "words": 90
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 1991,
+    "h1": "Подреди деня си.",
+    "words": 181
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 5801,
+    "h1": "Sunny Beach. And beyond.",
+    "words": 351
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 1471,
+    "h1": "Discover the coast.",
+    "words": 101
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 1871,
+    "h1": "Make a day of it.",
+    "words": 187
+  }
+]

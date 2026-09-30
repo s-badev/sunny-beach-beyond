@@ -1,4 +1,5 @@
 import { Link, useSearchParams } from 'react-router-dom'
+import { CoastMark } from '../components/ui/CoastMark'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, localize, planForRhythm, planRhythms, planStops, readPlanRhythm } from '../lib/guideContent'
@@ -19,11 +20,13 @@ export function PlanPage({ selectedStops, onRemoveStop }: Props) {
   const plan = planForRhythm(rhythm)
 
   return (
-    <div className="guide-page" data-page-path="/plan" data-no-translate>
+    <div className="guide-page guide-page--plan" data-page-path="/plan" data-no-translate>
       <header className="guide-page__intro">
-        <div className="coast-container">
+        <div className="coast-container guide-page__intro-layout">
+          <div><p className="guide-page__eyebrow">{text('plan.eyebrow')}</p>
           <h1>{text('plan.title')}</h1>
-          <p>{text('plan.intro')}</p>
+          <p>{text('plan.intro')}</p></div>
+          <CoastMark kind={rhythm} className="guide-page__compass" />
         </div>
       </header>
       <div className="coast-container guide-page__body">
@@ -31,23 +34,23 @@ export function PlanPage({ selectedStops, onRemoveStop }: Props) {
         <nav id="rhythm" tabIndex={-1} className="guide-page__tabs" aria-label={text('plan.rhythmLabel')}>
           {planRhythms.map((choice) => (
             <Link key={choice} className="guide-page__tab" to={`/plan?rhythm=${choice}`} aria-current={choice === rhythm ? 'page' : undefined}>
-              {text(`plan.${choice}` as CopyKey)}
+              <CoastMark kind={choice} />{text(`plan.${choice}` as CopyKey)}
             </Link>
           ))}
         </nav>
         <section id="routes" tabIndex={-1} className="guide-panel guide-page__example" aria-labelledby="plan-example-title">
-          <p className="guide-page__label">{text('plan.example')}</p>
+          <div className="guide-example__summary"><p className="guide-page__label">{text('plan.example')}</p>
           <h2 id="plan-example-title">{language === 'bg' ? plan.bgTitle : plan.route.title}</h2>
-          <p>{localize(plan.summary, language)}</p>
-          <h3>{text('plan.exampleStops')}</h3>
+          <p>{localize(plan.summary, language)}</p></div>
+          <div className="guide-example__stops"><h3>{text('plan.exampleStops')}</h3>
           <ol className="guide-route-list">
             {planStops(plan, language).map((stop, index) => <li key={`${plan.route.id}-${index}`}><span>{String(index + 1).padStart(2, '0')}</span>{stop}</li>)}
-          </ol>
+          </ol></div>
           <div className="guide-page__notice"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</div>
         </section>
 
-        <section className="guide-page__section" aria-labelledby="plan-saved-title">
-          <h2 id="plan-saved-title">{text('plan.savedTitle')}</h2>
+        <section className="guide-page__section guide-saved" aria-labelledby="plan-saved-title">
+          <div className="guide-saved__heading"><h2 id="plan-saved-title">{text('plan.savedTitle')}</h2><p className="guide-saved__count"><span className="sr-only">{text('discover.savedCount')}: {selectedStops.length} {text('plan.ofFour')}</span><span aria-hidden="true">{selectedStops.length}<small>/4</small></span></p></div>
           <p className="guide-page__section-intro">{text('plan.savedIntro')}</p>
           {selectedStops.length === 4 && <p className="guide-page__notice">{text('plan.limit')}</p>}
           {selectedStops.length ? (
@@ -64,10 +67,10 @@ export function PlanPage({ selectedStops, onRemoveStop }: Props) {
         <section id="map" tabIndex={-1} className="guide-page__section guide-map-note" aria-labelledby="plan-diagram-title">
           <h2 id="plan-diagram-title">{text('plan.diagramTitle')}</h2>
           <p>{text('plan.diagramNote')}</p>
-          <ul className="guide-map-note__areas">{areaIds.map((id) => <li key={id}>{text(`area.${id}` as CopyKey)}</li>)}</ul>
+          <ul className="guide-map-note__areas">{areaIds.map((id) => <li key={id}><Link to={`/discover?view=areas&area=${id}`}>{text(`area.${id}` as CopyKey)}</Link></li>)}</ul>
           <p>{text('plan.mapsUnavailable')}</p>
         </section>
-        <section id="tips" tabIndex={-1} className="guide-page__section guide-panel" aria-labelledby="plan-tips-title">
+        <section id="tips" tabIndex={-1} className="guide-page__section guide-practical" aria-labelledby="plan-tips-title">
           <h2 id="plan-tips-title">{text('plan.tipsTitle')}</h2>
           <ul className="guide-tips">
             <li>{text('plan.tipReturn')}</li>
