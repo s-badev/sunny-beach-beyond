@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { Footer } from './components/layout/Footer'
 import { BackToTop } from './components/navigation/BackToTop'
@@ -8,7 +8,6 @@ import { ScrollToTop } from './components/navigation/ScrollToTop'
 import { useLanguage } from './i18n/useLanguage'
 import { areaIds, planRhythms } from './lib/guideContent'
 import { legacyRouteDestinations } from './lib/legacyRoutes'
-import type { SavedStop } from './types'
 
 const HomePage = lazy(() => import('./pages/HomePage').then((module) => ({ default: module.HomePage })))
 const DiscoverPage = lazy(() => import('./pages/DiscoverPage').then((module) => ({ default: module.DiscoverPage })))
@@ -32,36 +31,7 @@ function LegacyRedirect({ destination }: { destination: string }) {
 }
 
 function App() {
-  const { language, t } = useLanguage()
-  const [selectedStops, setSelectedStops] = useState<SavedStop[]>([])
-  const [routeStatus, setRouteStatus] = useState('')
-
-  function stopName(stop: SavedStop) {
-    return language === 'bg' ? stop.bgName ?? t(stop.name) : stop.name
-  }
-
-  function addStop(stop: SavedStop) {
-    let status = ''
-    setSelectedStops((currentStops) => {
-      if (currentStops.some((saved) => saved.id === stop.id)) {
-        status = language === 'bg' ? `${stopName(stop)} вече е запазена.` : `${stop.name} is already saved.`
-        return currentStops
-      }
-      if (currentStops.length >= 4) {
-        status = language === 'bg'
-          ? 'Можеш да запазиш до четири спирки. Премахни една в Плана, преди да добавиш друга.'
-          : 'Four stops is the limit. Remove one in Plan before adding another.'
-        return currentStops
-      }
-      status = language === 'bg' ? `${stopName(stop)} е запазена в твоя план.` : `${stop.name} saved to your plan.`
-      return [...currentStops, stop]
-    })
-    window.setTimeout(() => setRouteStatus(status), 0)
-  }
-
-  function removeStop(id: string) {
-    setSelectedStops((currentStops) => currentStops.filter((stop) => stop.id !== id))
-  }
+  const { language } = useLanguage()
 
   return (
     <>
@@ -73,8 +43,8 @@ function App() {
           <Suspense fallback={<div className="coast-container app-loading" role="status">{language === 'bg' ? 'Зареждане…' : 'Loading…'}</div>}>
             <Routes>
               <Route path="/" element={<HomePage />} />
-              <Route path="/discover" element={<DiscoverPage selectedStops={selectedStops} onAddStop={addStop} routeStatus={routeStatus} />} />
-              <Route path="/plan" element={<PlanPage selectedStops={selectedStops} onRemoveStop={removeStop} />} />
+              <Route path="/discover" element={<DiscoverPage />} />
+              <Route path="/plan" element={<PlanPage />} />
               {Object.entries(legacyRouteDestinations).map(([path, destination]) => <Route key={path} path={path} element={<LegacyRedirect destination={destination} />} />)}
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>

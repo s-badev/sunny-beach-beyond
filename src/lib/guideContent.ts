@@ -6,7 +6,7 @@ import { nightlife } from '../data/nightlife'
 import { places } from '../data/places'
 import { routes } from '../data/routes'
 import type { Language } from '../i18n/translations'
-import type { Area, Beach, GuidePlace, LocalRoute, NightlifeItem, SavedStop } from '../types'
+import type { Area, Beach, GuidePlace, LocalRoute, NightlifeItem } from '../types'
 
 export type DiscoverView = 'areas' | 'beaches' | 'places' | 'night'
 export type AreaId = 'sunny-beach' | 'nessebar' | 'sveti-vlas' | 'elenite'
@@ -49,7 +49,6 @@ export type DiscoverEntry = {
   summary: LocalizedGuideText
   detail: LocalizedGuideText
   areaStory?: AreaStory
-  savePlace?: SavedStop
   planRhythm?: PlanRhythm
   searchTerms?: LocalizedGuideText
 }
@@ -81,20 +80,17 @@ export const discoverEntries: readonly DiscoverEntry[] = [
     id: 'beach-central', view: 'beaches', areaId: 'sunny-beach', source: recordById(beaches, 'central-sunny-beach'), bgTitle: 'Централен плаж, Слънчев бряг',
     summary: { en: 'Easy access and a busier resort feel.', bg: 'Лесен достъп и по-оживен курортен ритъм.' },
     detail: { en: 'Useful when food and the promenade need to stay close.', bg: 'Удобен избор, когато храната и крайбрежната алея трябва да са наблизо.' },
-    savePlace: recordById(places, 'central-sunny-beach'),
   },
   {
     id: 'beach-north', view: 'beaches', areaId: 'sunny-beach', source: recordById(beaches, 'north-sunny-beach'), bgTitle: 'Северен плаж, Слънчев бряг',
     summary: { en: 'A softer option than the central strip.', bg: 'По-спокоен избор от централната ивица.' },
     detail: { en: 'Compare the exact access point with your stay before choosing this end of the beach.', bg: 'Сравни точния достъп с мястото, където отсядаш, преди да избереш тази част.' },
-    savePlace: recordById(places, 'north-beach'),
     searchTerms: { en: 'quiet beach calm beach quieter shore', bg: 'тих плаж спокоен плаж спокойна зона' },
   },
   {
     id: 'beach-south', view: 'beaches', areaId: 'sunny-beach', source: recordById(beaches, 'south-sunny-beach'), bgTitle: 'Южен плаж, Слънчев бряг',
     summary: { en: 'A more social beach end toward Nessebar.', bg: 'По-оживен плажен край към Несебър.' },
     detail: { en: 'A useful link to beach bars and a later south-side walk.', bg: 'Удобна връзка с плажни барове и по-късна разходка на юг.' },
-    savePlace: recordById(places, 'south-beach'),
   },
   {
     id: 'beach-nessebar', view: 'beaches', areaId: 'nessebar', source: recordById(beaches, 'nessebar-beach'), bgTitle: 'Плаж Несебър',
@@ -110,50 +106,42 @@ export const discoverEntries: readonly DiscoverEntry[] = [
     id: 'beach-elenite', view: 'beaches', areaId: 'elenite', source: recordById(beaches, 'elenite-beach'), bgTitle: 'Плаж Елените',
     summary: { en: 'A slower bay-side beach choice.', bg: 'По-спокоен плажен избор край залива.' },
     detail: { en: 'Best treated as a planned beach day rather than a quick stop.', bg: 'По-подходящ за планиран плажен ден, отколкото за кратка спирка.' },
-    savePlace: recordById(places, 'elenite-bay'),
   },
   {
     id: 'place-simple-food', view: 'places', areaId: 'sunny-beach', source: recordById(guidePlaces, 'central-budget-food-window'), enTitle: 'Simple food pause', bgTitle: 'Лесна спирка за храна',
     summary: { en: 'A simple food pause near the central promenade.', bg: 'Лесна пауза за храна край централната алея.' },
     detail: { en: 'Compare current menus before choosing. This is an area idea, not a verified vendor or price.', bg: 'Сравни актуалните менюта, преди да избереш. Това е идея за район, а не проверен обект или цена.' },
-    savePlace: { id: 'guide-central-budget-food-window', name: 'Simple food pause', bgName: 'Лесна спирка за храна' },
     searchTerms: { en: 'affordable cheap budget food low cost simple meal place', bg: 'достъпна евтина храна бюджетно място обяд' },
   },
   {
     id: 'place-north', view: 'places', areaId: 'sunny-beach', source: recordById(places, 'north-beach'), bgTitle: 'Северен плаж',
     summary: { en: 'A calmer part of the resort strip.', bg: 'По-спокойна част от курортната ивица.' },
     detail: { en: 'Choose this when you want beach time without starting in the busiest central area.', bg: 'Избери го, ако искаш плаж без началото да е в най-оживения център.' },
-    savePlace: recordById(places, 'north-beach'),
   },
   {
     id: 'place-central', view: 'places', areaId: 'sunny-beach', source: recordById(places, 'central-sunny-beach'), bgTitle: 'Централен плаж, Слънчев бряг',
     summary: { en: 'Straightforward beach and promenade access.', bg: 'Удобен достъп до плажа и алеята.' },
     detail: { en: 'A practical first stop if your day stays near the center.', bg: 'Практична първа спирка, ако денят ти е около центъра.' },
-    savePlace: recordById(places, 'central-sunny-beach'),
   },
   {
     id: 'place-nessebar', view: 'places', areaId: 'nessebar', source: recordById(places, 'old-nessebar'), bgTitle: 'Старият Несебър',
     summary: { en: 'Walking lanes and sea views on the peninsula.', bg: 'Улици за разходка и морски гледки на полуострова.' },
     detail: { en: 'Give yourself time on foot and expect the approach to be slower in busy periods.', bg: 'Остави време за разходка пеша и предвиди по-бавно пристигане в натоварени периоди.' },
-    savePlace: recordById(places, 'old-nessebar'), planRhythm: 'old-town',
   },
   {
     id: 'place-pier', view: 'places', areaId: 'nessebar', source: recordById(places, 'nessebar-old-town-pier'), bgTitle: 'Пристанът на стария Несебър',
     summary: { en: 'A pause by the water beside the old town.', bg: 'Пауза край водата до стария град.' },
     detail: { en: 'Use it as one stop within a walk, not as a separate cross-coast trip.', bg: 'Включи го като спирка в разходката, а не като отделно пътуване по крайбрежието.' },
-    savePlace: recordById(places, 'nessebar-old-town-pier'),
   },
   {
     id: 'place-marina', view: 'places', areaId: 'sveti-vlas', source: recordById(places, 'marina-dinevi'), bgTitle: 'Марина Диневи',
     summary: { en: 'A marina walk with a slower evening feel.', bg: 'Разходка край марината с по-спокоен вечерен ритъм.' },
     detail: { en: 'Plan how to return if the walk becomes dinner or a later evening.', bg: 'Планирай връщането, ако разходката прерасне във вечеря или по-късна вечер.' },
-    savePlace: recordById(places, 'marina-dinevi'), planRhythm: 'sunset',
   },
   {
     id: 'place-elenite', view: 'places', areaId: 'elenite', source: recordById(places, 'elenite-bay'), bgTitle: 'Залив Елените',
     summary: { en: 'A quiet northern bay for a planned stop.', bg: 'Тих северен залив за планирана спирка.' },
     detail: { en: 'Keep the return in mind before adding another distant stop.', bg: 'Помисли за връщането, преди да добавиш друга далечна спирка.' },
-    savePlace: recordById(places, 'elenite-bay'),
   },
   {
     id: 'night-clubs', view: 'night', areaId: 'sunny-beach', source: recordById(nightlife, 'night-clubs'), bgTitle: 'Нощни клубове',

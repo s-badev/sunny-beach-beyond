@@ -4,18 +4,12 @@ import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, localize, planForRhythm, planRhythms, planStops, readPlanRhythm } from '../lib/guideContent'
 import type { CopyKey } from '../i18n/copy'
-import type { SavedStop } from '../types'
 import { rhythmMedia } from './guideMedia'
 import './GuidePages.css'
 
-type Props = {
-  selectedStops: SavedStop[]
-  onRemoveStop: (id: string) => void
-}
-
-export function PlanPage({ selectedStops, onRemoveStop }: Props) {
+export function PlanPage() {
   const [searchParams] = useSearchParams()
-  const { language, t } = useLanguage()
+  const { language } = useLanguage()
   const text = useCopy()
   const reducedMotion = useReducedMotion()
   const rhythm = readPlanRhythm(searchParams.get('rhythm'))
@@ -85,24 +79,6 @@ export function PlanPage({ selectedStops, onRemoveStop }: Props) {
             </motion.ol>
             <p className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
           </div>
-        </section>
-
-        <section className="guide-page__section guide-saved" aria-labelledby="plan-saved-title">
-          <div className="guide-saved__heading">
-            <h2 id="plan-saved-title">{text('plan.savedTitle')}</h2>
-            <p className="guide-saved__count"><span className="sr-only">{text('discover.savedCount')}: {selectedStops.length} {text('plan.ofFour')}</span><span aria-hidden="true">{selectedStops.length}<small>/4</small></span></p>
-          </div>
-          <p className="guide-page__section-intro">{text('plan.savedIntro')}</p>
-          {selectedStops.length === 4 && <p className="guide-page__notice">{text('plan.limit')}</p>}
-          {selectedStops.length ? (
-            <ol className="guide-saved-list">
-              {selectedStops.map((stop) => {
-                const name = language === 'bg' ? stop.bgName ?? t(stop.name) : stop.name
-                return <li key={stop.id}><span>{name}</span><button type="button" className="guide-page__button guide-page__button--quiet" onClick={() => onRemoveStop(stop.id)} aria-label={`${text('plan.remove')} ${name}`}>{text('plan.remove')}</button></li>
-              })}
-            </ol>
-          ) : <p className="guide-saved__empty">{text('plan.empty')}</p>}
-          <Link className="guide-page__link" to="/discover?view=places">{text('plan.findPlaces')}</Link>
         </section>
 
         <section id="map" tabIndex={-1} className="guide-page__section guide-map-note" aria-labelledby="plan-diagram-title">

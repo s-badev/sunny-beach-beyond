@@ -17,15 +17,8 @@ import {
   type DiscoverView,
 } from '../lib/guideContent'
 import type { CopyKey } from '../i18n/copy'
-import type { SavedStop } from '../types'
 import { areaMedia } from './guideMedia'
 import './GuidePages.css'
-
-type Props = {
-  selectedStops: SavedStop[]
-  onAddStop: (place: SavedStop) => void
-  routeStatus: string
-}
 
 function discoverUrl(view: DiscoverView, area: AreaId | 'all') {
   const params = new URLSearchParams({ view })
@@ -37,11 +30,10 @@ function resultCount(count: number, language: 'bg' | 'en') {
   return count + ' ' + (language === 'bg' ? (count === 1 ? '\u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442' : '\u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442\u0430') : (count === 1 ? 'result' : 'results'))
 }
 
-export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
+export function DiscoverPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const [openEntry, setOpenEntry] = useState<string | null>(null)
   const [showAll, setShowAll] = useState(false)
-  const [showStatus, setShowStatus] = useState(false)
   const panelRef = useRef<HTMLElement | null>(null)
   const reducedMotion = useReducedMotion()
   const { language } = useLanguage()
@@ -56,7 +48,6 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
   const activeEntry = visibleResults.find((entry) => entry.id === openEntry) ?? null
   const activeMedia = activeEntry?.view === 'areas' && activeEntry.areaId ? areaMedia[activeEntry.areaId] : null
   const activeTitle = activeEntry ? entryTitle(activeEntry, language) : ''
-  const activeSaved = Boolean(activeEntry?.savePlace && selectedStops.some((stop) => stop.id === activeEntry.savePlace?.id))
   const countForView = (choice: DiscoverView) => discoverEntries.filter((entry) => entry.view === choice && (area === 'all' || entry.areaId === area)).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter((entry) => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const availableViews = discoverViews.filter((choice) => choice !== view && countForView(choice) > 0)
@@ -121,7 +112,7 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
         <div className="guide-page__topline">
           <p className="guide-page__label">{text('discover.viewLabel')}</p>
           <Link className="guide-page__link guide-page__link--quiet" to="/plan">
-            {text('discover.toPlan')} · {text('discover.savedCount')}: {selectedStops.length}/4
+            {text('discover.toPlan')}
           </Link>
         </div>
         <nav className="guide-page__tabs" aria-label={text('discover.viewLabel')}>
@@ -164,8 +155,6 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
           })}
         </nav>
 
-        {showStatus && routeStatus && <p className="guide-page__notice" role="status">{routeStatus}</p>}
-        {selectedStops.length === 4 && <p className="guide-page__notice">{text('discover.limit')}</p>}
 
         <p className="guide-page__result-count" role="status">{resultCount(results.length, language)}</p>
         {results.length === 0 ? (
@@ -256,11 +245,6 @@ export function DiscoverPage({ selectedStops, onAddStop, routeStatus }: Props) {
                         <p><strong>{text('discover.goodFor')}:</strong> {localize(activeEntry.areaStory.forWhom, language)}</p>
                       </>}
                       <div className="guide-detail__actions">
-                        {activeEntry.savePlace && <button type="button" className="guide-page__button"
-                          disabled={activeSaved || selectedStops.length === 4}
-                          onClick={() => { if (activeEntry.savePlace) { onAddStop(activeEntry.savePlace); setShowStatus(true) } }}>
-                          {text(activeSaved ? 'discover.saved' : 'discover.save')}
-                        </button>}
                         {activeEntry.planRhythm && <Link className="guide-page__link guide-page__link--quiet" to={`/plan?rhythm=${activeEntry.planRhythm}`}>{text('discover.openPlan')}</Link>}
                       </div>
                     </div>

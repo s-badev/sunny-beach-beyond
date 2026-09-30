@@ -70,9 +70,6 @@ export type Place = {
   googleMapsUrl: string
 }
 
-// The new guide keeps only the identity needed for an in-memory plan.
-export type SavedStop = Pick<Place, 'id' | 'name'> & { bgName?: string }
-
 export type LocalRoute = {
   id: string
   title: string
