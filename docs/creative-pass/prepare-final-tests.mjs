@@ -1,0 +1,15 @@
+import fs from 'node:fs';
+const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s);
+let s=read('docs/creative-pass/verify.mjs');
+s=s.replaceAll("b.shot('after-","b.shot('final-");
+const old="   await b.evaluate(\"window.scrollTo({top:901,behavior:'instant'})\");";
+const next="   const canReachBeyondViewport=await b.evaluate('document.documentElement.scrollHeight-innerHeight>innerHeight');\n   if(!canReachBeyondViewport){await b.evaluate(\"window.scrollTo({top:document.documentElement.scrollHeight,behavior:'instant'})\");await sleep(150);check(!await b.evaluate(\"!!document.querySelector('.back-to-top')\"),'short page button');report.footer.push({width,lang,route,shortPage:true,button:false});continue}\n"+old;
+if(!s.includes(old))throw Error('threshold marker absent');s=s.replace(old,next);
+const anchor="report.legacy.push({from,to,clientOnly:true})";
+if(!s.includes(anchor))throw Error('legacy marker absent');
+s=s.replace(anchor,"if(to.includes('#')){const id=to.split('#')[1];check(await b.evaluate('!!document.getElementById('+JSON.stringify(id)+')'),'hash target '+from)}report.legacy.push({from,to,clientOnly:true,hashTarget:to.includes('#')?true:null})");
+s=s.replace("'interaction-results.json'","'final-interaction-results.json'");
+write('docs/creative-pass/verify-final.mjs',s);
+s=read('docs/creative-pass/tasks-contrast.mjs').replace("'tasks-contrast-results.json'","'final-tasks-contrast-results.json'").replaceAll("b.shot('after-","b.shot('final-");
+write('docs/creative-pass/tasks-contrast-final.mjs',s);
+console.log('Final harnesses prepared');

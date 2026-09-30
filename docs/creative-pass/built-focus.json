@@ -1,0 +1,46 @@
+[
+  {
+    "route": "/",
+    "lang": "bg",
+    "width": 390,
+    "file": "built-home-bg-390-top.png",
+    "fontFaces": [
+      "Cormorant Garamond",
+      "Inter"
+    ],
+    "overflow": false
+  },
+  {
+    "route": "/",
+    "lang": "en",
+    "width": 1440,
+    "file": "built-home-en-1440-top.png",
+    "fontFaces": [
+      "Cormorant Garamond",
+      "Inter"
+    ],
+    "overflow": false
+  },
+  {
+    "route": "/discover",
+    "lang": "bg",
+    "width": 390,
+    "file": "built-discover-bg-390-top.png",
+    "fontFaces": [
+      "Cormorant Garamond",
+      "Inter"
+    ],
+    "overflow": false
+  },
+  {
+    "route": "/plan",
+    "lang": "en",
+    "width": 1440,
+    "file": "built-plan-en-1440-top.png",
+    "fontFaces": [
+      "Cormorant Garamond",
+      "Inter"
+    ],
+    "overflow": false
+  }
+]

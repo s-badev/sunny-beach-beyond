@@ -1,0 +1,1 @@
+import fs from 'node:fs';let s=fs.readFileSync('docs/creative-pass/lighthouse-built.mjs','utf8');s=s.replace("const names = { '/': 'home', '/discover': 'discover', '/plan': 'plan' }","const names = { '/': 'home-repeat' }");fs.writeFileSync('docs/creative-pass/lighthouse-built-home-repeat.mjs',s);
