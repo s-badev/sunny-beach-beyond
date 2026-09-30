@@ -79,11 +79,11 @@ export const pageMeta = {
   map: {
     path: '/map',
     number: '06',
-    label: { en: 'Map', bg: 'Карта' },
-    title: { en: 'Interactive Map', bg: 'Интерактивна карта' },
+    label: { en: 'Coast guides', bg: 'Гидове по брега' },
+    title: { en: 'Continue along the coast', bg: 'Продължи по брега' },
     intro: {
-      en: 'Filter coastal places, save stops and sketch a simple route.',
-      bg: 'Филтрирай крайбрежни места, запази спирки и очертай прост маршрут.',
+      en: 'Open a coastal area guide to explore places and practical notes.',
+      bg: 'Отвори гид за крайбрежен район, за да разгледаш места и полезни бележки.',
     },
   },
   places: {
