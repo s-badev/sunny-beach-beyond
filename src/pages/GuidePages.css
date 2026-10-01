@@ -663,30 +663,39 @@
 }
 
 
-/* Plan: a photograph and readable itinerary instead of the former text panel. */
-.guide-page__tabs--rhythm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 24px; }
-.guide-page__tabs--rhythm .guide-page__tab { justify-content: flex-start; gap: 10px; font-size: clamp(1.55rem, 2.5vw, 2rem); }
-.guide-itinerary { display: grid; grid-template-columns: minmax(0, 48%) minmax(0, 52%); margin-top: 22px; background: var(--navy-950); color: var(--cream-50); }
-.guide-itinerary__photo { position: relative; min-height: 540px; overflow: hidden; background: var(--navy-800); }
+/* Plan: one photographic journey with the controls inside its navy column. */
+.guide-page--plan { padding-bottom: 64px; }
+.guide-itinerary { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; background: var(--navy-950); color: var(--cream-50); }
+.guide-itinerary__photo { position: sticky; top: calc(var(--site-header-height) + env(safe-area-inset-top, 0px) + 16px); align-self: start; height: min(660px, calc(100svh - var(--site-header-height) - 32px)); overflow: hidden; background: var(--navy-800); }
 .guide-itinerary__photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
-.guide-itinerary__content { min-width: 0; padding: clamp(28px, 4vw, 52px); }
+.guide-itinerary__photo::after { position: absolute; inset: 0; background: linear-gradient(0deg, color-mix(in srgb, var(--navy-950) 97%, transparent), color-mix(in srgb, var(--navy-950) 82%, transparent) 32%, transparent 75%); content: ''; pointer-events: none; }
+.guide-itinerary__caption { position: absolute; z-index: 1; isolation: isolate; inset: auto 0 0; padding: clamp(24px, 3vw, 40px); }
+.guide-itinerary__caption::before { position: absolute; z-index: -1; inset: -24px 0 0; background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--navy-950) 90%, transparent) 48px, color-mix(in srgb, var(--navy-950) 96%, transparent)); content: ''; pointer-events: none; }
+.guide-itinerary__caption .guide-page__label { margin-bottom: 12px; }
+.guide-itinerary__content { min-width: 0; padding: clamp(28px, 3vw, 44px); }
+.guide-itinerary .guide-page__tabs--rhythm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0 0 28px; }
+.guide-itinerary .guide-page__tab { min-height: 44px; justify-content: center; border: 0; border-bottom: 2px solid transparent; padding: 8px 4px; background: transparent; color: var(--cream-50); font-family: Inter, sans-serif; font-size: .875rem; line-height: 1.3; text-align: center; }
+.guide-itinerary .guide-page__tab[aria-selected="true"] { border-color: var(--gold-500); background: var(--navy-800); color: var(--cream-50); }
+.guide-itinerary .guide-page__tab:hover { border-bottom-color: var(--gold-500); }
+.guide-itinerary :where(a, [tabindex]):focus-visible { outline: 3px solid var(--gold-500); outline-offset: 4px; }
 .guide-itinerary .guide-page__label { color: var(--gold-500); }
-.guide-itinerary h2 { margin: 0; color: var(--cream-50); font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(3rem, 4vw, 5.1rem); font-weight: 600; line-height: .96; }
-.guide-itinerary__summary { max-width: 45ch; margin: 14px 0 28px; line-height: 1.55; }
+.guide-itinerary h2 { max-width: 16ch; margin: 0; color: var(--cream-50); font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(2.8rem, 3.6vw, 4.5rem); font-weight: 600; line-height: .98; }
+.guide-itinerary__summary { max-width: 45ch; margin: 0 0 28px; line-height: 1.6; }
 .guide-itinerary h3 { margin: 0; color: var(--gold-500); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .guide-itinerary .guide-route-list { display: grid; grid-template-columns: 1fr; gap: 0; list-style: none; margin: 16px 0 0; padding: 0; }
 .guide-itinerary .guide-route-list li {
   display: flex;
-  min-height: 48px;
+  min-height: 66px;
   align-items: center;
   gap: 14px;
   border: 0;
   border-top: 1px solid color-mix(in srgb, var(--cream-50) 25%, transparent);
-  padding: 9px 0;
+  padding: 14px 0;
   color: var(--cream-50);
-  font-size: .95rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.35rem, 1.8vw, 1.75rem);
   font-weight: 600;
-  line-height: 1.4;
+  line-height: 1.2;
 }
 .guide-itinerary .guide-route-list li span {
   display: grid;
@@ -698,15 +707,18 @@
   border: 1px solid var(--gold-500);
   border-radius: 50%;
   color: var(--cream-50);
+  font-family: Inter, sans-serif;
   font-size: .7rem;
 }
 .guide-itinerary__return { max-width: 52ch; margin: 22px 0 0; border-top: 2px solid var(--gold-500); padding-top: 14px; font-size: .9rem; line-height: 1.5; }
-.guide-venues > h2 { margin: 0 0 20px; font-size: clamp(2.4rem, 3.5vw, 3.5rem); }
+.guide-venues > h2 { display: flex; align-items: center; gap: 12px; margin: 0 0 20px; font-size: clamp(2rem, 2.8vw, 2.75rem); }
+.guide-venues > h2 svg { flex: none; color: var(--gold-700); }
 .guide-venues__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; list-style: none; margin: 0; padding: 0; }
-.guide-venues__item { display: grid; min-width: 0; align-content: start; border-top: 2px solid var(--gold-500); padding: 16px 0 0; }
-.guide-venues__item h3 { margin: 0; color: var(--navy-950); font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.9rem, 2.3vw, 2.5rem); font-weight: 600; line-height: 1.05; }
-.guide-venues__area { margin: 7px 0 0; color: var(--navy-800); font-size: .8rem; line-height: 1.45; }
-.guide-venues__description { margin: 16px 0 4px; color: var(--navy-950); font-size: .9rem; line-height: 1.5; }
+.guide-venues__item { display: grid; min-width: 0; align-content: start; border-top: 1px solid var(--gold-700); padding: 16px 0 0; }
+.guide-venues__item h3 { margin: 0; color: var(--navy-950); font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.75rem, 2vw, 2.2rem); font-weight: 600; line-height: 1.1; }
+.guide-venues__area { display: flex; align-items: baseline; gap: 6px; margin: 7px 0 0; color: var(--navy-800); font-size: .8rem; line-height: 1.45; }
+.guide-venues__area svg { flex: none; align-self: center; }
+.guide-venues__description { margin: 12px 0 4px; color: var(--navy-950); font-size: .9rem; line-height: 1.5; }
 .guide-venues__maps { display: inline-flex; justify-self: start; min-height: 44px; align-items: center; gap: 8px; color: var(--navy-950); font-size: .875rem; font-weight: 700; text-decoration-color: var(--gold-700); text-underline-offset: 4px; }
 .guide-venues__maps:hover { color: var(--gold-700); }
 .guide-venues__note { margin: 16px 0 0; color: var(--navy-800); font-size: .8rem; line-height: 1.5; }
@@ -749,15 +761,17 @@
 @media (prefers-reduced-motion: reduce) {
   .guide-coast-links__link img { transition: none; }
 }
-@media (max-width: 899px) {
+@media (max-width: 1199px) {
+  .guide-itinerary .guide-page__tabs--rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 1023px) {
   .guide-itinerary { grid-template-columns: 1fr; }
-  .guide-itinerary__photo { min-height: 0; height: clamp(240px, 52vw, 400px); }
+  .guide-itinerary__photo { position: relative; top: auto; height: clamp(300px, 55vw, 420px); }
 }
 @media (max-width: 767px) {
-  .guide-page__tabs--rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; }
-  .guide-page__tabs--rhythm .guide-page__tab { font-size: 1.5rem; }
+  .guide-page--plan { padding-bottom: 40px; }
   .guide-itinerary__content { padding: 26px 22px 30px; }
-  .guide-itinerary h2 { font-size: clamp(2.8rem, 11vw, 4.2rem); }
+  .guide-itinerary h2 { font-size: clamp(2.5rem, 10vw, 3.4rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .guide-page__tabs--rhythm .guide-page__tab, .guide-map-note__areas a { transition: none; }

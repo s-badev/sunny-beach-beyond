@@ -1,8 +1,10 @@
-import { AnimatePresence, motion, useAnimate, useReducedMotion } from 'framer-motion'
+import { motion, useAnimate } from 'framer-motion'
+import { ArrowUpRight, MapPin, Wine } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { BackLink } from '../components/navigation/BackLink'
 import { AccentText } from '../components/ui/AccentText'
+import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { areaStories } from '../data/areaStories'
 import { planVenues } from '../data/planVenues'
 import { useCopy } from '../i18n/useCopy'
@@ -17,7 +19,7 @@ export function PlanPage() {
   const location = useLocation()
   const { language } = useLanguage()
   const text = useCopy()
-  const reducedMotion = useReducedMotion()
+  const reducedMotion = useMotionPreference()
   const rhythm = readPlanRhythm(searchParams.get('rhythm'))
   const plan = planForRhythm(rhythm)
   const image = rhythmMedia[rhythm]
@@ -25,17 +27,14 @@ export function PlanPage() {
   const [scope, animate] = useAnimate()
   const shownRhythm = useRef(rhythm)
 
-  // RouteTransition's AnimatePresence blocks `initial` for remounted descendants, so rhythm changes are
-  // animated from keyframes here. Content never drops below 0.72 opacity; the venues follow the itinerary.
+  // Keep the current selection visible; newer selections complete the preceding entrance first.
   useEffect(() => {
     if (shownRhythm.current === rhythm) return
     shownRhythm.current = rhythm
     if (reducedMotion) return
-    const enter = { opacity: [0.72, 1], y: [8, 0] }
-    const itinerary = animate('.guide-itinerary__content > div', enter, { duration: 0.4, ease: 'easeOut' })
-    const venueList = animate('.guide-venues__list', enter, { duration: 0.4, delay: 0.08, ease: 'easeOut' })
-    // A newer rhythm (or a switch to reduced motion) jumps these to their final state first.
-    return () => { itinerary.complete(); venueList.complete() }
+    const entrance = animate('.guide-itinerary__caption, .guide-itinerary__panel, .guide-venues__list',
+      { opacity: [0.84, 1], y: [6, 0] }, { duration: 0.32, ease: 'easeOut' })
+    return () => { entrance.complete() }
   }, [rhythm, reducedMotion, animate])
 
   return (
@@ -51,46 +50,45 @@ export function PlanPage() {
         </div>
       </header>
       <div className="coast-container guide-page__body">
-        <p className="guide-page__label">{text('plan.rhythmLabel')}</p>
-        <nav id="rhythm" tabIndex={-1} role="tablist" className="guide-page__tabs guide-page__tabs--rhythm" aria-label={text('plan.rhythmLabel')}>
-          {planRhythms.map((choice, index) => (
-            <Link key={choice} id={`plan-rhythm-${choice}`} role="tab" aria-selected={choice === rhythm} aria-controls="routes"
-              tabIndex={choice === rhythm ? 0 : -1} className="guide-page__tab" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}
-              onKeyDown={event => {
-                const step = event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0
-                const next = event.key === 'Home' ? 0 : event.key === 'End' ? planRhythms.length - 1 : step ? (index + step + planRhythms.length) % planRhythms.length : null
-                if (next === null) return
-                event.preventDefault()
-                const tab = document.getElementById(`plan-rhythm-${planRhythms[next]}`)
-                tab?.focus(); tab?.click()
-              }}>
-              {text(`plan.${choice}` as CopyKey)}
-            </Link>
-          ))}
-        </nav>
-        <section id="routes" tabIndex={-1} role="tabpanel" className="guide-itinerary" aria-labelledby={`plan-rhythm-${rhythm}`}>
-          <div className="guide-itinerary__photo" aria-hidden="true">
-            <AnimatePresence initial={false}>
-              <motion.img
-                key={rhythm}
-                src={image.large}
-                srcSet={`${image.small} ${image.smallWidth}w, ${image.large} ${image.width}w`}
-                sizes="(min-width: 900px) 48vw, calc(100vw - 40px)"
-                width={image.width}
-                height={image.height}
-                loading="eager"
-                alt=""
-                initial={reducedMotion ? false : { opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: reducedMotion ? 0 : 0.4, ease: 'easeOut' }}
-              />
-            </AnimatePresence>
-          </div>
-          <div className="guide-itinerary__content">
-            <div>
+        <section className="guide-itinerary" data-rhythm={rhythm} aria-labelledby="plan-example-title">
+          <div className="guide-itinerary__photo">
+            <motion.img
+              key={rhythm}
+              src={image.large}
+              srcSet={`${image.small} ${image.smallWidth}w, ${image.large} ${image.width}w`}
+              sizes="(min-width: 1024px) 48vw, calc(100vw - 40px)"
+              width={image.width}
+              height={image.height}
+              loading="eager"
+              alt=""
+              initial={reducedMotion ? false : { opacity: 0.84 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: reducedMotion ? 0 : 0.32, ease: 'easeOut' }}
+            />
+            <div className="guide-itinerary__caption">
               <p className="guide-page__label">{text('plan.example')}</p>
               <h2 id="plan-example-title">{language === 'bg' ? plan.bgTitle : plan.route.title}</h2>
+            </div>
+          </div>
+          <div className="guide-itinerary__content">
+            <p className="guide-page__label">{text('plan.rhythmLabel')}</p>
+            <nav id="rhythm" tabIndex={-1} role="tablist" className="guide-page__tabs guide-page__tabs--rhythm" aria-label={text('plan.rhythmLabel')}>
+              {planRhythms.map((choice, index) => (
+                <Link key={choice} id={`plan-rhythm-${choice}`} role="tab" aria-selected={choice === rhythm} aria-controls="routes"
+                  tabIndex={choice === rhythm ? 0 : -1} className="guide-page__tab" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}
+                  onKeyDown={event => {
+                    const step = event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0
+                    const next = event.key === 'Home' ? 0 : event.key === 'End' ? planRhythms.length - 1 : step ? (index + step + planRhythms.length) % planRhythms.length : null
+                    if (next === null) return
+                    event.preventDefault()
+                    const tab = document.getElementById(`plan-rhythm-${planRhythms[next]}`)
+                    tab?.focus(); tab?.click()
+                  }}>
+                  {text(`plan.${choice}` as CopyKey)}
+                </Link>
+              ))}
+            </nav>
+            <section id="routes" tabIndex={-1} role="tabpanel" className="guide-itinerary__panel" aria-labelledby={`plan-rhythm-${rhythm}`}>
               <p className="guide-itinerary__summary">{localize(plan.summary, language)}</p>
               <h3>{text('plan.exampleStops')}</h3>
               <ol className="guide-route-list">
@@ -102,13 +100,13 @@ export function PlanPage() {
               </ol>
               {/* Legacy /notes and direct #tips links land on this existing return guidance. */}
               <p id="tips" tabIndex={-1} className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
-            </div>
+            </section>
           </div>
         </section>
 
         {venues.length > 0 && (
           <section className="guide-page__section guide-venues" aria-labelledby="plan-venues-title" data-no-translate>
-            <h2 id="plan-venues-title">{text('plan.venuesTitle')}</h2>
+            <h2 id="plan-venues-title"><Wine size={24} aria-hidden="true" />{text('plan.venuesTitle')}</h2>
             <ul className="guide-venues__list" data-rhythm={rhythm} data-count={venues.length}>
               {venues.map(venue => {
                 const area = localize(venue.area, language)
@@ -116,12 +114,12 @@ export function PlanPage() {
                   <li className="guide-venues__item" key={venue.name}>
                     <div className="guide-venues__identity">
                       <h3>{venue.name}</h3>
-                      <p className="guide-venues__area" lang={venue.address && language !== 'bg' ? 'bg' : undefined}>{venue.address ?? area}</p>
+                      <p className="guide-venues__area" lang={venue.address && language !== 'bg' ? 'bg' : undefined}><MapPin size={14} aria-hidden="true" />{venue.address ?? area}</p>
                     </div>
                     <p className="guide-venues__description">{localize(venue.description, language)}</p>
                     <a className="guide-venues__maps" href={venue.mapsUrl} data-maps-kind={venue.mapsKind}
                       aria-label={`${text('plan.openMaps')} — ${text('plan.mapsSearch')}: ${venue.name}, ${area}`}>
-                      {text('plan.openMaps')} <span aria-hidden="true">{'↗'}</span>
+                      {text('plan.openMaps')} <ArrowUpRight size={16} aria-hidden="true" />
                     </a>
                   </li>
                 )

@@ -6,39 +6,40 @@
 
 .coast-footer__inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-  gap: 24px 40px;
-  padding-block: clamp(56px, 7vw, 100px) 40px;
+  gap: 24px;
+  padding-block: 36px 24px;
 }
+.coast-footer__closing { display: flex; align-items: center; justify-content: space-between; gap: 16px 40px; }
+.coast-footer__lower { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 16px 32px; border-top: 1px solid color-mix(in srgb, var(--cream-50) 18%, transparent); padding-top: 16px; }
 .coast-footer__identity { min-width: 0; }
 .coast-footer p.coast-footer__signoff {
-  max-width: 12ch;
   margin: 0;
   color: var(--cream-50);
-  font: 600 clamp(3rem, 6vw, 6.5rem)/.95 "Cormorant Garamond", Georgia, serif;
+  font: 600 clamp(2.25rem, 3.3vw, 3.5rem)/1.05 "Cormorant Garamond", Georgia, serif;
   letter-spacing: -.02em;
   text-wrap: balance;
 }
 .coast-footer p.coast-footer__areas {
-  margin: 20px 0 28px;
+  max-width: 38ch;
+  margin: 0;
   color: var(--cream-100);
   font-size: .8125rem;
-  letter-spacing: .04em;
+  letter-spacing: .02em;
   line-height: 1.6;
+  text-align: right;
 }
 
 .coast-footer__brand {
   display: inline-flex;
   min-height: 44px;
   align-items: center;
-  font-size: 1rem;
+  font-size: .875rem;
   font-weight: 700;
 }
 
 .coast-footer p:not(.coast-footer__signoff, .coast-footer__areas),
 .coast-footer small {
-  margin: 6px 0 0;
+  margin: 0;
   color: var(--cream-100);
   font-size: .8rem;
 }
@@ -51,13 +52,14 @@
   font-weight: 600;
 }
 .coast-footer nav a { display: inline-flex; min-height: 44px; align-items: center; }
-.coast-footer small { grid-column: 1 / -1; }
 
 .coast-footer :where(a):focus-visible {
   outline: 3px solid var(--gold-500);
   outline-offset: 4px;
 }
-@media (max-width: 639px) {
-  .coast-footer__inner { grid-template-columns: 1fr; gap: 12px; }
-  .coast-footer small { grid-column: 1; }
+@media (max-width: 767px) {
+  .coast-footer__inner { gap: 20px; padding-block: 28px 24px; }
+  .coast-footer__closing { display: grid; gap: 12px; }
+  .coast-footer p.coast-footer__areas { text-align: left; }
+  .coast-footer__lower { grid-template-columns: 1fr; gap: 12px; }
 }
