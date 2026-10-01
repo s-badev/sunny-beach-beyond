@@ -19,6 +19,11 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--site-header-height) + env(safe-area-inset-top, 0px) + 12px);
+}
+
+:where(main[id], main [id], footer [id]) {
+  scroll-margin-top: calc(var(--site-header-height) + env(safe-area-inset-top, 0px) + 12px);
 }
 
 body {

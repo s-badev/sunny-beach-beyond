@@ -2,7 +2,7 @@
 .discover-hero__photo, .discover-hero__shade { position: absolute; inset: 0; width: 100%; height: 100%; }
 .discover-hero__photo { object-fit: cover; object-position: center 55%; z-index: -2; }
 .discover-hero__shade { z-index: -1; background: var(--scrim-side), var(--scrim); }
-.discover-hero__content { padding-block: 124px 40px; }
+.discover-hero__content { padding-block: 56px 40px; }
 .discover-hero__eyebrow { margin: 0 0 16px; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; }
 .discover-hero h1 { margin: 0; max-width: 900px; font: 600 clamp(3.1rem, 5.5vw, 5.5rem)/1.02 "Cormorant Garamond", Georgia, serif; letter-spacing: -.02em; }
 .discover-hero__intro { margin: 16px 0 20px; max-width: 58ch; font-size: 1rem; line-height: 1.6; }
@@ -80,7 +80,7 @@
   .discover-views { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 }
 @media (max-width: 767px) {
-  .discover-hero__content { padding-block: 110px 28px; }
+  .discover-hero__content { padding-block: 42px 28px; }
   .discover-hero__shade { background: var(--scrim-side-mobile), var(--scrim); }
   .discover-hero__intro { font-size: .9375rem; }
   .discover-search { display: grid; grid-template-columns: minmax(0, 1fr); border-radius: 16px; padding: 8px 14px; gap: 4px; }

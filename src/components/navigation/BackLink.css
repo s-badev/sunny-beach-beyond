@@ -1,4 +1,4 @@
-.plan-back { padding-top: calc(88px + env(safe-area-inset-top, 0px)); background: var(--cream-100); }
+.plan-back { padding-top: 12px; background: var(--cream-100); }
 .plan-back__link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 4px; color: var(--navy-950); font-size: .875rem; font-weight: 600; text-decoration: none; }
 .plan-back__link:hover { text-decoration: underline; text-underline-offset: 5px; }
 .plan-back__link:focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }

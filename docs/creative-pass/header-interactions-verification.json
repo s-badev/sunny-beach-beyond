@@ -1,0 +1,54 @@
+{
+  "stage": "interactions",
+  "date": "2026-10-01T18:43:14.807Z",
+  "url": "http://127.0.0.1:4173",
+  "checks": [],
+  "captures": [],
+  "interactions": {
+    "mobile": {
+      "open": "true",
+      "width": 390,
+      "viewport": 390,
+      "buttonHeight": 44,
+      "brandHeight": 52,
+      "languageHeights": [
+        44,
+        44
+      ],
+      "links": [
+        {
+          "href": "/discover",
+          "height": 44
+        },
+        {
+          "href": "/plan",
+          "height": 44
+        }
+      ]
+    },
+    "escape": {
+      "closed": true,
+      "focus": "coast-nav__menu-button",
+      "expanded": "false",
+      "visible": true,
+      "outline": "3px"
+    },
+    "translated": {
+      "lang": "en",
+      "menuName": "Open navigation menu"
+    },
+    "reduced": {
+      "matches": true,
+      "transition": "1e-05s"
+    },
+    "desktop": {
+      "active": "page",
+      "backTop": 81,
+      "headerBottom": 69
+    },
+    "logo": {
+      "path": "/",
+      "active": "page"
+    }
+  }
+}

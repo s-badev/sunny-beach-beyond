@@ -1,29 +1,18 @@
 .coast-nav {
-  position: fixed;
+  position: sticky;
   z-index: 30;
-  inset: 0 0 auto;
-  padding-top: max(12px, env(safe-area-inset-top, 0px));
+  top: 0;
+  width: 100%;
+  padding-top: env(safe-area-inset-top, 0px);
+  border-bottom: 1px solid color-mix(in srgb, var(--gold-500) 28%, transparent);
+  background: var(--navy-950);
   color: var(--cream-50);
-  pointer-events: none;
 }
 .coast-nav__bar {
   display: flex;
-  min-height: 56px;
+  min-height: var(--site-header-height);
   align-items: center;
-  gap: 10px;
-}
-.coast-nav__brand,
-.coast-nav__desktop,
-.coast-nav__languages,
-.coast-nav__menu-button,
-.coast-nav__mobile {
-  border: 1px solid color-mix(in srgb, var(--cream-50) 22%, transparent);
-  border-radius: 999px;
-  background: var(--navy-950);
-  background: color-mix(in srgb, var(--navy-950) 78%, transparent);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-  pointer-events: auto;
+  gap: clamp(12px, 2vw, 24px);
 }
 .coast-nav__brand {
   display: inline-flex;
@@ -32,7 +21,6 @@
   align-items: center;
   gap: 8px;
   margin-right: auto;
-  padding: 4px 18px 4px 6px;
   color: var(--cream-50);
   font-size: .875rem;
   font-weight: 700;
@@ -55,8 +43,11 @@
 .coast-nav__languages {
   display: flex;
   align-items: center;
-  gap: 2px;
-  padding: 4px;
+  gap: 4px;
+}
+.coast-nav__languages {
+  border-left: 1px solid color-mix(in srgb, var(--cream-50) 32%, transparent);
+  padding-left: clamp(8px, 1.4vw, 20px);
 }
 .coast-nav__link,
 .coast-nav__languages button,
@@ -66,44 +57,50 @@
   min-height: 44px;
   align-items: center;
   justify-content: center;
-  border-radius: 999px;
-  padding: 8px 16px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  padding: 8px 12px 6px;
+  background: transparent;
   color: var(--cream-50);
   font-size: .875rem;
   font-weight: 700;
   line-height: 1.2;
 }
-.coast-nav__link[aria-current="page"],
-.coast-nav__mobile-link[aria-current="page"],
-.coast-nav__languages button[aria-pressed="true"] {
-  background: var(--cream-50);
-  color: var(--navy-950);
-}
-.coast-nav__languages {
-  gap: 0;
+.coast-nav__link:is(:hover, [aria-current="page"]),
+.coast-nav__mobile-link:is(:hover, [aria-current="page"]),
+.coast-nav__languages button:is(:hover, [aria-pressed="true"]) {
+  border-bottom-color: var(--gold-500);
 }
 .coast-nav__languages button {
   min-width: 44px;
-  background: transparent;
+  padding-inline: 8px;
   cursor: pointer;
   font-size: .75rem;
 }
 .coast-nav__menu-button {
   display: none;
-  width: 52px;
+  width: 48px;
   padding: 0;
   cursor: pointer;
 }
 .coast-nav__mobile {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
   display: grid;
-  width: min(260px, calc(100% - 2 * var(--gutter)));
+  width: 100%;
   gap: 4px;
-  margin: 8px var(--gutter) 0 auto;
-  border-radius: 24px;
-  padding: 8px;
+  margin: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--gold-500) 28%, transparent);
+  padding: 8px var(--gutter) 12px;
+  background: var(--navy-950);
+  box-shadow: 0 12px 24px color-mix(in srgb, var(--navy-950) 25%, transparent);
 }
 .coast-nav__mobile-link {
   justify-content: flex-start;
+  width: fit-content;
 }
 .coast-nav :where(a, button):focus-visible {
   outline: 3px solid var(--gold-500);
@@ -115,13 +112,6 @@
 .coast-nav__brand:is(:hover, :focus-visible) .coast-nav__mark svg {
   transform: rotate(20deg);
 }
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .coast-nav__brand,
-  .coast-nav__desktop,
-  .coast-nav__languages,
-  .coast-nav__menu-button,
-  .coast-nav__mobile { background: var(--navy-950); }
-}
 @media (max-width: 767px) {
   .coast-nav__desktop {
     display: none;
@@ -132,12 +122,13 @@
   }
 }
 @media (max-width: 639px) {
-  .coast-nav__brand { width: 52px; min-width: 52px; padding: 4px 5px; }
+  .coast-nav__brand { width: 44px; min-width: 44px; }
   .coast-nav__brand > span:last-child { display: none; }
 }
 @media (max-width: 389px) {
-  .coast-nav__bar { gap: 6px; }
-  .coast-nav__languages button { padding-inline: 8px; }
+  .coast-nav__bar { gap: 8px; }
+  .coast-nav__languages { padding-left: 8px; }
+  .coast-nav__languages button { padding-inline: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .coast-nav__mark svg {
