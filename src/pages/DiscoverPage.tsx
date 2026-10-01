@@ -1,261 +1,142 @@
-import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import { useRef, useState } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
-import { CoastMark } from '../components/ui/CoastMark'
+import { ArrowRight, Compass, Search } from 'lucide-react'
+import { useRef } from 'react'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
+import { discoverHero, mediaForEntry } from '../data/discoverMedia'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
-import {
-  areaIds,
-  discoverEntries,
-  discoverViews,
-  entryTitle,
-  localize,
-  readAreaId,
-  readDiscoverView,
-  searchGuideEntries,
-  type AreaId,
-  type DiscoverView,
-} from '../lib/guideContent'
-import type { CopyKey } from '../i18n/copy'
-import { areaMedia } from './guideMedia'
+import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverView } from '../lib/guideContent'
+import { areaMedia, rhythmMedia } from './guideMedia'
 import './GuidePages.css'
+import './DiscoverPage.css'
 
 function discoverUrl(view: DiscoverView, area: AreaId | 'all') {
   const params = new URLSearchParams({ view })
   if (area !== 'all') params.set('area', area)
-  return `/discover?${params.toString()}`
+  return '/discover?' + params
 }
 
-function resultCount(count: number, language: 'bg' | 'en') {
-  return count + ' ' + (language === 'bg' ? (count === 1 ? '\u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442' : '\u0440\u0435\u0437\u0443\u043b\u0442\u0430\u0442\u0430') : (count === 1 ? 'result' : 'results'))
-}
+const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places: areaMedia.nessebar, night: rhythmMedia.night }
 
 export function DiscoverPage() {
   const [searchParams, setSearchParams] = useSearchParams()
-  const [openEntry, setOpenEntry] = useState<string | null>(null)
-  const [showAll, setShowAll] = useState(false)
-  const panelRef = useRef<HTMLElement | null>(null)
-  const reducedMotion = useReducedMotion()
+  const navigate = useNavigate()
+  const triggerRef = useRef<HTMLElement | null>(null)
+  const pushedDetail = useRef<string | null>(null)
   const { language } = useLanguage()
   const text = useCopy()
   const view = readDiscoverView(searchParams.get('view'))
   const area = readAreaId(searchParams.get('area'))
   const query = searchParams.get('q')?.trim() ?? ''
-  const results = query
-    ? searchGuideEntries(query)
-    : discoverEntries.filter((entry) => entry.view === view && (area === 'all' || entry.areaId === area))
-  const visibleResults = showAll ? results : results.slice(0, 6)
-  const activeEntry = visibleResults.find((entry) => entry.id === openEntry) ?? null
-  const activeMedia = activeEntry?.view === 'areas' && activeEntry.areaId ? areaMedia[activeEntry.areaId] : null
-  const activeTitle = activeEntry ? entryTitle(activeEntry, language) : ''
-  const countForView = (choice: DiscoverView) => discoverEntries.filter((entry) => entry.view === choice && (area === 'all' || entry.areaId === area)).length
-  const countForArea = (choice: AreaId | 'all') => discoverEntries.filter((entry) => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
-  const availableViews = discoverViews.filter((choice) => choice !== view && countForView(choice) > 0)
+  const results = query ? searchGuideEntries(query) : discoverEntries.filter(entry => entry.view === view && (area === 'all' || entry.areaId === area))
+  const activeEntry = results.find(entry => entry.id === searchParams.get('detail')) ?? null
+  const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice && (area === 'all' || entry.areaId === area)).length
+  const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
+  const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
 
-  function clearSearch() {
+  function setQuery(value: string) {
     const next = new URLSearchParams(searchParams)
-    next.delete('q')
+    next.delete('detail')
+    if (value) next.set('q', value)
+    else next.delete('q')
     setSearchParams(next)
-    setOpenEntry(null)
-    setShowAll(false)
-  }
-
-  function toggleDetails(id: string) {
-    if (openEntry === id) {
-      setOpenEntry(null)
-      return
-    }
-    setOpenEntry(id)
-    window.requestAnimationFrame(() => {
-      const panel = panelRef.current
-      if (panel && panel.getBoundingClientRect().top > window.innerHeight - 100) {
-        panel.scrollIntoView({ behavior: reducedMotion ? 'instant' : 'smooth', block: 'start' })
-        panel.focus({ preventScroll: true })
-      }
-    })
   }
 
   function closeDetails() {
-    const id = activeEntry?.id
-    setOpenEntry(null)
-    if (id) window.requestAnimationFrame(() => document.getElementById(`guide-trigger-${id}`)?.focus())
+    if (pushedDetail.current === searchParams.get('detail')) {
+      pushedDetail.current = null
+      navigate(-1)
+    } else {
+      const next = new URLSearchParams(searchParams)
+      next.delete('detail')
+      setSearchParams(next, { replace: true })
+    }
   }
 
   return (
-    <div className="guide-page guide-page--discover" data-page-path="/discover" data-no-translate
-      onKeyDown={(event) => { if (event.key === 'Escape' && activeEntry) { event.preventDefault(); closeDetails() } }}>
-      <header className="guide-page__intro">
-        <div className="coast-container guide-page__intro-layout">
-          <div><p className="guide-page__eyebrow">{text('discover.eyebrow')}</p>
+    <div className="guide-page guide-page--discover" data-page-path="/discover" data-no-translate>
+      <header className="discover-hero">
+        <img className="discover-hero__photo" src={discoverHero.small} srcSet={discoverHero.small + ' 960w, ' + discoverHero.large + ' 1672w'} sizes="100vw"
+          width={discoverHero.width} height={discoverHero.height} alt={text('hero.imageAlt')} loading="eager" fetchPriority="high" />
+        <div className="discover-hero__shade" aria-hidden="true" />
+        <div className="coast-container discover-hero__content">
+          <p className="discover-hero__eyebrow">{text('discover.eyebrow')}</p>
           <h1>{text('discover.title')}</h1>
-          <p>{text('discover.intro')}</p></div>
-          <CoastMark className="guide-page__compass" />
+          <p className="discover-hero__intro">{text('discover.intro')}</p>
+          <form className="discover-search" role="search" onSubmit={event => {
+            event.preventDefault()
+            setQuery(String(new FormData(event.currentTarget).get('q') ?? '').trim())
+          }}>
+            <label className="discover-sr-only" htmlFor="guide-search-input">{text('discover.searchLabel')}</label>
+            <Search size={20} aria-hidden="true" />
+            <input id="guide-search-input" key={query} name="q" type="search" defaultValue={query} placeholder={text('discover.searchHint')} autoComplete="off" />
+            <button type="submit">{text('discover.searchButton')} <ArrowRight size={18} aria-hidden="true" /></button>
+          </form>
+          <div className="discover-examples">
+            {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
+          </div>
         </div>
       </header>
-      <div className="coast-container guide-page__body">
-        <form className="guide-search" role="search" onSubmit={(event) => {
-          event.preventDefault()
-          const value = String(new FormData(event.currentTarget).get('q') ?? '').trim()
-          const next = new URLSearchParams(searchParams)
-          if (value) next.set('q', value)
-          else next.delete('q')
-          setSearchParams(next)
-          setOpenEntry(null)
-          setShowAll(false)
-        }}>
-          <label htmlFor="guide-search-input">{text('discover.searchLabel')}</label>
-          <div className="guide-search__row">
-            <input id="guide-search-input" key={query} name="q" type="search" defaultValue={query} placeholder={text('discover.searchHint')} autoComplete="off" />
-            <button type="submit" className="guide-page__button">{text('discover.searchButton')}</button>
-          </div>
-        </form>
-        {query && <div className="guide-page__search-state"><p>{text('discover.searchResults')} <strong>{query}</strong></p><button type="button" className="guide-page__button guide-page__button--quiet" onClick={clearSearch}>{text('discover.clearSearch')}</button></div>}
-        <div className="guide-page__topline">
-          <p className="guide-page__label">{text('discover.viewLabel')}</p>
-          <Link className="guide-page__link guide-page__link--quiet" to="/plan">
-            {text('discover.toPlan')}
-          </Link>
-        </div>
-        <nav className="guide-page__tabs" aria-label={text('discover.viewLabel')}>
-          {discoverViews.map((choice) => {
+      <div className="coast-container discover-body">
+        <div className="discover-controls__heading"><h2>{text('discover.viewLabel')}</h2><Link to="/plan">{text('discover.toPlan')} <ArrowRight size={17} aria-hidden="true" /></Link></div>
+        <nav className="discover-views" aria-label={text('discover.viewLabel')}>
+          {discoverViews.map(choice => {
             const count = countForView(choice)
-            const label = text(('discover.' + choice) as CopyKey)
-            return (
-              <Link
-                key={choice}
-                className="guide-page__tab"
-                to={discoverUrl(choice, area)}
-                aria-current={view === choice ? 'page' : undefined}
-                aria-label={!query && count === 0 ? label + ', ' + resultCount(0, language) : undefined}
-                onClick={() => { setOpenEntry(null); setShowAll(false) }}
-              >
-                {label}
-                {!query && count === 0 && <span className="guide-page__zero-count" aria-hidden="true">0</span>}
-              </Link>
-            )
+            const media = tileMedia[choice]
+            const disabled = count === 0
+            return <Link key={choice} className="discover-view" to={discoverUrl(choice, area)} aria-current={!query && view === choice ? 'page' : undefined}
+              aria-disabled={disabled || undefined} onClick={event => { if (disabled) event.preventDefault() }}>
+              <img src={media.small} width={media.width} height={media.height} loading="lazy" alt="" />
+              <span>{text(`discover.${choice}`)}{!disabled && <small>{countLabel(count)}</small>}</span>
+            </Link>
           })}
         </nav>
-        <p className="guide-page__label guide-page__filters-label">{text('discover.areaLabel')}</p>
-        <nav className="guide-page__filters" aria-label={text('discover.areaLabel')}>
-          {(['all', ...areaIds] as const).map((choice) => {
-            const count = countForArea(choice)
-            const label = choice === 'all' ? text('discover.allAreas') : text(('area.' + choice) as CopyKey)
-            return (
-              <Link
-                key={choice}
-                className="guide-page__filter"
-                to={discoverUrl(view, choice)}
-                aria-current={area === choice ? 'page' : undefined}
-                aria-label={!query && count === 0 ? label + ', ' + resultCount(0, language) : undefined}
-                onClick={() => { setOpenEntry(null); setShowAll(false) }}
-              >
-                {label}
-                {!query && count === 0 && <span className="guide-page__zero-count" aria-hidden="true">0</span>}
-              </Link>
-            )
+        {view !== 'areas' && <nav className="discover-areas" aria-label={text('discover.areaLabel')}>
+          {(['all', ...areaIds] as const).map(choice => <Link key={choice} to={discoverUrl(view, choice)} aria-current={!query && area === choice ? 'page' : undefined}>
+            {choice === 'all' ? text('discover.allAreas') : text(`area.${choice}`)}
+          </Link>)}
+        </nav>}
+        {query && <div className="discover-search-state"><p>{text('discover.searchResults')} <strong>{query}</strong></p><button type="button" onClick={() => setQuery('')}>{text('discover.clearSearch')}</button></div>}
+        {(view !== 'areas' || query) && <p className="discover-count" role="status">{countLabel(results.length)}</p>}
+        {results.length === 0 ? <section className="discover-empty" aria-labelledby="discover-empty">
+          <h2 id="discover-empty">{text(query ? 'discover.searchEmptyTitle' : 'discover.emptyTitle')}</h2>
+          <p>{text(query ? 'discover.searchEmptyBody' : 'discover.emptyBody')}</p>
+          <div>
+            {query ? <button type="button" onClick={() => setQuery('')}>{text('discover.clearSearch')}</button> : <>
+              {area !== 'all' && <Link to={discoverUrl(view, 'all')}>{text('discover.clearArea')} · {countLabel(countForArea('all'))}</Link>}
+              {discoverViews.filter(choice => choice !== view && countForView(choice) > 0).map(choice => <Link key={choice} to={discoverUrl(choice, area)}>{text(`discover.${choice}`)} · {countLabel(countForView(choice))}</Link>)}
+            </>}
+          </div>
+        </section> : <div className="discover-results" data-count={results.length} data-view={query ? 'search' : view}>
+          {results.map(entry => {
+            const title = entryTitle(entry, language)
+            const media = mediaForEntry(entry)
+            return <button key={entry.id} type="button" id={'guide-trigger-' + entry.id} className={'discover-result' + (media ? '' : ' discover-result--text')}
+              aria-label={text('discover.details') + ': ' + title} aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
+              onClick={event => {
+                triggerRef.current = event.currentTarget
+                pushedDetail.current = entry.id
+                const next = new URLSearchParams(searchParams)
+                next.set('detail', entry.id)
+                setSearchParams(next)
+              }}>
+              {media ? <span className="discover-result__media">
+                <img src={media.small} srcSet={media.small + ' ' + media.smallWidth + 'w, ' + media.large + ' ' + media.width + 'w'}
+                  sizes={results.length === 1 ? '(min-width: 768px) 500px, calc(100vw - 40px)' : '(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)'}
+                  width={media.width} height={media.height} loading="lazy" alt={text(media.altKey)} />
+                <span className="discover-result__caption">{text(media.captionKey)}</span>
+              </span> : <span className="discover-result__symbol" aria-hidden="true"><Compass size={40} strokeWidth={1} /></span>}
+              <span className="discover-result__body">
+                {(area === 'all' || view === 'areas' || query) && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}
+                <span className="discover-result__title" role="heading" aria-level={2}>{title}</span>
+                <span className="discover-result__summary">{localize(entry.summary, language)}</span>
+                <span className="discover-result__action">{text('discover.details')} <ArrowRight size={18} aria-hidden="true" /></span>
+              </span>
+            </button>
           })}
-        </nav>
-
-
-        <p className="guide-page__result-count" role="status">{resultCount(results.length, language)}</p>
-        {results.length === 0 ? (
-          <section className="guide-page__empty" aria-labelledby="discover-empty">
-            <h2 id="discover-empty">{text(query ? 'discover.searchEmptyTitle' : 'discover.emptyTitle')}</h2>
-            <p>{text(query ? 'discover.searchEmptyBody' : 'discover.emptyBody')}</p>
-            <div className="guide-page__empty-actions">
-              {query ? (
-                <button type="button" className="guide-page__button" onClick={clearSearch}>{text('discover.clearSearch')}</button>
-              ) : (
-                <>
-                  {area !== 'all' && (
-                    <Link className="guide-page__link" to={discoverUrl(view, 'all')}>
-                      {text('discover.clearArea')} <span>{resultCount(countForArea('all'), language)}</span>
-                    </Link>
-                  )}
-                  {availableViews.map((choice) => (
-                    <Link key={choice} className="guide-page__link guide-page__link--quiet" to={discoverUrl(choice, area)}>
-                      {text(('discover.' + choice) as CopyKey)} <span>{resultCount(countForView(choice), language)}</span>
-                    </Link>
-                  ))}
-                </>
-              )}
-            </div>
-          </section>
-        ) : (
-          <>
-            <div className="guide-page__grid" data-count={visibleResults.length} data-view={query ? 'search' : view}>
-              {visibleResults.map((entry) => {
-                const isOpen = activeEntry?.id === entry.id
-                const title = entryTitle(entry, language)
-                const media = entry.view === 'areas' && entry.areaId ? areaMedia[entry.areaId] : null
-                return (
-                  <article className={`guide-card${media ? ' guide-card--area' : ''}`} data-selected={isOpen} key={entry.id}>
-                    {media && <div className="guide-card__photo" aria-hidden="true">
-                      <img src={media.small} srcSet={`${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
-                        sizes="(min-width: 1200px) 24vw, (min-width: 768px) 48vw, calc(100vw - 40px)"
-                        width={media.width} height={media.height} loading="lazy" alt="" />
-                    </div>}
-                    <div className="guide-card__body">
-                      <p className="guide-page__label">{entry.areaId ? text(`area.${entry.areaId}` as CopyKey) : text('discover.night')}</p>
-                      <h2>{title}</h2>
-                      <p>{localize(entry.summary, language)}</p>
-                      <button id={`guide-trigger-${entry.id}`} type="button" className="guide-card__trigger"
-                        aria-label={`${text(isOpen ? 'discover.closeDetails' : 'discover.details')}: ${title}`}
-                        aria-expanded={isOpen} aria-controls={isOpen ? 'guide-detail-panel' : undefined}
-                        onClick={() => toggleDetails(entry.id)}>
-                        {text(isOpen ? 'discover.closeDetails' : 'discover.details')} <span aria-hidden="true">{isOpen ? '-' : '+'}</span>
-                      </button>
-                    </div>
-                  </article>
-                )
-              })}
-            </div>
-            <div className="guide-detail-shell" inert={!activeEntry} aria-hidden={!activeEntry}>
-              <AnimatePresence initial={false}>
-                {activeEntry && (
-                  <motion.section id="guide-detail-panel" ref={panelRef} tabIndex={-1}
-                    className={`guide-detail guide-detail-panel${activeMedia ? '' : ' guide-detail-panel--text'}`}
-                    aria-labelledby="guide-detail-title"
-                    initial={reducedMotion ? false : { opacity: 0, y: 10, height: 0 }}
-                    animate={{ opacity: 1, y: 0, height: 'auto' }}
-                    exit={{ opacity: 0, y: reducedMotion ? 0 : -8, height: 0, pointerEvents: 'none' }}
-                    transition={{ duration: reducedMotion ? 0 : 0.3, ease: 'easeOut' }}>
-                    {activeMedia && <div className="guide-detail-panel__photo" aria-hidden="true">
-                      <AnimatePresence initial={false}>
-                        <motion.img key={activeEntry.id} src={activeMedia.large}
-                          srcSet={`${activeMedia.small} ${activeMedia.smallWidth}w, ${activeMedia.large} ${activeMedia.width}w`}
-                          sizes="(min-width: 900px) 48vw, calc(100vw - 40px)"
-                          width={activeMedia.width} height={activeMedia.height} loading="lazy" alt=""
-                          initial={reducedMotion ? false : { opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
-                          transition={{ duration: reducedMotion ? 0 : 0.4 }} />
-                      </AnimatePresence>
-                    </div>}
-                    <div className="guide-detail-panel__content">
-                      <div className="guide-detail-panel__topline">
-                        <p className="guide-page__label">{activeEntry.areaId ? text(`area.${activeEntry.areaId}` as CopyKey) : text('discover.viewLabel')}</p>
-                        <button type="button" className="guide-detail-panel__close" onClick={closeDetails} aria-label={`${text('discover.closeDetails')}: ${activeTitle}`}>{text('discover.closeDetails')} <span aria-hidden="true">{'\u00d7'}</span></button>
-                      </div>
-                      <h2 id="guide-detail-title">{activeTitle}</h2>
-                      <p className="guide-detail-panel__intro">{localize(activeEntry.summary, language)}</p>
-                      <p>{localize(activeEntry.detail, language)}</p>
-                      {activeEntry.areaStory?.fact && <p className="guide-detail-panel__fact">{localize(activeEntry.areaStory.fact, language)}</p>}
-                      {activeEntry.areaStory && <>
-                        <h3>{text('discover.activities')}</h3>
-                        <ul>{activeEntry.areaStory.activities.map((activity) => <li key={activity.en}>{localize(activity, language)}</li>)}</ul>
-                        <p><strong>{text('discover.goodFor')}:</strong> {localize(activeEntry.areaStory.forWhom, language)}</p>
-                      </>}
-                      <div className="guide-detail__actions">
-                        {activeEntry.planRhythm && <Link className="guide-page__link guide-page__link--quiet" to={`/plan?rhythm=${activeEntry.planRhythm}`}>{text('discover.openPlan')}</Link>}
-                      </div>
-                    </div>
-                  </motion.section>
-                )}
-              </AnimatePresence>
-            </div>
-            {results.length > 6 && !showAll && <div className="guide-page__more"><button className="guide-page__button" type="button" onClick={() => setShowAll(true)}>{text('discover.showMore')}</button></div>}
-          </>
-        )}
+        </div>}
       </div>
+      <DiscoverDetailDialog entry={activeEntry} onClose={closeDetails} trigger={triggerRef} />
     </div>
   )
 }

@@ -1,82 +1,43 @@
 # Handoff — redesign-phase3 (updated 2026-10-01)
 
-This is the current state of the branch after the Plan venue section. It replaces the earlier version of this file, which described checkpoint d0d3afa, before the saved-stop removal. Only what was checked against the source or run is stated as fact. Full evidence is in [baseline.md](baseline.md), under "Plan 'A drink in the area' venues".
+## Git and scope
 
-## Repository state
+- Verified repository: `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`.
+- Branch: `redesign-phase3`; starting HEAD and local origin tracking ref: `80f214702c3fe6bcb0dcb165dfb203201a7058b9` (“Add Plan \"A drink in the area\" venues and fix rhythm motion”). The working tree was clean at task entry.
+- This task is recorded in **one local commit** with subject `Improve Discover photo results and accessible URL-driven details`. Use `git log -1` for its hash. No push or deployment is authorized or performed.
+- Only Discover, its new components/media/copy, verification evidence and these reports changed. Plan, planVenues.ts, Home, shared GuidePages.css, guide records, legacy mappings and VISION.md were preserved.
+- The missing D1–D6 documentation was explicitly waived for this Discover task by the owner. No placeholder decisions were invented.
 
-| | |
-|---|---|
-| Branch | `redesign-phase3`, tracking `origin/redesign-phase3` (at c6d1060) |
-| Base before this task | `c6d1060`, "Record verified local checkpoint status" |
-| This task | one local commit on top of c6d1060; its hash is given in the task report. Not pushed or deployed. |
-| `origin/main` (local tracking ref) | `ce94e48` |
+## Completed, checked against source
 
-The chain e02556e → db043eb → 382504a → b281d6b → c6d1060 contains the saved-stop removal, the coast guides, the Plan motion and the docs. It had already been pushed to `origin/redesign-phase3` before this task.
+- Saved-stop workflow remains removed: no selectedStops / SavedStop / onAddStop / onRemoveStop consumers in src. Destination, venue and itinerary records are preserved.
+- **Discover:** photographic hero and search examples, four visual view selectors, secondary area chips, count-aware results, six different beach photos, one whole-card action per result.
+- **Details:** one native dialog, immediately visible; 620 px right drawer at >=1024 px and full viewport below that. Own scrolling, sticky close bar, explicit forward/reverse Tab wrap, Escape, exact trigger focus return, background scroll lock without horizontal movement.
+- **URL state:** `?detail=<id>` alongside view/area/q; UI opening pushes history, back closes, forward and refresh restore. Direct-link close removes only detail; invalid or no-longer-matching IDs do not open stale content. Search and filters retain their URL behavior.
+- **Motion:** independent useAnimate keyframes (desktop x32/240 ms, mobile y12/200 ms, backdrop160 ms), not descendants' suppressed initial props. Live reduced-motion subscription immediately removes motion, including when the preference changes after mounting.
+- **Images:** Commons-author/license metadata and visual checks completed for Vlas and South Beach Nessebar. Responsive WebP derivatives, credits linked below the dialog photo. Central/North/South Sunny Beach and Elenite explicitly use regional imagery with unverified exact beach. See media-credits.md.
+- **Plan unchanged:** four rhythms and photographic examples; four “Continue along the coast” links at #map; seven approved venues, counts 2/1/2/2, Maps searches only. No verified pins or Maps embed.
+- BG/EN, local legacy mappings and existing BackToTop remain in place.
 
-## Done (checked against source)
+## Actual final checks
 
-- **Saved-stop workflow removed.** A grep of `src/` for `selectedStops`, `SavedStop`, `onAddStop`, `onRemoveStop` and the saved-stop copy keys finds nothing.
-- **Discover:** photographic area cards and one shared detail panel.
-- **Plan:** four URL-driven rhythms (`?rhythm=beach|old-town|sunset|night`), each with its own photo and example.
-- **Plan destination links:** the earlier table-like list has been replaced by the photographic "Continue along the coast" section (`#map`), with four Discover area links.
-- **Plan "A drink in the area" / "За по питие в района":** appears immediately before "Continue along the coast", with 2 / 1 / 2 / 2 approved venues by rhythm.
-  - Data is in `src/data/planVenues.ts`: name, area, optional operator address (Sale Marino only), BG/EN description, `mapsUrl`, `mapsKind: "search"`, source, and `checkedAt`.
-  - Each venue has an "Open in Google Maps" search link. None is a verified pin, and there is no embed or API key.
-- **Plan motion:** the itinerary and venues animate from opacity 0.72 on rhythm changes, alongside the photo cross-fade. The effect is skipped under reduced motion.
-  - The earlier `initial`-based animation never actually ran, because RouteTransition's `AnimatePresence initial={false}` blocks it. This task corrected that; details are in baseline.md.
-- **Still in place:** BG/EN via `useCopy()`, client-side legacy URL redirects (`src/lib/legacyRoutes.ts`) and BackToTop.
+- Build / lint / diff whitespace: results in [baseline.md](baseline.md), “Discover photo results and accessible details dialog — 2026-10-01”.
+- **520/520** browser assertions: BG/EN × 360,390,768,1440,1920 px; 0,1,2,3,6 results; modal and keyboard behavior; URL/search/filter/history; real motion frame sampling; reduced motion; credits; menu; BackToTop/footer; no horizontal overflow.
+- **92/92** navigation/quality assertions: nine local legacy mappings, three Discover→Plan visitor tasks and delivered photo ratios at BG/EN360/1440; new44 px targets, actual pointer activation and long-dialog scrolling/sticky close at all five widths.
+- Chrome 154.0.8037.92 via existing CDP helper; production Vite preview :4173; DPR1, height900, no throttling.
+- Ten compressed JPEGs: four genuine matching before/after pairs, plus the Vlas-credit and six-beach views. All inspected visually. Script/JSON/capture links in baseline.md. Earlier Discover evidence describes the previous shared-panel interface and must not be used to prove current behavior.
 
-## Pending (not implemented)
+## Unmeasured / pending
 
-- **D1–D6 documentation is still missing:** docs/VISION.md has no section 0.0. The venue task went ahead under a one-time owner waiver, and nothing was invented.
-- **Homepage coastal map (E18):** not started. There is no `src/motion/` and no GSAP dependency.
-- **Maps with verified context:**
-  - The venue links are searches only.
-  - `googleMapsUrl` values in `src/data/places.ts` are still not rendered anywhere.
-  - No exact pins have been verified, including the candidate place ID for KIMBO.
-- **Server-side redirects:** `public/_redirects` holds only the SPA fallback `/* /index.html 200`. PLAN.md's Netlify 301 rules are absent.
-- **Hardcoded strings:** `src/App.tsx` still hardcodes the skip-link and loading text in BG/EN instead of using `useCopy()`.
+- Screen reader, physical touch devices, 200% browser zoom, new Lighthouse scores or field p75 CWV, deployed HTTP redirects and independent geolocation of the Commons photos were **not measured**.
+- The ten visual captures cover selected views, not a manual screenshot review of every one of the 50 count/language/width combinations. The complete matrix was checked by browser DOM/geometry/interaction assertions.
+- Homepage coastal map / other VISION effects / Phase 6 remain untouched. No GSAP or other new dependency.
+- public/_redirects is the SPA fallback; local client navigation tests do not establish deployed redirect status codes.
+- App.tsx's older hardcoded skip/loading strings remain outside this scope.
 
-## Validation run for this task
+## Publication blockers
 
-All results are from the final state:
-
-| Check | Result |
-|---|---|
-| `npm.cmd run build` | exit 0 |
-| `npm.cmd run lint` | exit 0 |
-| `git diff --check` | exit 0 |
-| `node docs/creative-pass/verify-plan-venues.mjs` | 183/183 checks pass, against `vite preview`, BG/EN at 360 and 1440 px ([results JSON](creative-pass/plan-venues-verification.json)) |
-
-The browser check covered:
-- the four rhythms with their URL parameters and venue counts
-- refresh, back/forward and rapid changes
-- motion sampled frame by frame, and reduced motion
-- keyboard focus on the Maps links
-- the exact Maps URLs and accessible names
-- 44 px targets
-- layout with no overflow or reserved space
-- BackToTop overlap
-
-Not run: screen reader, physical devices, 200% zoom, 390 and 768 px widths for the venue section, Lighthouse, and any check of a deployed build. The Google Maps search URLs answered HTTP 200 to a plain request, but the place each search resolves to was not checked.
-
-## Evidence
-
-- Script and results: `docs/creative-pass/verify-plan-venues.mjs`, `docs/creative-pass/plan-venues-verification.json`
-- Captures: `docs/creative-pass/plan-venues-{before,after}-{beach-en-1440,old-town-en-1440,old-town-bg-360,night-bg-360}.jpg`. The "before" images are a real build of c6d1060, not reconstructions.
-- Earlier evidence: `docs/creative-pass/` and `docs/baseline/`, indexed in [baseline.md](baseline.md)
-
-## Deployment
-
-Checked on 2026-09-30 at d0d3afa; the repo files were re-checked today.
-- The only deploy-related file is `public/_redirects`, a Netlify-style SPA fallback.
-- There is no `netlify.toml`, no `vercel.json` and no `.github/` workflows.
-- GitHub showed 0 deployments, 0 environments and 0 commit statuses or checks on `main` and `redesign-phase3`.
-- There is no evidence of automatic deployment. A host connected outside GitHub's view cannot be ruled out.
-
-## Known limitations
-
-- **Public release is blocked:** photograph source, authorship, location and publication rights are unverified. See [media-credits.md](media-credits.md).
-- **KIMBO:** its operator page (Facebook) returned an HTTP 400 error page, so operator identity and current operation are unverified. Its Waze street address and the Glarus landmark are deliberately not displayed.
-- **Palm Beach and The Funny Pub:** sourced from sunnybeachrestaurants.com. Whether that site is the operator or a group portal was not independently established.
-- **Seasonal opening:** not verified for any venue. The page tells visitors to check hours and prices on site.
+- Existing local photograph authors, licenses, original sources and exact locations remain unverified; public release remains blocked. Commons derivative licenses and visible attribution are now documented individually, not generalized to other media.
+- Elenite: owner-supplied JPEG remains intact; photographer and publication permission still required.
+- KIMBO operator page/current operation and exact pin remain unverified. All venue Maps links remain searches, not verified venue pins; the six previous primary source records were not changed.
+- Nothing was pushed, deployed or described as finally approved for publication.

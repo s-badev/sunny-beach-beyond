@@ -642,3 +642,89 @@ The EN 1440 beach, EN 1440 old-town and BG 360 night after images were visually 
 - The media-rights block on public release is unchanged.
 
 **Git status before the commit.** On `redesign-phase3` at c6d1060, level with origin: src/i18n/copy.ts, src/pages/GuidePages.css and src/pages/PlanPage.tsx were modified; src/data/planVenues.ts, docs/HANDOFF.md, the verification script and JSON, and the eight JPEGs were untracked. Git's LF-to-CRLF warnings are working-copy notices only. The commit was local only; nothing was pushed or deployed.
+
+## Discover photo results and accessible details dialog — 2026-10-01
+
+### Scope and initial state
+
+Repository root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `80f214702c3fe6bcb0dcb165dfb203201a7058b9`; local `origin/redesign-phase3` also pointed to that commit. Full tracked/untracked status was **clean** at entry, so there were no CRLF-only modifications to correct. This task does not change Plan, planVenues.ts, Home, shared GuidePages.css, existing guide records, legacy mappings or VISION.md. The owner explicitly waived the missing D1–D6 prerequisite for this Discover task. No reset, restore, clean, branch switch, push, deployment, package installation or generated image was used.
+
+Historical Discover checks and screenshots above describe the **previous shared details panel**, not this dialog. Earlier saved-stop assertions describe an interface that has already been removed; no saved-stop feature was reintroduced. A source search for `selectedStops`, `SavedStop`, `onAddStop`, `onRemoveStop` still returns no consumers. Original source images and previous evidence remain intact.
+
+### Visible changes and implementation
+
+- Existing coastal hero with a directional navy gradient behind its BG/EN title and short intro, pill search, three localized query examples. Velaa/KUBE's photographic hierarchy is applied by leading with the photo and keeping controls compact; no reference asset or layout was copied and research was not repeated.
+- Four photographic view selectors with actual area-dependent counts; zero-result views are `aria-disabled`, have no zero badge, and do not silently change the selection. Existing zero-result deep links still show real recovery links. Areas hides the secondary area chips and result count; search results retain a count.
+- Six beach cards use six distinct sources. Central/North/South Sunny Beach use three different existing daytime regional photos, each explicitly saying its exact stretch is unverified. Elenite also remains a regional image with unverified beach and rights. Vlas and Nessebar use the approved Commons photos, verified on their **own-file API metadata** and visually before repository inclusion. See [media-credits.md](media-credits.md).
+- One whole-card button per result; 3:2 photo, label, existing summary, permanently visible Details/arrow, restrained border and focus/hover response. Records without photos use the installed Compass icon rather than invented imagery. Existing descriptions/practical facts are preserved.
+- One result: centered max-1000 px editorial photo/text, stacked on mobile; text-only single is capped at650 px. Two: balanced columns where space allows. Three: three columns from1024 px; at768 px, the third is deliberately centered below the first pair. Six:3 columns wide /2 tablet /1 mobile. Four Areas are2×2 on desktop. All seven Places records are shown without a separate one-item “Show more”.
+- Native dialog at the current viewport, 620 px right drawer at >=1024 px; full-width below. Its own scrolling and sticky close bar; ONE close button and Escape; forward/reverse Tab wrap; exact originating card focus return; body scroll lock with scrollbar-width compensation. Closing content remains present during the160 ms exit rather than becoming blank.
+- `?detail=<id>` preserves view/area/q. UI open pushes history, browser back closes, forward/refresh restores; direct-link close removes only detail with replace. Invalid or filtered-out IDs are ignored. External filter/history changes close stale content and rapid IDs settle on the latest record.
+- Son Daven's restrained purposeful transitions are applied to just the drawer/backdrop: desktop x32→0/240 ms; mobile y12→0/200 ms; backdrop160 ms. useAnimate avoids RouteTransition's suppression of descendant initial animations. The installed Framer useReducedMotion hook snapshots at mount; this dialog uses a live native preference subscription and sets reduced-motion final styles synchronously. No whole-page fade or new dependency.
+
+### Changed-file inventory (explicitly staged, one local commit)
+
+**Application source (6):** `src/pages/DiscoverPage.tsx`, `src/pages/DiscoverPage.css`, `src/components/ui/DiscoverDetailDialog.tsx`, `src/components/ui/DiscoverDetailDialog.css`, `src/data/discoverMedia.ts`, `src/i18n/copy.ts`.
+
+**Required assets (4):** `src/assets/optimized/beach-vlas-commons-600.webp`, `beach-vlas-commons-1200.webp`, `beach-nessebar-commons-600.webp`, `beach-nessebar-commons-1200.webp`. The downloaded originals and raw API JSON stay in scratch, as documented in media-credits.md; the repository has the source URLs, attribution, derivative license, crop recipe and API evidence needed to reproduce them.
+
+**Project documentation (3):** `docs/baseline.md`, `docs/media-credits.md`, `docs/HANDOFF.md`.
+
+**Curated evidence (17), all under `docs/creative-pass/`:**
+
+- Scripts: `capture-discover-dialog.mjs`, `prepare-discover-media.mjs`, `verify-discover-dialog.mjs`, `verify-discover-navigation.mjs`.
+- JSON: `discover-commons-metadata.json`, `discover-dialog-verification.json`, `discover-navigation-verification.json`.
+- Ten JPEGs, exact paths below. No node_modules, dist, cache, browser profile or temporary original was staged. Existing unrelated evidence was preserved, not restaged or removed.
+
+### Actual production-preview verification
+
+Tool **Chrome154.0.8037.92**, existing `browser.mjs` CDP helper, Vite production preview `http://127.0.0.1:4173`; height900 px, DPR1, mobile emulation below768 px, no network/CPU throttling. Preview was kept in its own running process, not awaited as a terminating command. The scripts record actual UTC timestamps and per-assertion evidence. These are local functional/layout tests, **not Lighthouse or field CWV measurements**.
+
+| Test | Actual result |
+| --- | --- |
+| BG and EN ×360,390,768,1440,1920 px; 0,1,2,3,6 results | All50 state combinations checked by browser DOM/geometry and interaction assertions; count, composition, readable structure, recovery and no horizontal overflow pass. |
+| First of6 beaches | Dialog is immediately in the current viewport, correct detail URL/title, appropriate width, background scroll locked without horizontal movement. |
+| Keyboard | Forward and reverse Tab remain within dialog; Enter opens; Escape closes/removes detail; exact originating card receives focus with visible3 px outline. |
+| Details/history/search/filters | BG/EN search examples return real records; clear/search/filter URLs, refresh, back/forward, invalid detail IDs, stale-filter close and rapid latest-ID selection pass. |
+| Media | Six unique beach files; responsive srcset/sizes, lazy below-fold delivery, meaningful localized alt/captions; Commons source/license links visible; no dialog overflow in all10 language/width profiles. |
+| Motion frames | Desktop real interpolated opacity/transform from~26 to242 ms, final opacity1/transform none by341 ms; mobile interpolated frames from~35 to202 ms, final by285 ms. This measures actual rendering, not merely motion props. Reduced-motion opens/closes immediately in all10 profiles, including a preference change after mounting. |
+| Menu, footer, BackToTop | Mobile menu opens, Escape closes and returns focus; BackToTop appears after the first viewport, sits above the visible footer, scrolls to top and hides; no overflow. BG/EN, all5 widths for BackToTop/footer. |
+| Local legacy URLs | All9 client-side mappings retain the exact destination and useful anchor; BG/EN at360/1440. `/map`→`/plan#map`, `/routes`→`/plan#routes`. No deployed redirect status claim. |
+| Three visitor tasks | Beach choice→beach example day; Old Nessebar search/details→old-town day; Night details→night day. Correct rhythm URLs and scroll unlocked after leaving dialog; BG/EN at360/1440. |
+| Long-content dialog / new touch targets | New search, chips, selectors and actions have >=44 px targets; actual CDP pointer opens a scrolled area card; long content scrolls inside the dialog, close remains visible, background stays fixed and Escape returns to that card. BG/EN at all5 widths. |
+
+Commands to reproduce: `npm.cmd run build`, `npm.cmd run preview -- --host 127.0.0.1 --port 4173 --strictPort` (reuse the healthy server), `node docs/creative-pass/verify-discover-dialog.mjs`, `node docs/creative-pass/verify-discover-navigation.mjs`.
+
+**Test defects found, not hidden:** the first run exposed native Tab cycling outside the dialog and the Framer mount-time reduced-motion snapshot; both were corrected without weakening assertions. The capture helper initially waited on unloaded offscreen lazy images; it now decodes only loaded images. The pointer harness initially clicked during global smooth scrolling and referenced innerHeight in Node; instant setup scrolling and the documented900 px viewport corrected those test errors. Final JSON files are the completed final runs, not the failed intermediate reports.
+
+Image resource timing is recorded in discover-navigation-verification.json for the production-selected sources. Local resource requests take roughly1–3 ms, with several browser-cache/304 entries reporting0 encoded-body bytes and~300 transfer bytes. Such entries do **not** show that the underlying image weighs0 bytes. The two600 px Commons files weigh23,688/85,616 bytes; their1200 px counterparts78,624/343,896 bytes. The6.77 MB Nessebar original is never delivered by the app. These local cached timings cannot be generalized to mobile-network performance; no new Lighthouse or field p75 claim is made.
+
+### Genuine visual evidence
+
+Before captures came from the unchanged production build of80f2147, taken before application edits. After captures use the final production implementation. Same viewport900 px height and matching language/state per pair. **Ten compressed JPEGs only**, approximately0.81 MB total; all inspected visually, including both Commons derivatives. The visual review covers these selected scenes; it is not a manual screenshot review of all50 DOM-verified combinations.
+
+- BG390 first-beach details: [before](creative-pass/discover-dialog-before-detail-bg-390.jpg) / [after](creative-pass/discover-dialog-after-detail-bg-390.jpg).
+- EN1440 first-beach details: [before](creative-pass/discover-dialog-before-detail-en-1440.jpg) / [after](creative-pass/discover-dialog-after-detail-en-1440.jpg).
+- BG768 one area result: [before](creative-pass/discover-dialog-before-single-bg-768.jpg) / [after](creative-pass/discover-dialog-after-single-bg-768.jpg).
+- EN360 hero/controls: [before](creative-pass/discover-dialog-before-hero-en-360.jpg) / [after](creative-pass/discover-dialog-after-hero-en-360.jpg).
+- [Vlas visible credits BG390](creative-pass/discover-dialog-photo-vlas-bg-390.jpg).
+- [Six distinct beach photos EN1920](creative-pass/discover-dialog-six-en-1920.jpg).
+
+### Limits and release blockers
+
+**Unmeasured:** screen reader, physical touch hardware,200% browser zoom, non-Chrome engines, new Lighthouse scores, field CWV/p75, deployed HTTP redirects and independent exact geolocation of the Commons photos. To run a local screen-reader check: start the production preview; enable NVDA; open `/discover?view=beaches`; switch BG/EN before opening; activate the first Details card with Enter; confirm the dialog name, title, close control, image alt, description and example-day link; Tab/Shift+Tab through it, Escape, confirm the originating card; repeat for the Commons credits and a long area description.
+
+The author/title/license declarations for the two Commons files are confirmed; the Nessebar campaign's Serbia metadata is inconsistent and explicitly recorded. Exact camera locations remain unverified. Existing local images, Elenite and favicon still lack rights evidence; **public release remains blocked** until the owner supplies sources, photographer/owner identity and permission or license. Regional captions do not confer rights. Plan venue sources and Maps search limitations remain unchanged.
+
+### Final checks and Git outcome
+
+| Final command | Exit code / actual result |
+| --- | --- |
+| `npm.cmd run build` | **0**; TypeScript and Vite8.0.14 pass; initial main JS448.44 kB (gzip143.26 kB), no >500 kB warning. |
+| `npm.cmd run lint` | **0**, no errors or warnings. |
+| `git diff --check` | **0**. |
+| `git diff --cached --check` | **0**, all explicit staged paths checked. |
+| `node docs/creative-pass/verify-discover-dialog.mjs` | **0**, **520/520**, no failures. |
+| `node docs/creative-pass/verify-discover-navigation.mjs` | **0**, **92/92**, no failures. |
+
+Reviewed staging: **30 task files (5 modified,25 added)**, exact list above; no unexplained source change, no unstaged or untracked repository file left outside that selection. Git's LF→CRLF warnings are notices, not whitespace errors; no existing file was reset or reformatted to suppress them. Ignored build/package output, scratch originals and temporary Chrome profiles remain intact and excluded. The checkpoint subject is `Improve Discover photo results and accessible URL-driven details`; its hash and post-commit status are reported in the task response. This is a local work-in-progress checkpoint, not final design or publication approval. Nothing is pushed or deployed.
