@@ -83,13 +83,6 @@
 .coast-chapters__chapter:first-child {
   border-top: 0;
 }
-.coast-chapters__index {
-  margin: 0 0 20px;
-  color: var(--gold-700);
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .12em;
-}
 .coast-chapters__chapter h3 {
   margin: 0;
   color: var(--navy-950);
@@ -98,7 +91,7 @@
   font-weight: 600;
   line-height: .9;
 }
-.coast-chapters__chapter > p:not(.coast-chapters__index):not(.coast-chapters__fact) {
+.coast-chapters__chapter > p:not(.coast-chapters__fact) {
   max-width: 40ch;
   margin: 20px 0 22px;
   color: var(--navy-800);
@@ -155,7 +148,7 @@
   .coast-chapters__chapter h3 {
     font-size: clamp(3.3rem, 11vw, 5.5rem);
   }
-  .coast-chapters__chapter > p:not(.coast-chapters__index):not(.coast-chapters__fact) {
+  .coast-chapters__chapter > p:not(.coast-chapters__fact) {
     margin-block: 16px 20px;
   }
 }

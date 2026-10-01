@@ -115,16 +115,14 @@
 .rhythm-picker__actions a:hover {
   color: var(--gold-700);
 }
-.rhythm-picker__choice-number {
+.rhythm-picker__choice-mark {
   align-self: center;
   padding-top: 0;
   color: var(--gold-700);
-  font-size: .75rem;
-  font-weight: 700;
   opacity: .55;
   transition: opacity 180ms;
 }
-.rhythm-picker__choice[aria-pressed="true"] .rhythm-picker__choice-number {
+.rhythm-picker__choice[aria-pressed="true"] .rhythm-picker__choice-mark {
   opacity: 1;
 }
 .rhythm-picker__choice[aria-pressed="true"] .rhythm-picker__choice-text strong {
@@ -168,7 +166,7 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .rhythm-picker__choice, .rhythm-picker__choice-number, .rhythm-picker__choice > svg {
+  .rhythm-picker__choice, .rhythm-picker__choice-mark, .rhythm-picker__choice > svg {
     transition: none;
   }
 }

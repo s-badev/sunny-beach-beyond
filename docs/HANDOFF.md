@@ -1,9 +1,21 @@
 # Handoff — redesign-phase3 (updated 2026-10-01)
 
-## Latest task: contextual return navigation
+## Latest task: index cleanup, venue row and sand-length correction
+
+- Confirmed root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, initial HEAD `b7a8b2d19bb52fb603eb46a9f5bae51d80299666`; full tracked/untracked tree clean. One local checkpoint: `Remove decorative indices and refine venue layout and beach length`; use `git log -1` for its hash. No push/deploy/dependencies.
+- Removed Coast Chapters' NN/04 labels, Plan rhythm/venue numbering and unused pageMeta.number fields/type. Preserved ordered itinerary stops, guide records and exact Commons image titles. Homepage rhythm picker already had CoastMark icons, not numbers; renamed the misleading choice-number class to choice-mark and kept its existing pressed/keyboard behavior.
+- Plan now exposes tablist/tab/aria-selected semantics, a labelled tabpanel and roving focus with Arrow/Home/End keys. Existing router Links, replace and origin state remain. All venue/coast lists stay ul/li.
+- One venue spans the list width: identity left, description middle, Maps action right from768 px; stacked below768 px. Two stay balanced columns. Count3 uses three columns wide or a full-width last item on tablet; count4 uses2×2. Real approved counts remain2/1/2/2; no venues added.
+- Sand wording is now “над 6 км” / “over 6 km” in all six Sunny Beach chapter/fact/profile BG/EN fields in areaStories.ts. These supply homepage chapter/fact and Discover dialog profile/fact. Earlier8 km statements in historical evidence are superseded; docs/CONTENT.md already documents conflicting source figures.
+- Final build/lint/diff checks exit0. **333/333** production Chrome assertions, BG/EN ×360,390,768,1440 px, include four Plan rhythms, tabs/URL/history/context, venue rows/counts, preserved ordered numbers, no decorative text/pseudo-element indices or overflow, homepage picker keyboard and Discover→Plan→BackLink scroll/focus. Counts3/4 are browser DOM fixtures, not added records.
+- [Verification](creative-pass/index-cleanup-verification.json), [script](creative-pass/verify-index-cleanup.mjs). Eight compressed final screenshots, all visually inspected; exact paths and20 changed files in baseline.md, “Decorative index cleanup, venue layout and beach length — 2026-10-01”. Selected screenshots do not cover every matrix scene manually.
+- BackLink/ScrollToTop/navigationContext/Discover dialog/history source from b7a8b2d is unchanged. Existing evidence preserved. Physical devices/screen-reader speech/zoom/other engines/reduced-motion rerun/complete previous history suite/deployed host/performance remain unmeasured for this task. Media and venue publication blockers below remain.
+
+## Previous task: contextual return navigation (historical context)
+
 
 - Root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, starting HEAD `fbf9610a4797190f5478220c2ed0bf332c16ff2c`; clean tracked/untracked tree at entry. Previous local origin tracking ref remains `80f2147`; no fetch or push in this task.
-- One local checkpoint: `Add contextual back links and restore navigation scroll`. Its exact hash is available with `git log -1`. This is a work-in-progress checkpoint, not publication approval.
+- Local checkpoint `b7a8b2d19bb52fb603eb46a9f5bae51d80299666`: `Add contextual back links and restore navigation scroll`. This is a work-in-progress checkpoint, not publication approval.
 - Plan now has one localized, 44 px BackLink above its intro. Discover supplies the closed parent URL, view, scroll point and originating card. Plan refresh and rhythm replacements preserve this state; a direct/shared new-tab URL falls back to `/discover`. Same-origin slash-prefixed paths are validated; arbitrary history labels are ignored. The contextual return replaces Plan with its parent, avoiding a return-link loop.
 - Below1024 px the single dialog close button displays an arrow and current view name; desktop retains its close/X treatment. Escape uses the same explicit close path. URL-owned details consume their pushed entry, including after refresh; directly loaded details replace away `detail`. Before pushing Plan, the detail entry is consumed so browser Back returns to closed Discover.
 - Area/search refinements replace history; view changes and detail opens push; Plan rhythm tabs replace. ScrollToTop stores bounded session history positions and restores POP scroll. It waits through RouteTransition remounts before final card focus restoration; new-page pushes go to top or the hash target.

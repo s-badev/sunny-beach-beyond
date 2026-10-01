@@ -65,7 +65,7 @@ export function RhythmPicker() {
                 onClick={() => setSelected(rhythm.id)}
                 onKeyDown={(event) => onArrowKey(event, index)}
               >
-                <span className="rhythm-picker__choice-number"><CoastMark kind={rhythm.id} /></span>
+                <span className="rhythm-picker__choice-mark"><CoastMark kind={rhythm.id} /></span>
                 <span className="rhythm-picker__choice-text">
                   <strong>{text(`rhythm.${rhythm.id}` as CopyKey)}</strong>
                   <span>{text(`rhythm.${rhythm.id}.body` as CopyKey)}</span>

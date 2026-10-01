@@ -14,17 +14,17 @@ export type AreaStory = {
 export const areaStories: Record<AreaId, AreaStory> = {
   'sunny-beach': {
     chapter: {
-      en: 'Approximately 8 km of sandy beach make room for swimming, water sports and beach bars. Restaurants and clubs give the resort a livelier evening pace; choose your stretch before planning the rest of the day.',
-      bg: 'Приблизително 8 км пясъчен плаж оставят място за плуване, водни спортове и плажни барове. Ресторантите и клубовете носят по-оживени вечери; избери своята част от курорта, преди да подредиш деня.',
+      en: 'Over 6 km of sandy beach make room for swimming, water sports and beach bars. Restaurants and clubs give the resort a livelier evening pace; choose your stretch before planning the rest of the day.',
+      bg: 'Над 6 км пясъчен плаж оставят място за плуване, водни спортове и плажни барове. Ресторантите и клубовете носят по-оживени вечери; избери своята част от курорта, преди да подредиш деня.',
     },
-    fact: { en: '≈ 8 km of sand', bg: '≈ 8 км пясъчен плаж' },
+    fact: { en: 'over 6 km of sand', bg: 'над 6 км пясъчен плаж' },
     summary: {
       en: 'A long sandy resort with beach activity and lively evenings.',
       bg: 'Дълъг пясъчен курорт с плажни занимания и оживени вечери.',
     },
     profile: {
-      en: 'Sunny Beach stretches along approximately 8 km of sand, so your choice of area changes the feel of the day. The central resort offers quick access to beach bars, water sports and places to eat; other stretches may suit a slower beach visit. Restaurants, clubs and parties give the evening its own energy, especially in the busy season. Start with the beach or activity you want, then check the exact access point and the route back to your accommodation. Opening hours, activities and prices change, so confirm them locally before making a plan.',
-      bg: 'Слънчев бряг се простира по приблизително 8 км пясък, затова изборът на район променя ритъма на деня. В централната част лесно ще намериш плажни барове, водни спортове и места за хапване; друга част може да подхожда на по-бавен плажен ден. Ресторантите, клубовете и партитата дават свой облик на вечерта, особено в силния сезон. Започни с плажа или заниманието, което търсиш, после провери точния достъп и пътя обратно до мястото за настаняване. Работното време, дейностите и цените се променят — потвърди ги на място.',
+      en: 'Sunny Beach stretches along over 6 km of sand, so your choice of area changes the feel of the day. The central resort offers quick access to beach bars, water sports and places to eat; other stretches may suit a slower beach visit. Restaurants, clubs and parties give the evening its own energy, especially in the busy season. Start with the beach or activity you want, then check the exact access point and the route back to your accommodation. Opening hours, activities and prices change, so confirm them locally before making a plan.',
+      bg: 'Слънчев бряг се простира по над 6 км пясък, затова изборът на район променя ритъма на деня. В централната част лесно ще намериш плажни барове, водни спортове и места за хапване; друга част може да подхожда на по-бавен плажен ден. Ресторантите, клубовете и партитата дават свой облик на вечерта, особено в силния сезон. Започни с плажа или заниманието, което търсиш, после провери точния достъп и пътя обратно до мястото за настаняване. Работното време, дейностите и цените се променят — потвърди ги на място.',
     },
     activities: [
       { en: 'Beach time and water sports', bg: 'Плаж и водни спортове' },

@@ -815,3 +815,98 @@ These are selected visual scenes; all eight language/width profiles were checked
 **Unmeasured:** physical Android Back/touch hardware, screen-reader speech (AX names tested),200% browser zoom, non-Chrome browsers, unavailable-session-storage mode, deployed host/status codes, new Lighthouse and field p75 CWV. Homepage interactions, all nine legacy mappings and the earlier comprehensive result-count/media audit were not rerun in this focused task; only the two affected Plan legacy targets were rerun. No claim that historical checks cover new behavior. For a speech-output check, enable NVDA locally, open Beaches and the fourth card with Enter, confirm the dialog/back names, close with Escape, reopen and activate the example day, then Tab to BackLink and Enter; repeat BG/EN and confirm card focus on return.
 
 Reviewed selection:25 paths (9 previously tracked modifications,16 additions), with no unexplained source changes. A clean tracked/untracked tree is expected after the single local commit; final hash/status are reported in the task response. LF→CRLF notices were not suppressed by reformatting. All previously existing work, evidence and ignored output are preserved. No push/deploy. Media publication blockers remain: original local sources/owners/licenses and exact locations, including Elenite, need owner evidence; existing Commons attribution and venue verification limitations remain documented in media-credits.md and the previous baseline. No rights or Maps claims changed.
+
+## Decorative index cleanup, venue layout and beach length — 2026-10-01
+
+### Initial state and scope
+
+Confirmed root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `b7a8b2d19bb52fb603eb46a9f5bae51d80299666`, clean full tracked/untracked tree. Read CLAUDE.md and HANDOFF.md. Contextual back-link, scroll, dialog and history implementation from b7a8b2d is preserved byte-for-byte; no changes in BackLink, ScrollToTop, navigationContext, DiscoverPage or DiscoverDetailDialog. No new dependencies, venues, images, factual Maps claims, reset/restore/clean, branch switch, push or deployment. Existing evidence stays intact.
+
+### Source audit and focused changes
+
+- Searched the whole src tree: generated indices/padStart, literal0N strings, CSS content/counter declarations, index/number selectors, i18n and metadata. Removed Coast Chapters' four NN/04 labels and unused index CSS/exclusions; Plan tab index spans/style; venue number spans/style; pageMeta.number type and all ten unused00–09 values. pageMeta had no application consumers; its other metadata remains. No decorative-number translation keys or numeric CSS counters were found, so no unrelated keys were removed.
+- Homepage RhythmPicker already used CoastMark icons, not numbers. Preserved them and CoastMark.tsx/css, renamed choice-number to choice-mark and removed numeric font styling. Existing group/button/aria-pressed and arrow-key behavior remain; no extra empty column or missing icon.
+- Plan's URL-driven Links now explicitly expose role=tab inside a tablist, aria-selected, aria-controls and one tabbable selected tab. Arrow keys/Home/End select and focus the proper tab; existing replace/state handling is retained. #routes is the labelled tabpanel; ul/li venue/coast lists and ol/li itinerary semantics remain. Kept all four ordered “01…04” itinerary stops, which are the **only remaining padStart use in src**.
+- One venue: full-width three-part row from768 px (identity/name/address, description, Maps action); below768 px those stack. Flattened the obsolete detail wrapper and removed its selectors. Two venues retain balanced columns; three use three columns from1024 px or a last item spanning both tablet columns; four use2×2. No venue data added or removed: actual rhythm counts remain **2/1/2/2**, with Sale Marino alone for Old town.
+- UI labels still use useCopy in BG/EN. The existing localized editorial data pattern is preserved for the shared beach copy. New CSS uses existing design-token colors only.
+
+### Every sand-length change
+
+One source file, `src/data/areaStories.ts`, Sunny Beach record; **six localized values**:
+
+| Field | Previous | Current | Delivered consumer |
+| --- | --- | --- | --- |
+| chapter.en | Approximately 8 km | Over 6 km | Homepage Sunny Beach chapter paragraph |
+| chapter.bg | Приблизително 8 км | Над 6 км | Same chapter in BG |
+| fact.en | ≈ 8 km of sand | over 6 km of sand | Homepage chapter fact and Discover Sunny Beach dialog fact |
+| fact.bg | ≈ 8 км пясъчен плаж | над 6 км пясъчен плаж | Same facts in BG |
+| profile.en | approximately 8 km | over 6 km | Discover Sunny Beach area dialog paragraph |
+| profile.bg | приблизително 8 км | над 6 км | Same profile in BG |
+
+Chapter sentences capitalize the first word. Full remaining sentences are unchanged. The correction follows the owner's instruction and docs/CONTENT.md's existing note about 6.1 km versus around 8 km; no fresh web research or newly verified exact measurement is claimed. A src search found no remaining 8 km/км statement. Historical baseline screenshots/statements above are not current evidence of the beach length.
+
+### Exact changed files (20)
+
+Application source (8):
+
+- `src/components/sections/CoastChapters.tsx`
+- `src/components/sections/CoastChapters.css`
+- `src/components/sections/RhythmPicker.tsx`
+- `src/components/sections/RhythmPicker.css`
+- `src/pages/PlanPage.tsx`
+- `src/pages/GuidePages.css`
+- `src/data/areaStories.ts`
+- `src/data/pageMeta.ts`
+
+Documentation (2): `docs/baseline.md`, `docs/HANDOFF.md`.
+
+Verification (10): `docs/creative-pass/verify-index-cleanup.mjs`, `docs/creative-pass/index-cleanup-verification.json`, plus the eight JPEGs listed below. planVenues.ts, guides, i18n keys, navigation/history source, package files, originals and old reports were not changed.
+
+### Actual verification
+
+Existing production preview `http://127.0.0.1:4173` reused without starting another server. Existing browser.mjs helper; **Chrome154.0.8037.92**, headless CDP,900 px height, DPR1, mobile emulation below768 px, no CPU/network throttling. Report records completion time **2026-10-01T11:48:39.265Z**. **333/333 assertions pass, exit0**.
+
+| Matrix/behavior | Actual result |
+| --- | --- |
+| BG and EN ×360,390,768,1440 px | All eight profiles tested. Four homepage chapters/titles/links retained; Sunny Beach paragraph/fact corrected. No rendered index labels/pseudo-element indices or horizontal overflow. |
+| Homepage rhythm selector | All four selections retain exactly one pressed button and four CoastMarks; ArrowRight selects/focuses Old town. |
+| Four Plan rhythms in each profile | Correct URL/selected tab/panel, one tabbable tab, stable history index and preserved Discover origin. Actual venue counts2/1/2/2; ul/li, names, Maps search URLs/accessible labels and numbered ordered stops retained. No decorative labels or overflow. |
+| Single/two venues | One item spans the entire list width; identity/description/action coordinates follow a horizontal row at768/1440 and stack at360/390; Maps target >=44 px. Two equal columns aligned at the same top on tablet/desktop. |
+| Counts3/4 | Tested only as isolated browser DOM fixtures cloned from existing venue elements; every row fills its list width without overflow. No fabricated records, screenshots or on-site3/4-venue claim. |
+| Plan keyboard/refresh | Home→Beach, ArrowRight→Old town, End→Night, with exact tab focus. Refresh retains Night's selection and contextual origin. |
+| BackLink/history preservation | Discover Beaches fourth item→dialog→Plan, all rhythm replacements, refresh, visible BackLink→closed Beaches; exact card focus and source scroll within2 px restored. Direct Plan still links to `/discover`. |
+| Discover shared copy | Sunny Beach area dialog includes corrected profile and fact, without8 km/км; Escape used to close before the Plan flow. |
+
+Number audit: `rg -n -F '01 /' dist` found no matches; source search for `padStart`, removed index selectors, numeric content/counters and8 km/км found only the intentionally retained itinerary formatter. Browser scans inspect built-page text leaf nodes and ::before/::after content for bare0N or NN/NN, explicitly excluding ordered itinerary stops. Kept “(04)” in the exact licensed Commons photograph title: that is source attribution, not a decorative UI index. Factual years/distances are likewise preserved.
+
+The first test run failed because a CDP wait returned an actual DOM node (“Object reference chain is too long”). It now returns a boolean. Review also corrected excess escaping in the copy assertion's negative regex and strengthened it to require the revised figure twice (profile and fact); the returned Discover has its own number/overflow scan. Assertions were not weakened. Capture-only mode refreshed the **same eight paths**, accounting for the fixed navigation height. The final333-assertion run used `--no-captures`, retaining the visually inspected files while updating only the functional report.
+
+### Visually inspected evidence (eight final JPEGs only)
+
+Quality70; **609,931 bytes total**. All eight final files were opened and inspected visually: titles now have no decorative number, Sale Marino spans the row at tablet/desktop and stacks on phones, two venues remain balanced, homepage title/body/fact spacing remains intentional. These are genuine final production screenshots, not reconstructed before views. No before capture was created for this task. The selected scenes are a visual sample, not manual capture review of all32 Plan language/width/rhythm combinations.
+
+- [Homepage BG390](creative-pass/index-cleanup-home-bg-390.jpg)
+- [Homepage EN1440](creative-pass/index-cleanup-home-en-1440.jpg)
+- [Old town BG360](creative-pass/index-cleanup-plan-old-town-bg-360.jpg)
+- [Old town BG768](creative-pass/index-cleanup-plan-old-town-bg-768.jpg)
+- [Old town EN390](creative-pass/index-cleanup-plan-old-town-en-390.jpg)
+- [Old town EN1440](creative-pass/index-cleanup-plan-old-town-en-1440.jpg)
+- [Beach EN768, two venues](creative-pass/index-cleanup-plan-beach-en-768.jpg)
+- [Night BG1440, two venues](creative-pass/index-cleanup-plan-night-bg-1440.jpg)
+
+Reproduce: build, reuse preview4173, run `node docs/creative-pass/verify-index-cleanup.mjs`. `--no-captures` runs the same assertions without rewriting the JPEGs; `--captures-only` refreshes the same eight filenames while leaving the verification JSON intact.
+
+### Final checks, Git and limitations
+
+| Command | Exit / actual result |
+| --- | --- |
+| `npm.cmd run build` | **0**; TypeScript/Vite8.0.14; main JS452.03 kB, gzip144.71 kB; no >500 kB warning. |
+| `npm.cmd run lint` | **0**, no errors or warnings, after final script edits. |
+| `git diff --check` | **0**. |
+| `git diff --cached --check` | **0**, explicitly reviewed selection. |
+| `node docs/creative-pass/verify-index-cleanup.mjs --no-captures` | **0**, **333/333**. |
+| Same script `--captures-only` | **0**; same eight compressed final files. |
+
+**Unmeasured in this task:** screen-reader speech, physical touch/Android hardware,200% zoom, non-Chrome engines, reduced-motion rerun, full previous filter/browser Back/Forward/new-tab safety suite, all nine legacy mappings, mobile-menu/BackToTop interaction rerun, deployed host/status codes, Maps search results/current venue operation, Lighthouse/field p75 CWV. None are represented as newly passed; prior evidence remains historical. Keyboard selection/return, refresh and Plan replace indices were actually rerun as recorded above.
+
+Reviewed checkpoint selection:20 files (10 modified tracked,10 additions); no unexplained or unrelated change. Expected post-commit tracked/untracked status is clean; exact hash/status reported in the task response. Ignored dist/packages/Chrome profiles remain intact and excluded. Single local checkpoint subject `Remove decorative indices and refine venue layout and beach length`; no push/deploy. Existing media-rights/location and KIMBO/Maps-search uncertainties remain documented; public release still requires owner/source/license evidence, including Elenite. No photograph or venue was reverified or relicensed.

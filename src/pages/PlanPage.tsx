@@ -51,15 +51,23 @@ export function PlanPage() {
       </header>
       <div className="coast-container guide-page__body">
         <p className="guide-page__label">{text('plan.rhythmLabel')}</p>
-        <nav id="rhythm" tabIndex={-1} className="guide-page__tabs guide-page__tabs--rhythm" aria-label={text('plan.rhythmLabel')}>
+        <nav id="rhythm" tabIndex={-1} role="tablist" className="guide-page__tabs guide-page__tabs--rhythm" aria-label={text('plan.rhythmLabel')}>
           {planRhythms.map((choice, index) => (
-            <Link key={choice} className="guide-page__tab" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}>
-              <span className="guide-page__tab-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
+            <Link key={choice} id={`plan-rhythm-${choice}`} role="tab" aria-selected={choice === rhythm} aria-controls="routes"
+              tabIndex={choice === rhythm ? 0 : -1} className="guide-page__tab" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}
+              onKeyDown={event => {
+                const step = event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0
+                const next = event.key === 'Home' ? 0 : event.key === 'End' ? planRhythms.length - 1 : step ? (index + step + planRhythms.length) % planRhythms.length : null
+                if (next === null) return
+                event.preventDefault()
+                const tab = document.getElementById(`plan-rhythm-${planRhythms[next]}`)
+                tab?.focus(); tab?.click()
+              }}>
               {text(`plan.${choice}` as CopyKey)}
             </Link>
           ))}
         </nav>
-        <section id="routes" tabIndex={-1} className="guide-itinerary" aria-labelledby="plan-example-title">
+        <section id="routes" tabIndex={-1} role="tabpanel" className="guide-itinerary" aria-labelledby={`plan-rhythm-${rhythm}`}>
           <div className="guide-itinerary__photo" aria-hidden="true">
             <AnimatePresence initial={false}>
               <motion.img
@@ -100,22 +108,19 @@ export function PlanPage() {
           <section className="guide-page__section guide-venues" aria-labelledby="plan-venues-title" data-no-translate>
             <h2 id="plan-venues-title">{text('plan.venuesTitle')}</h2>
             <ul className="guide-venues__list" data-rhythm={rhythm} data-count={venues.length}>
-              {venues.map((venue, index) => {
+              {venues.map(venue => {
                 const area = localize(venue.area, language)
                 return (
                   <li className="guide-venues__item" key={venue.name}>
                     <div className="guide-venues__identity">
-                      <span className="guide-venues__number" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
                       <h3>{venue.name}</h3>
                       <p className="guide-venues__area" lang={venue.address && language !== 'bg' ? 'bg' : undefined}>{venue.address ?? area}</p>
                     </div>
-                    <div className="guide-venues__detail">
-                      <p>{localize(venue.description, language)}</p>
-                      <a href={venue.mapsUrl} data-maps-kind={venue.mapsKind}
-                        aria-label={`${text('plan.openMaps')} — ${text('plan.mapsSearch')}: ${venue.name}, ${area}`}>
-                        {text('plan.openMaps')} <span aria-hidden="true">{'↗'}</span>
-                      </a>
-                    </div>
+                    <p className="guide-venues__description">{localize(venue.description, language)}</p>
+                    <a className="guide-venues__maps" href={venue.mapsUrl} data-maps-kind={venue.mapsKind}
+                      aria-label={`${text('plan.openMaps')} — ${text('plan.mapsSearch')}: ${venue.name}, ${area}`}>
+                      {text('plan.openMaps')} <span aria-hidden="true">{'↗'}</span>
+                    </a>
                   </li>
                 )
               })}

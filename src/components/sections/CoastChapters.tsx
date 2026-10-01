@@ -125,7 +125,6 @@ export function CoastChapters() {
                   {chapter.image ? <img src={chapter.mobileImage ?? chapter.image} srcSet={!chapter.mobileImage && chapter.smallImage ? `${chapter.smallImage} 700w, ${chapter.image} ${chapter.width}w` : undefined} sizes={!chapter.mobileImage && chapter.smallImage ? "calc(100vw - 40px)" : undefined} width={chapter.mobileWidth ?? chapter.width} height={chapter.mobileHeight ?? chapter.height} alt={chapter.id === 'elenite' ? text('chapters.elenite.imageAlt') : ''} loading="lazy" />
                     : <div className="coast-chapters__type-image"><span>{text('area.elenite')}</span></div>}
                 </div>
-                <p className="coast-chapters__index">{String(index + 1).padStart(2, '0')} / 04</p>
                 <h3>{text(`area.${chapter.id}` as CopyKey)}</h3>
                 <p>{areaStories[chapter.id].chapter[language]}</p>
                 {areaStories[chapter.id].fact && <p className="coast-chapters__fact">{areaStories[chapter.id].fact?.[language]}</p>}

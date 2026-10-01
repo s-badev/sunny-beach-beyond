@@ -1,6 +1,5 @@
 export type PageMeta = {
   path: string
-  number: string
   label: {
     en: string
     bg: string
@@ -18,7 +17,6 @@ export type PageMeta = {
 export const pageMeta = {
   home: {
     path: '/',
-    number: '00',
     label: { en: 'Home', bg: 'Начало' },
     title: { en: 'Sunny Beach & Beyond', bg: 'Слънчев бряг и отвъд' },
     intro: {
@@ -28,7 +26,6 @@ export const pageMeta = {
   },
   vibes: {
     path: '/vibes',
-    number: '01',
     label: { en: 'Vibes', bg: 'Настроения' },
     title: { en: 'Choose Your Vibe', bg: 'Избери настроение' },
     intro: {
@@ -38,7 +35,6 @@ export const pageMeta = {
   },
   areas: {
     path: '/areas',
-    number: '02',
     label: { en: 'Areas', bg: 'Зони' },
     title: { en: 'Areas', bg: 'Зони' },
     intro: {
@@ -48,7 +44,6 @@ export const pageMeta = {
   },
   beaches: {
     path: '/beaches',
-    number: '03',
     label: { en: 'Beaches', bg: 'Плажове' },
     title: { en: 'Beaches', bg: 'Плажове' },
     intro: {
@@ -58,7 +53,6 @@ export const pageMeta = {
   },
   nightlife: {
     path: '/nightlife',
-    number: '04',
     label: { en: 'Nightlife', bg: 'Нощен живот' },
     title: { en: 'Nightlife', bg: 'Нощен живот' },
     intro: {
@@ -68,7 +62,6 @@ export const pageMeta = {
   },
   notes: {
     path: '/notes',
-    number: '05',
     label: { en: 'Notes', bg: 'Бележки' },
     title: { en: 'Local Notes', bg: 'Локални бележки' },
     intro: {
@@ -78,7 +71,6 @@ export const pageMeta = {
   },
   map: {
     path: '/map',
-    number: '06',
     label: { en: 'Coast guides', bg: 'Гидове по брега' },
     title: { en: 'Continue along the coast', bg: 'Продължи по брега' },
     intro: {
@@ -88,7 +80,6 @@ export const pageMeta = {
   },
   places: {
     path: '/places',
-    number: '07',
     label: { en: 'Places', bg: 'Места' },
     title: { en: 'Places & Experiences', bg: 'Места и преживявания' },
     intro: {
@@ -98,7 +89,6 @@ export const pageMeta = {
   },
   routes: {
     path: '/routes',
-    number: '08',
     label: { en: 'Routes', bg: 'Маршрути' },
     title: { en: 'Local Routes', bg: 'Локални маршрути' },
     intro: {
@@ -108,7 +98,6 @@ export const pageMeta = {
   },
   archive: {
     path: '/archive',
-    number: '09',
     label: { en: 'Archive', bg: 'Архив' },
     title: { en: 'Archive', bg: 'Архив' },
     intro: {
