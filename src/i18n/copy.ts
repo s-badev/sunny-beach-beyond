@@ -117,10 +117,6 @@ export const copy = {
     'plan.coastTitle': 'Continue along the coast',
     'plan.coastIntro': 'Open an area guide to choose where to go next.',
     'plan.openArea': 'Open area guide',
-    'plan.tipsTitle': 'Practical checks',
-    'plan.tipReturn': 'Choose your way back before crossing into another area for the evening.',
-    'plan.tipBeach': 'Pick one beach base near your stay instead of moving repeatedly along the coast.',
-    'plan.tipPrices': 'Check current menus and conditions before relying on a food or activity stop.',
   },
   bg: {
     'hero.title': 'Слънчев бряг.',
@@ -240,10 +236,6 @@ export const copy = {
     'plan.coastTitle': 'Продължи по брега',
     'plan.coastIntro': 'Отвори гид за район, за да избереш накъде да продължиш.',
     'plan.openArea': 'Отвори гид за района',
-    'plan.tipsTitle': 'Практични проверки',
-    'plan.tipReturn': 'Избери как ще се върнеш, преди да отидеш в друг район за вечерта.',
-    'plan.tipBeach': 'Избери една плажна зона близо до мястото, където отсядаш, вместо да се местиш многократно.',
-    'plan.tipPrices': 'Провери актуалните менюта и условия, преди да разчиташ на спирка за храна или занимание.',
   },
 } as const
 

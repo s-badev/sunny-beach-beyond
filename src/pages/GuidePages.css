@@ -296,13 +296,6 @@
   font-weight: 600;
   line-height: 1.4;
 }
-.guide-tips {
-  display: grid;
-  gap: 12px;
-  margin: 24px 0 0;
-  padding-left: 20px;
-  line-height: 1.6;
-}
 .guide-page :where(a, button):focus-visible {
   outline: 3px solid var(--gold-700);
   outline-offset: 3px;
@@ -439,10 +432,6 @@
   place-items: center;
   border: 1px solid var(--gold-700);
   border-radius: 50%;
-}
-.guide-practical {
-  padding-top: 28px;
-  border-top: 1px solid color-mix(in srgb, var(--navy-950) 20%, transparent);
 }
 @media (min-width: 1200px) {
   .guide-page__grid[data-count="3"] {
@@ -760,13 +749,9 @@
 @media (prefers-reduced-motion: reduce) {
   .guide-coast-links__link img { transition: none; }
 }
-.guide-practical { border-top: 1px solid color-mix(in srgb, var(--navy-950) 20%, transparent); padding-top: 22px; }
-.guide-practical h2 { margin: 0; color: var(--navy-950); font-family: Inter, sans-serif; font-size: .9rem; font-weight: 700; letter-spacing: .08em; line-height: 1.4; text-transform: uppercase; }
-.guide-practical .guide-tips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 18px 0 0; padding-left: 20px; color: var(--navy-800); font-size: .875rem; line-height: 1.5; }
 @media (max-width: 899px) {
   .guide-itinerary { grid-template-columns: 1fr; }
   .guide-itinerary__photo { min-height: 0; height: clamp(240px, 52vw, 400px); }
-  .guide-practical .guide-tips { grid-template-columns: 1fr; gap: 8px; }
 }
 @media (max-width: 767px) {
   .guide-page__tabs--rhythm { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 20px; }

@@ -100,7 +100,8 @@ export function PlanPage() {
                   </li>
                 ))}
               </ol>
-              <p className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
+              {/* Legacy /notes and direct #tips links land on this existing return guidance. */}
+              <p id="tips" tabIndex={-1} className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
             </div>
           </div>
         </section>
@@ -151,14 +152,6 @@ export function PlanPage() {
                 </Link>
               </li>
             })}
-          </ul>
-        </section>
-        <section id="tips" tabIndex={-1} className="guide-page__section guide-practical" aria-labelledby="plan-tips-title">
-          <h2 id="plan-tips-title">{text('plan.tipsTitle')}</h2>
-          <ul className="guide-tips">
-            <li>{text('plan.tipReturn')}</li>
-            <li>{text('plan.tipBeach')}</li>
-            <li>{text('plan.tipPrices')}</li>
           </ul>
         </section>
       </div>
