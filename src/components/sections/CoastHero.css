@@ -3,7 +3,7 @@
   isolation: isolate;
   display: flex;
   align-items: center;
-  min-height: clamp(600px, calc(100svh - 76px), 840px);
+  min-height: clamp(600px, 100svh, 900px);
   overflow: hidden;
   background: var(--navy-950);
   color: var(--cream-50);
@@ -24,13 +24,12 @@
 }
 .coast-hero__shade {
   z-index: 1;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 85%, transparent) 0%, color-mix(in srgb, var(--navy-950) 78%, transparent) 30%, color-mix(in srgb, var(--navy-950) 72%, transparent) 52%, color-mix(in srgb, var(--navy-950) 8%, transparent) 72%, color-mix(in srgb, var(--navy-950) 0%, transparent) 100%),
-    linear-gradient(0deg, color-mix(in srgb, var(--navy-950) 22%, transparent), transparent 44%);
+  background: var(--scrim-side), var(--scrim);
 }
 .coast-hero__content {
   position: relative;
   z-index: 2;
-  padding-block: 100px;
+  padding-block: 150px 100px;
 }
 .coast-hero__copy {
   max-width: 680px;
@@ -92,8 +91,10 @@
   background: var(--cream-50);
   color: var(--navy-950);
 }
-.coast-hero h1 em {
+.coast-hero__second-line {
   display: block;
+}
+.coast-hero h1 em {
   font-weight: 500;
 }
 .coast-hero p.coast-hero__eyebrow {
@@ -102,12 +103,11 @@
   letter-spacing: .16em;
   text-transform: uppercase;
 }
-@media (min-width: 640px) and (max-width: 1199px) {
-  .coast-hero__shade {
-    background: linear-gradient(0deg, color-mix(in srgb, var(--navy-950) 94%, transparent) 0%, color-mix(in srgb, var(--navy-950) 77%, transparent) 55%, color-mix(in srgb, var(--navy-950) 55%, transparent) 78%, color-mix(in srgb, var(--navy-950) 0%, transparent) 100%);
-  }
+@media (min-width: 640px) and (max-width: 1023px) {
+  .coast-hero__shade { background: var(--scrim-side-tablet), var(--scrim); }
 }
 @media (max-width: 639px) {
+  .coast-hero__shade { background: var(--scrim-mobile-text), var(--scrim-side), var(--scrim); }
   .coast-hero p {
     margin-top: 24px;
   }
@@ -118,11 +118,8 @@
   .coast-hero__media img {
     object-position: 58% center;
   }
-  .coast-hero__shade {
-    background: linear-gradient(0deg, color-mix(in srgb, var(--navy-950) 96%, transparent) 0%, color-mix(in srgb, var(--navy-950) 87%, transparent) 43%, color-mix(in srgb, var(--navy-950) 72%, transparent) 68%, transparent 100%);
-  }
   .coast-hero__content {
-    padding-block: 140px 48px;
+    padding-block: 150px 48px;
   }
   .coast-hero h1 {
     font-size: clamp(3.4rem, 15vw, 5.5rem);

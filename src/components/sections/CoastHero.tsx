@@ -6,6 +6,7 @@ import hero960 from '../../assets/optimized/hero-desktop-960.webp'
 import hero1440 from '../../assets/optimized/hero-desktop-1440.webp'
 import hero1672 from '../../assets/optimized/hero-desktop-1672.webp'
 import { useCopy } from '../../i18n/useCopy'
+import { AccentText } from '../ui/AccentText'
 import './CoastHero.css'
 
 const easeOut = [0.22, 1, 0.36, 1] as const
@@ -41,9 +42,9 @@ export function CoastHero() {
       <div className="coast-container coast-hero__content">
         <div className="coast-hero__copy">
           <p className="coast-hero__eyebrow">{text('hero.eyebrow')}</p>
-          <h1 id="coast-hero-title">{text('hero.title')}{' '}<em>{text('hero.titleAccent')}</em></h1>
-          <p>{text('hero.body')}</p>
-          <div className="coast-hero__actions">
+          <h1 id="coast-hero-title" key={text('hero.title')} className="motion-rise" style={{ animationDelay: '70ms' }}>{text('hero.title')}{' '}<span className="coast-hero__second-line"><AccentText value={text('hero.titleAccent')} word={text('hero.accentWord')} tone="dark" /></span></h1>
+          <p className="motion-rise" style={{ animationDelay: '140ms' }}>{text('hero.body')}</p>
+          <div className="coast-hero__actions motion-rise" style={{ animationDelay: '210ms' }}>
             <Link className="coast-focus coast-hero__action coast-hero__action--primary" to="/discover">
               {text('hero.explore')} <ArrowRight size={19} aria-hidden="true" />
             </Link>

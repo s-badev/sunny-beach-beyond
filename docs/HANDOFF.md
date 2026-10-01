@@ -1,6 +1,13 @@
 # Handoff — redesign-phase3 (updated 2026-10-01)
 
-## Latest task: media provenance safeguards — 2026-10-01
+## Latest task: Stage 1 site chrome and shared style — 2026-10-01
+
+- Starting clean root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `ffb06ed78509003aac2ad52c6439a445c5419379`. Owner authorized Stage 1 source/UI and only its scoped new BG/EN footer/accent keys. The earlier documentation-only media restriction applied to the completed audit. One local checkpoint for this stage; use `git log -1` for its hash. No push/deploy/download/dependency.
+- Fixed translucent navy pill header, existing active navigation/language/mobile menu, responsive top clearance, shared photo scrims, one italic existing word in seven major display headings, approved sign-off/area line in the footer, and CSS entrance utilities with reduced-motion safety. Lucide Compass has no independent needle prop; no fabricated needle effect. Content/data/media/alt/URLs/legacy behavior stay unchanged.
+- Final build/lint/diff whitespace checks exit0. **292/292** production Chrome CDP assertions, BG/EN ×360/390/768/1440/1920 × three routes; theoretical nav pill contrast6.94:1, sampled hero-text minimum5.22:1. Eight compressed screenshots, script, report, exact files and limits are in baseline.md, “Stage 1 site chrome and shared style — 2026-10-01”. No external concept files or assets were used.
+- Unmeasured: physical devices, screen-reader speech, 200% zoom, non-Chrome browsers, field performance, deployed behavior, media authorship/rights/geography. Earlier media release blockers persist; the release gate does not grant rights. Do not treat Stage 1 as publication approval or advance to another stage without owner direction.
+
+## Previous task: media provenance safeguards — 2026-10-01
 
 - Root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, starting HEAD `ebf4ce7ca53edafa3221b952d7df5a74c407996d`, clean tracked/untracked tree. Existing Sharp0.35.5/pipeline verified before work. One reviewed local checkpoint `Add media provenance intake safeguards and release gate`; use git log -1 for its hash. No push/deploy/dependency/validator/download.
 - Provenance-only changes: CSV allows ai-generated and optional provenance_note; raw Latin-1 source detector/full original SHA-256/container/header observations before conversion; separate signatureValidation=not-performed. **AI-origin declaration found** is label detection only, not verified C2PA provenance. Forged/stripped labels and limited parsing mean absence proves nothing.

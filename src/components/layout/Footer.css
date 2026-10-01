@@ -5,20 +5,38 @@
 }
 
 .coast-footer__inner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 28px;
-  padding-block: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 24px 40px;
+  padding-block: clamp(56px, 7vw, 100px) 40px;
+}
+.coast-footer__identity { min-width: 0; }
+.coast-footer p.coast-footer__signoff {
+  max-width: 12ch;
+  margin: 0;
+  color: var(--cream-50);
+  font: 600 clamp(3rem, 6vw, 6.5rem)/.95 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.coast-footer p.coast-footer__areas {
+  margin: 20px 0 28px;
+  color: var(--cream-100);
+  font-size: .8125rem;
+  letter-spacing: .04em;
+  line-height: 1.6;
 }
 
 .coast-footer__brand {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   font-size: 1rem;
   font-weight: 700;
 }
 
-.coast-footer p,
+.coast-footer p:not(.coast-footer__signoff, .coast-footer__areas),
 .coast-footer small {
   margin: 6px 0 0;
   color: var(--cream-100);
@@ -28,12 +46,18 @@
 .coast-footer nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 20px;
+  gap: 4px 20px;
   font-size: .875rem;
   font-weight: 600;
 }
+.coast-footer nav a { display: inline-flex; min-height: 44px; align-items: center; }
+.coast-footer small { grid-column: 1 / -1; }
 
 .coast-footer :where(a):focus-visible {
   outline: 3px solid var(--gold-500);
   outline-offset: 4px;
+}
+@media (max-width: 639px) {
+  .coast-footer__inner { grid-template-columns: 1fr; gap: 12px; }
+  .coast-footer small { grid-column: 1; }
 }

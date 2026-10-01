@@ -13,6 +13,7 @@ import nessebarSmall from '../../assets/optimized/coast-nessebar-700.webp'
 import { areaStories } from '../../data/areaStories'
 import { useLanguage } from '../../i18n/useLanguage'
 import { useCopy } from '../../i18n/useCopy'
+import { AccentText } from '../ui/AccentText'
 import type { CopyKey } from '../../i18n/copy'
 import type { AreaId } from '../../lib/guideContent'
 import './CoastChapters.css'
@@ -77,7 +78,7 @@ export function CoastChapters() {
         <div className="coast-chapters__intro">
           <div>
             <p className="home-eyebrow">{text('journey.coast')}</p>
-            <h2 id="coast-chapters-title">{text('chapters.title')}</h2>
+            <h2 id="coast-chapters-title" key={text('chapters.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('chapters.title')} word={text('chapters.accentWord')} /></h2>
           </div>
           <p>{text('chapters.intro')}</p>
         </div>

@@ -2,6 +2,7 @@ import { AnimatePresence, motion, useAnimate, useReducedMotion } from 'framer-mo
 import { useEffect, useRef } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { BackLink } from '../components/navigation/BackLink'
+import { AccentText } from '../components/ui/AccentText'
 import { areaStories } from '../data/areaStories'
 import { planVenues } from '../data/planVenues'
 import { useCopy } from '../i18n/useCopy'
@@ -44,7 +45,7 @@ export function PlanPage() {
         <div className="coast-container guide-page__intro-layout">
           <div>
             <p className="guide-page__eyebrow">{text('plan.eyebrow')}</p>
-            <h1>{text('plan.title')}</h1>
+            <h1 key={text('plan.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('plan.title')} word={text('plan.accentWord')} /></h1>
             <p>{text('plan.intro')}</p>
           </div>
         </div>

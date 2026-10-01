@@ -67,12 +67,34 @@ select {
   padding-block: 80px;
 }
 
+.accent-word {
+  color: var(--navy-950);
+  font-style: italic;
+}
+.accent-word--dark {
+  color: var(--gold-500);
+}
+.motion-rise {
+  animation: coast-rise .6s cubic-bezier(.2, .7, .2, 1) both;
+}
+.motion-fade {
+  animation: coast-fade .5s cubic-bezier(.2, .7, .2, 1) both;
+}
+@keyframes coast-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes coast-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
     scroll-behavior: auto !important;
-    animation-duration: 0.001ms !important;
-    transition-duration: 0.001ms !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
   }
 }

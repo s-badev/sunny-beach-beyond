@@ -11,6 +11,7 @@ import nessebarSmall from '../../assets/optimized/coast-nessebar-700.webp'
 import nightImage from '../../assets/optimized/coast-night-1300.webp'
 import nightSmall from '../../assets/optimized/coast-night-700.webp'
 import { CoastMark } from '../ui/CoastMark'
+import { AccentText } from '../ui/AccentText'
 import { useCopy } from '../../i18n/useCopy'
 import type { CopyKey } from '../../i18n/copy'
 import type { PlanRhythm } from '../../lib/guideContent'
@@ -52,7 +53,7 @@ export function RhythmPicker() {
       <div className="coast-container rhythm-picker__layout">
         <div className="rhythm-picker__copy">
           <p className="home-eyebrow">{text('journey.start')}</p>
-          <h2 id="rhythm-title">{text('rhythm.title')}</h2>
+          <h2 id="rhythm-title" key={text('rhythm.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('rhythm.title')} word={text('rhythm.accentWord')} /></h2>
           <p className="rhythm-picker__intro">{text('rhythm.intro')}</p>
           <div className="rhythm-picker__choices" role="group" aria-label={text('rhythm.title')}>
             {rhythms.map((rhythm, index) => (

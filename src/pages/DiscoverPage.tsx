@@ -8,6 +8,7 @@ import { slotIdForEntry } from '../data/mediaSlots'
 import { MediaSlot } from '../components/ui/MediaSlot'
 import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { useCopy } from '../i18n/useCopy'
+import { AccentText } from '../components/ui/AccentText'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverView } from '../lib/guideContent'
 import { areaMedia, rhythmMedia } from './guideMedia'
@@ -105,7 +106,7 @@ export function DiscoverPage() {
         <div className="discover-hero__shade" aria-hidden="true" />
         <div className="coast-container discover-hero__content">
           <p className="discover-hero__eyebrow">{text('discover.eyebrow')}</p>
-          <h1>{text('discover.title')}</h1>
+          <h1 key={text('discover.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('discover.title')} word={text('discover.accentWord')} tone="dark" /></h1>
           <p className="discover-hero__intro">{text('discover.intro')}</p>
           <form className="discover-search" role="search" onSubmit={event => {
             event.preventDefault()
