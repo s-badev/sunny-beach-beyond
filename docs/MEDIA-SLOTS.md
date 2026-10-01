@@ -1,6 +1,6 @@
 # Photo slots
 
-Derived from real Discover IDs, the seven existing venue names and seven illustrative venue types. 35 slots. Venue slots are reserved only; Plan is unchanged. Photo ready is availability, not rights clearance.
+Derived from real Discover IDs, seven existing venue names and seven illustrative venue types. 35 slots. Venue slots are reserved only; Plan is unchanged. Photo ready is availability, not rights clearance.
 
 | Slot ID | Accepted filename (one extension) | Desired subject | Aspect | Minimum width px | Current status | Expected kind |
 |---|---|---|---|---|---|---|
@@ -40,6 +40,12 @@ Derived from real Discover IDs, the seven existing venue names and seven illustr
 | venue-type-pub-1 | `venue-type-pub-1.{jpg,jpeg,png,webp}` | Pub / Пъб | 3:2 | 1600 | placeholder | illustrative |
 | venue-type-beach-club-1 | `venue-type-beach-club-1.{jpg,jpeg,png,webp}` | Beach club / Плажен клуб | 3:2 | 1600 | placeholder | illustrative |
 
-## How to add a photo
+## Intake and provenance
 
-See [media-src/README.md](../media-src/README.md). Drop the named file into ignored inbox, supply credits, run media:sync/check and build. Every converted source must have rights and accurate subject review before release. Regional/illustrative kinds can be declared where appropriate; illustrative named venue media needs its visible tag. Do not imply that a generic food/night category is a verified venue. Defaults centre-crop: review important subjects in the 3:2 card and shorter dialog header.
+See [media-src/README.md](../media-src/README.md). CSV kinds: actual | regional | illustrative | ai-generated. The optional provenance_note documents a case and never authorizes publication. All ai-generated imports are HELD pending a separate BG/EN visible-tag/illustration-alt UI task; named area/beach/place/venue slots REJECT this declared kind even without a marker. That UI task is not implemented or tested here.
+
+AI-origin declaration found means only a raw-byte label was found; signatures are not validated. A found declaration with any other kind is HELD, irrespective of notes. Weak c2pa/jumbf/contentauth labels alone are not an AI declaration: complete credits are required and a warning is printed. Absence proves nothing.
+
+Potential future AI illustration slots (not enabled): `venue-type-beach-bar-1`, `venue-type-cocktail-bar-1`, `venue-type-gastro-bar-1`, `venue-type-restaurant-1`, `venue-type-piano-bar-1`, `venue-type-pub-1`, `venue-type-beach-club-1`. No named-place slot qualifies.
+
+Run media:sync, media:check and build. Originals are preserved; source observations/full SHA-256 precede conversion; output and manifest publication are staged with rollback on failure. Defaults centre-crop to3:2: review subjects/alt/rights independently. Run media:scan for read-only byte observations and media:check -- --release for the unknown-provenance release gate. Legacy derivatives without a previously recorded original hash and reliable mapping remain provenance unknown (legacy); never infer original provenance from them.

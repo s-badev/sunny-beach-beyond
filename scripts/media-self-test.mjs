@@ -1,3 +1,4 @@
+// Historical browser-intake suite, adapted for the optional provenance_note column.
 // Authorized synthetic artifacts only. No downloaded or owner-provided files touched.
 import fs from 'node:fs/promises'
 import path from 'node:path'
@@ -41,7 +42,8 @@ try {
   b=await browser(); await b.viewport(390); await b.nav('/discover?view=places'); await b.lang('en')
   const geometry = () => b.evaluate("(()=>{const e=document.querySelector('#guide-trigger-place-simple-food .media-slot'),r=e.getBoundingClientRect();return {w:r.width,h:r.height}})()")
   const before = await geometry()
-  await fs.appendFile(csv, `${beforeCsv.toString().endsWith('\n')?'':'\n'}${files[0]},illustrative,SYNTHETIC TEST ONLY,own,local synthetic fixture,Temporary self-test only,Синтетична тестова повърхност,Synthetic test surface\n`)
+  const noteColumn = beforeCsv.toString().split(/\r?\n/)[0].endsWith(',provenance_note') ? ',' : ''
+  await fs.appendFile(csv, `${beforeCsv.toString().endsWith('\n')?'':'\n'}${files[0]},illustrative,SYNTHETIC TEST ONLY,own,local synthetic fixture,Temporary self-test only,Синтетична тестова повърхност,Synthetic test surface${noteColumn}\n`)
   const output=run(['scripts/media.mjs','sync']), report=JSON.parse(output.slice(output.indexOf('{')))
   check('published case-insensitive slot', report.published.length===1&&report.published[0].slot===slot,report)
   check('unknown left untouched with suggestions',report.unmatched.some(f=>f.file===files[1]&&f.suggestions.length===3),report)

@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "media:slots": "node scripts/media.mjs slots",
     "media:sync": "node scripts/media.mjs sync",
-    "media:check": "node scripts/media.mjs check"
+    "media:check": "node scripts/media.mjs check",
+    "media:scan": "node scripts/media-scan.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.40.0",

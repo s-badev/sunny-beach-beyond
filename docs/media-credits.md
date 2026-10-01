@@ -87,3 +87,75 @@ License review against the existing table: all other local sources/derivatives s
 [media-src/README.md](../media-src/README.md) documents the local intake, allowed declarations, safe credit defaults and review. Imported originals remain ignored/local; converted files preserve the declared license. Generated entries explicitly retain “owner declaration; rights and exact location not independently verified”; processing date is not a primary-source verification. A CSV declaration alone never clears publication. Required CC attribution uses source/title/author/license and edit details; exact license version/conditions must be supplied and reviewed for future imports. Illustrative named-venue slots receive a visible localized tag; regional/actual have no status badge. No reserved venue slot is consumed by Plan yet.
 
 Synthetic media self-test artifacts were temporary and removed; their fake credits are not publication evidence. Report: [media-self-test.json](creative-pass/media-self-test.json). Current Discover/browser evidence is linked in baseline; earlier caption screenshots remain historical.
+
+## Raw-byte provenance scan — 2026-10-01
+
+Checked 2026-10-01T15:13:00.716Z, Node24.13.1. Read-only inventory:30 images,8 pre-conversion inputs,20 optimized derivatives,2 public SVGs. photos is deduplicated under assets; media-src currently contains no images. Exact observations: [scan JSON](media-provenance-scan.json); [default/release/intake results](media-provenance-checks.json). No scanned file was modified.
+
+Detection by raw-byte search; signatures not validated; absence of a marker does not prove a photograph; optimized derivatives carry no usable provenance.
+
+**AI-origin declaration found** applies to seven PNG inputs with a raw trainedAlgorithmicMedia label (each also has weak C2PA labels). This is NOT verified C2PA provenance: raw strings can be forged or stripped. Signature validation was not performed. The Elenite JPEG has no detected label; that proves neither photographic authenticity, geographic location nor publication rights. Source classification identifies the eight documented pre-conversion inputs, not authenticated camera originals. Recognized metadata block headers are observations, not validation of their contents; unsupported/compressed metadata may escape this limited detector.
+
+| File | Bytes | SHA-256 first12 | fileRole | aiOriginDeclaration | c2paPresent | signatureValidation |
+|---|---:|---|---|---|---|---|
+| `public/favicon.svg` | 9522 | `61bc9a161de5` | unknown | unknown | false | not-performed |
+| `public/icons.svg` | 5031 | `b45fa506195c` | unknown | unknown | false | not-performed |
+| `src/assets/optimized/beach-nessebar-commons-1200.webp` | 343896 | `c9b2bbf2c4b7` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/beach-nessebar-commons-600.webp` | 85616 | `2a5a44be0819` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/beach-vlas-commons-1200.webp` | 78624 | `538089a80eeb` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/beach-vlas-commons-600.webp` | 23688 | `0101f2f5f80c` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-beach-1200.webp` | 184742 | `f8ffcd41f945` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-beach-700.webp` | 76548 | `9acf17c6a4d5` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-day-1200.webp` | 188868 | `41bdbd0b3929` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-day-700.webp` | 72698 | `afa3bf7751ae` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-elenite-1200.webp` | 94460 | `73760b6bf9bf` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-elenite-640.webp` | 56894 | `4e42b758ae38` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-marina-1300.webp` | 132598 | `a7d510a62cdb` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-marina-700.webp` | 45752 | `66ae51519e21` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-nessebar-1500.webp` | 124766 | `aa1bc474dfb4` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-nessebar-700.webp` | 27786 | `59470a5d18b9` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-night-1300.webp` | 130556 | `0b9d46dbb2f9` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/coast-night-700.webp` | 43730 | `49386ec26c60` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/hero-desktop-1440.webp` | 147782 | `4945f795f5a5` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/hero-desktop-1672.webp` | 206966 | `44d10cc10a0c` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/hero-desktop-960.webp` | 78318 | `178e75aa758b` | derivative | unknown | false | not-performed |
+| `src/assets/optimized/hero-mobile-640.webp` | 71358 | `a46d07bff30b` | derivative | unknown | false | not-performed |
+| `src/assets/section-backgrounds/elenite-coast-aerial.jpg` | 252590 | `ac7ffda794ff` | source | not-found | false | not-performed |
+| `src/assets/section-backgrounds/places-section-bg.png` | 2486407 | `dd53f07890c5` | source | found | true | not-performed |
+| `src/assets/section-backgrounds/sunny-beach-archive.png` | 3034649 | `d1a57e45cc47` | source | found | true | not-performed |
+| `src/assets/section-backgrounds/sunny-beach-beachfront.png` | 2883800 | `ecc859a62a41` | source | found | true | not-performed |
+| `src/assets/section-backgrounds/sunny-beach-day-panorama.png` | 2904082 | `036d7078ee28` | source | found | true | not-performed |
+| `src/assets/section-backgrounds/sunny-beach-nightlife.png` | 2412334 | `e120ecf4eca1` | source | found | true | not-performed |
+| `src/assets/section-backgrounds/vlas-marina.png` | 2689298 | `ca7053572bd8` | source | found | true | not-performed |
+| `src/assets/sunny-beach-hero.png` | 2643313 | `552ccae0454b` | source | found | true | not-performed |
+
+### provenance unknown (legacy):22 published assets
+
+The generated manifest remains empty. These20 optimized delivery assets plus2 public SVGs have no previously recorded original SHA-256 and source-to-asset mapping suitable for backfill. Their current hashes are hashes of those files, **not original hashes**. Marker absence in optimized bytes stays unknown. No filename, crop recipe, dimensions or previous visual comparison establishes byte-identifiable original lineage. The legacy scan covers public graphics conservatively even where they are not photographs.
+
+- `public/favicon.svg`
+- `public/icons.svg`
+- `src/assets/optimized/beach-nessebar-commons-1200.webp`
+- `src/assets/optimized/beach-nessebar-commons-600.webp`
+- `src/assets/optimized/beach-vlas-commons-1200.webp`
+- `src/assets/optimized/beach-vlas-commons-600.webp`
+- `src/assets/optimized/coast-beach-1200.webp`
+- `src/assets/optimized/coast-beach-700.webp`
+- `src/assets/optimized/coast-day-1200.webp`
+- `src/assets/optimized/coast-day-700.webp`
+- `src/assets/optimized/coast-elenite-1200.webp`
+- `src/assets/optimized/coast-elenite-640.webp`
+- `src/assets/optimized/coast-marina-1300.webp`
+- `src/assets/optimized/coast-marina-700.webp`
+- `src/assets/optimized/coast-nessebar-1500.webp`
+- `src/assets/optimized/coast-nessebar-700.webp`
+- `src/assets/optimized/coast-night-1300.webp`
+- `src/assets/optimized/coast-night-700.webp`
+- `src/assets/optimized/hero-desktop-1440.webp`
+- `src/assets/optimized/hero-desktop-1672.webp`
+- `src/assets/optimized/hero-desktop-960.webp`
+- `src/assets/optimized/hero-mobile-640.webp`
+
+Default media:check passes with this list; --release intentionally fails. No existing asset was rewritten or deleted to clear the gate. Previously recorded Commons author/title/license declarations and CC BY-SA4.0 attribution remain separate license evidence and unchanged; they do not supply the missing recorded original hashes. Earlier references to photos/regional images describe prior display and owner/source descriptions, not authentication; this dated byte audit supersedes any inference of authenticity from those descriptions.
+
+**Release blockers:** obtain original files with reliable source/asset lineage, photographer/owner, applicable license/permission, attribution and location evidence. Review the seven declarations with the owner; strong-label files cannot enter intake as actual or regional irrespective of provenance_note. All declared ai-generated files remain held (named-place slots rejected); future BG/EN AI tag and illustration alt integration is neither implemented nor tested. Existing Elenite/hero/local-media/favicon rights blockers remain. No C2PA validator, downloads, UI/page edits, Plan venue changes or publication occurred.

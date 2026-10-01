@@ -1014,3 +1014,60 @@ Reproduce: build; reuse/start one preview4173; run `node docs/creative-pass/veri
 **Public release remains blocked** by unverified old local media source/author/license/location claims, including Elenite, hero and favicon. Both Commons derivatives retain their recorded CC BY-SA4.0 terms/credits, not a new license. Owner must provide missing evidence; removing status captions does not clear rights. KIMBO/current-operation/exact Maps-pin uncertainties remain. No Phase6, homepage/Plan redesign, GSAP or new content.
 
 Reviewed explicit checkpoint selection:42 related files (13 tracked modifications,29 additions), no unexplained/unrelated change. Ignored dist/node_modules/Chrome temporary profiles/local inbox/originals remain excluded and intact, except expressly authorized removal of this task's own synthetic fixtures. All referenced current evidence is selected for the commit; historical evidence remains in prior commits. One local commit subject `Refine Discover photo slots and compact details with media intake`; exact hash/post-commit status reported to owner. This is work in progress, not publication approval. Expected post-commit tracked/untracked state is clean; no push or deployment.
+
+## Media provenance, intake transaction and release gate — 2026-10-01
+
+### Actual starting state and scope
+
+Confirmed Git root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `ebf4ce7ca53edafa3221b952d7df5a74c407996d`; tracked/untracked working tree clean at entry. Read CLAUDE.md, HANDOFF.md, MEDIA-SLOTS.md, media-credits.md, intake README and existing media scripts. Existing35-slot pipeline/generated manifest and Sharp0.35.5 devDependency were present. No dependency installation, audit fix, validator, image download, branch change, push or deployment.
+
+Only intake scripts, media data types and documentation/evidence changed. Plan, Homepage, Discover pages, shared UI, planVenues.ts, contextual return/history behavior and every existing image remain unchanged. No AI tag or illustration-alt UI integration was implemented or tested. Older browser/self-test reports describe the preceding interface/pipeline; they were preserved and not rerun to claim coverage here.
+
+### Completed implementation
+
+- CSV kinds actual | regional | illustrative | ai-generated; optional provenance_note (eight-column compatibility retained). Kind is an owner declaration. A note never changes HOLD/REJECT or authorizes publication.
+- Script-owned Latin-1 raw-byte detector before conversion; full unchanged-source SHA-256, source bytes, container dimensions and EXIF/XMP/ICC/JUMBF header observations. **AI-origin declaration found** means raw trainedAlgorithmicMedia label only. Weak c2pa/jumbf/contentauth observations are recorded separately. `signatureValidation: not-performed` is a separate field. Strings may be forged/stripped; absence proves nothing. Limited native container-header inspection is not validation of metadata contents/signatures and may miss unsupported/compressed metadata.
+- All declared ai-generated imports HELD; named area/beach/place/venue slots REJECT this kind even markerless. A found declaration with another kind HELD, regardless of provenance_note. Weak-only C2PA imports require complete credits and print a warning.
+- Whole-batch conversion staging, complete candidate validation, exclusive archive/output links, source-hash rechecks and atomic manifest rename; failed conversion leaves previous manifest/source bytes intact and removes only transaction-owned outputs/temp files. Original input bytes are preserved in the local archive on successful intake. Existing published slots remain held for manual replacement review.
+- Default check fails published AI/found declarations/incomplete version2 provenance; reports legacy unknown without failing. Release mode additionally fails any published unknown, including existing optimized/public assets outside the generated manifest. Hash-matched recorded originals with a found declaration also block before backfill/publication. No inference from markerless derivatives.
+- Backfill only with recorded original SHA-256 plus reliable source-to-asset mapping and an available matching original. No derivative-hash substitution or filename/dimension/visual matching. Same atomic candidate validation/replacement; no image rewrites. Actual legacy assets have no qualifying recorded hashes; **zero actual backfills**. Generated manifest remains its exact original empty bytes.
+- Read-only media:scan deduplicates photos under assets, scans public/media-src and prints filename, bytes, SHA first12, role, declaration, C2PA-label presence and separate signatureValidation.
+
+Potential future AI illustration slots (all currently held): `venue-type-beach-bar-1`, `venue-type-cocktail-bar-1`, `venue-type-gastro-bar-1`, `venue-type-restaurant-1`, `venue-type-piano-bar-1`, `venue-type-pub-1`, `venue-type-beach-club-1`. No named-place slot qualifies. A separate BG/EN UI labeling/alt task is required before any AI publication.
+
+### Actual evidence and checks
+
+Node24.13.1, Sharp0.35.5, Windows; no browser or signature validator. [Read-only scan](media-provenance-scan.json), [50-check detector/rules/transaction self-test](media-provenance-self-test.json), [command output](media-provenance-checks.json). Full30-row table and exact22-file **provenance unknown (legacy)** list: [dated media-credit audit](media-credits.md#raw-byte-provenance-scan--2026-10-01).
+
+Actual inventory:30 images =8 documented pre-conversion inputs +20 optimized derivatives +2 public SVGs. Seven PNG inputs report **AI-origin declaration found**, each with weak C2PA labels. Elenite JPEG reports not-found; neither authenticity nor geography/rights follows. Twenty derivative files and two public graphics remain unknown. Role classification does not authenticate originals or establish recorded lineage. The Commons author/license records remain intact, distinct from the missing provenance hashes.
+
+| Command | Actual exit/result |
+|---|---|
+| `node scripts/media-provenance-self-test.mjs` | **0;50/50**, final run after candidate validation. Markerless pass; same injected IPTC-label bytes held actual/regional/with note; markerless AI rejected across four named scopes and held illustrative; weak-only missing-credit hold/complete-credit warning; published found/AI/missing provenance rejection; corrupted decoding with valid earlier batch member rolls back everything; legacy default0/release1 without rewrite; missing/mismatched/derivative hashes cannot backfill; matching original hash atomically backfills; matching found original blocks. |
+| `npm.cmd run media:slots -- --write-docs` | **0**,35 real/derived slots; inbox empty;7 future illustration slots explicitly not enabled. |
+| `npm.cmd run media:scan -- --json` | **0**,30 rows; final read-only JSON captured through the same Node script. |
+| `npm.cmd run media:check` | **0**,0 generated slots/assets;22 legacy unknown reported. Final CLI JSON check also0. |
+| `npm.cmd run media:check -- --release` | **1, intentional release blocker**:22 published legacy assets with unknown provenance. |
+| `node scripts/media.mjs sync` after fixture removal | **0**,empty inbox; no publication/backfill, no manifest or image change. |
+| `npm.cmd run build` | **0**,TypeScript/Vite8.0.14;2223 modules; main451.75 kB/gzip144.73 kB, Discover18.34 kB/gzip6.54 kB. No >500 kB warning. |
+| `npm.cmd run lint` | **0**,no output errors/warnings; existing ESLint configuration covers TS/TSX. MJS execution/detector correctness exercised by the self-test and CLI, not an invented JS lint gate. |
+| `git diff --check` | **0**,final reviewed working diff. |
+| `git diff --cached --check` | **0**,explicit reviewed checkpoint selection. |
+
+Self-test restored the pre-test CSV and manifest **byte for byte**, compared all30 existing image hashes unchanged, and removed every synthetic image/own transaction temporary file. No fake CSV row, synthetic image, source archive, dist/node_modules/cache/browser profile is included. Report JSON contains observations/assertions, not images. Existing browser evidence/screenshots were retained; **no new screenshots**. No media-rights permission was inferred from self-test owner rows.
+
+### Exact changed files and checkpoint review
+
+Scripts6: `scripts/media.mjs`, `scripts/media-core.mjs`, `scripts/media-provenance.mjs`, `scripts/media-scan.mjs`, `scripts/media-provenance-self-test.mjs`, `scripts/media-self-test.mjs` (only optional-column compatibility/historical label; not rerun).
+
+Data/package/intake5: `src/data/mediaSlots.ts`, `src/data/mediaTypes.ts`, `package.json` (script only; dependencies/lock unchanged), `media-src/credits.csv` (header only), `media-src/README.md`.
+
+Documentation/evidence7: `docs/MEDIA-SLOTS.md`, `docs/media-credits.md`, `docs/baseline.md`, `docs/HANDOFF.md`, `docs/media-provenance-scan.json`, `docs/media-provenance-self-test.json`, `docs/media-provenance-checks.json`.
+
+Total18 paths:11 existing modifications +7 additions. Generated manifest has **no meaningful diff** and is excluded; exact bytes preserved by tests. No unrelated changes. Review/stage only these explicit paths. One local checkpoint subject `Add media provenance intake safeguards and release gate`; use git log -1 for the resulting hash. Expected final tracked/untracked tree clean, no push/deploy. Line-ending conversion warnings alone do not describe source changes.
+
+### Unmeasured and release blockers
+
+**Unmeasured:** C2PA signature/trust validation, photographic authenticity, original rights/geography, BG/EN browser/UI/accessibility/keyboard/visual tests, screen reader, device widths/zoom/reduced motion, new performance/Lighthouse/field CWV, deployed behavior. No UI changed. IO permission/disk-full/rename-denial/crash-recovery/concurrent intake were not fault-injected; the actual failure test exercised Sharp decode failure and whole-batch rollback. Old browser self-test was not rerun. The eight pre-conversion file roles are documented pipeline-input classification, not proven camera-origin provenance. No new rights or location investigation took place.
+
+**Public release blocked:**22 unknown legacy assets and unresolved source/author/license/location evidence, including hero/local PNGs and Elenite JPEG; seven raw AI declarations require owner review. Defaults passing is not release approval. Commons CC BY-SA4.0 records remain valid declared license evidence with their previous limitations; missing original hash lineage still blocks the provenance release gate. KIMBO/operator/pin uncertainties remain unchanged. No Phase6, UI redesign, venue changes, GSAP, dependencies, push or deployment.

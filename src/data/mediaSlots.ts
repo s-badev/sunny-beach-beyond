@@ -1,7 +1,7 @@
 import { planVenues } from './planVenues'
 import { discoverEntries, entryTitle, type DiscoverEntry } from '../lib/guideContent'
 
-export type MediaKind = 'actual' | 'regional' | 'illustrative'
+export type MediaKind = 'actual' | 'regional' | 'illustrative' | 'ai-generated'
 export type MediaScope = 'area' | 'beach' | 'place' | 'evening' | 'venue' | 'venue-type'
 export type MediaSlot = { id: string; scope: MediaScope; recordId: string; label: { bg: string; en: string }; aspect: '3:2'; expectedKind: MediaKind; minWidth: number; legacyReady: boolean }
 const scopeFor = { areas: 'area', beaches: 'beach', places: 'place', night: 'evening' } as const
