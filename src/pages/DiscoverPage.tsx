@@ -1,12 +1,13 @@
 import { ArrowRight, Compass, Search } from 'lucide-react'
-import { useRef } from 'react'
-import { Link, useNavigate, useSearchParams } from 'react-router-dom'
+import { useEffect, useRef } from 'react'
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
 import { discoverHero, mediaForEntry } from '../data/discoverMedia'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverView } from '../lib/guideContent'
 import { areaMedia, rhythmMedia } from './guideMedia'
+import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
 import './GuidePages.css'
 import './DiscoverPage.css'
 
@@ -21,8 +22,10 @@ const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places
 export function DiscoverPage() {
   const [searchParams, setSearchParams] = useSearchParams()
   const navigate = useNavigate()
+  const location = useLocation()
   const triggerRef = useRef<HTMLElement | null>(null)
   const pushedDetail = useRef<string | null>(null)
+  const pendingPlan = useRef<{ to: string; origin: ReturnType<typeof planOrigin> } | null>(null)
   const { language } = useLanguage()
   const text = useCopy()
   const view = readDiscoverView(searchParams.get('view'))
@@ -39,11 +42,36 @@ export function DiscoverPage() {
     next.delete('detail')
     if (value) next.set('q', value)
     else next.delete('q')
-    setSearchParams(next)
+    setSearchParams(next, { replace: true })
   }
 
+  function planOrigin(focusId?: string) {
+    const params = new URLSearchParams(searchParams)
+    params.delete('detail')
+    return { from: location.pathname + (params.size ? '?' + params : '') + location.hash,
+      view, label: text(`discover.${view}`), scroll: { x: window.scrollX, y: window.scrollY }, focusId }
+  }
+
+  function goToPlan(to: string, focusId?: string) {
+    const origin = planOrigin(focusId)
+    if (activeEntry) {
+      // Consume the modal's history entry before the single Plan push. Browser
+      // Back from Plan must land on closed Discover, not reopen the dialog.
+      pendingPlan.current = { to, origin }
+      closeDetails()
+    } else navigate(to, { state: origin })
+  }
+
+  useEffect(() => {
+    if (!activeEntry && pendingPlan.current) {
+      const { to, origin } = pendingPlan.current
+      pendingPlan.current = null
+      navigate(to, { state: origin })
+    }
+  }, [activeEntry, location.key, navigate])
+
   function closeDetails() {
-    if (pushedDetail.current === searchParams.get('detail')) {
+    if (pushedDetail.current === searchParams.get('detail') || isSessionDialogEntry(location.state, planOrigin().from, searchParams.get('detail'))) {
       pushedDetail.current = null
       navigate(-1)
     } else {
@@ -73,12 +101,14 @@ export function DiscoverPage() {
             <button type="submit">{text('discover.searchButton')} <ArrowRight size={18} aria-hidden="true" /></button>
           </form>
           <div className="discover-examples">
-            {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
+            {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} replace to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
           </div>
         </div>
       </header>
       <div className="coast-container discover-body">
-        <div className="discover-controls__heading"><h2>{text('discover.viewLabel')}</h2><Link to="/plan">{text('discover.toPlan')} <ArrowRight size={17} aria-hidden="true" /></Link></div>
+        <div className="discover-controls__heading"><h2>{text('discover.viewLabel')}</h2><Link to="/plan" onClick={event => {
+          if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); goToPlan('/plan') }
+        }}>{text('discover.toPlan')} <ArrowRight size={17} aria-hidden="true" /></Link></div>
         <nav className="discover-views" aria-label={text('discover.viewLabel')}>
           {discoverViews.map(choice => {
             const count = countForView(choice)
@@ -92,7 +122,7 @@ export function DiscoverPage() {
           })}
         </nav>
         {view !== 'areas' && <nav className="discover-areas" aria-label={text('discover.areaLabel')}>
-          {(['all', ...areaIds] as const).map(choice => <Link key={choice} to={discoverUrl(view, choice)} aria-current={!query && area === choice ? 'page' : undefined}>
+          {(['all', ...areaIds] as const).map(choice => <Link key={choice} replace to={discoverUrl(view, choice)} aria-current={!query && area === choice ? 'page' : undefined}>
             {choice === 'all' ? text('discover.allAreas') : text(`area.${choice}`)}
           </Link>)}
         </nav>}
@@ -103,7 +133,7 @@ export function DiscoverPage() {
           <p>{text(query ? 'discover.searchEmptyBody' : 'discover.emptyBody')}</p>
           <div>
             {query ? <button type="button" onClick={() => setQuery('')}>{text('discover.clearSearch')}</button> : <>
-              {area !== 'all' && <Link to={discoverUrl(view, 'all')}>{text('discover.clearArea')} · {countLabel(countForArea('all'))}</Link>}
+              {area !== 'all' && <Link replace to={discoverUrl(view, 'all')}>{text('discover.clearArea')} · {countLabel(countForArea('all'))}</Link>}
               {discoverViews.filter(choice => choice !== view && countForView(choice) > 0).map(choice => <Link key={choice} to={discoverUrl(choice, area)}>{text(`discover.${choice}`)} · {countLabel(countForView(choice))}</Link>)}
             </>}
           </div>
@@ -118,7 +148,7 @@ export function DiscoverPage() {
                 pushedDetail.current = entry.id
                 const next = new URLSearchParams(searchParams)
                 next.set('detail', entry.id)
-                setSearchParams(next)
+                setSearchParams(next, { state: markDialogEntry(planOrigin().from, entry.id) })
               }}>
               {media ? <span className="discover-result__media">
                 <img src={media.small} srcSet={media.small + ' ' + media.smallWidth + 'w, ' + media.large + ' ' + media.width + 'w'}
@@ -136,7 +166,7 @@ export function DiscoverPage() {
           })}
         </div>}
       </div>
-      <DiscoverDetailDialog entry={activeEntry} onClose={closeDetails} trigger={triggerRef} />
+      <DiscoverDetailDialog entry={activeEntry} view={view} onClose={closeDetails} onPlanNavigate={goToPlan} trigger={triggerRef} />
     </div>
   )
 }

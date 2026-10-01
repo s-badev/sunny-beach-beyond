@@ -728,3 +728,90 @@ The author/title/license declarations for the two Commons files are confirmed; t
 | `node docs/creative-pass/verify-discover-navigation.mjs` | **0**, **92/92**, no failures. |
 
 Reviewed staging: **30 task files (5 modified,25 added)**, exact list above; no unexplained source change, no unstaged or untracked repository file left outside that selection. Git's LF→CRLF warnings are notices, not whitespace errors; no existing file was reset or reformatted to suppress them. Ignored build/package output, scratch originals and temporary Chrome profiles remain intact and excluded. The checkpoint subject is `Improve Discover photo results and accessible URL-driven details`; its hash and post-commit status are reported in the task response. This is a local work-in-progress checkpoint, not final design or publication approval. Nothing is pushed or deployed.
+
+## Contextual back navigation — 2026-10-01
+
+### Initial Git state and scope
+
+Confirmed root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `fbf9610a4797190f5478220c2ed0bf332c16ff2c`, **clean** full tracked/untracked status. Read CLAUDE.md and HANDOFF.md before implementation. Existing work and evidence are preserved. No homepage, header/logo, planVenues.ts, guide/media data or dependency changes. No reset, restore, clean, switch, push or deployment. The requested single local checkpoint is `Add contextual back links and restore navigation scroll`; use `git log -1` for its hash.
+
+### Implementation and history behavior
+
+- One real BackLink above Plan's intro, installed ArrowLeft icon, token colors, 44 px target and3 px focus outline. BG/EN text comes through useCopy. Discover supplies the parent URL **without detail**, localized view metadata, current scroll and originating card ID. BackLink derives the localized label from the validated view rather than trusting state.label. Direct/shared visits use “Открий” / “Discover” to `/discover`.
+- Origin validation rejects external/protocol-relative paths, backslashes, control characters and non-slash-prefixed strings. Scroll coordinates and card IDs are bounded/validated. Known-origin returns replace Plan with the explicit parent URL and restoration state; no blind history.back for a page return. Refresh preserves router state; Plan rhythm replacements carry it forward.
+- Dialog has ONE actual close button: current-view back arrow below1024 px, existing close/X treatment on desktop, plus Escape. Opening pushes `?detail=` with a session ownership marker. UI close or Escape pops an owned detail entry; a directly loaded URL replaces away detail. The marker survives refresh within the same tab. Detail→Plan consumes the modal entry before the single Plan push, so Plan's browser Back also lands on closed Discover.
+- Area chips, clear-area and search refinements/examples replace; view selectors and recovery-view links push; detail and Plan opens push; Plan rhythms replace. Existing records, filters, direct links and URL parameter meanings are preserved.
+- ScrollToTop uses exact history keys and a maximum100 saved session positions. POP restores previous scroll; new-page navigation goes to top/hash. Query replacements retain the viewport. Explicit Plan returns restore the source scroll and focus the card. Restoration waits through RouteTransition's exiting/entering DOM replacements without repeatedly stealing the visitor's next Tab.
+
+### Exact changed-file inventory (25 paths)
+
+Application source (9):
+
+- `src/components/navigation/BackLink.tsx`
+- `src/components/navigation/BackLink.css`
+- `src/components/navigation/ScrollToTop.tsx`
+- `src/lib/navigationContext.ts`
+- `src/components/ui/DiscoverDetailDialog.tsx`
+- `src/components/ui/DiscoverDetailDialog.css`
+- `src/pages/DiscoverPage.tsx`
+- `src/pages/PlanPage.tsx`
+- `src/i18n/copy.ts`
+
+Documentation (2): `docs/baseline.md`, `docs/HANDOFF.md`.
+
+Curated verification evidence (14), under `docs/creative-pass/`:
+
+- `browser.mjs`: optional CDP session argument for actual new-tab checks; existing callers unchanged.
+- `capture-contextual-back.mjs`
+- `verify-contextual-back.mjs`
+- `verify-contextual-back-regressions.mjs`
+- `contextual-back-verification.json`
+- `contextual-back-regressions.json`
+- Eight JPEGs listed below. No new image assets, packages, dist, browser profiles, caches or temporary output included. Those generated/ignored files remain intact outside the checkpoint.
+
+### Actual final production-preview verification
+
+Reused healthy preview process PID9840, `http://127.0.0.1:4173`; no duplicate server. An attempted strict-port startup exited1 because4173 was already occupied, then the existing process/HTTP200 were confirmed and reused. Chrome **154.0.8037.92**, headless CDP,900 px viewport height, DPR1, mobile emulation below768 px, no network/CPU throttling. Both JSON reports record actual UTC completion timestamps. These are local functional/layout checks, not Lighthouse or field CWV.
+
+| Coverage | Actual result |
+| --- | --- |
+| BG/EN ×360,390,768,1440 px | All eight profiles pass the following flows; no horizontal overflow on Plan, restored Discover or at the Plan footer. |
+| Discover→Beaches→fourth beach (Nessebar)→Plan→visible return | Exact Beaches URL, dialog closed, original scroll within2 px and exact source card focus restored. Plan starts at top; contextual label correct. |
+| Details/history | One44 px close button and correct accessible name from the actual accessibility tree; mobile arrow/desktop X breakpoint correct. UI close consumes one entry; Forward reopens and Back closes. Escape consumes detail and restores card focus. Direct detail closes with replace; refreshed session-owned detail closes with POP. |
+| Filter history | View pushes exactly one entry; four area selections, two searches and search clear retain the same history index. Back returns to the previous Areas VIEW, not a previous filter. |
+| Plan history/state | All four rhythm URL changes replace, preserving origin. Refresh retains the back link. Browser Back restores closed Discover/card/scroll; Forward restores Plan scroll. |
+| Direct/shared Plan | Direct fallback navigates to `/discover`. A real new Chrome tab opened with a shared Plan URL has no origin and uses the same fallback, staying on the site. |
+| Origin safety | Seven invalid origins rejected in each language; valid Discover origin has detail stripped and label localized despite an untrusted supplied label. |
+| Keyboard/reduced motion | Actual Tab/Shift+Tab produce a visible3 px BackLink outline; Enter returns correctly. Reduced-motion dialog has no transform and return focus works. Escape tested separately after the final fix. |
+| Legacy hash targets | `/map`→`/plan#map`, `/routes`→`/plan#routes`; useful target visible after settling, all eight profiles. This does not verify deployed HTTP redirect codes. |
+| BackToTop/footer | Hidden at top, visible beyond the first viewport, above the footer without horizontal overflow; under reduced motion clicking returns to top, hides the button and focuses the brand, all eight profiles. |
+
+**Defects found and corrected:** route transition remounts initially discarded source-card focus after returning from Plan; ScrollToTop now observes the entering root through the transition. Escape initially removed the URL but left focus on body because native cancel was not prevented; explicit Escape key handling now follows the same close/focus path as the button. The first harness also dereferenced a dialog before it existed during refresh; optional chaining fixed that wait. Assertions were retained, not weakened. Final JSON contains completed successful runs; earlier failed results are not counted as passes.
+
+Reproduce after `npm.cmd run build`, using the healthy preview on4173: `node docs/creative-pass/verify-contextual-back.mjs` and `node docs/creative-pass/verify-contextual-back-regressions.mjs`.
+
+### Genuine matching visual evidence
+
+**Eight JPEGs only**, quality75,655,443 bytes total. Before views were captured from unchanged fbf9610 production output before editing; after views show the implemented UI at matching language/viewport height900. All eight were visually inspected. The later focus/Escape fixes have no visible layout change and generated no redundant captures.
+
+- BG390 dialog: [before](creative-pass/contextual-back-before-dialog-bg-390.jpg) / [after](creative-pass/contextual-back-after-dialog-bg-390.jpg).
+- EN768 dialog: [before](creative-pass/contextual-back-before-dialog-en-768.jpg) / [after](creative-pass/contextual-back-after-dialog-en-768.jpg).
+- BG360 Plan: [before](creative-pass/contextual-back-before-plan-bg-360.jpg) / [after](creative-pass/contextual-back-after-plan-bg-360.jpg).
+- EN1440 Plan: [before](creative-pass/contextual-back-before-plan-en-1440.jpg) / [after](creative-pass/contextual-back-after-plan-en-1440.jpg).
+
+These are selected visual scenes; all eight language/width profiles were checked programmatically, not each photographed manually. Previous reports above are historical; their previous filter/rhythm history assertions must not be treated as current proof.
+
+### Final commands, limitations and local checkpoint
+
+| Command | Exit / result |
+| --- | --- |
+| `npm.cmd run build` | **0**; TypeScript/Vite8.0.14; main JS452.09 kB, gzip144.72 kB; no >500 kB warning. |
+| `npm.cmd run lint` | **0**, no errors or warnings. |
+| `git diff --check` | **0**. |
+| `git diff --cached --check` | **0** after explicit staged-file review. |
+| `node docs/creative-pass/verify-contextual-back.mjs` | **0**, **305/305**. |
+| `node docs/creative-pass/verify-contextual-back-regressions.mjs` | **0**, **56/56**. |
+
+**Unmeasured:** physical Android Back/touch hardware, screen-reader speech (AX names tested),200% browser zoom, non-Chrome browsers, unavailable-session-storage mode, deployed host/status codes, new Lighthouse and field p75 CWV. Homepage interactions, all nine legacy mappings and the earlier comprehensive result-count/media audit were not rerun in this focused task; only the two affected Plan legacy targets were rerun. No claim that historical checks cover new behavior. For a speech-output check, enable NVDA locally, open Beaches and the fourth card with Enter, confirm the dialog/back names, close with Escape, reopen and activate the example day, then Tab to BackLink and Enter; repeat BG/EN and confirm card focus on return.
+
+Reviewed selection:25 paths (9 previously tracked modifications,16 additions), with no unexplained source changes. A clean tracked/untracked tree is expected after the single local commit; final hash/status are reported in the task response. LF→CRLF notices were not suppressed by reformatting. All previously existing work, evidence and ignored output are preserved. No push/deploy. Media publication blockers remain: original local sources/owners/licenses and exact locations, including Elenite, need owner evidence; existing Commons attribution and venue verification limitations remain documented in media-credits.md and the previous baseline. No rights or Maps claims changed.

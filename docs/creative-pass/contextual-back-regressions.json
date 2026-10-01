@@ -1,0 +1,440 @@
+{
+  "checkedAt": "2026-10-01T11:15:02.130Z",
+  "settings": "Chrome154 CDP / production :4173 / height900 / DPR1 / no throttling",
+  "checks": [
+    {
+      "name": "bg/360 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "bg/360 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 81.59375,
+        "bottom": 665.71875,
+        "scroll": 2021
+      }
+    },
+    {
+      "name": "bg/360 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 81.71875,
+        "bottom": 941.25,
+        "scroll": 524
+      }
+    },
+    {
+      "name": "bg/360 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 604,
+          "bottom": 652,
+          "right": 344
+        },
+        "footerTop": 667.875,
+        "width": 360,
+        "scrollWidth": 360
+      }
+    },
+    {
+      "name": "bg/360 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "bg/390 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 81.84375,
+        "bottom": 661.59375,
+        "scroll": 1924
+      }
+    },
+    {
+      "name": "bg/390 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 81.9375,
+        "bottom": 927.90625,
+        "scroll": 479
+      }
+    },
+    {
+      "name": "bg/390 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 653,
+          "bottom": 701,
+          "right": 374
+        },
+        "footerTop": 716.75,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "bg/390 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "bg/768 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "bg/768 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 81.8125,
+        "bottom": 541.53125,
+        "scroll": 1709
+      }
+    },
+    {
+      "name": "bg/768 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 82.46875,
+        "bottom": 1018.140625,
+        "scroll": 362
+      }
+    },
+    {
+      "name": "bg/768 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754,
+          "right": 737
+        },
+        "footerTop": 769.6875,
+        "width": 768,
+        "scrollWidth": 753
+      }
+    },
+    {
+      "name": "bg/768 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "bg/1440 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 117.859375,
+        "bottom": 490.453125,
+        "scroll": 1340
+      }
+    },
+    {
+      "name": "bg/1440 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 82.25,
+        "bottom": 670.328125,
+        "scroll": 362
+      }
+    },
+    {
+      "name": "bg/1440 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754,
+          "right": 1409
+        },
+        "footerTop": 769.609375,
+        "width": 1440,
+        "scrollWidth": 1425
+      }
+    },
+    {
+      "name": "bg/1440 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "en/360 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "en/360 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 82.46875,
+        "bottom": 706.59375,
+        "scroll": 1925
+      }
+    },
+    {
+      "name": "en/360 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 82.328125,
+        "bottom": 939.53125,
+        "scroll": 469
+      }
+    },
+    {
+      "name": "en/360 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "en/360 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/360 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 653,
+          "bottom": 701,
+          "right": 344
+        },
+        "footerTop": 716.75,
+        "width": 360,
+        "scrollWidth": 360
+      }
+    },
+    {
+      "name": "en/360 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "en/390 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "en/390 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 81.671875,
+        "bottom": 692.671875,
+        "scroll": 1901
+      }
+    },
+    {
+      "name": "en/390 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 82.328125,
+        "bottom": 914.734375,
+        "scroll": 469
+      }
+    },
+    {
+      "name": "en/390 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "en/390 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/390 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 653,
+          "bottom": 701,
+          "right": 374
+        },
+        "footerTop": 716.828125,
+        "width": 390,
+        "scrollWidth": 390
+      }
+    },
+    {
+      "name": "en/390 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "en/768 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "en/768 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 83.0625,
+        "bottom": 503.625,
+        "scroll": 1678
+      }
+    },
+    {
+      "name": "en/768 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 81.71875,
+        "bottom": 1017.390625,
+        "scroll": 333
+      }
+    },
+    {
+      "name": "en/768 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "en/768 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/768 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754,
+          "right": 737
+        },
+        "footerTop": 769.78125,
+        "width": 768,
+        "scrollWidth": 753
+      }
+    },
+    {
+      "name": "en/768 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Escape closes URL detail and returns card",
+      "pass": true,
+      "evidence": {
+        "detail": null,
+        "focus": "guide-trigger-beach-nessebar"
+      }
+    },
+    {
+      "name": "en/1440 hash target map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "top": 117.859375,
+        "bottom": 490.453125,
+        "scroll": 1340
+      }
+    },
+    {
+      "name": "en/1440 hash target routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "top": 82.25,
+        "bottom": 670.328125,
+        "scroll": 362
+      }
+    },
+    {
+      "name": "en/1440 BackToTop hidden initially",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BackToTop appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BackToTop above footer/no overflow",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754,
+          "right": 1409
+        },
+        "footerTop": 769.609375,
+        "width": 1440,
+        "scrollWidth": 1425
+      }
+    },
+    {
+      "name": "en/1440 reduced BackToTop returns/hides/focuses brand",
+      "pass": true
+    }
+  ],
+  "passed": 56,
+  "failed": 0
+}

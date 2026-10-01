@@ -1,10 +1,24 @@
 # Handoff — redesign-phase3 (updated 2026-10-01)
 
+## Latest task: contextual return navigation
+
+- Root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, starting HEAD `fbf9610a4797190f5478220c2ed0bf332c16ff2c`; clean tracked/untracked tree at entry. Previous local origin tracking ref remains `80f2147`; no fetch or push in this task.
+- One local checkpoint: `Add contextual back links and restore navigation scroll`. Its exact hash is available with `git log -1`. This is a work-in-progress checkpoint, not publication approval.
+- Plan now has one localized, 44 px BackLink above its intro. Discover supplies the closed parent URL, view, scroll point and originating card. Plan refresh and rhythm replacements preserve this state; a direct/shared new-tab URL falls back to `/discover`. Same-origin slash-prefixed paths are validated; arbitrary history labels are ignored. The contextual return replaces Plan with its parent, avoiding a return-link loop.
+- Below1024 px the single dialog close button displays an arrow and current view name; desktop retains its close/X treatment. Escape uses the same explicit close path. URL-owned details consume their pushed entry, including after refresh; directly loaded details replace away `detail`. Before pushing Plan, the detail entry is consumed so browser Back returns to closed Discover.
+- Area/search refinements replace history; view changes and detail opens push; Plan rhythm tabs replace. ScrollToTop stores bounded session history positions and restores POP scroll. It waits through RouteTransition remounts before final card focus restoration; new-page pushes go to top or the hash target.
+- Final production tests: **305/305** contextual navigation assertions plus **56/56** Escape/hash/BackToTop regressions; BG/EN ×360,390,768,1440 px. Build, lint, working and staged diff whitespace checks exit0. Settings, exact changed files, eight JPEG paths and commands are in baseline.md, “Contextual back navigation — 2026-10-01”.
+- Evidence: [navigation report](creative-pass/contextual-back-verification.json), [regression report](creative-pass/contextual-back-regressions.json). Eight compressed screenshots, four genuine before/after pairs, all visually inspected. No additional captures from the regression run.
+- Homepage source, header/logo, `planVenues.ts`, destination/media data and dependencies remain unchanged. Previous Discover evidence below is historical: its old filter/rhythm push behavior does not prove the revised history semantics.
+- Unmeasured: physical Android Back/touch hardware, screen-reader speech,200% zoom, non-Chrome engines, deployed redirects, Lighthouse/field CWV. Current tests use real Chrome history and an actual new tab, not Android hardware. Media/venue publication blockers below remain unchanged.
+
+## Previous checkpoint (historical context)
+
 ## Git and scope
 
 - Verified repository: `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`.
 - Branch: `redesign-phase3`; starting HEAD and local origin tracking ref: `80f214702c3fe6bcb0dcb165dfb203201a7058b9` (“Add Plan \"A drink in the area\" venues and fix rhythm motion”). The working tree was clean at task entry.
-- This task is recorded in **one local commit** with subject `Improve Discover photo results and accessible URL-driven details`. Use `git log -1` for its hash. No push or deployment is authorized or performed.
+- The previous task is recorded in local commit `fbf9610a4797190f5478220c2ed0bf332c16ff2c`, subject `Improve Discover photo results and accessible URL-driven details`. It was not pushed or deployed.
 - Only Discover, its new components/media/copy, verification evidence and these reports changed. Plan, planVenues.ts, Home, shared GuidePages.css, guide records, legacy mappings and VISION.md were preserved.
 - The missing D1–D6 documentation was explicitly waived for this Discover task by the owner. No placeholder decisions were invented.
 

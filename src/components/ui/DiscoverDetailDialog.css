@@ -6,6 +6,8 @@
 .discover-dialog__bar > span { font-size: .8125rem; }
 .discover-dialog__close { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 8px 0 8px 8px; border: 0; background: transparent; color: var(--cream-50); font: inherit; font-size: .8125rem; cursor: pointer; }
 .discover-dialog__close svg { flex: 0 0 auto; }
+.discover-dialog__desktop-close { display: inline-flex; align-items: center; gap: 8px; }
+.discover-dialog__return { display: none; }
 .discover-dialog__media { margin: 0; }
 .discover-dialog__media img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
 .discover-dialog__media figcaption { display: grid; gap: 6px; padding: 12px 24px 0; color: var(--navy-800); font-size: .75rem; line-height: 1.6; }
@@ -23,6 +25,11 @@
 .discover-dialog :is(a, button):focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
 .discover-dialog__bar button:focus-visible, .discover-dialog__plan:focus-visible { outline-color: var(--gold-500); }
 @media (min-width: 1024px) { .discover-dialog__panel { width: min(620px, 100%); } }
+@media (max-width: 1023px) {
+  .discover-dialog__desktop-close { display: none; }
+  .discover-dialog__return { display: inline-flex; align-items: center; gap: 10px; }
+  .discover-dialog__close { order: -1; padding: 8px 8px 8px 0; }
+}
 @media (max-width: 767px) {
   .discover-dialog__copy { padding-inline: 20px; }
   .discover-dialog__media figcaption { padding-inline: 20px; }

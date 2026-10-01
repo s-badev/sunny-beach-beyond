@@ -1,14 +1,14 @@
 import { useAnimate } from 'framer-motion'
-import { ArrowRight, Compass, X } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Compass, X } from 'lucide-react'
 import { useEffect, useState, useSyncExternalStore, type RefObject } from 'react'
 import { Link } from 'react-router-dom'
 import { mediaForEntry } from '../../data/discoverMedia'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
-import { entryTitle, localize, type DiscoverEntry } from '../../lib/guideContent'
+import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import './DiscoverDetailDialog.css'
 
-type Props = { entry: DiscoverEntry | null; onClose: () => void; trigger: RefObject<HTMLElement | null> }
+type Props = { entry: DiscoverEntry | null; view: DiscoverView; onClose: () => void; onPlanNavigate: (to: string, focusId?: string) => void; trigger: RefObject<HTMLElement | null> }
 
 const reducedMotionQuery = '(prefers-reduced-motion: reduce)'
 function subscribeToMotionPreference(update: () => void) {
@@ -18,7 +18,7 @@ function subscribeToMotionPreference(update: () => void) {
 }
 const readMotionPreference = () => window.matchMedia(reducedMotionQuery).matches
 
-export function DiscoverDetailDialog({ entry, onClose, trigger }: Props) {
+export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, trigger }: Props) {
   const [scope, animate] = useAnimate<HTMLDialogElement>()
   const [visibleEntry, setVisibleEntry] = useState(entry)
   if (entry && entry !== visibleEntry) setVisibleEntry(entry)
@@ -107,6 +107,7 @@ export function DiscoverDetailDialog({ entry, onClose, trigger }: Props) {
     <dialog ref={scope} className="discover-dialog" aria-labelledby="discover-dialog-title" data-no-translate
       onCancel={event => { event.preventDefault(); onClose() }}
       onKeyDown={event => {
+        if (event.key === 'Escape') { event.preventDefault(); onClose(); return }
         if (event.key !== 'Tab') return
         const controls = [...event.currentTarget.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], [tabindex="0"]')]
         const first = controls[0]
@@ -119,8 +120,9 @@ export function DiscoverDetailDialog({ entry, onClose, trigger }: Props) {
       <section className="discover-dialog__panel">
         <div className="discover-dialog__bar">
           <span>{visibleEntry?.areaId ? text(`area.${visibleEntry.areaId}`) : text('discover.night')}</span>
-          <button type="button" className="discover-dialog__close" onClick={onClose} aria-label={text('discover.closeDetails')}>
-            {text('discover.closeDetails')} <X size={20} aria-hidden="true" />
+          <button type="button" className="discover-dialog__close" onClick={onClose}>
+            <span className="discover-dialog__desktop-close">{text('discover.closeDetails')} <X size={20} aria-hidden="true" /></span>
+            <span className="discover-dialog__return"><ArrowLeft size={20} aria-hidden="true" /><span className="discover-sr-only">{text('nav.backTo')} </span>{text(`discover.${view}`)}</span>
           </button>
         </div>
         {media ? <figure className="discover-dialog__media">
@@ -142,7 +144,11 @@ export function DiscoverDetailDialog({ entry, onClose, trigger }: Props) {
               <ul>{visibleEntry.areaStory.activities.map(activity => <li key={activity.en}>{localize(activity, language)}</li>)}</ul>
               <p><strong>{text('discover.goodFor')}:</strong> {localize(visibleEntry.areaStory.forWhom, language)}</p>
             </>}
-            <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>
+            <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
+              if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
+                event.preventDefault(); onPlanNavigate(`/plan?rhythm=${rhythm}`, visibleEntry ? `guide-trigger-${visibleEntry.id}` : undefined)
+              }
+            }}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>
           </>}
         </div>
       </section>

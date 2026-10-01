@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useAnimate, useReducedMotion } from 'framer-motion'
 import { useEffect, useRef } from 'react'
-import { Link, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useSearchParams } from 'react-router-dom'
+import { BackLink } from '../components/navigation/BackLink'
 import { areaStories } from '../data/areaStories'
 import { planVenues } from '../data/planVenues'
 import { useCopy } from '../i18n/useCopy'
@@ -12,6 +13,7 @@ import './GuidePages.css'
 
 export function PlanPage() {
   const [searchParams] = useSearchParams()
+  const location = useLocation()
   const { language } = useLanguage()
   const text = useCopy()
   const reducedMotion = useReducedMotion()
@@ -37,6 +39,7 @@ export function PlanPage() {
 
   return (
     <div ref={scope} className="guide-page guide-page--plan" data-page-path="/plan" data-no-translate>
+      <BackLink />
       <header className="guide-page__intro">
         <div className="coast-container guide-page__intro-layout">
           <div>
@@ -50,7 +53,7 @@ export function PlanPage() {
         <p className="guide-page__label">{text('plan.rhythmLabel')}</p>
         <nav id="rhythm" tabIndex={-1} className="guide-page__tabs guide-page__tabs--rhythm" aria-label={text('plan.rhythmLabel')}>
           {planRhythms.map((choice, index) => (
-            <Link key={choice} className="guide-page__tab" to={`/plan?rhythm=${choice}`} aria-current={choice === rhythm ? 'page' : undefined}>
+            <Link key={choice} className="guide-page__tab" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}>
               <span className="guide-page__tab-index" aria-hidden="true">{String(index + 1).padStart(2, '0')}</span>
               {text(`plan.${choice}` as CopyKey)}
             </Link>
