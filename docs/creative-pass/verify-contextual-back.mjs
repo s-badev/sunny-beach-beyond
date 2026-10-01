@@ -136,6 +136,6 @@ try {
 } catch(e){check('harness completion',false,String(e.stack||e))}
 finally {
   const report={checkedAt:new Date().toISOString(),settings:'Chrome CDP / production preview :4173 / DPR1 / viewport height900 / no CPU or network throttling',checks,passed:checks.filter(c=>c.pass).length,failed:checks.filter(c=>!c.pass).length,unmeasured:['physical Android Back','physical touch device','screen reader speech output','200% browser zoom','non-Chrome engines','deployed host','Lighthouse or field CWV']}
-  fs.writeFileSync(path.join(out,'contextual-back-verification.json'),JSON.stringify(report,null,2)+'\n')
+  fs.writeFileSync(path.join(out,process.env.SUNNY_VERIFY_REPORT || 'contextual-back-verification.json'),JSON.stringify(report,null,2)+'\n')
   console.log(`${report.passed}/${checks.length} passed`);b.close();if(report.failed)process.exitCode=1
 }

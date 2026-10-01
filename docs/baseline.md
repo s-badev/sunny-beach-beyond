@@ -910,3 +910,107 @@ Reproduce: build, reuse preview4173, run `node docs/creative-pass/verify-index-c
 **Unmeasured in this task:** screen-reader speech, physical touch/Android hardware,200% zoom, non-Chrome engines, reduced-motion rerun, full previous filter/browser Back/Forward/new-tab safety suite, all nine legacy mappings, mobile-menu/BackToTop interaction rerun, deployed host/status codes, Maps search results/current venue operation, Lighthouse/field p75 CWV. None are represented as newly passed; prior evidence remains historical. Keyboard selection/return, refresh and Plan replace indices were actually rerun as recorded above.
 
 Reviewed checkpoint selection:20 files (10 modified tracked,10 additions); no unexplained or unrelated change. Expected post-commit tracked/untracked status is clean; exact hash/status reported in the task response. Ignored dist/packages/Chrome profiles remain intact and excluded. Single local checkpoint subject `Remove decorative indices and refine venue layout and beach length`; no push/deploy. Existing media-rights/location and KIMBO/Maps-search uncertainties remain documented; public release still requires owner/source/license evidence, including Elenite. No photograph or venue was reverified or relicensed.
+
+## Discover media slots and compact details —2026-10-01
+
+### Scope and actual Git entry
+
+Confirmed root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD **f18fc85c53584e5c3432237c112eebb467459f6c**, `Add sharp as a devDependency for the media pipeline`. This differs from the previously reported ce0aaa2: Sharp0.35.5 was already installed and committed before this continuation. The task began with no pre-existing tracked/untracked changes; resumed files/captures were this task's own incomplete work and were preserved. No CRLF-only source was broadly reformatted. No new dependency, image download, reset/restore/clean, branch switch, push or deployment.
+
+Homepage, Plan, planVenues.ts, App/routes, BackLink/navigationContext/ScrollToTop source remain untouched. `guideContent.ts` changes only the requested Discover late-food detail BG/EN; no guide/venue/itinerary record is deleted. The current explicit task supersedes the older portrait-card/compass/status-caption descriptions in VISION and historical baseline evidence.
+
+### Implemented
+
+- All Beaches/Places/Evening cards use a reserved3:2 MediaSlot, one whole-card button, title/short description/Details arrow. Existing photographs only for related subjects; no daytime aerial for food/nightlife or exact pier photograph. Place North/Central reuse their corresponding regional beach photos; Old Nessebar/marina/Elenite reuse existing related area images. Other slots use original navy-on-cream nautical contours at8% opacity and a small Lucide subject icon, aria-hidden. Hover/focus zoom1.025; reduced motion removes zoom/animation.
+- Count1 is centered/capped960 px and horizontal at>=768;2 balanced;3 three columns at>=1024;4 two by two; larger counts use responsive grids. A single last-row item spans the grid horizontally at tablet/desktop; mobile is a vertical list. Zero keeps recovery links without an image slot. Actual guide counts are preserved, not padded with records.
+- Evening has a navy band/cream text/gold label. Browser-calculated contrast: label **6.153:1**, title/summary/action **13.944:1**, on the actual computed solid background; no new palette.
+- Areas use a substantial drawer; short records use a compact native dialog. Photo/placeholder header capped220 px; close bar and Plan action outside the internal content scroller. Late-food has one paragraph of the exact owner's general-category guidance, no generic lead/filler or named-venue opening claim. Close remains44 px, desktop X/mobile current-view arrow, one visible mechanism; Escape, focus trap, exact trigger return and page lock retained.
+- Removed visible regional/unverified captions and unused keys/markup/styles. Did not relocate them into badges/tooltips. Accurate regional alt and `kind`/rights/location metadata remain. Both Commons authors/exact titles/source/license4.0 credits survive in dialogs with localized cropped/resized/WebP note. Other local images' licenses remain unverified; no known attribution line was removed. Public release is still blocked pending owner evidence.
+- Search placeholder now exact BG “Тих плаж, Стария Несебър, вечер…” / EN “Quiet beach, Old Nessebar, evening…”. Mobile search uses a full-width input and second-row submit button so the entire hint fits.
+- Framer useAnimate: results opacity.72→1/y8→0 over200 ms; dialog220 ms; photo onLoad fade220 ms. Route content never fades wholesale. Results/dialog animations were sampled as actual frames, ending at opacity1, not inferred from initial props. Live/fresh reduced motion is immediate; rapid area changes settle on the last selection.
+
+### Photo intake
+
+**35 slots**, derived from real data:4 Areas +6 Beaches +7 Places +4 Evening +7 named venue reserves +7 venue-type reserves.15 Discover legacy photos;6 Discover placeholders;14 reserved placeholders. Availability is not license clearance. [MEDIA-SLOTS.md](MEDIA-SLOTS.md) provides every filename/subject/kind/3:2/1600 px minimum/status; [media-src/README.md](../media-src/README.md) provides owner steps and limitations.
+
+`media:slots` prints the table/unmatched files. `media:sync` matches case-insensitive basenames, suggests nearest IDs for misses, holds missing/invalid credits without publication, warns on small/portrait sources, strips metadata, centre-crops and encodes WebP640/960/1280/1600 without enlargement where allowed. Explicit intrinsic dimensions/static imports go into the generated TS manifest. Processed originals move to ignored local originals; collisions/previous published slots are held for review. `media:check` validates published slot/credits/kind/alt, asset set/dimensions/aspect/metadata. Errors return nonzero. A partial IO failure may leave new derivative files for manual review; the next sync's preflight check blocks further publishing. No existing source/asset is silently overwritten.
+
+CSV is tracked; inbox/originals ignored. Required CC attribution links the declared license family/version (supply precise version/source conditions for future imports); derivatives retain the declaration, not a new application license. Generated metadata explicitly says owner declaration/rights and exact location not independently verified; processing date is not a primary-source check. Illustrative **named** venue slots get a localized corner label; actual/regional have none. Plan does not consume venue reserves.
+
+**Synthetic end-to-end self-test:26/26, exit0** — [report](creative-pass/media-self-test.json), [script](../scripts/media-self-test.mjs), Node24.13.1/Sharp0.35.5. Real slot with uppercase.PNG, fake own-work row; four explicit WebPs640/960/1280/1600, no EXIF; unknown file retained with three suggestions, missing-row file HELD and unchanged; production build0; card/dialog actually deliver photo, correct BG/EN alt and four responsive descriptors at360/1440. Card geometry atEN390 remained **348×232 px** before/after. No field CLS is inferred. Temporary original, derivatives, fake row and manifest entry were removed; CSV/manifest restored **byte-for-byte** and final media:check confirms0 published imports/0 new assets. Existing legacy assets stay in their separately audited metadata.
+
+Test harness fixes, without weakened assertions: first missing photos directory created; Sharp file caching disabled to release Windows handles; srcset descriptors parsed correctly because Vite inlined the small synthetic WebPs as data URLs containing commas. Initial compilation found a nonexistent Cocktail icon (replaced with installed Martini) and lint rejected direct hook-ref style mutation (replaced by zero-duration reduced-motion useAnimate). Browser measurement distinguishes desktop client width from scrollbar-inclusive innerWidth, waits for preparatory Tab/Shift+Tab native smooth scrolling to settle, and checks the internal scroll's actual maximum rather than requiring overflow when long content already fits. These failed preliminary runs are not reported as final passes.
+
+### Actual production verification
+
+Chrome **154.0.8037.92**, headless CDP using existing browser.mjs; production Vite preview `http://127.0.0.1:4173` in separate running session; DPR1, height900, viewport360/390/768/1440/1920, mobile metrics below768, no CPU/network throttling. The old preview was unavailable; its listener/process were checked before starting exactly one replacement. Full matrix completion **2026-10-01T13:28:31.719Z**.
+
+| Check | Actual result |
+|---|---|
+| BG/EN ×five widths; Beaches/Places/Evening | **952/952** [matrix](creative-pass/discover-slots-verification.json), exit0. Includes counts/one whole-card control/appropriate photos/placeholders/fixed3:2/visible focus/no horizontal overflow. |
+| Counts0–8 | Real0/1/2/3/4/6/7 URL states;1–8 DOM fixtures cloned from real cards, tested across all ten profiles. Mobile vertical, balanced2/desktop3/2x2four/full-width horizontal orphan. Fixtures test CSS, not invented guide records or live eight-result content. |
+| First result and long/short details | Keyboard Enter opens immediately within viewport; Plan action/44 px close visible without scrolling; body lock/position, trap, Escape and exact card focus return pass. Compact late-food text exact/no filler; long drawer reaches internal scroll bottom while close/action stay fixed, including content-fitting cases. |
+| Media/licensing | No removed visible captions/compass blocks; appropriate5 Place photos,2 Place placeholders, all4 Evening placeholders; both Commons credit lines author/title/license/edit note visible at all ten profiles. |
+| Search/URL/history | Exact hint's canvas-measured text fits input. View push, area/search replace, Back skips refinements to previous view, Forward latest state, detail Back/Forward/refresh, direct-detail replace close and mobile arrow all pass. |
+| Motion/reduced motion | Recorded intermediate/result/detail frames and settled opacity1; rapid filter changes settle latest. Live reduced motion plus ten fresh profiles show immediate dialog/focus return with no running animations. Actual image-fade frame sampling was not performed; onLoad code and reduced-motion path inspected. |
+| Contextual navigation retained | **305/305**, exit0, reused [script](creative-pass/verify-contextual-back.mjs) with separate [new report](creative-pass/discover-slots-contextual-back.json); BG/EN360/390/768/1440. Detail→Plan consumes modal entry, one Plan push, refresh/rhythm replace origin, BackLink/POP restores card/scroll, direct/shared new-tab fallback stays on site, unsafe origins rejected. |
+| Further regressions | **100/100**, exit0, [report](creative-pass/discover-slots-regressions.json). All ten profiles: BackToTop absent initially, appears beyond first viewport, remains above footer, returns and hides, reduced motion focuses brand; contrast/no overflow/contextual return. Mobile menu/Escape/focus and actual CDP touch activation tested at360/390 (emulation, not physical devices). All nine local legacy mappings checked in BG/EN390; does not establish deployed HTTP status codes. |
+
+### Exact changed files (42)
+
+Application (13):
+
+- `src/pages/DiscoverPage.tsx`
+- `src/pages/DiscoverPage.css`
+- `src/components/ui/DiscoverDetailDialog.tsx`
+- `src/components/ui/DiscoverDetailDialog.css`
+- `src/components/ui/MediaSlot.tsx`
+- `src/components/ui/MediaSlot.css`
+- `src/components/ui/useMotionPreference.ts`
+- `src/data/discoverMedia.ts`
+- `src/data/mediaSlots.ts`
+- `src/data/mediaTypes.ts`
+- `src/data/mediaManifest.generated.ts`
+- `src/i18n/copy.ts`
+- `src/lib/guideContent.ts`
+
+Configuration/intake (7): `.gitignore`, `package.json`, `scripts/media.mjs`, `scripts/media-loader.mjs`, `scripts/media-self-test.mjs`, `media-src/README.md`, `media-src/credits.csv`. package-lock.json unchanged; no new dependency.
+
+Project documentation (4): `docs/baseline.md`, `docs/HANDOFF.md`, `docs/media-credits.md`, `docs/MEDIA-SLOTS.md`.
+
+Verification scripts (4): `docs/creative-pass/capture-discover-slots.mjs`, `docs/creative-pass/verify-discover-slots.mjs`, `docs/creative-pass/verify-discover-slots-regressions.mjs`, `docs/creative-pass/verify-contextual-back.mjs` (only optional report filename, preserving old evidence).
+
+Reports (4): `docs/creative-pass/discover-slots-verification.json`, `docs/creative-pass/discover-slots-contextual-back.json`, `docs/creative-pass/discover-slots-regressions.json`, `docs/creative-pass/media-self-test.json`.
+
+### Visually inspected genuine matching evidence (10 JPEGs)
+
+900 px height, quality70, **786,132 bytes total**. All ten files opened and visually inspected. Matching routes/languages/viewports and results alignment; late-food shows the intentional change from full-height to compact overlay. These selected scenes do not constitute manual visual review of every count/profile.
+
+| Scene | Before | After |
+|---|---|---|
+| Places EN1440 | [before](creative-pass/discover-slots-before-places-en-1440.jpg) | [after](creative-pass/discover-slots-after-places-en-1440.jpg) |
+| Evening BG390 | [before](creative-pass/discover-slots-before-evening-bg-390.jpg) | [after](creative-pass/discover-slots-after-evening-bg-390.jpg) |
+| Late-food EN360 | [before](creative-pass/discover-slots-before-late-food-en-360.jpg) | [after](creative-pass/discover-slots-after-late-food-en-360.jpg) |
+| Beaches BG768 | [before](creative-pass/discover-slots-before-beaches-bg-768.jpg) | [after](creative-pass/discover-slots-after-beaches-bg-768.jpg) |
+| Search EN1920 | [before](creative-pass/discover-slots-before-search-en-1920.jpg) | [after](creative-pass/discover-slots-after-search-en-1920.jpg) |
+
+### Final checks, reproducibility and release limits
+
+| Command | Actual final exit / result |
+|---|---|
+| `npm.cmd run build` | **0** after final synthetic cleanup; TypeScript/Vite8.0.14,2223 modules; main451.75 kB/gzip144.73 kB, Discover18.34 kB/gzip6.54 kB; no >500 kB warning. |
+| `npm.cmd run lint` | **0**, no errors/warnings. |
+| `git diff --check` | **0**. |
+| `git diff --cached --check` | **0**, reviewed explicit selection. |
+| `npm.cmd run media:slots` | **0**,35 slots/unmatched inbox empty. |
+| `npm.cmd run media:check` | **0**,0 imported entries/assets after cleanup; legacy images separately audited. |
+| Three browser scripts | **0**,952/952 +305/305 +100/100. |
+| `node scripts/media-self-test.mjs` | **0**,26/26; includes synthetic build0 and media:sync/check0. |
+
+Reproduce: build; reuse/start one preview4173; run `node docs/creative-pass/verify-discover-slots.mjs`, `node docs/creative-pass/verify-discover-slots-regressions.mjs`; set `SUNNY_VERIFY_REPORT=discover-slots-contextual-back.json` before `node docs/creative-pass/verify-contextual-back.mjs` to preserve historical report. Capture script `after` writes only the same five final filenames; **before images are historical genuine captures and must not be overwritten using current code**. The self-test modifies only its synthetic fixtures and exact CSV/manifest snapshots; afterward rebuild normal preview to remove temporary production references.
+
+**Unmeasured:** screen-reader speech, physical touch/Android Back,200% browser zoom, non-Chrome engines, exhaustive manual screenshot review, new Lighthouse/field p75 CWV, deployed host/redirect status codes, new primary-source/photographer/independent geolocation/license verification, current Maps results/venue operation. Portrait/small-source/IO-error/previous-published-slot replacement and different license-family import branches were inspected in code, not exercised in the synthetic run. Safe-area CSS is present; physical notches/keyboards were not tested. Named-venue illustrative tag is implemented in MediaSlot but Plan intentionally does not use it; no live venue-photo tag screenshot/interaction test. No claim that a future owner-supplied crop or alt text is already approved.
+
+**Public release remains blocked** by unverified old local media source/author/license/location claims, including Elenite, hero and favicon. Both Commons derivatives retain their recorded CC BY-SA4.0 terms/credits, not a new license. Owner must provide missing evidence; removing status captions does not clear rights. KIMBO/current-operation/exact Maps-pin uncertainties remain. No Phase6, homepage/Plan redesign, GSAP or new content.
+
+Reviewed explicit checkpoint selection:42 related files (13 tracked modifications,29 additions), no unexplained/unrelated change. Ignored dist/node_modules/Chrome temporary profiles/local inbox/originals remain excluded and intact, except expressly authorized removal of this task's own synthetic fixtures. All referenced current evidence is selected for the commit; historical evidence remains in prior commits. One local commit subject `Refine Discover photo slots and compact details with media intake`; exact hash/post-commit status reported to owner. This is work in progress, not publication approval. Expected post-commit tracked/untracked state is clean; no push or deployment.

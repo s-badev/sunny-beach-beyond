@@ -1,8 +1,12 @@
-import { ArrowRight, Compass, Search } from 'lucide-react'
+import { ArrowRight, Search } from 'lucide-react'
+import { useAnimate } from 'framer-motion'
 import { useEffect, useRef } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
-import { discoverHero, mediaForEntry } from '../data/discoverMedia'
+import { discoverHero, mediaForEntry, subjectForEntry } from '../data/discoverMedia'
+import { slotIdForEntry } from '../data/mediaSlots'
+import { MediaSlot } from '../components/ui/MediaSlot'
+import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverView } from '../lib/guideContent'
@@ -20,6 +24,8 @@ function discoverUrl(view: DiscoverView, area: AreaId | 'all') {
 const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places: areaMedia.nessebar, night: rhythmMedia.night }
 
 export function DiscoverPage() {
+  const [resultsScope, animateResults] = useAnimate<HTMLDivElement>()
+  const reducedMotion = useMotionPreference()
   const [searchParams, setSearchParams] = useSearchParams()
   const navigate = useNavigate()
   const location = useLocation()
@@ -33,6 +39,16 @@ export function DiscoverPage() {
   const query = searchParams.get('q')?.trim() ?? ''
   const results = query ? searchGuideEntries(query) : discoverEntries.filter(entry => entry.view === view && (area === 'all' || entry.areaId === area))
   const activeEntry = results.find(entry => entry.id === searchParams.get('detail')) ?? null
+  const resultsKey = `${view}|${area}|${query}|${results.map(entry => entry.id).join(',')}`
+  useEffect(() => {
+    if (!resultsScope.current) return
+    if (reducedMotion) {
+      animateResults(resultsScope.current, { opacity: 1, y: 0 }, { duration: 0 })
+      return
+    }
+    const controls = animateResults(resultsScope.current, { opacity: [.72, 1], y: [8, 0] }, { duration: .2 })
+    return () => controls.complete()
+  }, [resultsKey, reducedMotion, resultsScope, animateResults])
   const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice && (area === 'all' || entry.areaId === area)).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
@@ -137,11 +153,11 @@ export function DiscoverPage() {
               {discoverViews.filter(choice => choice !== view && countForView(choice) > 0).map(choice => <Link key={choice} to={discoverUrl(choice, area)}>{text(`discover.${choice}`)} · {countLabel(countForView(choice))}</Link>)}
             </>}
           </div>
-        </section> : <div className="discover-results" data-count={results.length} data-view={query ? 'search' : view}>
+        </section> : <div ref={resultsScope} className="discover-results" data-count={results.length} data-view={query ? 'search' : view}>
           {results.map(entry => {
             const title = entryTitle(entry, language)
             const media = mediaForEntry(entry)
-            return <button key={entry.id} type="button" id={'guide-trigger-' + entry.id} className={'discover-result' + (media ? '' : ' discover-result--text')}
+            return <button key={entry.id} type="button" id={'guide-trigger-' + entry.id} className="discover-result"
               aria-label={text('discover.details') + ': ' + title} aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
               onClick={event => {
                 triggerRef.current = event.currentTarget
@@ -150,12 +166,8 @@ export function DiscoverPage() {
                 next.set('detail', entry.id)
                 setSearchParams(next, { state: markDialogEntry(planOrigin().from, entry.id) })
               }}>
-              {media ? <span className="discover-result__media">
-                <img src={media.small} srcSet={media.small + ' ' + media.smallWidth + 'w, ' + media.large + ' ' + media.width + 'w'}
-                  sizes={results.length === 1 ? '(min-width: 768px) 500px, calc(100vw - 40px)' : '(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)'}
-                  width={media.width} height={media.height} loading="lazy" alt={text(media.altKey)} />
-                <span className="discover-result__caption">{text(media.captionKey)}</span>
-              </span> : <span className="discover-result__symbol" aria-hidden="true"><Compass size={40} strokeWidth={1} /></span>}
+              <span className="discover-result__media"><MediaSlot media={media} subject={subjectForEntry(entry)} slotId={slotIdForEntry(entry)}
+                sizes={results.length === 1 ? '(min-width: 768px) 480px, calc(100vw - 40px)' : '(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)'} /></span>
               <span className="discover-result__body">
                 {(area === 'all' || view === 'areas' || query) && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}
                 <span className="discover-result__title" role="heading" aria-level={2}>{title}</span>

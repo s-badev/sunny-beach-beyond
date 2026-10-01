@@ -1,0 +1,728 @@
+{
+  "date": "2026-10-01T13:30:23.205Z",
+  "settings": "production preview4173; existing Chrome CDP; DPR1/height900/no throttling; emulated touch only, not hardware",
+  "checks": [
+    {
+      "name": "bg/360 mobile menu expands",
+      "pass": true
+    },
+    {
+      "name": "bg/360 menu Escape/focus",
+      "pass": true
+    },
+    {
+      "name": "bg/360 emulated touch opens details",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 652,
+        "footer": 667.140625,
+        "height": 48,
+        "right": 344,
+        "width": 360
+      }
+    },
+    {
+      "name": "bg/360 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "bg/360 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "bg/360 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "bg/360 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/390 mobile menu expands",
+      "pass": true
+    },
+    {
+      "name": "bg/390 menu Escape/focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390 emulated touch opens details",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 701,
+        "footer": 716.765625,
+        "height": 48,
+        "right": 374,
+        "width": 390
+      }
+    },
+    {
+      "name": "bg/390 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "bg/390 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 754,
+        "footer": 769.984375,
+        "height": 48,
+        "right": 737,
+        "width": 768
+      }
+    },
+    {
+      "name": "bg/768 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "bg/768 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "bg/768 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "bg/768 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 754,
+        "footer": 769.515625,
+        "height": 48,
+        "right": 1409,
+        "width": 1440
+      }
+    },
+    {
+      "name": "bg/1440 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "bg/1440 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 754,
+        "footer": 769.484375,
+        "height": 48,
+        "right": 1889,
+        "width": 1920
+      }
+    },
+    {
+      "name": "bg/1920 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "bg/1920 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/360 mobile menu expands",
+      "pass": true
+    },
+    {
+      "name": "en/360 menu Escape/focus",
+      "pass": true
+    },
+    {
+      "name": "en/360 emulated touch opens details",
+      "pass": true
+    },
+    {
+      "name": "en/360 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "en/360 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/360 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 701,
+        "footer": 716.78125,
+        "height": 48,
+        "right": 344,
+        "width": 360
+      }
+    },
+    {
+      "name": "en/360 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "en/360 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "en/360 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "en/360 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/390 mobile menu expands",
+      "pass": true
+    },
+    {
+      "name": "en/390 menu Escape/focus",
+      "pass": true
+    },
+    {
+      "name": "en/390 emulated touch opens details",
+      "pass": true
+    },
+    {
+      "name": "en/390 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "en/390 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/390 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 701,
+        "footer": 716.953125,
+        "height": 48,
+        "right": 374,
+        "width": 390
+      }
+    },
+    {
+      "name": "en/390 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "en/390 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "en/390 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "en/390 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/768 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "en/768 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/768 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 754,
+        "footer": 769.640625,
+        "height": 48,
+        "right": 737,
+        "width": 768
+      }
+    },
+    {
+      "name": "en/768 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "en/768 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "en/768 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "en/768 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 754,
+        "footer": 770.09375,
+        "height": 48,
+        "right": 1409,
+        "width": 1440
+      }
+    },
+    {
+      "name": "en/1440 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "en/1440 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "en/1440 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1920 BTT hidden before scrolling",
+      "pass": true
+    },
+    {
+      "name": "en/1920 BTT appears beyond viewport",
+      "pass": true
+    },
+    {
+      "name": "en/1920 BTT footer spacing/44px",
+      "pass": true,
+      "evidence": {
+        "bottom": 754,
+        "footer": 770.0625,
+        "height": 48,
+        "right": 1889,
+        "width": 1920
+      }
+    },
+    {
+      "name": "en/1920 reduced BTT instant/brand focus",
+      "pass": true
+    },
+    {
+      "name": "en/1920 evening text contrast AA",
+      "pass": true,
+      "evidence": [
+        {
+          "selector": ".discover-result__label",
+          "ratio": 6.153170891770157
+        },
+        {
+          "selector": ".discover-result__title",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__summary",
+          "ratio": 13.943751428400724
+        },
+        {
+          "selector": ".discover-result__action",
+          "ratio": 13.943751428400724
+        }
+      ]
+    },
+    {
+      "name": "en/1920 Plan contextual link retained",
+      "pass": true
+    },
+    {
+      "name": "en/1920 Plan return focus/closed details/no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg local legacy /vibes",
+      "pass": true,
+      "evidence": {
+        "expected": "/#rhythm",
+        "actual": "/#rhythm"
+      }
+    },
+    {
+      "name": "bg local legacy /areas",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=areas",
+        "actual": "/discover?view=areas"
+      }
+    },
+    {
+      "name": "bg local legacy /beaches",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=beaches",
+        "actual": "/discover?view=beaches"
+      }
+    },
+    {
+      "name": "bg local legacy /nightlife",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=night",
+        "actual": "/discover?view=night"
+      }
+    },
+    {
+      "name": "bg local legacy /notes",
+      "pass": true,
+      "evidence": {
+        "expected": "/plan#tips",
+        "actual": "/plan#tips"
+      }
+    },
+    {
+      "name": "bg local legacy /map",
+      "pass": true,
+      "evidence": {
+        "expected": "/plan#map",
+        "actual": "/plan#map"
+      }
+    },
+    {
+      "name": "bg local legacy /places",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=places",
+        "actual": "/discover?view=places"
+      }
+    },
+    {
+      "name": "bg local legacy /routes",
+      "pass": true,
+      "evidence": {
+        "expected": "/plan#routes",
+        "actual": "/plan#routes"
+      }
+    },
+    {
+      "name": "bg local legacy /archive",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=areas&area=nessebar",
+        "actual": "/discover?view=areas&area=nessebar"
+      }
+    },
+    {
+      "name": "en local legacy /vibes",
+      "pass": true,
+      "evidence": {
+        "expected": "/#rhythm",
+        "actual": "/#rhythm"
+      }
+    },
+    {
+      "name": "en local legacy /areas",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=areas",
+        "actual": "/discover?view=areas"
+      }
+    },
+    {
+      "name": "en local legacy /beaches",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=beaches",
+        "actual": "/discover?view=beaches"
+      }
+    },
+    {
+      "name": "en local legacy /nightlife",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=night",
+        "actual": "/discover?view=night"
+      }
+    },
+    {
+      "name": "en local legacy /notes",
+      "pass": true,
+      "evidence": {
+        "expected": "/plan#tips",
+        "actual": "/plan#tips"
+      }
+    },
+    {
+      "name": "en local legacy /map",
+      "pass": true,
+      "evidence": {
+        "expected": "/plan#map",
+        "actual": "/plan#map"
+      }
+    },
+    {
+      "name": "en local legacy /places",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=places",
+        "actual": "/discover?view=places"
+      }
+    },
+    {
+      "name": "en local legacy /routes",
+      "pass": true,
+      "evidence": {
+        "expected": "/plan#routes",
+        "actual": "/plan#routes"
+      }
+    },
+    {
+      "name": "en local legacy /archive",
+      "pass": true,
+      "evidence": {
+        "expected": "/discover?view=areas&area=nessebar",
+        "actual": "/discover?view=areas&area=nessebar"
+      }
+    }
+  ]
+}

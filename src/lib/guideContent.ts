@@ -153,7 +153,7 @@ export const discoverEntries: readonly DiscoverEntry[] = [
   {
     id: 'night-late-food', view: 'night', areaId: 'sunny-beach', source: recordById(nightlife, 'late-night-food'), bgTitle: 'Храна късно вечер',
     summary: { en: 'A practical pause on the way back.', bg: 'Практична пауза по пътя обратно.' },
-    detail: { en: 'Use food and water as a checkpoint, then keep the return simple.', bg: 'Използвай храната и водата като кратка спирка, после се върни по най-простия начин.' },
+    detail: { en: 'A general category, not a verified list of open restaurants. Plan a short bite before heading back and check opening hours on site.', bg: 'Обща категория, не списък с проверени заведения. Планирай кратка храна преди връщане и провери работното време на място.' },
   },
   {
     id: 'night-cocktails', view: 'night', areaId: 'sveti-vlas', source: recordById(nightlife, 'chill-cocktail-bars'), bgTitle: 'Спокойни коктейл барове',

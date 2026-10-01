@@ -52,7 +52,7 @@ The two Commons files below are exceptions to the older unverified inventory. Th
 
 The 600/1200 px Vlas files are 23,688 / 78,624 bytes (original 2,032,555 bytes); Nessebar files are 85,616 / 343,896 bytes (original 6,771,319 bytes). These are encoded-file sizes, not field performance measurements. Responsive `srcset`/`sizes`, intrinsic dimensions and below-fold lazy loading are present; the dialog requests its selected photo on opening. Changes and license are also recorded in `src/data/discoverMedia.ts`.
 
-### Existing images: regional use, with explicit limitations
+### Existing images: regional use, with explicit limitations (historical caption treatment)
 
 | Discover beach | Distinct existing source / derivatives | Caption and rights |
 | --- | --- | --- |
@@ -64,3 +64,26 @@ The 600/1200 px Vlas files are 23,688 / 78,624 bytes (original 2,032,555 bytes);
 The existing hero photo is also used as Discover's general coastal hero. The four view tiles use existing regional/category imagery, with empty alt because the adjacent labels name each view. The four Areas photos remain area illustrations and now explicitly say their exact location is unverified. The marina appears only as an **area** illustration, never as the Sveti Vlas beach photo. No existing original or derivative was overwritten. The new 3:2 presentation uses CSS `object-fit: cover`; this display crop does not establish geography.
 
 **Release status:** the Commons derivatives retain their verified declared CC BY-SA 4.0 attribution/share-alike terms and are not relicensed with the application. Their addition does **not** clear the public-release block for the older local photos, hero, Elenite image or favicon. Those still need owner-supplied source/author/license evidence. Regional captions remove an exact-stretch claim; they do not supply publication rights.
+
+## Discover media slots — 2026-10-01 (current presentation)
+
+The caption descriptions above document the previous interface. The owner requested removal of repeated regional/unverified captions from Discover cards and dialogs. Their removal supplies no rights or location evidence. Source, rights and location limitations remain in this document and `discoverMedia.ts` (`kind`, `rights`, `locationStatus`, accurate alt). The two Commons declarations/credits remain intact; visible dialog credits now also say cropped, resized and converted to WebP, localized BG/EN. No image was downloaded, regenerated, retouched or relicensed in this task.
+
+License review against the existing table: all other local sources/derivatives still have **unverified** author, source and license. There was no known required author/license attribution to remove from those images; only status captions were removed. This does not establish that no attribution is legally required. Owner evidence is still necessary **before public release**, including for the Elenite source. The Commons files retain their exact author/title/source/license4.0 links and share-alike derivative status, based on the previously recorded own-file metadata, not new research or independent geolocation.
+
+### Additional Discover reuse of existing files
+
+| Place record | Existing asset | Kind / location / rights |
+|---|---|---|
+| North Beach | `coast-day-700.webp` / `coast-day-1200.webp` | Same regional source as North Sunny Beach; exact stretch, photographer and rights **unverified**. |
+| Central Sunny Beach | `hero-desktop-960.webp` / `hero-desktop-1672.webp` | Same regional source as Central Sunny Beach; exact stretch and rights **unverified**. |
+| Old Nessebar | `coast-nessebar-700.webp` / `coast-nessebar-1500.webp` | Existing old-town visual illustration; provenance, exact camera position and rights **unverified**. Not used as the South Beach photograph. |
+| Marina Dinevi | `coast-marina-700.webp` / `coast-marina-1300.webp` | Existing marina illustration; operator/photographer and precise identification **unverified**. Not a beach or bar photograph. |
+| Elenite Bay | `coast-elenite-640.webp` / `coast-elenite-1200.webp` | Owner-selected existing source; rights and exact beach **unverified**. |
+| Simple food, Old Town Pier; all four Evening records | No raster photograph | Original CSS nautical lines and small installed Lucide subject icon, aria-hidden. No invented venue photo or daytime aerial assigned to food/nightlife. |
+
+[MEDIA-SLOTS.md](MEDIA-SLOTS.md) lists35 IDs:21 Discover records,7 reserved actual venue slots,7 illustrative venue-type slots.15 Discover slots have legacy images,6 Discover slots are placeholders;14 venue/type slots remain reserved and do not change Plan. Availability (“photo ready”) is not clearance. The pipeline's generated manifest starts empty; existing media remains in the separately audited legacy metadata.
+
+[media-src/README.md](../media-src/README.md) documents the local intake, allowed declarations, safe credit defaults and review. Imported originals remain ignored/local; converted files preserve the declared license. Generated entries explicitly retain “owner declaration; rights and exact location not independently verified”; processing date is not a primary-source verification. A CSV declaration alone never clears publication. Required CC attribution uses source/title/author/license and edit details; exact license version/conditions must be supplied and reviewed for future imports. Illustrative named-venue slots receive a visible localized tag; regional/actual have no status badge. No reserved venue slot is consumed by Plan yet.
+
+Synthetic media self-test artifacts were temporary and removed; their fake credits are not publication evidence. Report: [media-self-test.json](creative-pass/media-self-test.json). Current Discover/browser evidence is linked in baseline; earlier caption screenshots remain historical.

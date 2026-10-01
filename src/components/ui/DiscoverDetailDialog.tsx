@@ -1,8 +1,11 @@
 import { useAnimate } from 'framer-motion'
-import { ArrowLeft, ArrowRight, Compass, X } from 'lucide-react'
-import { useEffect, useState, useSyncExternalStore, type RefObject } from 'react'
+import { ArrowLeft, ArrowRight, X } from 'lucide-react'
+import { useEffect, useState, type RefObject } from 'react'
 import { Link } from 'react-router-dom'
-import { mediaForEntry } from '../../data/discoverMedia'
+import { mediaForEntry, subjectForEntry } from '../../data/discoverMedia'
+import { slotIdForEntry } from '../../data/mediaSlots'
+import { MediaSlot } from './MediaSlot'
+import { useMotionPreference } from './useMotionPreference'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
 import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
@@ -10,21 +13,13 @@ import './DiscoverDetailDialog.css'
 
 type Props = { entry: DiscoverEntry | null; view: DiscoverView; onClose: () => void; onPlanNavigate: (to: string, focusId?: string) => void; trigger: RefObject<HTMLElement | null> }
 
-const reducedMotionQuery = '(prefers-reduced-motion: reduce)'
-function subscribeToMotionPreference(update: () => void) {
-  const query = window.matchMedia(reducedMotionQuery)
-  query.addEventListener('change', update)
-  return () => query.removeEventListener('change', update)
-}
-const readMotionPreference = () => window.matchMedia(reducedMotionQuery).matches
-
 export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, trigger }: Props) {
   const [scope, animate] = useAnimate<HTMLDialogElement>()
   const [visibleEntry, setVisibleEntry] = useState(entry)
   if (entry && entry !== visibleEntry) setVisibleEntry(entry)
   // The installed Framer hook snapshots the preference at mount. Subscribe so a
   // preference change while this persistent dialog is mounted also cancels motion.
-  const reducedMotion = useSyncExternalStore(subscribeToMotionPreference, readMotionPreference, () => true)
+  const reducedMotion = useMotionPreference()
   const text = useCopy()
   const { language } = useLanguage()
   // Retain the closing content until its exit has completed, without an empty frame.
@@ -51,9 +46,9 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         controls.push(animate('.discover-dialog__backdrop', { opacity: [0, 1] }, { duration: .16 }))
         controls.push(animate('.discover-dialog__panel', {
           opacity: [0, 1], x: [desktop ? 32 : 0, 0], y: [desktop ? 0 : 12, 0],
-        }, { duration: desktop ? .24 : .2, ease: [.22, 1, .36, 1] }))
+        }, { duration: .22, ease: [.22, 1, .36, 1] }))
       }
-      dialog.querySelector('.discover-dialog__panel')?.scrollTo(0, 0)
+      dialog.querySelector('.discover-dialog__content')?.scrollTo(0, 0)
     } else if (dialog.open) {
       if (reducedMotion) { dialog.close(); restoreFocus(); return }
       const close = async () => {
@@ -104,7 +99,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
   const rhythm = visibleEntry?.planRhythm ?? (visibleEntry?.areaId === 'nessebar' ? 'old-town' : visibleEntry?.areaId === 'sveti-vlas' ? 'sunset' : visibleEntry?.view === 'night' ? 'night' : 'beach')
   return (
-    <dialog ref={scope} className="discover-dialog" aria-labelledby="discover-dialog-title" data-no-translate
+    <dialog ref={scope} className="discover-dialog" data-presentation={visibleEntry?.areaStory ? 'drawer' : 'compact'} aria-labelledby="discover-dialog-title" data-no-translate
       onCancel={event => { event.preventDefault(); onClose() }}
       onKeyDown={event => {
         if (event.key === 'Escape') { event.preventDefault(); onClose(); return }
@@ -125,18 +120,15 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
             <span className="discover-dialog__return"><ArrowLeft size={20} aria-hidden="true" /><span className="discover-sr-only">{text('nav.backTo')} </span>{text(`discover.${view}`)}</span>
           </button>
         </div>
-        {media ? <figure className="discover-dialog__media">
-          <img src={media.small} srcSet={`${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
-            sizes="(min-width: 1024px) 620px, 100vw" width={media.width} height={media.height} alt={text(media.altKey)} />
-          <figcaption>
-            <span>{text(media.captionKey)}</span>
-            {media.credit && <span className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a></span>}
-          </figcaption>
-        </figure> : <div className="discover-dialog__symbol" aria-hidden="true"><Compass size={56} strokeWidth={1} /></div>}
+        <div className="discover-dialog__content">
+        {visibleEntry && <figure className="discover-dialog__media">
+          <MediaSlot media={media} subject={subjectForEntry(visibleEntry)} slotId={slotIdForEntry(visibleEntry)} sizes="(min-width: 768px) 620px, calc(100vw - 32px)" />
+          {media?.credit && <figcaption className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a><span>{text('discover.photoEdited')}</span></figcaption>}
+        </figure>}
         <div className="discover-dialog__copy">
           <h2 id="discover-dialog-title">{title}</h2>
           {visibleEntry && <>
-            <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>
+            {visibleEntry.id !== 'night-late-food' && <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>}
             <p>{localize(visibleEntry.detail, language)}</p>
             {visibleEntry.areaStory?.fact && <p className="discover-dialog__fact">{localize(visibleEntry.areaStory.fact, language)}</p>}
             {visibleEntry.areaStory && <>
@@ -144,13 +136,16 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
               <ul>{visibleEntry.areaStory.activities.map(activity => <li key={activity.en}>{localize(activity, language)}</li>)}</ul>
               <p><strong>{text('discover.goodFor')}:</strong> {localize(visibleEntry.areaStory.forWhom, language)}</p>
             </>}
+          </>}
+        </div>
+        </div>
+        {visibleEntry && <footer className="discover-dialog__footer">
             <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
               if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
                 event.preventDefault(); onPlanNavigate(`/plan?rhythm=${rhythm}`, visibleEntry ? `guide-trigger-${visibleEntry.id}` : undefined)
               }
             }}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>
-          </>}
-        </div>
+        </footer>}
       </section>
     </dialog>
   )
