@@ -1,0 +1,1865 @@
+{
+  "checkedAt": "2026-10-02",
+  "runAt": "2026-10-02T10:07:20.153Z",
+  "settings": {
+    "url": "http://127.0.0.1:4173",
+    "height": 900,
+    "DPR": 1,
+    "throttling": "none"
+  },
+  "checks": [
+    {
+      "name": "sunny-beach: existing chapter/fact/summary preserved",
+      "pass": true
+    },
+    {
+      "name": "nessebar: existing chapter/fact/summary preserved",
+      "pass": true
+    },
+    {
+      "name": "sveti-vlas: existing chapter/fact/summary preserved",
+      "pass": true
+    },
+    {
+      "name": "elenite: existing chapter/fact/summary preserved",
+      "pass": true
+    },
+    {
+      "name": "Elenite: no facts or count targets",
+      "pass": true
+    },
+    {
+      "name": "Elenite: every visible claim has own dated source in data",
+      "pass": true,
+      "actual": [
+        {
+          "key": "discover.eleniteLead",
+          "sources": [
+            {
+              "label": {
+                "bg": "Уикипедия: Елените",
+                "en": "Wikipedia: Elenite"
+              },
+              "url": "https://bg.wikipedia.org/wiki/Елените",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Хотел Камъните: Елените",
+                "en": "Hotel Kamynite: Elenite"
+              },
+              "url": "https://hotelkamynite.com/bg/razvlecheniya/gradski-razhodki/k.k.-elenite",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteProfilePark",
+          "sources": [
+            {
+              "label": {
+                "bg": "Вила.бг: Елените",
+                "en": "Vila.bg: Elenite"
+              },
+              "url": "https://vila.bg/blog/elenite",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Хотел Камъните: Елените",
+                "en": "Hotel Kamynite: Elenite"
+              },
+              "url": "https://hotelkamynite.com/bg/razvlecheniya/gradski-razhodki/k.k.-elenite",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteProfileVlas",
+          "sources": [
+            {
+              "label": {
+                "bg": "Хотел Камъните: Елените",
+                "en": "Hotel Kamynite: Elenite"
+              },
+              "url": "https://hotelkamynite.com/bg/razvlecheniya/gradski-razhodki/k.k.-elenite",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Хотел Аморе: Елените",
+                "en": "Hotel Amore: Elenite"
+              },
+              "url": "https://www.hotelamore.bg/?page_id=cp-225&lng=bg-BG",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Мирела: Елените",
+                "en": "Mirela: Elenite"
+              },
+              "url": "https://www.mirela.bg/prodava-imoti/%D0%BA-%D0%BA-%D0%95%D0%BB%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-zxc19q5939.html",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteProfileNessebar",
+          "sources": [
+            {
+              "label": {
+                "bg": "Мирела: Елените",
+                "en": "Mirela: Elenite"
+              },
+              "url": "https://www.mirela.bg/prodava-imoti/%D0%BA-%D0%BA-%D0%95%D0%BB%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-zxc19q5939.html",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteProfileCape",
+          "sources": [
+            {
+              "label": {
+                "bg": "Вила.бг: Елените",
+                "en": "Vila.bg: Elenite"
+              },
+              "url": "https://vila.bg/blog/elenite",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Мирела: Елените",
+                "en": "Mirela: Elenite"
+              },
+              "url": "https://www.mirela.bg/prodava-imoti/%D0%BA-%D0%BA-%D0%95%D0%BB%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-zxc19q5939.html",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteTodoBeach",
+          "sources": [
+            {
+              "label": {
+                "bg": "Вила.бг: Елените",
+                "en": "Vila.bg: Elenite"
+              },
+              "url": "https://vila.bg/blog/elenite",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Хотел Камъните: Елените",
+                "en": "Hotel Kamynite: Elenite"
+              },
+              "url": "https://hotelkamynite.com/bg/razvlecheniya/gradski-razhodki/k.k.-elenite",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteTodoCape",
+          "sources": [
+            {
+              "label": {
+                "bg": "Вила.бг: Елените",
+                "en": "Vila.bg: Elenite"
+              },
+              "url": "https://vila.bg/blog/elenite",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Уикипедия: Елените",
+                "en": "Wikipedia: Elenite"
+              },
+              "url": "https://bg.wikipedia.org/wiki/Елените",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "Уикипедия: Ком–Емине",
+                "en": "Wikipedia: Kom–Emine"
+              },
+              "url": "https://en.wikipedia.org/wiki/Kom%E2%80%93Emine",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        },
+        {
+          "key": "discover.eleniteForWhom",
+          "sources": [
+            {
+              "label": {
+                "bg": "Вила.бг: Елените",
+                "en": "Vila.bg: Elenite"
+              },
+              "url": "https://vila.bg/blog/elenite",
+              "checkedAt": "2026-10-02"
+            }
+          ],
+          "kind": "editorial"
+        },
+        {
+          "key": "discover.elenitePractical",
+          "sources": [
+            {
+              "label": {
+                "bg": "БТА: Елените, 3 октомври 2025",
+                "en": "BTA: Elenite, 3 October 2025"
+              },
+              "url": "https://www.bta.bg/bg/galleries/bulgaria/436531",
+              "checkedAt": "2026-10-02"
+            },
+            {
+              "label": {
+                "bg": "БТА: наводнението в Елените",
+                "en": "BTA: Elenite flood report"
+              },
+              "url": "https://www.bta.bg/en/news/bulgaria/980596-three-killed-in-flood-hit-resort-of-elenite",
+              "checkedAt": "2026-10-02"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Elenite: suited-to comparison is explicitly editorial",
+      "pass": true
+    },
+    {
+      "name": "Elenite: all copy comes from BG/EN keys",
+      "pass": true
+    },
+    {
+      "name": "bg/360: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/360: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/360: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/360: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "bg/360: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/360: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "bg/360: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "bg/360: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "bg/390: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/390: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/390: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/390: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "bg/390: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/390: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "bg/390: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "bg/390: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "bg/768: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 766.71875,
+          "bottom": 814.71875,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/768: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 766.71875,
+          "bottom": 814.71875,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/768: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 766.71875,
+          "bottom": 814.71875,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/768: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "bg/768: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/768: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "bg/768: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "bg/768: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 829.578125,
+          "bottom": 877.578125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/1440: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 829.578125,
+          "bottom": 877.578125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/1440: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 829.578125,
+          "bottom": 877.578125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/1440: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 829.578125,
+          "bottom": 877.578125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/1920: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 829.578125,
+          "bottom": 877.578125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/1920: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "profile": "Комплексът е замислен като парк с къщи, вили и хотели сред зеленина в залив под Стара планина. Най-близкият курорт е Свети Влас. Несебър е на юг. Нос Емине е на север.",
+        "todo": [
+          "Плаж в залива на комплекса",
+          "Излет към нос Емине и склоновете на Стара планина"
+        ],
+        "forWhom": "Почивка в курортен комплекс настрана от оживения център на Слънчев бряг.",
+        "practical": "Практично: След наводнението през октомври 2025 г. провери актуалното състояние на плажа и достъпа преди пътуване.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 829.578125,
+          "bottom": 877.578125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "bg/1920: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "en/360: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/360: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/360: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/360: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "en/360: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "en/360: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "en/360: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "en/360: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "en/390: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/390: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/390: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 840,
+          "bottom": 888,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/390: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "en/390: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "en/390: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "en/390: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "en/390: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "en/768: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 792.96875,
+          "bottom": 840.96875,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/768: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 792.96875,
+          "bottom": 840.96875,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/768: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 792.96875,
+          "bottom": 840.96875,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/768: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "en/768: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "en/768: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "en/768: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "en/768: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "en/1440: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 803.328125,
+          "bottom": 851.328125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/1440: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 803.328125,
+          "bottom": 851.328125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/1440: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 803.328125,
+          "bottom": 851.328125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/1440: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "en/1440: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "en/1440: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "en/1440: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "en/1440: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "en/1920: all localized content",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 803.328125,
+          "bottom": 851.328125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/1920: zero-fact layout, two real list items, one last practical note",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 803.328125,
+          "bottom": 851.328125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/1920: no unsupported numbers, distance, quiet or recovery claim",
+      "pass": true,
+      "actual": {
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "profile": "The complex was designed as a park with houses, villas and hotels among greenery in a bay below the Balkan Mountains. The nearest resort is Sveti Vlas. Nessebar lies to the south. Cape Emine lies to the north.",
+        "todo": [
+          "The beach in the resort’s bay",
+          "A trip towards Cape Emine and the mountain slopes"
+        ],
+        "forWhom": "A stay in a resort complex away from the busy centre of Sunny Beach.",
+        "practical": "Practical: Following the October 2025 flood, check the current condition of the beach and access before travelling.",
+        "facts": 0,
+        "hasList": "disc",
+        "countTargets": 0,
+        "detail": "area-elenite",
+        "idx": 1,
+        "closeCount": 1,
+        "focusOutline": "3px",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "pageOverflow": 0,
+        "innerOverflow": 0,
+        "minimumText": 15,
+        "cta": {
+          "top": 803.328125,
+          "bottom": 851.328125,
+          "height": 48
+        },
+        "practicalLast": true
+      }
+    },
+    {
+      "name": "en/1920: URL/history, pinned action and one close",
+      "pass": true
+    },
+    {
+      "name": "en/1920: no overflow, readable text, drawer geometry",
+      "pass": true
+    },
+    {
+      "name": "en/1920: keyboard focus wraps visibly to close",
+      "pass": true
+    },
+    {
+      "name": "en/1920: Escape restores card focus, scroll and history",
+      "pass": true
+    },
+    {
+      "name": "en/1920: reduced motion has static no-fact content",
+      "pass": true
+    },
+    {
+      "name": "bg/390: direct detail close replaces URL",
+      "pass": true
+    },
+    {
+      "name": "bg/390: refreshed session detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "bg/390: Forward reopens detail",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: direct detail close replaces URL",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: refreshed session detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: Forward reopens detail",
+      "pass": true
+    },
+    {
+      "name": "en/390: direct detail close replaces URL",
+      "pass": true
+    },
+    {
+      "name": "en/390: refreshed session detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "en/390: Forward reopens detail",
+      "pass": true
+    },
+    {
+      "name": "en/1440: direct detail close replaces URL",
+      "pass": true
+    },
+    {
+      "name": "en/1440: refreshed session detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "en/1440: Forward reopens detail",
+      "pass": true
+    },
+    {
+      "name": "bg/390/sunny-beach: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.",
+        "profile": "Курортът се изгражда от 1958 г. край Несебърския залив. Плажът е с фин пясък и дължина над 6 км. Денят може да включва плуване, сърфинг или водни ски, а ресторантите и баровете допълват възможностите за почивка. Избери плажните занимания, които ти подхождат, и остави време за разходка край морето.",
+        "todo": [
+          "Плаж и водни спортове",
+          "Разходка край морето",
+          "Вечер в баровете и ресторантите на курорта"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "bg/390/nessebar: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.",
+        "profile": "Старият град заема полуостров, дълъг около 850 м. Археологическият музей при входа представя находки от различни периоди, а останките от крепостната стена пазят следи от укрепленията. Църквите „Свети Стефан“ и „Света София“ са познати като Новата и Старата митрополия. Разгледай улиците, църквите и крайбрежието пеша, с време за детайлите.",
+        "todo": [
+          "Разходка из Стария град",
+          "Църквите „Свети Стефан“ и „Света София“",
+          "Археологическият музей",
+          "Останките от крепостната стена и крайбрежието"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "bg/390/sveti-vlas: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Марина Диневи и разходка край кея в Свети Влас.",
+        "profile": "Марина Диневи разполага с 300 места за яхти, три основни кея и пет плаващи понтона според официалния ѝ сайт. Край пристанището има ресторанти и барове. Разходката по кея дава възможност да разгледаш лодките и морето, а гледката към залива може да бъде част от вечерта.",
+        "todo": [
+          "Разходка по кея край яхтите",
+          "Гледка към залива",
+          "Разходка с яхта"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.",
+        "profile": "Курортът се изгражда от 1958 г. край Несебърския залив. Плажът е с фин пясък и дължина над 6 км. Денят може да включва плуване, сърфинг или водни ски, а ресторантите и баровете допълват възможностите за почивка. Избери плажните занимания, които ти подхождат, и остави време за разходка край морето.",
+        "todo": [
+          "Плаж и водни спортове",
+          "Разходка край морето",
+          "Вечер в баровете и ресторантите на курорта"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.",
+        "profile": "Старият град заема полуостров, дълъг около 850 м. Археологическият музей при входа представя находки от различни периоди, а останките от крепостната стена пазят следи от укрепленията. Църквите „Свети Стефан“ и „Света София“ са познати като Новата и Старата митрополия. Разгледай улиците, църквите и крайбрежието пеша, с време за детайлите.",
+        "todo": [
+          "Разходка из Стария град",
+          "Църквите „Свети Стефан“ и „Света София“",
+          "Археологическият музей",
+          "Останките от крепостната стена и крайбрежието"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Марина Диневи и разходка край кея в Свети Влас.",
+        "profile": "Марина Диневи разполага с 300 места за яхти, три основни кея и пет плаващи понтона според официалния ѝ сайт. Край пристанището има ресторанти и барове. Разходката по кея дава възможност да разгледаш лодките и морето, а гледката към залива може да бъде част от вечерта.",
+        "todo": [
+          "Разходка по кея край яхтите",
+          "Гледка към залива",
+          "Разходка с яхта"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "en/390/sunny-beach: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "A sandy beach, water sports and evening entertainment by Nessebar Bay.",
+        "profile": "Construction of the resort began in 1958 beside Nessebar Bay. Its fine sandy beach extends over 6 km. A day can include swimming, surfing or water skiing, with restaurants and bars adding to the choices. Pick the beach activities that suit you and leave time for a walk by the sea.",
+        "todo": [
+          "Beach time and water sports",
+          "A walk by the sea",
+          "An evening at the resort’s bars and restaurants"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "en/390/nessebar: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "profile": "The Old Town occupies a peninsula about 850 m long. The Archaeological Museum near its entrance presents finds from different periods, while surviving walls preserve traces of the fortifications. The churches of St Stephen and St Sophia are known as the New and Old Metropolitan churches. Explore the streets, churches and waterfront on foot, allowing time for the details.",
+        "todo": [
+          "Walk through the Old Town",
+          "The churches of St Stephen and St Sophia",
+          "The Archaeological Museum",
+          "The surviving fortress walls and waterfront"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "en/390/sveti-vlas: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Marina Dinevi and a walk along the quay in Sveti Vlas.",
+        "profile": "According to its official site, Marina Dinevi has 300 yacht berths, three main piers and five floating pontoons. Restaurants and bars are among the port’s visitor services. A quay walk offers a chance to look at the boats and sea; a view across the bay can form part of the evening.",
+        "todo": [
+          "A quay walk by the yachts",
+          "A view across the bay",
+          "A yacht trip"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "A sandy beach, water sports and evening entertainment by Nessebar Bay.",
+        "profile": "Construction of the resort began in 1958 beside Nessebar Bay. Its fine sandy beach extends over 6 km. A day can include swimming, surfing or water skiing, with restaurants and bars adding to the choices. Pick the beach activities that suit you and leave time for a walk by the sea.",
+        "todo": [
+          "Beach time and water sports",
+          "A walk by the sea",
+          "An evening at the resort’s bars and restaurants"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "en/1440/nessebar: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "profile": "The Old Town occupies a peninsula about 850 m long. The Archaeological Museum near its entrance presents finds from different periods, while surviving walls preserve traces of the fortifications. The churches of St Stephen and St Sophia are known as the New and Old Metropolitan churches. Explore the streets, churches and waterfront on foot, allowing time for the details.",
+        "todo": [
+          "Walk through the Old Town",
+          "The churches of St Stephen and St Sophia",
+          "The Archaeological Museum",
+          "The surviving fortress walls and waterfront"
+        ],
+        "facts": 3
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: prior area detail content still renders",
+      "pass": true,
+      "actual": {
+        "lead": "Marina Dinevi and a walk along the quay in Sveti Vlas.",
+        "profile": "According to its official site, Marina Dinevi has 300 yacht berths, three main piers and five floating pontoons. Restaurants and bars are among the port’s visitor services. A quay walk offers a chance to look at the boats and sea; a view across the bay can form part of the evening.",
+        "todo": [
+          "A quay walk by the yachts",
+          "A view across the bay",
+          "A yacht trip"
+        ],
+        "facts": 3
+      }
+    }
+  ],
+  "captures": [
+    "elenite-content-bg-390.jpg",
+    "elenite-content-bg-1440.jpg",
+    "elenite-content-en-390.jpg",
+    "elenite-content-en-1440.jpg"
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "passed": 112,
+  "failed": 0
+}

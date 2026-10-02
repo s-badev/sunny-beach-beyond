@@ -1,8 +1,12 @@
 ﻿import type { AreaId, LocalizedGuideText } from '../lib/guideContent'
 
+import { copy, type CopyKey } from '../i18n/copy'
+
 export type AreaSource = { label: LocalizedGuideText; url: string; checkedAt: string }
 export type AreaFact = { id: string; value: LocalizedGuideText; label: LocalizedGuideText; source: AreaSource; countTo?: number }
 export type AreaHistoryPoint = { period: LocalizedGuideText; text: LocalizedGuideText; source: AreaSource }
+export type AreaCopyPart = { key: CopyKey; sources: readonly AreaSource[]; kind?: 'editorial' }
+export type AreaCopyParts = { lead: AreaCopyPart; profile?: readonly AreaCopyPart[]; todo?: readonly AreaCopyPart[]; forWhom?: AreaCopyPart; practicalNote?: AreaCopyPart }
 
 export type AreaStory = {
   chapter: LocalizedGuideText
@@ -18,6 +22,7 @@ export type AreaStory = {
   history?: readonly AreaHistoryPoint[]
   sources: readonly AreaSource[]
   checkedAt: string
+  copyParts?: AreaCopyParts
 }
 
 // Dates record actual editorial source inspection, independently of media rights.
@@ -29,6 +34,34 @@ const nessebarChurches: AreaSource = { label: { bg: 'Компас Медия: С
 const nessebarAntiquity: AreaSource = { label: { bg: 'Православието: история на Несебър', en: 'Pravoslavieto: Nessebar history' }, url: 'https://www.pravoslavieto.com/hramove/nesebar/index.htm', checkedAt }
 const marina: AreaSource = { label: { bg: 'Марина Диневи: официален сайт', en: 'Marina Dinevi: official site' }, url: 'https://www.marinadinevi.bg/en/', checkedAt }
 const eleniteGeography: AreaSource = { label: { bg: 'Уикипедия: Елените', en: 'Wikipedia: Elenite' }, url: 'https://bg.wikipedia.org/wiki/Елените', checkedAt }
+const eleniteVila: AreaSource = { label: { bg: 'Вила.бг: Елените', en: 'Vila.bg: Elenite' }, url: 'https://vila.bg/blog/elenite', checkedAt }
+const eleniteKamynite: AreaSource = { label: { bg: 'Хотел Камъните: Елените', en: 'Hotel Kamynite: Elenite' }, url: 'https://hotelkamynite.com/bg/razvlecheniya/gradski-razhodki/k.k.-elenite', checkedAt }
+const eleniteAmore: AreaSource = { label: { bg: 'Хотел Аморе: Елените', en: 'Hotel Amore: Elenite' }, url: 'https://www.hotelamore.bg/?page_id=cp-225&lng=bg-BG', checkedAt }
+const eleniteMirela: AreaSource = { label: { bg: 'Мирела: Елените', en: 'Mirela: Elenite' }, url: 'https://www.mirela.bg/prodava-imoti/%D0%BA-%D0%BA-%D0%95%D0%BB%D0%B5%D0%BD%D0%B8%D1%82%D0%B5-zxc19q5939.html', checkedAt }
+const eleniteTrail: AreaSource = { label: { bg: 'Уикипедия: Ком–Емине', en: 'Wikipedia: Kom–Emine' }, url: 'https://en.wikipedia.org/wiki/Kom%E2%80%93Emine', checkedAt }
+const eleniteFloodGallery: AreaSource = { label: { bg: 'БТА: Елените, 3 октомври 2025', en: 'BTA: Elenite, 3 October 2025' }, url: 'https://www.bta.bg/bg/galleries/bulgaria/436531', checkedAt }
+const eleniteFloodReport: AreaSource = { label: { bg: 'БТА: наводнението в Елените', en: 'BTA: Elenite flood report' }, url: 'https://www.bta.bg/en/news/bulgaria/980596-three-killed-in-flood-hit-resort-of-elenite', checkedAt }
+
+// Elenite text lives in copy.ts; these references keep evidence beside each clause.
+const eleniteCopyParts = {
+  lead: { key: 'discover.eleniteLead', sources: [eleniteGeography, eleniteKamynite] },
+  profile: [
+    { key: 'discover.eleniteProfilePark', sources: [eleniteVila, eleniteKamynite] },
+    { key: 'discover.eleniteProfileVlas', sources: [eleniteKamynite, eleniteAmore, eleniteMirela] },
+    { key: 'discover.eleniteProfileNessebar', sources: [eleniteMirela] },
+    { key: 'discover.eleniteProfileCape', sources: [eleniteVila, eleniteMirela] },
+  ],
+  todo: [
+    { key: 'discover.eleniteTodoBeach', sources: [eleniteVila, eleniteKamynite] },
+    { key: 'discover.eleniteTodoCape', sources: [eleniteVila, eleniteGeography, eleniteTrail] },
+  ],
+  forWhom: { key: 'discover.eleniteForWhom', sources: [eleniteVila], kind: 'editorial' },
+  practicalNote: { key: 'discover.elenitePractical', sources: [eleniteFloodGallery, eleniteFloodReport] },
+} satisfies AreaCopyParts
+const fromCopyParts = (parts: readonly AreaCopyPart[]): LocalizedGuideText => ({
+  bg: parts.map(part => copy.bg[part.key]).join(' '),
+  en: parts.map(part => copy.en[part.key]).join(' '),
+})
 
 // Keep chapter/fact/summary copy consumed by the homepage and Plan unchanged.
 // Discover details extend this same source rather than duplicate it.
@@ -145,12 +178,13 @@ export const areaStories: Record<AreaId, AreaStory> = {
       en: 'A coastal holiday complex below green mountain slopes.',
       bg: 'Крайбрежен ваканционен комплекс под зелени планински склонове.',
     },
-    lead: { bg: 'Елените е крайбрежно ваканционно селище под южните склонове на Стара планина, където планината достига Черно море.', en: 'Elenite is a coastal holiday settlement below the southern slopes of the Balkan Mountains, where the mountains reach the Black Sea.' },
-    facts: [
-      { id: 'mountains', value: { bg: 'Стара планина', en: 'Balkan Mountains' }, label: { bg: 'южни склонове', en: 'southern slopes' }, source: eleniteGeography },
-      { id: 'sea', value: { bg: 'Черно море', en: 'Black Sea' }, label: { bg: 'крайбрежно местоположение', en: 'coastal setting' }, source: eleniteGeography },
-    ],
-    todo: [],
-    sources: [eleniteGeography], checkedAt,
+    lead: fromCopyParts([eleniteCopyParts.lead]),
+    facts: [],
+    profile: fromCopyParts(eleniteCopyParts.profile),
+    todo: eleniteCopyParts.todo.map(part => fromCopyParts([part])),
+    forWhom: fromCopyParts([eleniteCopyParts.forWhom]),
+    practicalNote: fromCopyParts([eleniteCopyParts.practicalNote]),
+    sources: [eleniteGeography, eleniteVila, eleniteKamynite, eleniteAmore, eleniteMirela, eleniteTrail, eleniteFloodGallery, eleniteFloodReport], checkedAt,
+    copyParts: eleniteCopyParts,
   },
 }

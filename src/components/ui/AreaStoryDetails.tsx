@@ -1,6 +1,6 @@
 import { animate } from 'framer-motion'
 import { useEffect, useRef } from 'react'
-import type { AreaFact, AreaStory } from '../../data/areaStories'
+import type { AreaCopyPart, AreaFact, AreaStory } from '../../data/areaStories'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
 import { localize } from '../../lib/guideContent'
@@ -33,15 +33,21 @@ function FactValue({ fact, active }: { fact: AreaFact; active: boolean }) {
 export function AreaStoryDetails({ story, active }: { story: AreaStory; active: boolean }) {
   const { language } = useLanguage()
   const text = useCopy()
+  const resolve = (part: AreaCopyPart | undefined, fallback: { bg: string; en: string } | undefined) => part ? text(part.key) : fallback ? localize(fallback, language) : ''
+  const lead = resolve(story.copyParts?.lead, story.lead)
+  const profile = story.copyParts?.profile?.map(part => text(part.key)).join(' ') ?? resolve(undefined, story.profile)
+  const todo = story.copyParts?.todo?.map(part => text(part.key)) ?? story.todo.map(item => localize(item, language))
+  const forWhom = resolve(story.copyParts?.forWhom, story.forWhom)
+  const practicalNote = resolve(story.copyParts?.practicalNote, story.practicalNote)
   return <div className="discover-area" data-no-translate>
-    <p className="discover-dialog__lead">{localize(story.lead, language)}</p>
+    <p className="discover-dialog__lead">{lead}</p>
     {story.facts.length > 0 && <dl className="discover-area__facts" aria-label={text('discover.areaFacts')}>
       {story.facts.map(fact => <div key={fact.id} data-fact={fact.id}>
         <dt><a href={fact.source.url} title={localize(fact.source.label, language)}>{localize(fact.label, language)}</a></dt>
         <dd><FactValue fact={fact} active={active} /></dd>
       </div>)}
     </dl>}
-    {story.profile && <p className="discover-area__profile">{localize(story.profile, language)}</p>}
+    {profile && <p className="discover-area__profile">{profile}</p>}
     {story.nightlife && <section className="discover-area__nightlife" aria-labelledby="discover-area-nightlife">
       <h3 id="discover-area-nightlife">{text('discover.areaNightlife')}</h3>
       <p>{localize(story.nightlife.text, language)}</p>
@@ -52,14 +58,14 @@ export function AreaStoryDetails({ story, active }: { story: AreaStory; active: 
         <a href={point.source.url}>{localize(point.period, language)}</a> — {localize(point.text, language)}
       </li>)}</ul>
     </section>}
-    {story.todo.length > 0 && <section aria-labelledby="discover-area-todo">
+    {todo.length > 0 && <section aria-labelledby="discover-area-todo">
       <h3 id="discover-area-todo">{text('discover.activities')}</h3>
-      <ul className="discover-area__todo">{story.todo.map(item => <li key={item.en}>{localize(item, language)}</li>)}</ul>
+      <ul className="discover-area__todo">{todo.map((item, index) => <li key={story.copyParts?.todo?.[index]?.key ?? story.todo[index].en}>{item}</li>)}</ul>
     </section>}
-    {story.forWhom && <section aria-labelledby="discover-area-for-whom">
+    {forWhom && <section aria-labelledby="discover-area-for-whom">
       <h3 id="discover-area-for-whom">{text('discover.goodFor')}</h3>
-      <p>{localize(story.forWhom, language)}</p>
+      <p>{forWhom}</p>
     </section>}
-    {story.practicalNote && <p className="discover-area__practical"><strong>{text('discover.areaPractical')}:</strong> {localize(story.practicalNote, language)}</p>}
+    {practicalNote && <p className="discover-area__practical"><strong>{text('discover.areaPractical')}:</strong> {practicalNote}</p>}
   </div>
 }
