@@ -62,19 +62,19 @@ export function entryTitle(entry: DiscoverEntry, language: Language) {
 export const discoverEntries: readonly DiscoverEntry[] = [
   {
     id: 'area-sunny-beach', view: 'areas', areaId: 'sunny-beach', source: recordById(areas, 'sunny-beach'), bgTitle: 'Слънчев бряг',
-    summary: areaStories['sunny-beach'].summary, detail: areaStories['sunny-beach'].profile, areaStory: areaStories['sunny-beach'],
+    summary: areaStories['sunny-beach'].summary, detail: areaStories['sunny-beach'].profile ?? areaStories['sunny-beach'].lead, areaStory: areaStories['sunny-beach'],
   },
   {
     id: 'area-nessebar', view: 'areas', areaId: 'nessebar', source: recordById(areas, 'nessebar'), bgTitle: 'Несебър',
-    summary: areaStories.nessebar.summary, detail: areaStories.nessebar.profile, areaStory: areaStories.nessebar, planRhythm: 'old-town',
+    summary: areaStories.nessebar.summary, detail: areaStories.nessebar.profile ?? areaStories.nessebar.lead, areaStory: areaStories.nessebar, planRhythm: 'old-town',
   },
   {
     id: 'area-sveti-vlas', view: 'areas', areaId: 'sveti-vlas', source: recordById(areas, 'sveti-vlas'), bgTitle: 'Свети Влас',
-    summary: areaStories['sveti-vlas'].summary, detail: areaStories['sveti-vlas'].profile, areaStory: areaStories['sveti-vlas'],
+    summary: areaStories['sveti-vlas'].summary, detail: areaStories['sveti-vlas'].profile ?? areaStories['sveti-vlas'].lead, areaStory: areaStories['sveti-vlas'],
   },
   {
     id: 'area-elenite', view: 'areas', areaId: 'elenite', source: recordById(areas, 'elenite'), bgTitle: 'Елените',
-    summary: areaStories.elenite.summary, detail: areaStories.elenite.profile, areaStory: areaStories.elenite,
+    summary: areaStories.elenite.summary, detail: areaStories.elenite.lead, areaStory: areaStories.elenite,
   },
   {
     id: 'beach-central', view: 'beaches', areaId: 'sunny-beach', source: recordById(beaches, 'central-sunny-beach'), bgTitle: 'Централен плаж, Слънчев бряг',

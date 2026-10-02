@@ -24,7 +24,6 @@
 .discover-dialog__copy ul { padding-left: 20px; }
 .discover-dialog__copy p:last-child { margin-bottom: 0; }
 .discover-dialog__lead { color: var(--navy-800); font-size: 1.0625rem !important; }
-.discover-dialog__fact { border-left: 2px solid var(--gold-500); padding-left: 16px; }
 .discover-dialog__footer { flex: 0 0 auto; padding: 12px 24px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--navy-950) 15%, transparent); }
 .discover-dialog__plan { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: .875rem; }
 .discover-dialog :is(a, button):focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }

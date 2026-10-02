@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom'
 import { mediaForEntry, subjectForEntry } from '../../data/discoverMedia'
 import { slotIdForEntry } from '../../data/mediaSlots'
 import { MediaSlot } from './MediaSlot'
+import { AreaStoryDetails } from './AreaStoryDetails'
 import { useMotionPreference } from './useMotionPreference'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
@@ -127,15 +128,9 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         </figure>}
         <div className="discover-dialog__copy">
           <h2 id="discover-dialog-title">{title}</h2>
-          {visibleEntry && <>
+          {visibleEntry?.areaStory ? <AreaStoryDetails key={visibleEntry.id} story={visibleEntry.areaStory} active={!!entry} /> : visibleEntry && <>
             {visibleEntry.id !== 'night-late-food' && <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>}
             <p>{localize(visibleEntry.detail, language)}</p>
-            {visibleEntry.areaStory?.fact && <p className="discover-dialog__fact">{localize(visibleEntry.areaStory.fact, language)}</p>}
-            {visibleEntry.areaStory && <>
-              <h3>{text('discover.activities')}</h3>
-              <ul>{visibleEntry.areaStory.activities.map(activity => <li key={activity.en}>{localize(activity, language)}</li>)}</ul>
-              <p><strong>{text('discover.goodFor')}:</strong> {localize(visibleEntry.areaStory.forWhom, language)}</p>
-            </>}
           </>}
         </div>
         </div>

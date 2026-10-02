@@ -1160,3 +1160,114 @@ Reproduce on the production preview: `node docs/creative-pass/verify-plan-compos
 **Final commands:** `npm.cmd run build` exit **0** (TypeScript + Vite 8.0.14, 2224 modules; main 452.13 kB / gzip 144.74 kB; no >500 kB warning), `npm.cmd run lint` exit **0**, `git diff --check` exit **0**. The source changes were built before the final browser checks. The checkpoint explicitly stages only the 17 paths above; final local working tree expected clean, verified after committing. No push, fetch, deployment, dependency, download or next stage.
 
 **Unmeasured / remaining limitations:** physical devices and Android gestures, screen-reader speech, 200% browser zoom, non-Chrome engines, new Lighthouse or field performance, deployed-host redirects, full Discover contextual dialog return regression, live external Maps resolution/current operator information, media authorship/license/location/authenticity. The six source records and KIMBO limitations remain as documented earlier. Legacy unknown media provenance and the Elenite publication-rights blocker remain unresolved; raw **AI-origin declaration found** means label detection with signatures not validated. Absence of a marker proves no photographic origin. The release gate checks provenance-field presence, not rights clearance. This composition change provides no publication approval.
+
+## Sourced area details — 2026-10-02
+
+**Entry state:** Git root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, actual HEAD `d0eb44d8da96965f3b097931ac9457d3d4c8cfa1`, clean tracked and untracked tree. Read CLAUDE.md, HANDOFF.md and the complete CONTENT.md before edits. The owner's current authorization overrides older content-freeze instructions for this scope. CONTENT.md contains source lists and warnings but **no separate "not verified" table**; the owner's explicit corrections were applied. That document was not edited. No media, credits, alt, intake script, planVenues.ts, homepage component, routing, token, manifest or dependency changed; no download, push or deployment.
+
+**Implementation:** extended the existing `areaStories` model rather than duplicating its editorial source. New bilingual fields are lead, facts (each with source and optional countTo), optional profile, todo, optional forWhom/practicalNote, sources and checkedAt; history points and the nightlife block also hold sources. Existing chapter, singular fact and summary fields used by Homepage/Plan are preserved exactly, checked against the entry commit. Their older copy is outside this integration's scope, including the existing Elenite chapter. All consumers of the old activities field were migrated. Profiles are below110 words in both languages. The dialog now renders title → lead → facts → profile → area-specific nightlife/history → actual todo bullets → forWhom → at most one practical note. Elenite renders only its geographic lead and two facts. Fact labels and history periods link to their own source.
+
+Added exactly four copy keys in each language: `discover.areaFacts` (Факти за района / Area facts), `discover.areaNightlife` (Нощ и забавления / Nightlife and entertainment), `discover.areaHistory` (История / History), `discover.areaPractical` (Практично / Practical). Existing keys are unchanged. Numerical counts use installed Framer Motion for1.2 seconds only for300/3/5, once per opening. Screen readers receive the final static value, not repeated increments. Reduced motion renders final values immediately and settles an active counter when enabled live. Dates, years, approximate distances and qualitative geography never count.
+
+### Published facts and actual source checks
+
+All `checkedAt` values below are **2026-10-02**, the date the cited source text was actually opened and inspected. This does not establish current venue operation, access, photographic authenticity or publication permission. Wikipedia/editorial sources are identified as such; they are not represented as operator attestations.
+
+| ID | Source stored in areaStories | CheckedAt |
+|---|---|---|
+| S1 | [Wikipedia: Sunny Beach](https://bg.wikipedia.org/wiki/Слънчев_бряг) | 2026-10-02 |
+| S2 | [Chernomorie: resort history](https://chernomorie-bg.com/post/za-kurorta-slanchev-bryag-65-g-po-kasno-interesno-i-ne-mnogo-izvestno-2822) | 2026-10-02 |
+| N1 | [Ministry of Tourism: Nessebar](https://www.tourism.government.bg/bg/tourist-destinations/2308/2457) | 2026-10-02 |
+| N2 | [Compass Media: Old Nessebar](https://www.compassmedia.bg/stariyat-grad-nesebar-chast-ot-yunesko/) | 2026-10-02 |
+| N3 | [Pravoslavieto: Nessebar history](https://www.pravoslavieto.com/hramove/nesebar/index.htm) | 2026-10-02 |
+| V1 | [Marina Dinevi: official English page](https://www.marinadinevi.bg/en/) | 2026-10-02 |
+| E1 | [Wikipedia: Elenite](https://bg.wikipedia.org/wiki/Елените) | 2026-10-02 |
+
+The apex marina URL failed once; the exact cited English page subsequently opened successfully. None of the seven published source records relies on a failed request. The source lists are traceable metadata, not a rights record.
+
+| Area / published fact-strip value BG / EN | Meaning | Source | checkedAt | countTo |
+|---|---|---|---|---|
+| Sunny Beach: над6 км / over6 km | Beach length; conservative wording from6.1 km, not8 km | S1 | 2026-10-02 | absent |
+| Sunny Beach:1958 | Construction began, rather than an unsupported incorporation date | S2 | 2026-10-02 | absent |
+| Sunny Beach:1995 | Bulgaria's first Blue Flag; historical award, no current accreditation claim | S1 | 2026-10-02 | absent |
+| Nessebar: над3000 / over3,000 | Years of history; conservative wording from the source's3,200 | N1 | 2026-10-02 | absent |
+| Nessebar:1983 | UNESCO inscription | N1 | 2026-10-02 | absent |
+| Nessebar: около850 м / about850 m | Peninsula length, explicitly approximate | N1 | 2026-10-02 | absent |
+| Sveti Vlas:300 | Yacht berths at Marina Dinevi | V1 | 2026-10-02 |300 |
+| Sveti Vlas:3 | Main piers at Marina Dinevi | V1 | 2026-10-02 |3 |
+| Sveti Vlas:5 | Floating pontoons at Marina Dinevi | V1 | 2026-10-02 |5 |
+| Elenite: Стара планина / Balkan Mountains | Southern slopes | E1 | 2026-10-02 | absent |
+| Elenite: Черно море / Black Sea | Coastal setting where the mountain reaches the sea | E1 | 2026-10-02 | absent |
+
+| Included Nessebar history point | Supported wording | Own source | checkedAt |
+|---|---|---|---|
+| Antiquity | Greek city-state Mesambria / Месамбрия | N3 | 2026-10-02 |
+| Middle Ages | Called Mesemvria / Месемврия | N1 | 2026-10-02 |
+|1956 | Architectural and historical reserve, not archaeological reserve | N1 | 2026-10-02 |
+|1983 | UNESCO World Heritage inscription | N1 | 2026-10-02 |
+
+| Other published lead/profile/activity/nightlife content | Traceable basis | checkedAt |
+|---|---|---|
+| Sunny Beach: fine sandy beach by Nessebar Bay, water sports including surfing/water skiing, bars/restaurants and evening entertainment | S1; construction S2. Swimming and a sea walk are suggestions, not route/access promises. Generalized nightlife block deliberately avoids geographic concentration or operating-time claims. | 2026-10-02 |
+| Nessebar: small peninsula, entrance Archaeological Museum with period finds, surviving fortifications | N1. Walking streets/churches/waterfront is an activity suggestion, not opening/access verification. | 2026-10-02 |
+| Nessebar: St Stephen / St Sophia, New / Old Metropolitan churches respectively | N2 | 2026-10-02 |
+| Sveti Vlas: Marina Dinevi locality, piers/pontoons/berths, bars and restaurants as visitor services | V1. Quay/bay viewing and yacht trip are the requested activity suggestions from CONTENT.md, not a booked route, operator or current-availability claim. | 2026-10-02 |
+| Elenite: coastal holiday settlement below the southern Balkan slopes by the Black Sea | E1; this is all its new dialog editorial content | 2026-10-02 |
+
+The audience lines describe suggested interests, not demographic/safety guarantees. Sunny Beach's return-plan note is practical advice shortened from CONTENT.md without the unsupported distance claim. Sveti Vlas retains CONTENT.md's one specific seasonal offers/prices advisory (check offers locally); no amount, operator, timetable or availability is published. These are editorial precautions, not newly researched price data.
+
+### Deliberately omitted or corrected claims
+
+| Proposed claim | Decision and reason |
+|---|---|
+| Approximate coordinate labels for all areas | Omitted; the request explicitly prohibits publishing the unverified coordinate proposals. |
+| Sunny Beach largest/most-visited, average60 m width, continuous full-length promenade | Omitted from the new detail. Not needed and not directly established by the checked passages; no inferred replacement. |
+| Sunny Beach8/10 km | Omitted because sources disagree; S1's6.1 km supports only the requested conservative over6 km. |
+| Nightlife concentrated in centre/south, parties until morning, north quieter/better for families | Checked against cited resort sources and generalized to supported bars/restaurants/evening entertainment. No location, late-hours or family-suitability promise. |
+| Southern-bay exact view of Old Nessebar, promenade return distances | Not published in activities/advice; the relevant exact viewpoint/distance was not verified. |
+| Nessebar exact3,200-year animated age | Uses static over3,000; an approximate historical age is not an exact standalone counter. |
+| Menebria / Менебрия | Omitted: the cited N3 text spells the Thracian name Menabria / Менабрия. No new spelling or replacement history point was invented. |
+|1956 archaeological reserve | Corrected to architectural and historical reserve, matching N1. |
+| Aesop legend, Moskoiani ethnographic house | Not included; legend is not a historical fact and museum-house details were not established in the checked passages. |
+| Marina Blue Flag,2007 opening | Not in checked V1 text; omitted. Officially supported3 piers/5 pontoons are included on their own merits, not to force a three-fact count. |
+| Sveti Vlas10 km bay, eco-trails, quiet/health/family claims | Omitted; not supported by the inspected official source passages. |
+| Yacht operator, price, time, departure, availability | Omitted; activity plus the one seasonal-offer advisory only. |
+| Elenite4.7 km / about7 km locality distances, south-facing bay | Omitted; no measurement method or adequately checked exact claim. No third figure to fill the strip. |
+| Elenite quiet evening, beach access, suitability, current facilities/conditions, October2025 flood/recovery | Omitted entirely from its detail. Geography is independent of the media publishBlocked flag. No profile, todo, forWhom or practical line. |
+| Opening hours, prices, current operation throughout | No such facts added; no reliable current evidence inspected under this task. |
+
+### Exact changed paths and evidence
+
+**Application (7):** `src/data/areaStories.ts`, `src/lib/guideContent.ts`, `src/i18n/copy.ts`, `src/components/ui/DiscoverDetailDialog.tsx`, `src/components/ui/DiscoverDetailDialog.css`, new `src/components/ui/AreaStoryDetails.tsx`, new `src/components/ui/AreaStoryDetails.css`. Only the obsolete singular-dialog-fact style was removed from the existing dialog CSS after checking its consumers.
+
+**Documentation (2):** `docs/baseline.md`, `docs/HANDOFF.md`.
+
+**Verification (3):** [new verify-area-content.mjs](creative-pass/verify-area-content.mjs), [area-content-verification.json](creative-pass/area-content-verification.json), [area-content-contextual-back.json](creative-pass/area-content-contextual-back.json). Existing `browser.mjs` and `verify-contextual-back.mjs` are reused unchanged, with a new report filename so historical evidence stays intact.
+
+**Eight JPEGs (8):** each sheet's five columns are360,390,768,1440,1920 px; rows show the dialog's top and internally scrolled bottom. Short Elenite content reuses its unchanged top view in the bottom row. No blank space in the composite should be interpreted as an application section; individual panel crops are normalized to a shared sheet height. All eight final sheets were visually inspected. Earlier media imagery/provenance is preserved without new authenticity/location inference.
+
+| Area | BG | EN |
+|---|---|---|
+| Sunny Beach | [area-content-sunny-beach-bg.jpg](creative-pass/area-content-sunny-beach-bg.jpg) | [area-content-sunny-beach-en.jpg](creative-pass/area-content-sunny-beach-en.jpg) |
+| Nessebar | [area-content-nessebar-bg.jpg](creative-pass/area-content-nessebar-bg.jpg) | [area-content-nessebar-en.jpg](creative-pass/area-content-nessebar-en.jpg) |
+| Sveti Vlas | [area-content-sveti-vlas-bg.jpg](creative-pass/area-content-sveti-vlas-bg.jpg) | [area-content-sveti-vlas-en.jpg](creative-pass/area-content-sveti-vlas-en.jpg) |
+| Elenite | [area-content-elenite-bg.jpg](creative-pass/area-content-elenite-bg.jpg) | [area-content-elenite-en.jpg](creative-pass/area-content-elenite-en.jpg) |
+
+### Actual verification and limits
+
+Production preview `http://127.0.0.1:4173/`, Chrome **154.0.8037.93**,2026-10-02, viewport height900 px, DPR1, mobile metrics below768 px, no CPU/network throttling. These are local lab interaction checks, not field metrics. **577/577** area assertions pass in **BG/EN ×360/390/768/1440/1920 ×four areas (40 states)**. The reused contextual suite passes **305/305**, BG/EN at360/390/768/1440. It was run before the final fact-gap CSS adjustment; that adjustment changes only spacing, and the final area matrix repeats area return/history at390/1920. No navigation implementation was changed.
+
+| Check | Actual result |
+|---|---|
+| Content and facts | Exact localized new lead/profile/todo/forWhom/facts/source links; profile length, real bullets, Nessebar history and Sunny nightlife verified. Elenite has only lead/two facts. Static dates/distances versus animated exact integers verified at all40 states. |
+| Counting/reduced motion | Each normal opening reaches300/3/5; early300 samples show animation, other values stay static. Reduced openings show final values immediately throughout the matrix. Extra BG/EN390 checks confirm no restart on scroll/language rerender and live reduced motion completes an active counter. Language changes inside an open modal were triggered programmatically; the underlying language controls are inert while the native dialog is open. |
+| Type/contrast/geometry | Minimum content text12 px. Computed solid foreground/background contrast minimum **10.52:1**, including copy, fact labels, close and Plan action in all40 states. Fact text ranges stay within their grid columns; no page or scroller horizontal overflow. This is computed text contrast, not photographic-pixel authenticity or a full WCAG audit. |
+| Visual review | Fact gap now grows from12 to24 px to separate the English approximate value from its neighboring year. Eight final sheets inspected across all five widths: readable text/lists, no overlapping fact values, two Elenite facts without an invented empty third column. |
+| Dialog controls/focus | Full-width below1024 px,620 px desktop drawer; pinned Plan action≥44 px and single mobile Back/desktop close. Tab/Shift+Tab trap, visible≥3 px close-focus outline, Escape, card focus and original scroll return verified throughout the matrix. |
+| URL/history/BackLink | Opening pushes one ?detail entry; owned close/Escape pop and restore origin. Direct details close by replace; refreshed owned details close on Back and reopen on Forward. Area→Plan contextual BackLink, refreshed origin and closed-dialog/card/scroll return verified at390/1920 BG/EN. Reused suite also verifies filters/search replace, views push, Plan rhythm replace/keyboard, unsafe-origin rejection and shared direct Plan fallback. |
+
+Reproduce: `npm.cmd run build`, run the existing preview on4173 without duplicate servers, `node docs/creative-pass/verify-area-content.mjs`; then set `SUNNY_VERIFY_REPORT=area-content-contextual-back.json` and run `node docs/creative-pass/verify-contextual-back.mjs`. New script reuses installed TypeScript/Sharp and the existing Chrome helper. An initial harness run redeclared a global CDP const; the evaluation was changed to a scoped expression, without weakening assertions. Final reports replace only this task's outputs; previous reports remain historical evidence.
+
+**Final commands:** `npm.cmd run build` exit **0** (TypeScript + Vite8.0.14,2226 modules, main453.87 kB / gzip145.44 kB; no>500 kB warning); `npm.cmd run lint` exit **0**; `git diff --check` exit **0**. Final build covers the exact application source verified in the final area run. Explicit20-path local checkpoint only; staged diff reviewed and whitespace checked before committing. Post-commit Git state is confirmed in the final report. No push/deployment/next stage.
+
+**Unmeasured:** physical phones/touch/Android gestures, screen-reader speech,200% zoom, other browser engines, new Lighthouse or field CWV, deployed-host status codes, external yacht availability/current operator/prices, new media origin/photographer/license/exact-location checks. This task does not repeat the whole Discover filter-combination/legacy-route/homepage/Plan-rhythm visual matrices; the unchanged contextual/history suite covers its stated flows only. Existing media publication blockers, including Elenite and unknown legacy provenance, remain unresolved. An **AI-origin declaration found** is raw text-label detection with signatures not validated; absence proves nothing. The release gate checks provenance-field presence, not publication rights. Editorial checkedAt is not media clearance.

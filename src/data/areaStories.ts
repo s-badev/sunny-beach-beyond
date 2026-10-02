@@ -1,16 +1,37 @@
 ﻿import type { AreaId, LocalizedGuideText } from '../lib/guideContent'
 
+export type AreaSource = { label: LocalizedGuideText; url: string; checkedAt: string }
+export type AreaFact = { id: string; value: LocalizedGuideText; label: LocalizedGuideText; source: AreaSource; countTo?: number }
+export type AreaHistoryPoint = { period: LocalizedGuideText; text: LocalizedGuideText; source: AreaSource }
+
 export type AreaStory = {
   chapter: LocalizedGuideText
   fact?: LocalizedGuideText
   summary: LocalizedGuideText
-  profile: LocalizedGuideText
-  activities: readonly LocalizedGuideText[]
-  forWhom: LocalizedGuideText
+  lead: LocalizedGuideText
+  facts: readonly AreaFact[]
+  profile?: LocalizedGuideText
+  todo: readonly LocalizedGuideText[]
+  forWhom?: LocalizedGuideText
+  practicalNote?: LocalizedGuideText
+  nightlife?: { text: LocalizedGuideText; source: AreaSource }
+  history?: readonly AreaHistoryPoint[]
+  sources: readonly AreaSource[]
+  checkedAt: string
 }
 
-// The chapter and Discover profile share one editorial source. Claim sources and
-// publication caveats are recorded in docs/baseline.md.
+// Dates record actual editorial source inspection, independently of media rights.
+const checkedAt = '2026-10-02'
+const sunnyWiki: AreaSource = { label: { bg: 'Уикипедия: Слънчев бряг', en: 'Wikipedia: Sunny Beach' }, url: 'https://bg.wikipedia.org/wiki/Слънчев_бряг', checkedAt }
+const sunnyHistory: AreaSource = { label: { bg: 'Черноморие: история на Слънчев бряг', en: 'Chernomorie: Sunny Beach history' }, url: 'https://chernomorie-bg.com/post/za-kurorta-slanchev-bryag-65-g-po-kasno-interesno-i-ne-mnogo-izvestno-2822', checkedAt }
+const nessebarMinistry: AreaSource = { label: { bg: 'Министерство на туризма: Несебър', en: 'Ministry of Tourism: Nessebar' }, url: 'https://www.tourism.government.bg/bg/tourist-destinations/2308/2457', checkedAt }
+const nessebarChurches: AreaSource = { label: { bg: 'Компас Медия: Старият Несебър', en: 'Compass Media: Old Nessebar' }, url: 'https://www.compassmedia.bg/stariyat-grad-nesebar-chast-ot-yunesko/', checkedAt }
+const nessebarAntiquity: AreaSource = { label: { bg: 'Православието: история на Несебър', en: 'Pravoslavieto: Nessebar history' }, url: 'https://www.pravoslavieto.com/hramove/nesebar/index.htm', checkedAt }
+const marina: AreaSource = { label: { bg: 'Марина Диневи: официален сайт', en: 'Marina Dinevi: official site' }, url: 'https://www.marinadinevi.bg/en/', checkedAt }
+const eleniteGeography: AreaSource = { label: { bg: 'Уикипедия: Елените', en: 'Wikipedia: Elenite' }, url: 'https://bg.wikipedia.org/wiki/Елените', checkedAt }
+
+// Keep chapter/fact/summary copy consumed by the homepage and Plan unchanged.
+// Discover details extend this same source rather than duplicate it.
 export const areaStories: Record<AreaId, AreaStory> = {
   'sunny-beach': {
     chapter: {
@@ -22,19 +43,28 @@ export const areaStories: Record<AreaId, AreaStory> = {
       en: 'A long sandy resort with beach activity and lively evenings.',
       bg: 'Дълъг пясъчен курорт с плажни занимания и оживени вечери.',
     },
+    lead: { bg: 'Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.', en: 'A sandy beach, water sports and evening entertainment by Nessebar Bay.' },
+    facts: [
+      { id: 'beach-length', value: { bg: 'над 6 км', en: 'over 6 km' }, label: { bg: 'плажна ивица', en: 'of beach' }, source: sunnyWiki },
+      { id: 'construction', value: { bg: '1958', en: '1958' }, label: { bg: 'начало на изграждането', en: 'construction began' }, source: sunnyHistory },
+      { id: 'first-blue-flag', value: { bg: '1995', en: '1995' }, label: { bg: 'първи Син флаг в България', en: "Bulgaria’s first Blue Flag" }, source: sunnyWiki },
+    ],
     profile: {
-      en: 'Sunny Beach stretches along over 6 km of sand, so your choice of area changes the feel of the day. The central resort offers quick access to beach bars, water sports and places to eat; other stretches may suit a slower beach visit. Restaurants, clubs and parties give the evening its own energy, especially in the busy season. Start with the beach or activity you want, then check the exact access point and the route back to your accommodation. Opening hours, activities and prices change, so confirm them locally before making a plan.',
-      bg: 'Слънчев бряг се простира по над 6 км пясък, затова изборът на район променя ритъма на деня. В централната част лесно ще намериш плажни барове, водни спортове и места за хапване; друга част може да подхожда на по-бавен плажен ден. Ресторантите, клубовете и партитата дават свой облик на вечерта, особено в силния сезон. Започни с плажа или заниманието, което търсиш, после провери точния достъп и пътя обратно до мястото за настаняване. Работното време, дейностите и цените се променят — потвърди ги на място.',
+      bg: 'Курортът се изгражда от 1958 г. край Несебърския залив. Плажът е с фин пясък и дължина над 6 км. Денят може да включва плуване, сърфинг или водни ски, а ресторантите и баровете допълват възможностите за почивка. Избери плажните занимания, които ти подхождат, и остави време за разходка край морето.',
+      en: 'Construction of the resort began in 1958 beside Nessebar Bay. Its fine sandy beach extends over 6 km. A day can include swimming, surfing or water skiing, with restaurants and bars adding to the choices. Pick the beach activities that suit you and leave time for a walk by the sea.',
     },
-    activities: [
+    todo: [
       { en: 'Beach time and water sports', bg: 'Плаж и водни спортове' },
-      { en: 'Beach bars and restaurants', bg: 'Плажни барове и ресторанти' },
-      { en: 'Clubs and evening entertainment', bg: 'Клубове и вечерни забавления' },
+      { en: 'A walk by the sea', bg: 'Разходка край морето' },
+      { en: 'An evening at the resort’s bars and restaurants', bg: 'Вечер в баровете и ресторантите на курорта' },
     ],
     forWhom: {
-      en: 'For visitors who want many daytime and evening choices within one resort.',
-      bg: 'За хора, които искат много дневни и вечерни възможности в един курорт.',
+      en: 'Beach activities and evenings out in a resort setting.',
+      bg: 'Плажни занимания и вечерни излизания в курортна среда.',
     },
+    nightlife: { text: { bg: 'Барове, ресторанти и вечерни забавления допълват плажния ден.', en: 'Bars, restaurants and evening entertainment complement a day at the beach.' }, source: sunnyWiki },
+    practicalNote: { bg: 'Реши как ще се прибереш, преди да излезеш вечер.', en: 'Decide how you will get back before heading out for the evening.' },
+    sources: [sunnyWiki, sunnyHistory], checkedAt,
   },
   nessebar: {
     chapter: {
@@ -46,19 +76,33 @@ export const areaStories: Record<AreaId, AreaStory> = {
       en: 'Historic streets, churches and sea views on the old peninsula.',
       bg: 'Стари улици, църкви и морски гледки на стария полуостров.',
     },
+    lead: { bg: 'Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.', en: 'A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.' },
+    facts: [
+      { id: 'history', value: { bg: 'над 3000', en: 'over 3,000' }, label: { bg: 'години история', en: 'years of history' }, source: nessebarMinistry },
+      { id: 'unesco', value: { bg: '1983', en: '1983' }, label: { bg: 'в списъка на ЮНЕСКО', en: 'UNESCO World Heritage' }, source: nessebarMinistry },
+      { id: 'peninsula', value: { bg: 'около 850 м', en: 'about 850 m' }, label: { bg: 'дължина на полуострова', en: 'peninsula length' }, source: nessebarMinistry },
+    ],
     profile: {
-      en: 'The Old Town of Nessebar holds more than 3,000 years of history on a peninsula beside the sea. Ancient remains, medieval churches and traditional houses make the walk rewarding even without a fixed route. UNESCO inscribed the historic town on its World Heritage List in 1983. Leave time to look closely at the streets and building details, then reach the waterfront for a different view of the town. The approach and narrow lanes can be busy in season, so allow space in your day rather than treating this as a quick photo stop. Check current museum access locally.',
-      bg: 'Старият Несебър събира над 3000 години история на полуостров край морето. Античните останки, средновековните църкви и традиционните къщи правят разходката интересна и без зададен маршрут. ЮНЕСКО вписва историческия град в списъка на световното наследство през 1983 г. Остави време да разгледаш улиците и детайлите по сградите, после излез на брега за друг поглед към града. Подходът и тесните улици могат да бъдат натоварени през сезона, затова не планирай посещението като бърза снимка. Провери актуалния достъп до музеите на място.',
+      bg: 'Старият град заема полуостров, дълъг около 850 м. Археологическият музей при входа представя находки от различни периоди, а останките от крепостната стена пазят следи от укрепленията. Църквите „Свети Стефан“ и „Света София“ са познати като Новата и Старата митрополия. Разгледай улиците, църквите и крайбрежието пеша, с време за детайлите.',
+      en: 'The Old Town occupies a peninsula about 850 m long. The Archaeological Museum near its entrance presents finds from different periods, while surviving walls preserve traces of the fortifications. The churches of St Stephen and St Sophia are known as the New and Old Metropolitan churches. Explore the streets, churches and waterfront on foot, allowing time for the details.',
     },
-    activities: [
-      { en: 'Explore the old streets and heritage details', bg: 'Разгледай старите улици и историческите детайли' },
-      { en: 'Walk by the waterfront', bg: 'Разходи се край водата' },
-      { en: 'Check current museum access', bg: 'Провери достъпа до музеите' },
+    todo: [
+      { en: 'Walk through the Old Town', bg: 'Разходка из Стария град' },
+      { en: 'The churches of St Stephen and St Sophia', bg: 'Църквите „Свети Стефан“ и „Света София“' },
+      { en: 'The Archaeological Museum', bg: 'Археологическият музей' },
+      { en: 'The surviving fortress walls and waterfront', bg: 'Останките от крепостната стена и крайбрежието' },
     ],
     forWhom: {
-      en: 'For curious walkers who enjoy history and time by the sea.',
-      bg: 'За любопитни пешеходци, които обичат история и време край морето.',
+      en: 'History, photography and an unhurried walk.',
+      bg: 'История, фотография и бавна разходка.',
     },
+    history: [
+      { period: { bg: 'Античност', en: 'Antiquity' }, text: { bg: 'Гръцкият град-държава Месамбрия.', en: 'The Greek city-state of Mesambria.' }, source: nessebarAntiquity },
+      { period: { bg: 'Средновековие', en: 'Middle Ages' }, text: { bg: 'Градът е наричан Месемврия.', en: 'The town was called Mesemvria.' }, source: nessebarMinistry },
+      { period: { bg: '1956', en: '1956' }, text: { bg: 'Старият град е обявен за архитектурно-исторически резерват.', en: 'The Old Town was declared an architectural and historical reserve.' }, source: nessebarMinistry },
+      { period: { bg: '1983', en: '1983' }, text: { bg: 'Вписване в списъка на световното наследство на ЮНЕСКО.', en: 'Inscription on the UNESCO World Heritage List.' }, source: nessebarMinistry },
+    ],
+    sources: [nessebarMinistry, nessebarChurches, nessebarAntiquity], checkedAt,
   },
   'sveti-vlas': {
     chapter: {
@@ -70,19 +114,27 @@ export const areaStories: Record<AreaId, AreaStory> = {
       en: 'Beaches and a marina below the Balkan Mountains.',
       bg: 'Плажове и марина под Стара планина.',
     },
+    lead: { bg: 'Марина Диневи и разходка край кея в Свети Влас.', en: 'Marina Dinevi and a walk along the quay in Sveti Vlas.' },
+    facts: [
+      { id: 'berths', value: { bg: '300', en: '300' }, label: { bg: 'места за яхти', en: 'yacht berths' }, source: marina, countTo: 300 },
+      { id: 'piers', value: { bg: '3', en: '3' }, label: { bg: 'основни кея', en: 'main piers' }, source: marina, countTo: 3 },
+      { id: 'pontoons', value: { bg: '5', en: '5' }, label: { bg: 'плаващи понтона', en: 'floating pontoons' }, source: marina, countTo: 5 },
+    ],
     profile: {
-      en: 'Sveti Vlas sits where the Balkan Mountains meet the Black Sea. Its beaches and holiday complexes share the coast with Marina Dinevi, whose official site describes 300 yacht berths. A walk around the marina and a meal with a sea view can shape an easy afternoon or evening. If a yacht trip interests you, ask locally about current operators, availability and weather before committing; no particular departure is assumed here. Choose the beach or marina as your main stop, then check how you will return, especially if dinner runs late. Conditions and opening times vary through the season.',
-      bg: 'Свети Влас е там, където Стара планина среща Черно море. Край плажовете и ваканционните комплекси е Марина Диневи; според официалния ѝ сайт тя има 300 места за яхти. Разходка край марината и вечеря с морска гледка могат да оформят следобеда или вечерта. Ако искаш разходка с яхта, попитай на място за актуални оператори, свободни места и време; тук не обещаваме конкретно отплаване. Избери плажа или марината за основна спирка, после провери връщането, особено ако вечерята се проточи. Условията и работното време се променят през сезона.',
+      bg: 'Марина Диневи разполага с 300 места за яхти, три основни кея и пет плаващи понтона според официалния ѝ сайт. Край пристанището има ресторанти и барове. Разходката по кея дава възможност да разгледаш лодките и морето, а гледката към залива може да бъде част от вечерта.',
+      en: 'According to its official site, Marina Dinevi has 300 yacht berths, three main piers and five floating pontoons. Restaurants and bars are among the port’s visitor services. A quay walk offers a chance to look at the boats and sea; a view across the bay can form part of the evening.',
     },
-    activities: [
-      { en: 'Beach time and marina walks', bg: 'Плаж и разходка край марината' },
-      { en: 'Dining with a sea view', bg: 'Вечеря с морска гледка' },
-      { en: 'Ask locally about yacht trips', bg: 'Попитай на място за яхтени разходки' },
+    todo: [
+      { en: 'A quay walk by the yachts', bg: 'Разходка по кея край яхтите' },
+      { en: 'A view across the bay', bg: 'Гледка към залива' },
+      { en: 'A yacht trip', bg: 'Разходка с яхта' },
     ],
     forWhom: {
-      en: 'For visitors who want a beach day with a marina walk or meal.',
-      bg: 'За хора, които искат плажен ден с разходка или вечеря край марината.',
+      en: 'Visitors interested in boats, a quay walk and dinner by the sea.',
+      bg: 'Хора с интерес към лодките, разходка по кея и вечеря край морето.',
     },
+    practicalNote: { bg: 'Провери актуалните оферти на място; условията и цените се сменят всеки сезон.', en: 'Check current offers locally; terms and prices change with the season.' },
+    sources: [marina], checkedAt,
   },
   elenite: {
     chapter: {
@@ -93,17 +145,12 @@ export const areaStories: Record<AreaId, AreaStory> = {
       en: 'A coastal holiday complex below green mountain slopes.',
       bg: 'Крайбрежен ваканционен комплекс под зелени планински склонове.',
     },
-    profile: {
-      en: 'Elenite is a holiday complex on the coast below the southern slopes of the eastern Balkan Mountains. Green hills and the built holiday area give it a different setting from the busier centre of Sunny Beach. It may suit a day with fewer stops and more time in one place. Plan the journey and return before setting out, and check the current status of beach access, accommodation and services directly with local providers. Historical descriptions of the complex do not establish what is open today. This guide does not assume access to trails, excursions or a particular hotel facility.',
-      bg: 'Елените е ваканционен комплекс на брега под южните склонове на източна Стара планина. Зелените хълмове и курортното застрояване му дават различна среда от оживения център на Слънчев бряг. Подходящ е за ден с по-малко спирки и повече време на едно място. Планирай пътя и връщането, преди да тръгнеш, и провери актуалния достъп до плажа, настаняването и услугите директно при местните доставчици. Старите описания на комплекса не показват какво работи днес. Този гид не предполага достъп до пътеки, екскурзии или конкретни хотелски удобства.',
-    },
-    activities: [
-      { en: 'Plan a slower coastal day', bg: 'Планирай по-бавен ден край брега' },
-      { en: 'Check current beach access and services', bg: 'Провери достъпа до плажа и услугите' },
+    lead: { bg: 'Елените е крайбрежно ваканционно селище под южните склонове на Стара планина, където планината достига Черно море.', en: 'Elenite is a coastal holiday settlement below the southern slopes of the Balkan Mountains, where the mountains reach the Black Sea.' },
+    facts: [
+      { id: 'mountains', value: { bg: 'Стара планина', en: 'Balkan Mountains' }, label: { bg: 'южни склонове', en: 'southern slopes' }, source: eleniteGeography },
+      { id: 'sea', value: { bg: 'Черно море', en: 'Black Sea' }, label: { bg: 'крайбрежно местоположение', en: 'coastal setting' }, source: eleniteGeography },
     ],
-    forWhom: {
-      en: 'For visitors who prefer one planned coastal stop to a packed itinerary.',
-      bg: 'За хора, които предпочитат една планирана крайбрежна спирка пред натоварена програма.',
-    },
+    todo: [],
+    sources: [eleniteGeography], checkedAt,
   },
 }
