@@ -1,0 +1,1490 @@
+{
+  "checkedAt": "2026-10-02T09:50:04.974Z",
+  "settings": {
+    "url": "http://127.0.0.1:4173",
+    "height": 900,
+    "DPR": 1,
+    "throttling": "none"
+  },
+  "checks": [
+    {
+      "name": "bg/360/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 0,
+          "y": 0.0000010999999631167157,
+          "width": 360,
+          "height": 900,
+          "top": 0.0000010999999631167157,
+          "right": 360,
+          "bottom": 900.0000011,
+          "left": 0
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/360/drawer: full-height mobile has no outside close",
+      "pass": true
+    },
+    {
+      "name": "bg/360/drawer: visible close works",
+      "pass": true,
+      "actual": {
+        "scroll": 859,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/360/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 858,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/360/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 858,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/360/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 16,
+          "y": 143.828125,
+          "width": 328,
+          "height": 612.34375,
+          "top": 143.828125,
+          "right": 344,
+          "bottom": 756.171875,
+          "left": 16
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/360/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/360/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/360/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/360/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/360/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 559,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/360/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 559,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/360/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 559,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/360/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 559,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390/drawer: full-height mobile has no outside close",
+      "pass": true
+    },
+    {
+      "name": "bg/390/drawer: visible close works",
+      "pass": true,
+      "actual": {
+        "scroll": 888,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/390/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 888,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/390/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 888,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/390/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 16,
+          "y": 156.953125,
+          "width": 358,
+          "height": 586.09375,
+          "top": 156.953125,
+          "right": 374,
+          "bottom": 743.046875,
+          "left": 16
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/390/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/390/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/390/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/390/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 569,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 569,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 569,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 569,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/768/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/768/drawer: full-height mobile has no outside close",
+      "pass": true
+    },
+    {
+      "name": "bg/768/drawer: visible close works",
+      "pass": true,
+      "actual": {
+        "scroll": 389,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/768/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 389,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/768/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 389,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/768/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 74,
+          "y": 198.765625,
+          "width": 620,
+          "height": 502.46875,
+          "top": 198.765625,
+          "right": 694,
+          "bottom": 701.234375,
+          "left": 74
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/768/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/768/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/768/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/768/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/768/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 494,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/768/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 494,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/768/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 494,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/768/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 494,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1440/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440/drawer: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/drawer: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/drawer: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/drawer: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/drawer: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1440/drawer: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1440/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1440/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1440/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 410,
+          "y": 167.671875,
+          "width": 620,
+          "height": 564.65625,
+          "top": 167.671875,
+          "right": 1030,
+          "bottom": 732.328125,
+          "left": 410
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 455,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1440/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 455,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1440/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 455,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1440/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 455,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1920/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920/drawer: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/drawer: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/drawer: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/drawer: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/drawer: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1920/drawer: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1920/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1920/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "bg/1920/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 650,
+          "y": 167.671875,
+          "width": 620,
+          "height": 564.65625,
+          "top": 167.671875,
+          "right": 1270,
+          "bottom": 732.328125,
+          "left": 650
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 464,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1920/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 464,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1920/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 464,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1920/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 464,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/360/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 360,
+          "height": 900,
+          "top": 0,
+          "right": 360,
+          "bottom": 900,
+          "left": 0
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/360/drawer: full-height mobile has no outside close",
+      "pass": true
+    },
+    {
+      "name": "en/360/drawer: visible close works",
+      "pass": true,
+      "actual": {
+        "scroll": 909,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/360/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 909,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/360/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 909,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/360/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 16,
+          "y": 174.21875,
+          "width": 328,
+          "height": 551.546875,
+          "top": 174.21875,
+          "right": 344,
+          "bottom": 725.765625,
+          "left": 16
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/360/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/360/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/360/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/360/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/360/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 583,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/360/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 583,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/360/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 583,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/360/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 583,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/390/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390/drawer: full-height mobile has no outside close",
+      "pass": true
+    },
+    {
+      "name": "en/390/drawer: visible close works",
+      "pass": true,
+      "actual": {
+        "scroll": 888,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/390/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 888,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/390/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 888,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/390/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 16,
+          "y": 189.09375,
+          "width": 358,
+          "height": 521.796875,
+          "top": 189.09375,
+          "right": 374,
+          "bottom": 710.890625,
+          "left": 16
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/390/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/390/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/390/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/390/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 542,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/390/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 542,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/390/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 542,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/390/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 542,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/768/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768/drawer: full-height mobile has no outside close",
+      "pass": true
+    },
+    {
+      "name": "en/768/drawer: visible close works",
+      "pass": true,
+      "actual": {
+        "scroll": 389,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/768/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 389,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/768/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 389,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/768/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 74,
+          "y": 198.765625,
+          "width": 620,
+          "height": 502.46875,
+          "top": 198.765625,
+          "right": 694,
+          "bottom": 701.234375,
+          "left": 74
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/768/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/768/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/768/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/768/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 466,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/768/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 466,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/768/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 466,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/768/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 466,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1440/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1440,
+          "bottom": 900,
+          "left": 820
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440/drawer: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/drawer: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/drawer: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/drawer: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/drawer: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1440/drawer: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1440/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1440/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 418,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1440/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 410,
+          "y": 193.578125,
+          "width": 620,
+          "height": 512.828125,
+          "top": 193.578125,
+          "right": 1030,
+          "bottom": 706.40625,
+          "left": 410
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1440/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 435,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1440/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 435,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1440/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 435,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1440/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 435,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1920/drawer: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "width": 620,
+          "height": 900,
+          "top": 0,
+          "right": 1920,
+          "bottom": 900,
+          "left": 1300
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1920/drawer: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/drawer: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/drawer: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/drawer: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/drawer: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1920/drawer: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1920/drawer: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1920/drawer: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 427,
+        "idx": 0,
+        "focus": "guide-trigger-area-nessebar"
+      }
+    },
+    {
+      "name": "en/1920/compact: presentation, one close, passive backdrop, no overflow",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "buttons": 1,
+        "backdropTab": -1,
+        "backdropHidden": "true",
+        "panel": {
+          "x": 650,
+          "y": 193.578125,
+          "width": 620,
+          "height": 512.828125,
+          "top": 193.578125,
+          "right": 1270,
+          "bottom": 706.40625,
+          "left": 650
+        },
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1920/compact: pointer inside content stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/compact: media scrim pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/compact: scroller edge pointer stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/compact: text drag released on backdrop stays open",
+      "pass": true
+    },
+    {
+      "name": "en/1920/compact: backdrop closes with card focus, scroll and history",
+      "pass": true,
+      "actual": {
+        "scroll": 444,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1920/compact: mouse backdrop closes",
+      "pass": true,
+      "actual": {
+        "scroll": 444,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1920/compact: Escape works",
+      "pass": true,
+      "actual": {
+        "scroll": 444,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1920/compact: X or mobile back works",
+      "pass": true,
+      "actual": {
+        "scroll": 444,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390: directly loaded detail closes by replace",
+      "pass": true
+    },
+    {
+      "name": "bg/390: refreshed opened detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "bg/390: Forward reopens URL detail",
+      "pass": true
+    },
+    {
+      "name": "bg/390: reopened close restores origin",
+      "pass": true,
+      "actual": {
+        "scroll": 569,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390: reduced motion backdrop close",
+      "pass": true,
+      "actual": {
+        "scroll": 569,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1440: directly loaded detail closes by replace",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: refreshed opened detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: Forward reopens URL detail",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: reopened close restores origin",
+      "pass": true,
+      "actual": {
+        "scroll": 455,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/1440: reduced motion backdrop close",
+      "pass": true,
+      "actual": {
+        "scroll": 455,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/390: directly loaded detail closes by replace",
+      "pass": true
+    },
+    {
+      "name": "en/390: refreshed opened detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "en/390: Forward reopens URL detail",
+      "pass": true
+    },
+    {
+      "name": "en/390: reopened close restores origin",
+      "pass": true,
+      "actual": {
+        "scroll": 542,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/390: reduced motion backdrop close",
+      "pass": true,
+      "actual": {
+        "scroll": 542,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1440: directly loaded detail closes by replace",
+      "pass": true
+    },
+    {
+      "name": "en/1440: refreshed opened detail Back closes",
+      "pass": true
+    },
+    {
+      "name": "en/1440: Forward reopens URL detail",
+      "pass": true
+    },
+    {
+      "name": "en/1440: reopened close restores origin",
+      "pass": true,
+      "actual": {
+        "scroll": 435,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "en/1440: reduced motion backdrop close",
+      "pass": true,
+      "actual": {
+        "scroll": 435,
+        "idx": 0,
+        "focus": "guide-trigger-beach-central"
+      }
+    },
+    {
+      "name": "bg/390: opening 200 ms guard ignores backdrop",
+      "pass": true,
+      "actual": {
+        "elapsed": 6
+      }
+    },
+    {
+      "name": "bg/390: later backdrop pointer closes",
+      "pass": true
+    },
+    {
+      "name": "en/390: opening 200 ms guard ignores backdrop",
+      "pass": true,
+      "actual": {
+        "elapsed": 8.700000002980232
+      }
+    },
+    {
+      "name": "en/390: later backdrop pointer closes",
+      "pass": true
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "passed": 180,
+  "failed": 0
+}

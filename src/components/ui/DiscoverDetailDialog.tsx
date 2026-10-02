@@ -1,6 +1,6 @@
 import { useAnimate } from 'framer-motion'
 import { ArrowLeft, ArrowRight, X } from 'lucide-react'
-import { useEffect, useState, type RefObject } from 'react'
+import { useEffect, useRef, useState, type PointerEvent, type RefObject } from 'react'
 import { Link } from 'react-router-dom'
 import { mediaForEntry, subjectForEntry } from '../../data/discoverMedia'
 import { slotIdForEntry } from '../../data/mediaSlots'
@@ -17,6 +17,10 @@ type Props = { entry: DiscoverEntry | null; view: DiscoverView; onClose: () => v
 export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, trigger }: Props) {
   const [scope, animate] = useAnimate<HTMLDialogElement>()
   const [visibleEntry, setVisibleEntry] = useState(entry)
+  const openedEntry = useRef<string | null>(null)
+  const openedAt = useRef(0)
+  const closing = useRef(false)
+  const backdropDown = useRef<number | null>(null)
   if (entry && entry !== visibleEntry) setVisibleEntry(entry)
   // The installed Framer hook snapshots the preference at mount. Subscribe so a
   // preference change while this persistent dialog is mounted also cancels motion.
@@ -35,6 +39,12 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
       else if (visibleEntry) document.getElementById(`guide-trigger-${visibleEntry.id}`)?.focus({ preventScroll: true })
     }
     if (entry) {
+      if (openedEntry.current !== entry.id) {
+        openedEntry.current = entry.id
+        openedAt.current = performance.now()
+        closing.current = false
+        backdropDown.current = null
+      }
       if (!dialog.open) dialog.showModal()
       dialog.querySelector<HTMLButtonElement>('.discover-dialog__close')?.focus({ preventScroll: true })
       const desktop = window.matchMedia('(min-width: 1024px)').matches
@@ -51,6 +61,9 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
       }
       dialog.querySelector('.discover-dialog__content')?.scrollTo(0, 0)
     } else if (dialog.open) {
+      openedEntry.current = null
+      closing.current = true
+      backdropDown.current = null
       if (reducedMotion) { dialog.close(); restoreFocus(); return }
       const close = async () => {
         controls.push(animate('.discover-dialog__backdrop', { opacity: 0 }, { duration: .16 }))
@@ -99,11 +112,33 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
   const media = visibleEntry ? mediaForEntry(visibleEntry) : null
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
   const rhythm = visibleEntry?.planRhythm ?? (visibleEntry?.areaId === 'nessebar' ? 'old-town' : visibleEntry?.areaId === 'sveti-vlas' ? 'sunset' : visibleEntry?.view === 'night' ? 'night' : 'beach')
+  const requestClose = () => {
+    if (!entry || closing.current) return
+    closing.current = true
+    backdropDown.current = null
+    onClose()
+  }
+  const isBackdropPointer = (event: PointerEvent<HTMLDialogElement>) => {
+    const dialog = event.currentTarget
+    const panel = dialog.querySelector<HTMLElement>('.discover-dialog__panel')
+    if (!panel || (event.target !== dialog && event.target !== dialog.querySelector('.discover-dialog__backdrop'))) return false
+    const { left, right, top, bottom } = panel.getBoundingClientRect()
+    return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom
+  }
   return (
     <dialog ref={scope} className="discover-dialog" data-presentation={visibleEntry?.areaStory ? 'drawer' : 'compact'} aria-labelledby="discover-dialog-title" data-no-translate
-      onCancel={event => { event.preventDefault(); onClose() }}
+      onCancel={event => { event.preventDefault(); requestClose() }}
+      onPointerDown={event => {
+        backdropDown.current = !closing.current && performance.now() - openedAt.current >= 200 && isBackdropPointer(event) ? event.pointerId : null
+      }}
+      onPointerUp={event => {
+        const startedOutside = backdropDown.current === event.pointerId
+        backdropDown.current = null
+        if (startedOutside && performance.now() - openedAt.current >= 200 && isBackdropPointer(event)) requestClose()
+      }}
+      onPointerCancel={() => { backdropDown.current = null }}
       onKeyDown={event => {
-        if (event.key === 'Escape') { event.preventDefault(); onClose(); return }
+        if (event.key === 'Escape') { event.preventDefault(); requestClose(); return }
         if (event.key !== 'Tab') return
         const controls = [...event.currentTarget.querySelectorAll<HTMLElement>('button:not([disabled]), a[href], [tabindex="0"]')]
         const first = controls[0]
@@ -116,7 +151,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
       <section className="discover-dialog__panel">
         <div className="discover-dialog__bar">
           <span>{visibleEntry?.areaId ? text(`area.${visibleEntry.areaId}`) : text('discover.night')}</span>
-          <button type="button" className="discover-dialog__close" onClick={onClose}>
+          <button type="button" className="discover-dialog__close" onClick={requestClose}>
             <span className="discover-dialog__desktop-close">{text('discover.closeDetails')} <X size={20} aria-hidden="true" /></span>
             <span className="discover-dialog__return"><ArrowLeft size={20} aria-hidden="true" /><span className="discover-sr-only">{text('nav.backTo')} </span>{text(`discover.${view}`)}</span>
           </button>

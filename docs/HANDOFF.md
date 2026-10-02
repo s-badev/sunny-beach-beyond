@@ -1,6 +1,13 @@
 # Handoff — redesign-phase3 (updated 2026-10-02)
 
-## Latest task: sourced area details — 2026-10-02
+## Latest task: detail-dialog backdrop close — 2026-10-02
+
+- Entry root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `c47ff333b68fb9722dd44848194ad3576e542a17`, clean. Part A of the owner's two-part focused request is complete in its own local commit; use `git log -1` for the hash. Part B Elenite content remains the next authorized step.
+- The existing native Discover dialog now uses the same close routine for X, mobile Back, Escape and a full press/release on the dimmed backdrop. Pointer down and up must both be outside the panel and at least200 ms after opening. Pointer events from panel content, media scrim, scroller edge, or a drag from text into the backdrop cannot close it. A shared guard ignores input during exit; the existing router handles session Back versus direct-link replace and restores focus/scroll.
+- [Focused browser report](creative-pass/detail-backdrop-verification.json): **180/180** assertions, Chrome154.0.8037.93 production preview4173, BG/EN ×360/390/768/1440/1920, drawer and compact presentations; mobile touch, mouse, direct URL/refresh/Back/Forward, reduced motion. The early guard was actually tested6–9 ms after opening. Build/lint/diff checks exit0; [script](creative-pass/verify-detail-backdrop.mjs). No screenshot was needed for this interaction-only correction.
+- No dependency, media, copy, data, routing, tokens, push or deployment. Physical touch hardware/Android, screen-reader speech, other browser engines and deployed status codes remain unmeasured.
+
+## Previous task: sourced area details — 2026-10-02
 
 - Entry root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, actual HEAD `d0eb44d8da96965f3b097931ac9457d3d4c8cfa1`, clean tracked/untracked tree. The owner explicitly authorized this area-content integration; older content-freeze instructions do not apply to its scope. No push, deployment, dependency or download.
 - Extended the existing `areaStories` source with bilingual lead, 0–3 individually sourced facts, optional profile, todo, forWhom, practicalNote, source records and actual checkedAt. Existing chapter/fact/summary consumed by Homepage and Plan remain exact. New area rendering retains the native dialog, photo/credits/alt, pinned Plan action, one close control, URL/history and focus handling. Non-area details are unchanged.
