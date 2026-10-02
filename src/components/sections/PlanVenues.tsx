@@ -1,4 +1,4 @@
-import { ArrowUpRight, Beer, MapPin, Martini, Music, Umbrella, Utensils, Wine } from 'lucide-react'
+import { Beer, MapPin, Martini, Music, Umbrella, Utensils, Wine } from 'lucide-react'
 import type { DiscoverMedia } from '../../data/discoverMedia'
 import { mediaManifest } from '../../data/mediaManifest.generated'
 import type { PlanVenue } from '../../data/planVenues'
@@ -59,11 +59,6 @@ export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: rea
                     <a className="venue-card__maps" href={venue.mapsUrl} data-maps-kind={venue.mapsKind} aria-label={mapsLabel}>
                       <MapPin size={16} aria-hidden="true" />{text('plan.openMaps')}
                     </a>
-                    {venue.operatorUrl && (
-                      <a className="venue-card__operator" href={venue.operatorUrl} aria-label={`${text('plan.venueWebsite')}: ${venue.name}`}>
-                        {text('plan.venueWebsite')} <ArrowUpRight size={16} aria-hidden="true" />
-                      </a>
-                    )}
                   </div>
                 </div>
               </article>
