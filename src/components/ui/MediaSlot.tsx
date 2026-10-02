@@ -23,6 +23,6 @@ export function MediaSlot({ media, subject, slotId, placeholderIcon, sizes = '(m
     {media && <img src={media.small} srcSet={media.variants ? media.variants.map(v => `${v.src} ${v.width}w`).join(', ') : `${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
       sizes={sizes} width={media.width} height={media.height} alt={alt} loading="lazy"
       onLoad={() => { running.current?.complete(); if (!motion) running.current = animate('img', { opacity: [0, 1] }, { duration: .22 }) }} />}
-    {media?.kind === 'illustrative' && (media.namedVenue || slotId.startsWith('venue-') && !slotId.startsWith('venue-type-')) && <span className="media-slot__kind">{text('discover.photoIllustrative')}</span>}
+    {media?.kind === 'illustrative' && <span className="media-slot__kind">{text('discover.photoIllustrative')}</span>}
   </span>
 }

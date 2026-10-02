@@ -12,15 +12,14 @@ import './PlanVenues.css'
 const typeIcon = { 'beach-bar': Martini, 'cocktail-bar': Martini, 'gastro-bar': Wine, restaurant: Utensils, 'piano-bar': Music, pub: Beer, 'beach-club': Umbrella } as const
 const typeSubject: Record<PlanVenue['type'], SlotSubject> = { 'beach-bar': 'bar', 'cocktail-bar': 'bar', 'gastro-bar': 'bar', restaurant: 'food', 'piano-bar': 'night', pub: 'bar', 'beach-club': 'beach' }
 
-// Only a published manifest entry is eligible; a venue-type image is never a photograph of the named venue.
+// Only a published manifest entry is eligible. Illustrative media never proves the appearance of the named venue.
 function publishedTypeMedia(slotId: string): DiscoverMedia | null {
   const published = mediaManifest[slotId]
   if (!published || !published.variants.length || published.kind === 'ai-generated' || published.provenance?.aiOriginDeclaration === 'found') return null
   const first = published.variants[0]
   const last = published.variants[published.variants.length - 1]
   return { small: first.src, large: last.src, smallWidth: first.width, width: last.width, height: last.height,
-    // Decorative: the venue name and type are adjacent text. The stored alt record is left untouched.
-    alt: { bg: '', en: '' }, kind: published.kind, rights: published.license, locationStatus: 'owner declaration',
+    alt: published.alt, kind: published.kind, rights: published.license, locationStatus: 'owner declaration',
     variants: published.variants, namedVenue: published.kind === 'illustrative' }
 }
 

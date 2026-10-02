@@ -1,5 +1,13 @@
 # Handoff — redesign-phase3 (updated 2026-10-02)
 
+## Latest task: academic-demo Discover and Plan media intake — 2026-10-02
+
+- Started clean at `36732ea30479ed06506dc14f288bdfb97b3de363` on `redesign-phase3`. Owner-authorized scope: 15 local Pexels sources with partial rights; six Discover slots; nine existing named Plan venue slots; honest BG/EN illustration labels/alts; pipeline/docs/evidence. No dependency, download, content, Maps, routing, layout, push or deployment.
+- Fifteen illustrative manifest records and 41 WebPs were generated. Each source has one unique slot. All nine existing venue `photoSlot` values now use their named reserved slots; no venue record, copy or Maps URL changed. Original files remain ignored/local in `media-src/originals/` and require separate owner backup.
+- The new intake mode requires exact `partial/Pexels/academic demo` fields, author `unknown`, blank source URL, a valid explicit slot and a provenance note. It records uncertainty and never clears publication. All illustrative surfaces visibly say `Илюстративна снимка` / `Illustrative photo`; alt text describes subject matter without naming the venue/place as the depiction.
+- Evidence: [baseline](baseline.md#academic-demo-discover-and-plan-media-intake--2026-10-02), [media record](media-credits.md#academic-demo-pexels-intake--2026-10-02), [179/179 production-preview report](creative-pass/demo-media-verification.json), [harness](creative-pass/verify-demo-media.mjs), eight visually inspected compressed screenshots listed in baseline. BG/EN × 390/1440 covers Discover cards/dialogs and all four Plan rhythms; keyboard tabs, Escape, rapid selection, reduced motion, responsive loading and overflow passed.
+- Default `media:check` passes structural provenance requirements; `media:check -- --release` intentionally fails for all 15 partial-rights entries plus 22 legacy unknown assets. This is not publication approval. Resolve individual Pexels URL, contributor, license applicability and permission for each image, plus existing Elenite/legacy blockers, before release.
+- Final exact-state checks: build 0, lint 0, default media check 0, release media check 1 as required, working diff whitespace check 0. Browser evidence is 179/179. Physical devices, screen-reader speech, 200% zoom, other engines, field/deployed behavior and external Maps destinations remain unmeasured.
 ## Latest task: venue-card placeholder and media-slot consistency — 2026-10-02
 
 - Started clean at `c96ac52c0e2ce6221ec30c63514356becbb58599` on `redesign-phase3`; `c96ac52` was confirmed as an ancestor. The generated manifest's pre-task SHA-256 was `469132367e2add7535ecd2462559237830bee5e81a89fc5bb0ffc966b2616d95` (172 bytes).

@@ -45,7 +45,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt,
       type: 'beach-bar',
-      photoSlot: 'venue-type-beach-bar-1',
+      photoSlot: 'venue-palm-beach-bar-grill',
     },
     {
       name: 'Beach Bar KIMBO',
@@ -67,7 +67,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt,
       type: 'beach-bar',
-      photoSlot: 'venue-type-beach-bar-1',
+      photoSlot: 'venue-beach-bar-kimbo',
     },
   ],
   'old-town': [
@@ -85,7 +85,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       operatorUrl: 'https://sale-marino.com/',
       checkedAt,
       type: 'gastro-bar',
-      photoSlot: 'venue-type-gastro-bar-1',
+      photoSlot: 'venue-sale-marino',
     },
     {
       name: 'Vega',
@@ -104,7 +104,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt: '2026-10-01',
       type: 'restaurant',
-      photoSlot: 'venue-type-restaurant-1',
+      photoSlot: 'venue-vega',
     },
     {
       name: 'Dionis',
@@ -121,7 +121,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt: '2026-10-02',
       type: 'restaurant',
-      photoSlot: 'venue-type-restaurant-1',
+      photoSlot: 'venue-dionis',
     },
   ],
   sunset: [
@@ -137,7 +137,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt,
       type: 'piano-bar',
-      photoSlot: 'venue-type-piano-bar-1',
+      photoSlot: 'venue-noti-piano-bar',
     },
     {
       name: 'Soul Beach',
@@ -151,7 +151,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt,
       type: 'beach-bar',
-      photoSlot: 'venue-type-beach-bar-1',
+      photoSlot: 'venue-soul-beach',
     },
   ],
   night: [
@@ -167,7 +167,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt,
       type: 'pub',
-      photoSlot: 'venue-type-pub-1',
+      photoSlot: 'venue-the-funny-pub',
     },
     {
       name: 'Bedroom Beach Club',
@@ -181,7 +181,7 @@ export const planVenues: Record<PlanRhythm, readonly PlanVenue[]> = {
       },
       checkedAt,
       type: 'beach-club',
-      photoSlot: 'venue-type-beach-club-1',
+      photoSlot: 'venue-bedroom-beach-club',
     },
   ],
 }

@@ -11,7 +11,7 @@ export const root = fileURLToPath(new URL('../',import.meta.url))
 export const inbox=path.join(root,'media-src/inbox'), originals=path.join(root,'media-src/originals'), photos=path.join(root,'src/assets/photos')
 export const csvPath=path.join(root,'media-src/credits.csv'), manifestPath=path.join(root,'src/data/mediaManifest.generated.ts')
 export const extensions=/\.(jpg|jpeg|png|webp)$/i
-export const columns=['file','kind','author','license','source_url','changes','alt_bg','alt_en','provenance_note']
+export const columns=['file','kind','author','license','source_url','changes','alt_bg','alt_en','provenance_note','slot_id','rights_status','source_platform','intended_scope']
 export const exists=async p=>fs.access(p).then(()=>true,()=>false)
 export const list=async p=>await exists(p)?(await fs.readdir(p,{withFileTypes:true})).filter(r=>r.isFile()).map(r=>r.name).sort():[]
 export function parseCsv(raw) {
@@ -25,8 +25,8 @@ export function parseCsv(raw) {
   }
   if(quoted)throw Error('Unclosed CSV quote')
   if(cell||row.length)rows.push([...row,cell])
-  const header=rows.shift(),base=columns.slice(0,8)
-  if(!header||![base.join(','),columns.join(',')].includes(header.join(',')))throw Error('Unsupported credits.csv header (provenance_note is optional)')
+  const header=rows.shift(),base=columns.slice(0,8),withNote=columns.slice(0,9)
+  if(!header||![base.join(','),withNote.join(','),columns.join(',')].includes(header.join(',')))throw Error('Unsupported credits.csv header (provenance_note and academic-demo fields are optional)')
   const result=new Map()
   for(const row of rows.filter(r=>r.some(Boolean))){
     if(row.length!==header.length)throw Error('CSV row has wrong column count: '+row[0])
@@ -37,15 +37,24 @@ export function parseCsv(raw) {
   }
   return result
 }
+export function isPartialDemo(credit){
+  return credit?.rights_status==='partial'&&credit.source_platform==='Pexels'&&credit.intended_scope==='academic demo'
+}
 export function invalid(credit){
   if(!['actual','regional','illustrative','ai-generated'].includes(credit.kind))return 'missing/invalid kind'
-  if(!['own','CC0','CC BY','CC BY-SA','Unsplash','Pexels','other'].includes(credit.license))return 'missing/unsupported license'
+  if(!['own','CC0','CC BY','CC BY-SA','Unsplash','Pexels','Pexels License','other'].includes(credit.license))return 'missing/unsupported license'
+  if(credit.slot_id&&!mediaSlots.some(slot=>slot.id===credit.slot_id))return 'unknown slot_id'
+  if(credit.rights_status||credit.source_platform||credit.intended_scope){
+    if(!isPartialDemo(credit))return 'invalid partial academic-demo declaration'
+    if(credit.kind!=='illustrative'||credit.author!=='unknown'||credit.license!=='Pexels License'||credit.source_url||!credit.slot_id||!credit.alt_bg||!credit.alt_en||!credit.provenance_note)return 'partial academic-demo record must retain unknown author/source and explicit scope, slot, alt and provenance note'
+    return null
+  }
   if(!credit.author||!credit.source_url)return 'author and source are required'
   if(credit.license!=='own'){try{const s=new URL(credit.source_url);if(!['http:','https:'].includes(s.protocol)||s.username||s.password)return 'source must be a public HTTP(S) URL'}catch{return 'source must be a public HTTP(S) URL'}}
   if(credit.license==='other'&&!credit.changes)return 'other license needs conditions in changes'
   return null
 }
-export const slotFor=file=>mediaSlots.find(s=>s.id===path.parse(file).name.toLowerCase())
+export const slotFor=(file,credit)=>mediaSlots.find(s=>s.id===(credit?.slot_id||path.parse(file).name.toLowerCase()))
 export const aiIllustrativeSlots=mediaSlots.filter(s=>s.scope==='venue-type'&&s.expectedKind==='illustrative').map(s=>s.id)
 export function intakeRule(slot,row,observation){
   if(row?.kind==='ai-generated')return ['area','beach','place','venue'].includes(slot.scope)
@@ -86,7 +95,8 @@ export async function check(manifest,credits,{release=false,stagedFiles=new Map(
   const bound=await stageBackfills(manifest)
   for(const [id,item] of Object.entries(manifest)){
     const slot=mediaSlots.find(s=>s.id===id),row=credits.get(item.file.toLowerCase()),p=item.provenance
-    if(!slot||item.slotId!==id||!row||invalid(row)||row.kind!==item.kind||row.author!==item.author||row.license!==item.license||row.source_url!==item.sourceUrl||!item.alt.bg||!item.alt.en)errors.push(id+': invalid slot/credits/alt/kind')
+    if(!slot||item.slotId!==id||!row||invalid(row)||row.kind!==item.kind||row.author!==item.author||row.license!==item.license||row.source_url!==item.sourceUrl||!item.alt.bg||!item.alt.en||
+      (row.rights_status||undefined)!==item.rightsStatus||(row.source_platform||undefined)!==item.sourcePlatform||(row.intended_scope||undefined)!==item.intendedScope)errors.push(id+': invalid slot/credits/alt/kind/rights')
     if(slot&&row&&JSON.stringify(altFor(row,slot))!==JSON.stringify(item.alt))errors.push(id+': alt does not match credits')
     if(item.kind==='ai-generated'||row?.kind==='ai-generated')errors.push(id+': published declared kind ai-generated is forbidden pending UI integration')
     if(p?.aiOriginDeclaration==='found')errors.push(id+': published AI-origin declaration found')
@@ -96,6 +106,7 @@ export async function check(manifest,credits,{release=false,stagedFiles=new Map(
     if(p?.signatureValidation&&p.signatureValidation!=='not-performed')errors.push(id+': signatureValidation must be not-performed')
     if(!p||!completeProvenance(p))for(const v of item.variants)legacy.push('src/assets/photos/'+v.file)
     if(p?.c2paPresent)warnings.push(id+': C2PA/JUMBF label observed; signatures not validated')
+    if(release&&item.rightsStatus==='partial')errors.push(`Release blocked: partial rights: ${id} (${item.file})`)
     if(!item.variants.length)errors.push(id+': no variants')
     for(const v of item.variants){
       if(path.basename(v.file)!==v.file||!v.file.endsWith('.webp')){errors.push(id+': unsafe asset filename');continue}
@@ -150,9 +161,9 @@ export async function sync(manifest,credits){
   await fs.mkdir(inbox,{recursive:true});await fs.mkdir(originals,{recursive:true});await fs.mkdir(photos,{recursive:true})
   try{
     for(const file of await list(inbox)){
-      const slot=extensions.test(file)?slotFor(file):null
+      const row=credits.get(file.toLowerCase()),slot=extensions.test(file)?slotFor(file,row):null
       if(!slot){report.unmatched.push({file,suggestions:closestSlots(file)});continue}
-      const input=path.join(inbox,file),buffer=await fs.readFile(input),observation=observe(buffer,'source'),row=credits.get(file.toLowerCase())
+      const input=path.join(inbox,file),buffer=await fs.readFile(input),observation=observe(buffer,'source')
       const rule=intakeRule(slot,row,observation)
       if(rule.status!=='eligible'){report[rule.status].push({file,slot:slot.id,...rule,provenance:observation,provenanceNote:row?.provenance_note??''});continue}
       if(!row||invalid(row)||candidate[slot.id]){report.held.push({file,reason:!row?'Missing credits row':invalid(row)||'Slot already published or staged; replacement needs review',provenance:observation});continue}
@@ -177,7 +188,9 @@ export async function sync(manifest,credits){
         if(await exists(archive))throw Error('Original archive collision; source remains in inbox')
         const checkedAt=new Date().toISOString().slice(0,10),changes=[row.changes,'Orientation normalized; centre crop3:2; resize; WebP quality82; EXIF/GPS stripped.'].filter(Boolean).join(' ')
         candidate[slot.id]={slotId:slot.id,file,kind:row.kind,author:row.author,license:row.license,sourceUrl:row.source_url,alt:altFor(row,slot),checkedAt,changes,
-          verification:'owner declaration; rights and exact location not independently verified',intakeVersion:2,sourceSha256:observation.sourceSha256,originalFile:relative(root,archive),provenance:observation,provenanceNote:row.provenance_note??'',variants,credit:requiredCredit(row,slot,checkedAt,changes)}
+          verification:isPartialDemo(row)?'owner statement; academic-demo partial rights; exact depiction not independently verified':'owner declaration; rights and exact location not independently verified',
+          rightsStatus:row.rights_status||undefined,sourcePlatform:row.source_platform||undefined,intendedScope:row.intended_scope||undefined,
+          intakeVersion:2,sourceSha256:observation.sourceSha256,originalFile:relative(root,archive),provenance:observation,provenanceNote:row.provenance_note??'',variants,credit:requiredCredit(row,slot,checkedAt,changes)}
         prepared.push({file,slot:slot.id,input,archive,variants,sourceSha256:observation.sourceSha256})
       }catch(error){report.errors.push({file,error:error.message})}
     }
