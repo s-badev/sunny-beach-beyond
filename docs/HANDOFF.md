@@ -1,6 +1,14 @@
 # Handoff — redesign-phase3 (updated 2026-10-02)
 
-## Latest task: sourced Elenite detail — 2026-10-02
+## Latest task: always-available Discover primary views — 2026-10-02
+
+- Started clean at `cc32889c31411ae4eab5c99402fb3cef55fd2196` on `redesign-phase3`. The four Discover primary choices are always links: no disabled/aria-disabled branch or muted disabled CSS remains. Each tile now shows its global view total (Areas 4, Beaches 6, Places 7, Evening 4), independent of the subordinate area filter.
+- Changing a primary view builds one push navigation that sets `view`, removes the old `area`, preserves a non-empty `q`, and keeps the selected view's `aria-current`. Area-only links remain replace navigation. Thus Places/Nessebar → Evening lands on `/discover?view=night` with all four Evening records; a legitimate zero-result query stays in the existing empty state without disabling any primary choice.
+- The all-width contextual-return check exposed an existing route-settle edge on 360/390 px: Discover could grow 50 px after the one-time restored position was clamped. `ScrollToTop` now reapplies the clamped target only during its existing first 650 ms settle window, then retains its prior stop behavior. Exact scroll and originating-card focus are verified at every requested width.
+- Focused production-preview evidence: [script](creative-pass/verify-discover-primary-views.mjs) and [160/160 report](creative-pass/discover-primary-views-verification.json), Chrome recorded in the report, BG/EN × 360/390/768/1440/1920. Mouse, keyboard and CDP touch, global counts/styles/44 px targets, one-step history, refresh, Back/Forward, query preservation, contextual Plan return, exact focus/scroll restoration and horizontal overflow passed. Build/lint/diff checks exit 0. No screenshot was needed for this state/interaction-only correction.
+- Older verification reports that intentionally expected a disabled zero-count primary tile describe the superseded interface and are historical evidence only. Physical touch hardware, screen-reader speech, 200% zoom, non-Chrome engines and deployed-host behavior remain unmeasured. No push or deployment.
+
+## Previous task: sourced Elenite detail — 2026-10-02
 
 - Part B of the owner's two-part request starts from clean local Part A commit `9d2b0b01955e1c101b5a970db5d3504634b8b123`. One further scoped local commit for this content change; use `git log -1` for its hash. No push, deployment, dependency or download.
 - Elenite's Discover dialog now has a sourced BG/EN lead, short historical-design profile, two activity suggestions, an explicitly editorial audience comparison and one visitor advisory after the October2025 flood. Each clause has its own source record and actual checkedAt `2026-10-02`; visible text comes from useCopy keys. No numeric fact passed the required independent-source test, so its former two repetitive geographic facts were removed and the fact strip is absent. Other area content and homepage chapter/summary remain exact.

@@ -22,6 +22,12 @@ function discoverUrl(view: DiscoverView, area: AreaId | 'all') {
   return '/discover?' + params
 }
 
+function discoverViewUrl(view: DiscoverView, query: string) {
+  const params = new URLSearchParams({ view })
+  if (query) params.set('q', query)
+  return '/discover?' + params
+}
+
 const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places: areaMedia.nessebar, night: rhythmMedia.night }
 
 export function DiscoverPage() {
@@ -50,7 +56,7 @@ export function DiscoverPage() {
     const controls = animateResults(resultsScope.current, { opacity: [.72, 1], y: [8, 0] }, { duration: .2 })
     return () => controls.complete()
   }, [resultsKey, reducedMotion, resultsScope, animateResults])
-  const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice && (area === 'all' || entry.areaId === area)).length
+  const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
 
@@ -130,11 +136,9 @@ export function DiscoverPage() {
           {discoverViews.map(choice => {
             const count = countForView(choice)
             const media = tileMedia[choice]
-            const disabled = count === 0
-            return <Link key={choice} className="discover-view" to={discoverUrl(choice, area)} aria-current={!query && view === choice ? 'page' : undefined}
-              aria-disabled={disabled || undefined} onClick={event => { if (disabled) event.preventDefault() }}>
+            return <Link key={choice} className="discover-view" to={discoverViewUrl(choice, query)} aria-current={view === choice ? 'page' : undefined}>
               <img src={media.small} width={media.width} height={media.height} loading="lazy" alt="" />
-              <span>{text(`discover.${choice}`)}{!disabled && <small>{countLabel(count)}</small>}</span>
+              <span>{text(`discover.${choice}`)}<small>{countLabel(count)}</small></span>
             </Link>
           })}
         </nav>
@@ -151,7 +155,7 @@ export function DiscoverPage() {
           <div>
             {query ? <button type="button" onClick={() => setQuery('')}>{text('discover.clearSearch')}</button> : <>
               {area !== 'all' && <Link replace to={discoverUrl(view, 'all')}>{text('discover.clearArea')} · {countLabel(countForArea('all'))}</Link>}
-              {discoverViews.filter(choice => choice !== view && countForView(choice) > 0).map(choice => <Link key={choice} to={discoverUrl(choice, area)}>{text(`discover.${choice}`)} · {countLabel(countForView(choice))}</Link>)}
+              {discoverViews.filter(choice => choice !== view && countForView(choice) > 0).map(choice => <Link key={choice} to={discoverViewUrl(choice, '')}>{text(`discover.${choice}`)} · {countLabel(countForView(choice))}</Link>)}
             </>}
           </div>
         </section> : <div ref={resultsScope} className="discover-results" data-count={results.length} data-view={query ? 'search' : view}>

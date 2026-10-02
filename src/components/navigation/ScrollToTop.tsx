@@ -83,6 +83,9 @@ export function ScrollToTop() {
           // Wait through RouteTransition and lazy page mounting. Intrinsic image
           // dimensions reserve height, but the entering route can initially be short.
           const targetY = restore ? Math.min(restore.scroll.y, Math.max(0, document.documentElement.scrollHeight - innerHeight)) : null
+          if (restore && targetY !== null && performance.now() - startedAt < 650 && Math.abs(scrollY - targetY) >= 2) {
+            window.scrollTo({ top: targetY, left: restore.scroll.x, behavior: 'instant' })
+          }
           const focusReady = !restore?.focusId || document.activeElement?.id === restore.focusId
           // Routes can briefly render inside the exiting wrapper, then remount
           // under the entering one. Watch that whole interval so focus is not
