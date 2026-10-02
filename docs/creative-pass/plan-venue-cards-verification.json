@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-02T15:10:42.257Z",
+  "date": "2026-10-02T16:41:14.373Z",
   "url": "http://127.0.0.1:4173",
   "mode": "real data",
   "checks": [
@@ -65,6 +65,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
         ]
       ]
     },
@@ -194,6 +210,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -352,6 +389,22 @@
       ]
     },
     {
+      "name": "bg/360/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/360/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -463,6 +516,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
         ]
       ]
     },
@@ -741,6 +810,22 @@
       ]
     },
     {
+      "name": "bg/390/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/390/beach: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -866,6 +951,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -1024,6 +1130,22 @@
       ]
     },
     {
+      "name": "bg/390/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/390/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -1135,6 +1257,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
         ]
       ]
     },
@@ -1301,6 +1439,36 @@
       "actual": null
     },
     {
+      "name": "bg/390: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка; точното място не е потвърдено."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
+    },
+    {
       "name": "bg/390: fallback 1 = one full-width row",
       "pass": true,
       "actual": [
@@ -1409,6 +1577,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
         ]
       ]
     },
@@ -1541,6 +1725,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -1709,6 +1914,22 @@
       ]
     },
     {
+      "name": "bg/768/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/768/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -1827,6 +2048,22 @@
       ]
     },
     {
+      "name": "bg/768/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "bg/768/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -1906,7 +2143,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 16,
+        "history": 20,
         "url": "?rhythm=old-town"
       }
     },
@@ -1927,7 +2164,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 16,
+        "history": 20,
         "url": "?rhythm=old-town"
       }
     },
@@ -1948,7 +2185,7 @@
     {
       "name": "bg/768: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 16
+      "actual": 20
     },
     {
       "name": "bg/768: reduced motion shows latest cards immediately",
@@ -2104,6 +2341,22 @@
       ]
     },
     {
+      "name": "bg/1440/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/1440/beach: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -2232,6 +2485,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -2394,6 +2668,22 @@
       ]
     },
     {
+      "name": "bg/1440/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/1440/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -2512,6 +2802,22 @@
       ]
     },
     {
+      "name": "bg/1440/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "bg/1440/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -2591,7 +2897,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 21,
+        "history": 25,
         "url": "?rhythm=old-town"
       }
     },
@@ -2612,7 +2918,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 21,
+        "history": 25,
         "url": "?rhythm=old-town"
       }
     },
@@ -2633,7 +2939,7 @@
     {
       "name": "bg/1440: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 21
+      "actual": 25
     },
     {
       "name": "bg/1440: reduced motion shows latest cards immediately",
@@ -2675,6 +2981,36 @@
       "name": "bg/1440: back link present and 44px",
       "pass": true,
       "actual": null
+    },
+    {
+      "name": "bg/1440: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка; точното място не е потвърдено."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
     },
     {
       "name": "bg/1440: fallback 1 = one full-width row, horizontal",
@@ -2785,6 +3121,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
         ]
       ]
     },
@@ -2917,6 +3269,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -3079,6 +3452,22 @@
       ]
     },
     {
+      "name": "bg/1920/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "bg/1920/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -3197,6 +3586,22 @@
       ]
     },
     {
+      "name": "bg/1920/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "bg/1920/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -3276,7 +3681,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 26,
+        "history": 34,
         "url": "?rhythm=old-town"
       }
     },
@@ -3297,7 +3702,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 26,
+        "history": 34,
         "url": "?rhythm=old-town"
       }
     },
@@ -3318,7 +3723,7 @@
     {
       "name": "bg/1920: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 26
+      "actual": 34
     },
     {
       "name": "bg/1920: reduced motion shows latest cards immediately",
@@ -3474,6 +3879,22 @@
       ]
     },
     {
+      "name": "en/360/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/360/beach: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -3599,6 +4020,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/360/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -3757,6 +4199,22 @@
       ]
     },
     {
+      "name": "en/360/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/360/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -3872,6 +4330,22 @@
       ]
     },
     {
+      "name": "en/360/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "en/360/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -3948,7 +4422,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 31,
+        "history": 39,
         "url": "?rhythm=old-town"
       }
     },
@@ -3969,7 +4443,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 31,
+        "history": 39,
         "url": "?rhythm=old-town"
       }
     },
@@ -3990,7 +4464,7 @@
     {
       "name": "en/360: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 31
+      "actual": 39
     },
     {
       "name": "en/360: reduced motion shows latest cards immediately",
@@ -4146,6 +4620,22 @@
       ]
     },
     {
+      "name": "en/390/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/390/beach: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -4271,6 +4761,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/390/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -4429,6 +4940,22 @@
       ]
     },
     {
+      "name": "en/390/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/390/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -4544,6 +5071,22 @@
       ]
     },
     {
+      "name": "en/390/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "en/390/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -4620,7 +5163,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 36,
+        "history": 44,
         "url": "?rhythm=old-town"
       }
     },
@@ -4641,7 +5184,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 36,
+        "history": 44,
         "url": "?rhythm=old-town"
       }
     },
@@ -4662,7 +5205,7 @@
     {
       "name": "en/390: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 36
+      "actual": 44
     },
     {
       "name": "en/390: reduced motion shows latest cards immediately",
@@ -4704,6 +5247,36 @@
       "name": "en/390: back link present and 44px",
       "pass": true,
       "actual": null
+    },
+    {
+      "name": "en/390: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Regional coastal photograph; the exact location is unverified."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
     },
     {
       "name": "en/390: fallback 1 = one full-width row",
@@ -4814,6 +5387,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
         ]
       ]
     },
@@ -4946,6 +5535,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -5114,6 +5724,22 @@
       ]
     },
     {
+      "name": "en/768/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/768/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -5232,6 +5858,22 @@
       ]
     },
     {
+      "name": "en/768/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "en/768/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -5311,7 +5953,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 41,
+        "history": 50,
         "url": "?rhythm=old-town"
       }
     },
@@ -5332,7 +5974,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 41,
+        "history": 50,
         "url": "?rhythm=old-town"
       }
     },
@@ -5353,7 +5995,7 @@
     {
       "name": "en/768: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 41
+      "actual": 50
     },
     {
       "name": "en/768: reduced motion shows latest cards immediately",
@@ -5509,6 +6151,22 @@
       ]
     },
     {
+      "name": "en/1440/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/1440/beach: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -5637,6 +6295,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -5799,6 +6478,22 @@
       ]
     },
     {
+      "name": "en/1440/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/1440/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -5917,6 +6612,22 @@
       ]
     },
     {
+      "name": "en/1440/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
       "name": "en/1440/night: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -5996,7 +6707,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 46,
+        "history": 50,
         "url": "?rhythm=old-town"
       }
     },
@@ -6017,7 +6728,7 @@
         "sameItinerary": true,
         "sameSection": true,
         "page": "1",
-        "history": 46,
+        "history": 50,
         "url": "?rhythm=old-town"
       }
     },
@@ -6038,7 +6749,7 @@
     {
       "name": "en/1440: history length unchanged after rapid changes",
       "pass": true,
-      "actual": 46
+      "actual": 50
     },
     {
       "name": "en/1440: reduced motion shows latest cards immediately",
@@ -6080,6 +6791,36 @@
       "name": "en/1440: back link present and 44px",
       "pass": true,
       "actual": null
+    },
+    {
+      "name": "en/1440: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Regional coastal photograph; the exact location is unverified."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
     },
     {
       "name": "en/1440: fallback 1 = one full-width row, horizontal",
@@ -6190,6 +6931,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
         ]
       ]
     },
@@ -6322,6 +7079,27 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
         ]
       ]
     },
@@ -6484,6 +7262,22 @@
       ]
     },
     {
+      "name": "en/1920/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
       "name": "en/1920/sunset: text >= 12px and contrast >= 4.5",
       "pass": true,
       "actual": {
@@ -6598,6 +7392,22 @@
             56
           ],
           null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
         ]
       ]
     },
@@ -6817,7 +7627,7 @@
   "browser": "Chrome/154.0.8037.93",
   "contextualNote": "Full focus/scroll restoration is covered by the reused verify-discover-primary-views.mjs suite; see baseline.",
   "summary": {
-    "total": 580,
-    "passed": 580
+    "total": 624,
+    "passed": 624
   }
 }

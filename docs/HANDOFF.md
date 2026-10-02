@@ -1,14 +1,23 @@
 # Handoff — redesign-phase3 (updated 2026-10-02)
 
-## Latest task: Plan venue cards with Vega and Dionis — 2026-10-02
+## Latest task: venue-card placeholder and media-slot consistency — 2026-10-02
+
+- Started clean at `c96ac52c0e2ce6221ec30c63514356becbb58599` on `redesign-phase3`; `c96ac52` was confirmed as an ancestor. The generated manifest's pre-task SHA-256 was `469132367e2add7535ecd2462559237830bee5e81a89fc5bb0ffc966b2616d95` (172 bytes).
+- The correct slot total is **37**: 21 Discover slots + 9 deliberately named venue reserves + 7 reusable venue-type slots. Adding Vega and Dionis therefore added the expected `venue-vega` and `venue-dionis` reserves. Their Plan cards correctly keep the shared `venue-type-restaurant-1` photo slot; no venue mapping or media data changed.
+- The Plan venue type's already resolved Lucide icon now feeds both the type chip and the decorative `MediaSlot` placeholder. There is one venue-type icon map. Unrelated beach/place/area/night placeholders retain their existing subject icons and decorative semantics.
+- `docs/MEDIA-SLOTS.md` was regenerated. Its generator now derives the named/type counts instead of retaining stale literal counts. Slot generation, sync/check/provenance logic, assets, credits, alt text and the generated manifest are unchanged.
+- Evidence: [baseline](baseline.md#venue-card-placeholder-and-media-slot-consistency--2026-10-02), [624/624 production-preview report](creative-pass/plan-venue-cards-verification.json). BG/EN × 360/390/768/1440/1920 × all four rhythms passed, including nine exact chip/placeholder icon pairs and representative unchanged shared placeholders at 390/1440. Build, lint, media check and working/staged whitespace checks exit 0.
+- Unmeasured: physical devices/touch hardware, screen-reader speech, 200% zoom, non-Chrome engines, deployed behavior and opening the external Maps destinations. Earlier media rights/publication blockers remain.
+
+## Previous task: Plan venue cards with Vega and Dionis — 2026-10-02
 
 - Started clean at `87ca710` on `redesign-phase3`. Owner-authorized scope: `planVenues.ts`, scoped BG/EN keys, the Plan venue section and minimal `PlanPage.tsx` wiring. One local commit; use `git log -1` for its hash. No push, deployment, dependency, download or media change.
 - Nine venues: Beach 2, Old town 3 (Sale Marino, Vega, Dionis), Sunset 2, Night 2. Every record has `type` and a shared existing `venue-type-*-1` photoSlot. Vega and Dionis use the owner-supplied Google Maps place URLs (`mapsKind: "place"`), locality only, one neutral sentence. The other seven keep their search URLs and sources.
 - **Not photographic:** the manifest is empty, so **0/9 cards show an image and 9/9 show the placeholder**. Do not describe the section as photographic until eligible images are published. Type-slot imagery is decorative (`alt=""`), shown once per rhythm, with an “Illustrative photo” tag when declared illustrative.
 - **Operator page not located** for both Vega and Dionis. A Vega Facebook/Instagram candidate appeared in one search but was not opened or matched to the owner-supplied listing; nothing is stored. Only Sale Marino shows an operator link.
 - New `src/components/sections/PlanVenues.tsx` + `.css`; old venue rules removed from `GuidePages.css`. The list is keyed by rhythm and uses `motion-rise` with 60 ms steps; Framer no longer targets the venue list.
-- Evidence: [baseline](baseline.md#plan-venue-cards-vega-and-dionis--2026-10-02), [580/580 report](creative-pass/plan-venue-cards-verification.json), [26/26 temporary-image fixture report](creative-pass/plan-venue-cards-fixture-verification.json), eight before/after JPEGs. Build, lint, diff check and media:check exit 0.
-- Open points: the reused Discover navigation suite timed out once (150/151) and then passed 160/160 twice, cause not identified. `docs/MEDIA-SLOTS.md` is stale (two new derived named slots). Place URLs, TripAdvisor page and owner screenshot were not opened here. Physical devices, screen readers, 200% zoom, other engines and deployed behavior remain unmeasured.
+- Evidence: [baseline](baseline.md#plan-venue-cards-vega-and-dionis--2026-10-02), [current 624/624 report](creative-pass/plan-venue-cards-verification.json), [26/26 temporary-image fixture report](creative-pass/plan-venue-cards-fixture-verification.json), eight before/after JPEGs. Build, lint, diff check and media:check exit 0.
+- Open points: the reused Discover navigation suite timed out once (150/151) and then passed 160/160 twice, cause not identified. The stale slot count was corrected by the following consistency checkpoint. Place URLs, TripAdvisor page and owner screenshot were not opened here. Physical devices, screen readers, 200% zoom, other engines and deployed behavior remain unmeasured.
 
 ## Previous task: always-available Discover primary views — 2026-10-02
 

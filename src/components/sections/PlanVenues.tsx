@@ -48,7 +48,7 @@ export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: rea
             <li className="guide-venues__item motion-rise" key={venue.name} style={{ animationDelay: `${index * 60}ms` }}>
               <article className="venue-card" data-has-image={media ? 'true' : 'false'}>
                 <div className="venue-card__media">
-                  <MediaSlot media={media} subject={typeSubject[venue.type]} slotId={venue.photoSlot}
+                  <MediaSlot media={media} subject={typeSubject[venue.type]} slotId={venue.photoSlot} placeholderIcon={TypeIcon}
                     sizes="(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)" />
                 </div>
                 <div className="venue-card__body">

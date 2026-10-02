@@ -1399,15 +1399,15 @@ Palm Beach Bar & Grill is typed `beach-bar` from its own name; its existing sent
 
 ### Interface
 
-New `PlanVenues` section component (root `data-no-translate`), reusing the existing `MediaSlot` and manifest. Navy band with original CSS contour lines, gold cocktail-icon eyebrow (“Барове и ресторанти” / “Bars and restaurants”, added because no eyebrow existed) and the unchanged title. Night uses pure `--navy-950` with a quieter pattern and deeper cards; only existing tokens and `color-mix` of them. Card: 12 px radius, about 16:10 media slot with a 56 px gold-ringed medallion placeholder, type chip with Lucide icon, name in Cormorant, locality with pin, one sentence, gold 44 px+ Maps pill. Lucide has no fork-and-glass glyph; Restaurant uses `Utensils`. The placeholder medallion icon comes from the shared `MediaSlot` subjects, so it is less specific than the chip icon. Shared note now includes payment methods.
+New `PlanVenues` section component (root `data-no-translate`), reusing the existing `MediaSlot` and manifest. Navy band with original CSS contour lines, gold cocktail-icon eyebrow (“Барове и ресторанти” / “Bars and restaurants”, added because no eyebrow existed) and the unchanged title. Night uses pure `--navy-950` with a quieter pattern and deeper cards; only existing tokens and `color-mix` of them. Card: 12 px radius, about 16:10 media slot with a 56 px gold-ringed medallion placeholder, type chip with Lucide icon, name in Cormorant, locality with pin, one sentence, gold 44 px+ Maps pill. Lucide has no fork-and-glass glyph; Restaurant uses `Utensils`. The placeholder medallion now receives the same resolved venue-type icon as the chip from one map. Shared note includes payment methods.
 
 `PlanPage.tsx`: renders `<PlanVenues>` and drops the venue list from the existing Framer entrance selector, so Framer and the CSS rise never animate the same element. Hero, itinerary, route content and tabs are untouched. The list is keyed by rhythm; cards use the existing `motion-rise` with 60 ms steps; under reduced motion the animation is removed outright (the global rule shortens duration but keeps delay).
 
 ### Verification
 
-Chrome 154.0.8037.93, production preview `127.0.0.1:4173`, DPR 1, height 900. [Script](creative-pass/verify-plan-venue-cards.mjs), [report](creative-pass/plan-venue-cards-verification.json): **580/580**, BG/EN × 360/390/768/1440/1920 × four rhythms. Covered: exact venues and order (2/3/2/2); exact Maps URL, kind and label; title, eyebrow, note; no index numbers; placeholders only; text ≥ 12 px (minimum 12) and contrast ≥ 4.5:1 (minimum computed 5.93:1, text over solid backgrounds); 44 px Maps action; card not nested in an interactive element; no horizontal overflow; two balanced columns, three columns ≥ 1024, two plus a full-width horizontal third at 768, stacked on mobile; Vega/Dionis locality-only text; darker Night band; rise with 0/60/120 ms; itinerary node not remounted and no page fade; replace history; six rapid selections leave only the Night pair; reduced motion immediate; arrow-key tabs; keyboard focus ring and 4 px lift on the Maps action; BackLink present; DOM-fixture fallbacks for 1 (full-width horizontal row) and 4 (2×2 / stacked). Fallback counts are test DOM, not guide content.
+Chrome 154.0.8037.93, production preview `127.0.0.1:4173`, DPR 1, height 900. [Script](creative-pass/verify-plan-venue-cards.mjs), [report](creative-pass/plan-venue-cards-verification.json): **624/624**, BG/EN × 360/390/768/1440/1920 × four rhythms. Covered: exact venues and order (2/3/2/2); all nine exact venue chip/placeholder icon pairs; representative unchanged shared beach/place/area/night placeholders at 390/1440; exact Maps URL, kind and label; title, eyebrow, note; no index numbers; placeholders only; text ≥ 12 px (minimum 12) and contrast ≥ 4.5:1 (minimum computed 5.93:1, text over solid backgrounds); 44 px Maps action; card not nested in an interactive element; no horizontal overflow; two balanced columns, three columns ≥ 1024, two plus a full-width horizontal third at 768, stacked on mobile; Vega/Dionis locality-only text; darker Night band; rise with 0/60/120 ms; itinerary node not remounted and no page fade; replace history; six rapid selections leave only the Night pair; reduced motion immediate; arrow-key tabs; keyboard focus ring and 4 px lift on the Maps action; BackLink present; DOM-fixture fallbacks for 1 (full-width horizontal row) and 4 (2×2 / stacked). Fallback counts are test DOM, not guide content.
 
-Harness corrections, no application change: a wait for the React commit after an arrow key, and a settle before measuring cloned cards that replay the entrance.
+Harness corrections: a wait for the React commit after an arrow key, a settle before measuring cloned cards that replay the entrance, exact Lucide class checks, representative shared-placeholder checks and a nonzero exit when any assertion fails. The Waves component's emitted class is `lucide-waves-horizontal`; the assertion was corrected to that observed class rather than weakening the check.
 
 Image path: a temporary manifest entry pointed `venue-type-beach-bar-1` at the existing Commons Sveti Vlas derivatives with a deliberately non-empty alt. [Fixture report](creative-pass/plan-venue-cards-fixture-verification.json): **26/26** (BG/EN × 390/1440): image with `srcSet`, rendered `alt=""`, “Илюстративна снимка” / “Illustrative photo” tag, second card of the same slot stays a placeholder, hover lift 4 px and zoom 1.025. The fixture was then discarded: the manifest’s Git blob hash equals HEAD, the rebuilt bundle contains neither the fixture alt nor the image in the Plan chunk, and the fixture screenshot was deleted.
 
@@ -1417,4 +1417,36 @@ Navigation regression: the existing `verify-discover-primary-views.mjs` (context
 
 Eight compressed JPEGs, four genuine pairs (before = HEAD `87ca710` build): `creative-pass/plan-venue-cards-{before,after}-old-town-bg-390.jpg`, `-old-town-bg-768.jpg`, `-old-town-en-1440.jpg`, `-night-en-1440.jpg`; [capture script](creative-pass/capture-plan-venue-cards.mjs). All eight were inspected visually in their final form.
 
-**Unverified / untested:** Vega and Dionis operator pages; that either place URL opens the intended pin; the TripAdvisor page and the owner’s screenshot (not seen); current operation, hours, prices and payment of all nine; all seven older Maps searches and sources (not re-opened); physical devices and touch hardware; screen-reader speech; 200% zoom; non-Chrome engines; deployed host; Lighthouse or field performance. `docs/MEDIA-SLOTS.md` is generated and was not regenerated: `mediaSlots.ts` now derives two more reserved named slots (`venue-vega`, `venue-dionis`), so that document’s count of 35 and “seven existing venue names” are stale. All earlier media publication blockers remain.
+**Unverified / untested:** Vega and Dionis operator pages; that either place URL opens the intended pin; the TripAdvisor page and the owner’s screenshot (not seen); current operation, hours, prices and payment of all nine; all seven older Maps searches and sources (not re-opened); physical devices and touch hardware; screen-reader speech; 200% zoom; non-Chrome engines; deployed host; Lighthouse or field performance. The generated slot documentation is current at 37 slots after the following consistency correction. All earlier media publication blockers remain.
+
+## Venue-card placeholder and media-slot consistency — 2026-10-02
+
+Entry state: root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `c96ac52c0e2ce6221ec30c63514356becbb58599`, clean tree; `c96ac52` was confirmed as an ancestor. The generated manifest's pre-task SHA-256 was `469132367e2add7535ecd2462559237830bee5e81a89fc5bb0ffc966b2616d95` (172 bytes). No dependency, download, push or deployment.
+
+### Slot model and count
+
+`mediaSlots.ts` intentionally derives one named reserve for every record in `planVenues` and separately declares seven reusable venue-type slots. The current total is therefore **37 = 21 Discover + 9 named venue reserves + 7 venue-type slots**. Vega and Dionis introduced the expected named reserves `venue-vega` and `venue-dionis`; this is not a duplicate or parallel naming bug. Their cards, like every other venue card, point at a reusable type slot. No `photoSlot` value or media data changed.
+
+The documentation generator did have a factual template bug: it hard-coded “seven existing venue names” and “Plan is unchanged”. It now derives the named and type counts from `mediaSlots` and records that Plan cards consume reusable type slots. `docs/MEDIA-SLOTS.md` was regenerated to list all 37 slots.
+
+| Venue | Rhythm | Type | Chip icon | Placeholder icon | `photoSlot` |
+|---|---|---|---|---|---|
+| Palm Beach Bar & Grill | Beach | beach-bar | Martini | Martini | `venue-type-beach-bar-1` |
+| Beach Bar KIMBO | Beach | beach-bar | Martini | Martini | `venue-type-beach-bar-1` |
+| Sale Marino | Old town | gastro-bar | Wine | Wine | `venue-type-gastro-bar-1` |
+| Vega | Old town | restaurant | Utensils | Utensils | `venue-type-restaurant-1` |
+| Dionis | Old town | restaurant | Utensils | Utensils | `venue-type-restaurant-1` |
+| NOTI Piano Bar | Sunset | piano-bar | Music | Music | `venue-type-piano-bar-1` |
+| Soul Beach | Sunset | beach-bar | Martini | Martini | `venue-type-beach-bar-1` |
+| The Funny Pub | Night | pub | Beer | Beer | `venue-type-pub-1` |
+| Bedroom Beach Club | Night | beach-club | Umbrella | Umbrella | `venue-type-beach-club-1` |
+
+### Implementation and verification
+
+`PlanVenues` retains its single venue-type-to-Lucide map. Its already resolved icon now enters `MediaSlot` through the optional `placeholderIcon` prop and feeds both the visible type chip and the decorative placeholder. The placeholder remains under `aria-hidden="true"`; alt logic and unrelated subject-icon fallbacks are unchanged. No card text, layout, motion, venue data, Maps URL, design token, image, credit, alt record or manifest entry changed.
+
+Production-preview evidence is the updated [624/624 report](creative-pass/plan-venue-cards-verification.json), Chrome 154.0.8037.93, DPR 1, height 900, BG/EN × 360/390/768/1440/1920 × all four rhythms. It verifies 2/3/2/2 venues, exact icon pairs for all nine records, representative unchanged beach/place/area/night fallbacks at 390/1440, no published venue images, Maps hrefs/labels, layout, no horizontal overflow, rapid rhythm changes, keyboard focus and reduced motion. The external Maps destinations were not opened.
+
+Final commands: `npm.cmd run build`, `npm.cmd run lint`, `npm.cmd run media:check`, `git diff --check` and `git diff --cached --check` exit **0**. The generated manifest remains 172 bytes with SHA-256 `469132367e2add7535ecd2462559237830bee5e81a89fc5bb0ffc966b2616d95`, byte-for-byte equal to the pre-task file. `src/assets` remains 34 files, and `git diff` shows no manifest, asset, credit, `mediaSlots.ts` or `planVenues.ts` change.
+
+**Unmeasured:** physical devices and touch hardware, screen-reader speech, 200% browser zoom, non-Chrome engines, deployed behavior, field performance and opening the external Maps destinations. Media publication and rights blockers remain unchanged.

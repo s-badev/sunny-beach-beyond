@@ -1,6 +1,6 @@
 # Photo slots
 
-Derived from real Discover IDs, seven existing venue names and seven illustrative venue types. 35 slots. Venue slots are reserved only; Plan is unchanged. Photo ready is availability, not rights clearance.
+Derived from real Discover IDs, 9 existing venue names and 7 illustrative venue types. 37 slots. Named venue slots are reserved; Plan venue cards use the reusable venue-type slots. Photo ready is availability, not rights clearance.
 
 | Slot ID | Accepted filename (one extension) | Desired subject | Aspect | Minimum width px | Current status | Expected kind |
 |---|---|---|---|---|---|---|
@@ -28,6 +28,8 @@ Derived from real Discover IDs, seven existing venue names and seven illustrativ
 | venue-palm-beach-bar-grill | `venue-palm-beach-bar-grill.{jpg,jpeg,png,webp}` | Palm Beach Bar & Grill / Palm Beach Bar & Grill | 3:2 | 1600 | placeholder | actual |
 | venue-beach-bar-kimbo | `venue-beach-bar-kimbo.{jpg,jpeg,png,webp}` | Beach Bar KIMBO / Beach Bar KIMBO | 3:2 | 1600 | placeholder | actual |
 | venue-sale-marino | `venue-sale-marino.{jpg,jpeg,png,webp}` | Sale Marino / Sale Marino | 3:2 | 1600 | placeholder | actual |
+| venue-vega | `venue-vega.{jpg,jpeg,png,webp}` | Vega / Vega | 3:2 | 1600 | placeholder | actual |
+| venue-dionis | `venue-dionis.{jpg,jpeg,png,webp}` | Dionis / Dionis | 3:2 | 1600 | placeholder | actual |
 | venue-noti-piano-bar | `venue-noti-piano-bar.{jpg,jpeg,png,webp}` | NOTI Piano Bar / NOTI Piano Bar | 3:2 | 1600 | placeholder | actual |
 | venue-soul-beach | `venue-soul-beach.{jpg,jpeg,png,webp}` | Soul Beach / Soul Beach | 3:2 | 1600 | placeholder | actual |
 | venue-the-funny-pub | `venue-the-funny-pub.{jpg,jpeg,png,webp}` | The Funny Pub / The Funny Pub | 3:2 | 1600 | placeholder | actual |
