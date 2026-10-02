@@ -1,0 +1,300 @@
+{
+  "date": "2026-10-02T15:09:56.763Z",
+  "url": "http://127.0.0.1:4173",
+  "mode": "temporary image fixture",
+  "checks": [
+    {
+      "name": "bg/390 fixture: first card shows the published image with srcSet",
+      "pass": true,
+      "actual": {
+        "alt": "",
+        "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+        "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+        "natural": 318
+      }
+    },
+    {
+      "name": "bg/390 fixture: generic type image is decorative alt=\"\"",
+      "pass": true,
+      "actual": ""
+    },
+    {
+      "name": "bg/390 fixture: illustrative corner tag",
+      "pass": true,
+      "actual": "Илюстративна снимка"
+    },
+    {
+      "name": "bg/390 fixture: same slot is not repeated in one rhythm (second card placeholder)",
+      "pass": true,
+      "actual": {
+        "name": "Beach Bar KIMBO",
+        "left": 28,
+        "top": 2016,
+        "width": 334,
+        "height": 446,
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "kind": "search",
+        "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг",
+        "visible": "Отвори в Google Maps",
+        "mapsHeight": 44,
+        "area": "Слънчев бряг",
+        "description": "Плажен бар в Слънчев бряг.",
+        "chip": "Плажен бар",
+        "slot": "venue-type-beach-bar-1",
+        "ratio": 1.6,
+        "horizontal": false,
+        "medallion": [
+          56,
+          56
+        ],
+        "image": null,
+        "tag": null,
+        "operator": null,
+        "radius": "12px",
+        "nested": false,
+        "opacity": "1"
+      }
+    },
+    {
+      "name": "bg/390 fixture: tag text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": [
+        {
+          "cls": "media-slot__kind",
+          "size": 12,
+          "contrast": 13.94
+        }
+      ]
+    },
+    {
+      "name": "bg/390 fixture: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1440 fixture: first card shows the published image with srcSet",
+      "pass": true,
+      "actual": {
+        "alt": "",
+        "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+        "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+        "natural": 432
+      }
+    },
+    {
+      "name": "bg/1440 fixture: generic type image is decorative alt=\"\"",
+      "pass": true,
+      "actual": ""
+    },
+    {
+      "name": "bg/1440 fixture: illustrative corner tag",
+      "pass": true,
+      "actual": "Илюстративна снимка"
+    },
+    {
+      "name": "bg/1440 fixture: same slot is not repeated in one rhythm (second card placeholder)",
+      "pass": true,
+      "actual": {
+        "name": "Beach Bar KIMBO",
+        "left": 723,
+        "top": 1212,
+        "width": 582,
+        "height": 607,
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "kind": "search",
+        "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг",
+        "visible": "Отвори в Google Maps",
+        "mapsHeight": 44,
+        "area": "Слънчев бряг",
+        "description": "Плажен бар в Слънчев бряг.",
+        "chip": "Плажен бар",
+        "slot": "venue-type-beach-bar-1",
+        "ratio": 1.6,
+        "horizontal": false,
+        "medallion": [
+          56,
+          56
+        ],
+        "image": null,
+        "tag": null,
+        "operator": null,
+        "radius": "12px",
+        "nested": false,
+        "opacity": "1"
+      }
+    },
+    {
+      "name": "bg/1440 fixture: tag text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": [
+        {
+          "cls": "media-slot__kind",
+          "size": 12,
+          "contrast": 13.94
+        }
+      ]
+    },
+    {
+      "name": "bg/1440 fixture: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1440 fixture: hover lifts 4px and zooms image 1.025",
+      "pass": true,
+      "actual": {
+        "card": "matrix(1, 0, 0, 1, 0, -4)",
+        "img": "matrix(1.025, 0, 0, 1.025, 0, 0)"
+      }
+    },
+    {
+      "name": "en/390 fixture: first card shows the published image with srcSet",
+      "pass": true,
+      "actual": {
+        "alt": "",
+        "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+        "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+        "natural": 318
+      }
+    },
+    {
+      "name": "en/390 fixture: generic type image is decorative alt=\"\"",
+      "pass": true,
+      "actual": ""
+    },
+    {
+      "name": "en/390 fixture: illustrative corner tag",
+      "pass": true,
+      "actual": "Illustrative photo"
+    },
+    {
+      "name": "en/390 fixture: same slot is not repeated in one rhythm (second card placeholder)",
+      "pass": true,
+      "actual": {
+        "name": "Beach Bar KIMBO",
+        "left": 28,
+        "top": 2005,
+        "width": 334,
+        "height": 446,
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "kind": "search",
+        "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach",
+        "visible": "Open in Google Maps",
+        "mapsHeight": 44,
+        "area": "Sunny Beach",
+        "description": "A beach bar in Sunny Beach.",
+        "chip": "Beach bar",
+        "slot": "venue-type-beach-bar-1",
+        "ratio": 1.6,
+        "horizontal": false,
+        "medallion": [
+          56,
+          56
+        ],
+        "image": null,
+        "tag": null,
+        "operator": null,
+        "radius": "12px",
+        "nested": false,
+        "opacity": "1"
+      }
+    },
+    {
+      "name": "en/390 fixture: tag text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": [
+        {
+          "cls": "media-slot__kind",
+          "size": 12,
+          "contrast": 13.94
+        }
+      ]
+    },
+    {
+      "name": "en/390 fixture: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1440 fixture: first card shows the published image with srcSet",
+      "pass": true,
+      "actual": {
+        "alt": "",
+        "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+        "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+        "natural": 432
+      }
+    },
+    {
+      "name": "en/1440 fixture: generic type image is decorative alt=\"\"",
+      "pass": true,
+      "actual": ""
+    },
+    {
+      "name": "en/1440 fixture: illustrative corner tag",
+      "pass": true,
+      "actual": "Illustrative photo"
+    },
+    {
+      "name": "en/1440 fixture: same slot is not repeated in one rhythm (second card placeholder)",
+      "pass": true,
+      "actual": {
+        "name": "Beach Bar KIMBO",
+        "left": 723,
+        "top": 1212,
+        "width": 582,
+        "height": 607,
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "kind": "search",
+        "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach",
+        "visible": "Open in Google Maps",
+        "mapsHeight": 44,
+        "area": "Sunny Beach",
+        "description": "A beach bar in Sunny Beach.",
+        "chip": "Beach bar",
+        "slot": "venue-type-beach-bar-1",
+        "ratio": 1.6,
+        "horizontal": false,
+        "medallion": [
+          56,
+          56
+        ],
+        "image": null,
+        "tag": null,
+        "operator": null,
+        "radius": "12px",
+        "nested": false,
+        "opacity": "1"
+      }
+    },
+    {
+      "name": "en/1440 fixture: tag text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": [
+        {
+          "cls": "media-slot__kind",
+          "size": 12,
+          "contrast": 13.94
+        }
+      ]
+    },
+    {
+      "name": "en/1440 fixture: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1440 fixture: hover lifts 4px and zooms image 1.025",
+      "pass": true,
+      "actual": {
+        "card": "matrix(1, 0, 0, 1, 0, -4)",
+        "img": "matrix(1.025, 0, 0, 1.025, 0, 0)"
+      }
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "summary": {
+    "total": 26,
+    "passed": 26
+  }
+}

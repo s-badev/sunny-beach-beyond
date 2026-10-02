@@ -1,6 +1,16 @@
 # Handoff — redesign-phase3 (updated 2026-10-02)
 
-## Latest task: always-available Discover primary views — 2026-10-02
+## Latest task: Plan venue cards with Vega and Dionis — 2026-10-02
+
+- Started clean at `87ca710` on `redesign-phase3`. Owner-authorized scope: `planVenues.ts`, scoped BG/EN keys, the Plan venue section and minimal `PlanPage.tsx` wiring. One local commit; use `git log -1` for its hash. No push, deployment, dependency, download or media change.
+- Nine venues: Beach 2, Old town 3 (Sale Marino, Vega, Dionis), Sunset 2, Night 2. Every record has `type` and a shared existing `venue-type-*-1` photoSlot. Vega and Dionis use the owner-supplied Google Maps place URLs (`mapsKind: "place"`), locality only, one neutral sentence. The other seven keep their search URLs and sources.
+- **Not photographic:** the manifest is empty, so **0/9 cards show an image and 9/9 show the placeholder**. Do not describe the section as photographic until eligible images are published. Type-slot imagery is decorative (`alt=""`), shown once per rhythm, with an “Illustrative photo” tag when declared illustrative.
+- **Operator page not located** for both Vega and Dionis. A Vega Facebook/Instagram candidate appeared in one search but was not opened or matched to the owner-supplied listing; nothing is stored. Only Sale Marino shows an operator link.
+- New `src/components/sections/PlanVenues.tsx` + `.css`; old venue rules removed from `GuidePages.css`. The list is keyed by rhythm and uses `motion-rise` with 60 ms steps; Framer no longer targets the venue list.
+- Evidence: [baseline](baseline.md#plan-venue-cards-vega-and-dionis--2026-10-02), [580/580 report](creative-pass/plan-venue-cards-verification.json), [26/26 temporary-image fixture report](creative-pass/plan-venue-cards-fixture-verification.json), eight before/after JPEGs. Build, lint, diff check and media:check exit 0.
+- Open points: the reused Discover navigation suite timed out once (150/151) and then passed 160/160 twice, cause not identified. `docs/MEDIA-SLOTS.md` is stale (two new derived named slots). Place URLs, TripAdvisor page and owner screenshot were not opened here. Physical devices, screen readers, 200% zoom, other engines and deployed behavior remain unmeasured.
+
+## Previous task: always-available Discover primary views — 2026-10-02
 
 - Started clean at `cc32889c31411ae4eab5c99402fb3cef55fd2196` on `redesign-phase3`. The four Discover primary choices are always links: no disabled/aria-disabled branch or muted disabled CSS remains. Each tile now shows its global view total (Areas 4, Beaches 6, Places 7, Evening 4), independent of the subordinate area filter.
 - Changing a primary view builds one push navigation that sets `view`, removes the old `area`, preserves a non-empty `q`, and keeps the selected view's `aria-current`. Area-only links remain replace navigation. Thus Places/Nessebar → Evening lands on `/discover?view=night` with all four Evening records; a legitimate zero-result query stays in the existing empty state without disabling any primary choice.

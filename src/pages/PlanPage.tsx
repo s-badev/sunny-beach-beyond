@@ -1,8 +1,8 @@
 import { motion, useAnimate } from 'framer-motion'
-import { ArrowUpRight, MapPin, Wine } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { BackLink } from '../components/navigation/BackLink'
+import { PlanVenues } from '../components/sections/PlanVenues'
 import { AccentText } from '../components/ui/AccentText'
 import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { areaStories } from '../data/areaStories'
@@ -32,7 +32,7 @@ export function PlanPage() {
     if (shownRhythm.current === rhythm) return
     shownRhythm.current = rhythm
     if (reducedMotion) return
-    const entrance = animate('.guide-itinerary__caption, .guide-itinerary__panel, .guide-venues__list',
+    const entrance = animate('.guide-itinerary__caption, .guide-itinerary__panel',
       { opacity: [0.84, 1], y: [6, 0] }, { duration: 0.32, ease: 'easeOut' })
     return () => { entrance.complete() }
   }, [rhythm, reducedMotion, animate])
@@ -104,30 +104,7 @@ export function PlanPage() {
           </div>
         </section>
 
-        {venues.length > 0 && (
-          <section className="guide-page__section guide-venues" aria-labelledby="plan-venues-title" data-no-translate>
-            <h2 id="plan-venues-title"><Wine size={24} aria-hidden="true" />{text('plan.venuesTitle')}</h2>
-            <ul className="guide-venues__list" data-rhythm={rhythm} data-count={venues.length}>
-              {venues.map(venue => {
-                const area = localize(venue.area, language)
-                return (
-                  <li className="guide-venues__item" key={venue.name}>
-                    <div className="guide-venues__identity">
-                      <h3>{venue.name}</h3>
-                      <p className="guide-venues__area" lang={venue.address && language !== 'bg' ? 'bg' : undefined}><MapPin size={14} aria-hidden="true" />{venue.address ?? area}</p>
-                    </div>
-                    <p className="guide-venues__description">{localize(venue.description, language)}</p>
-                    <a className="guide-venues__maps" href={venue.mapsUrl} data-maps-kind={venue.mapsKind}
-                      aria-label={`${text('plan.openMaps')} — ${text('plan.mapsSearch')}: ${venue.name}, ${area}`}>
-                      {text('plan.openMaps')} <ArrowUpRight size={16} aria-hidden="true" />
-                    </a>
-                  </li>
-                )
-              })}
-            </ul>
-            <p className="guide-venues__note">{text('plan.venuesNote')}</p>
-          </section>
-        )}
+        <PlanVenues rhythm={rhythm} venues={venues} />
 
         <section id="map" tabIndex={-1} className="guide-page__section guide-coast-links" aria-labelledby="plan-coast-title">
           <div className="guide-coast-links__heading">

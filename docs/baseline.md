@@ -1350,3 +1350,71 @@ The expanded contextual-return matrix exposed a pre-existing mobile settle edge:
 The initial harness read the URL before React completed its render; its wait was corrected to require the active tile and expected result count. A later CDP error came from returning a DOM node from a wait expression; the condition now returns a boolean. The all-width run then caught the real 50 px mobile restoration edge above; the final test waits for the exact requested scroll and card focus, with no tolerance. No screenshots were generated because the visual requirement is fully covered by computed disabled attributes, pointer events, opacity/filter, active state, target geometry and the live interaction matrix.
 
 **Commands:** `npm.cmd run build` exit **0** (Vite 8.0.14, 2226 modules, Discover chunk 21.44 kB / gzip 7.37 kB, main 457.33 kB / gzip 146.72 kB); `npm.cmd run lint` exit **0**; `git diff --check` and staged whitespace check exit **0**. **Unmeasured:** physical touch hardware, screen-reader speech, 200% zoom, non-Chrome engines and deployed-host behavior. Historical scripts/reports that expected disabled zero-count primary tiles describe the previous interface. No push or deployment.
+
+## Plan venue cards, Vega and Dionis — 2026-10-02
+
+Entry state: root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `87ca710` (“Keep Discover primary views available”), clean tree. The owner explicitly authorized `planVenues.ts`, the scoped BG/EN copy keys, the Plan venue section and the minimum `PlanPage.tsx` wiring; this supersedes the earlier `planVenues.ts` freeze. No media file, credit, alt record, media script, manifest, Discover source, homepage, routing or design token changed. No dependency, download, push or deployment.
+
+**The section is not photographic.** The generated manifest is empty (`mediaManifest = {}`), so no slot has an eligible published image. **0 of 9 cards show an image; 9 of 9 show the designed placeholder.** The image path exists and was exercised only with a temporary fixture that was discarded (below).
+
+### Venues (nine)
+
+Beach: Palm Beach Bar & Grill, Beach Bar KIMBO. Old town: Sale Marino, Vega, Dionis. Sunset: NOTI Piano Bar, Soul Beach. Night: The Funny Pub, Bedroom Beach Club. LA PLAYA stays excluded; no other venue was added. The seven earlier records keep their name, locality, sentence, sources, `checkedAt` 2026-09-30 and exact Maps search URL; all seven stay `mapsKind: "search"`. Each record gained `type` and `photoSlot`; `mapsKind` now allows `"place"`.
+
+| Venue | type | photoSlot (existing slot id) | mapsKind |
+|---|---|---|---|
+| Palm Beach Bar & Grill | beach-bar | `venue-type-beach-bar-1` | search |
+| Beach Bar KIMBO | beach-bar | `venue-type-beach-bar-1` | search |
+| Sale Marino | gastro-bar | `venue-type-gastro-bar-1` | search |
+| Vega | restaurant | `venue-type-restaurant-1` | place |
+| Dionis | restaurant | `venue-type-restaurant-1` | place |
+| NOTI Piano Bar | piano-bar | `venue-type-piano-bar-1` | search |
+| Soul Beach | beach-bar | `venue-type-beach-bar-1` | search |
+| The Funny Pub | pub | `venue-type-pub-1` | search |
+| Bedroom Beach Club | beach-club | `venue-type-beach-club-1` | search |
+
+Palm Beach Bar & Grill is typed `beach-bar` from its own name; its existing sentence (“A bar and grill in Sunny Beach.”) is unchanged. This is an editorial classification, not an operator statement. Generic type slots are shared, so their imagery is treated as decorative (`alt=""`), is never presented as a photograph of a named venue, and is shown at most once per rhythm (first card keeps it). The stored alt records are not altered.
+
+### Vega — evidence
+
+- Owner-selected. Owner-supplied Google Maps **place** URL, opened by the owner on **2026-10-01**. The supplied URL carried no `entry` or `g_ep` parameter, so it is stored as given: `https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1`
+- Owner screenshot of the Google listing (2026-10-01): name “Vega” / “Ресторант Вега”, category Restaurant, with a Facebook link and a menu link on the listing. The screenshot and those two URLs were not supplied to this task and were not seen here.
+- Secondary only: TripAdvisor listing `https://www.tripadvisor.com/Restaurant_Review-g303648-d8455124-Reviews-Vega-Nessebar_Burgas_Province.html`. Not opened in this task.
+- **Operator page not located.** The repository held no Vega evidence. One targeted web search on 2026-10-02 returned a candidate Facebook page titled “Ресторант ВЕГА” (`facebook.com/p/…-100069786768609/`) and an Instagram handle `vega.old.nesebar`. Neither was opened, and neither could be matched to the Facebook link on the owner’s listing, so no operator link is stored or shown. A Google or TripAdvisor listing is not an operator page.
+- Displayed: type Restaurant, “Ресторант в Стария Несебър.” / “A restaurant in Old Nessebar.”, locality “Стария Несебър” / “Old Nessebar”. Not displayed: street address (the listings disagree; aggregator results gave yet another form), coordinates, rating, review count or quotes, price band, hours, cuisine, view, any listing photo.
+
+### Dionis — evidence
+
+- Owner-selected. Owner-supplied Google Maps **place** URL, opened by the owner on **2026-10-02**, stored as given (no `entry`/`g_ep` present): `https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8`
+- Source as stored: “owner-selected; Google Maps listing supplied by the owner; operator source not located”.
+- **Operator page not located.** No project evidence; one targeted web search on 2026-10-02 returned only aggregators and directories (pochivka.bg, oink.bg, restaurant.bg, where2go.bg, directmap.co). No operator website or official social page was confirmed, so none is stored. Aggregator claims about cuisine and a sea view are not used.
+- Displayed: the same neutral restaurant sentence and locality as Vega. No address, coordinates, rating, price, hours, or any sea/bay-view wording.
+
+### Link results
+
+- Vega and Dionis: `href` equals the owner’s place URL exactly; accessible name “Отвори в Google Maps — отваря мястото: Vega, Стария Несебър” / “Open in Google Maps — opens the place: Vega, Old Nessebar” (same pattern for Dionis).
+- The other seven: unchanged search URLs; accessible name “… — търсене: <name>, <locality>” / “… — search: …”. Every label starts with the visible text.
+- Neither place URL was opened by this task’s browser; “opened” is the owner’s statement. Whether each resolves to the intended pin today is **unverified** here.
+- Operator link shown only for Sale Marino (`https://sale-marino.com/`, the venue’s own site, already the accessed primary source on 2026-09-30; not re-opened today). The other five accessed primaries are resort, marina or group pages and are kept as sources without a visible link.
+
+### Interface
+
+New `PlanVenues` section component (root `data-no-translate`), reusing the existing `MediaSlot` and manifest. Navy band with original CSS contour lines, gold cocktail-icon eyebrow (“Барове и ресторанти” / “Bars and restaurants”, added because no eyebrow existed) and the unchanged title. Night uses pure `--navy-950` with a quieter pattern and deeper cards; only existing tokens and `color-mix` of them. Card: 12 px radius, about 16:10 media slot with a 56 px gold-ringed medallion placeholder, type chip with Lucide icon, name in Cormorant, locality with pin, one sentence, gold 44 px+ Maps pill. Lucide has no fork-and-glass glyph; Restaurant uses `Utensils`. The placeholder medallion icon comes from the shared `MediaSlot` subjects, so it is less specific than the chip icon. Shared note now includes payment methods.
+
+`PlanPage.tsx`: renders `<PlanVenues>` and drops the venue list from the existing Framer entrance selector, so Framer and the CSS rise never animate the same element. Hero, itinerary, route content and tabs are untouched. The list is keyed by rhythm; cards use the existing `motion-rise` with 60 ms steps; under reduced motion the animation is removed outright (the global rule shortens duration but keeps delay).
+
+### Verification
+
+Chrome 154.0.8037.93, production preview `127.0.0.1:4173`, DPR 1, height 900. [Script](creative-pass/verify-plan-venue-cards.mjs), [report](creative-pass/plan-venue-cards-verification.json): **580/580**, BG/EN × 360/390/768/1440/1920 × four rhythms. Covered: exact venues and order (2/3/2/2); exact Maps URL, kind and label; title, eyebrow, note; no index numbers; placeholders only; text ≥ 12 px (minimum 12) and contrast ≥ 4.5:1 (minimum computed 5.93:1, text over solid backgrounds); 44 px Maps action; card not nested in an interactive element; no horizontal overflow; two balanced columns, three columns ≥ 1024, two plus a full-width horizontal third at 768, stacked on mobile; Vega/Dionis locality-only text; darker Night band; rise with 0/60/120 ms; itinerary node not remounted and no page fade; replace history; six rapid selections leave only the Night pair; reduced motion immediate; arrow-key tabs; keyboard focus ring and 4 px lift on the Maps action; BackLink present; DOM-fixture fallbacks for 1 (full-width horizontal row) and 4 (2×2 / stacked). Fallback counts are test DOM, not guide content.
+
+Harness corrections, no application change: a wait for the React commit after an arrow key, and a settle before measuring cloned cards that replay the entrance.
+
+Image path: a temporary manifest entry pointed `venue-type-beach-bar-1` at the existing Commons Sveti Vlas derivatives with a deliberately non-empty alt. [Fixture report](creative-pass/plan-venue-cards-fixture-verification.json): **26/26** (BG/EN × 390/1440): image with `srcSet`, rendered `alt=""`, “Илюстративна снимка” / “Illustrative photo” tag, second card of the same slot stays a placeholder, hover lift 4 px and zoom 1.025. The fixture was then discarded: the manifest’s Git blob hash equals HEAD, the rebuilt bundle contains neither the fixture alt nor the image in the Plan chunk, and the fixture screenshot was deleted.
+
+Navigation regression: the existing `verify-discover-primary-views.mjs` (contextual Plan return, exact scroll and card focus at five widths) was run three times against this build. The first run stopped at **150/151** with a timeout on the first contextual-return step; an isolated reproduction at 360/390/1440 returned the exact scroll and focus, and two further full runs passed **160/160**. The cause of the single timeout was not identified; treat it as an unexplained intermittent. Its tracked report was restored to the committed version.
+
+`npm.cmd run build` exit 0, `npm.cmd run lint` exit 0, `git diff --check` exit 0, `npm.cmd run media:check` exit 0.
+
+Eight compressed JPEGs, four genuine pairs (before = HEAD `87ca710` build): `creative-pass/plan-venue-cards-{before,after}-old-town-bg-390.jpg`, `-old-town-bg-768.jpg`, `-old-town-en-1440.jpg`, `-night-en-1440.jpg`; [capture script](creative-pass/capture-plan-venue-cards.mjs). All eight were inspected visually in their final form.
+
+**Unverified / untested:** Vega and Dionis operator pages; that either place URL opens the intended pin; the TripAdvisor page and the owner’s screenshot (not seen); current operation, hours, prices and payment of all nine; all seven older Maps searches and sources (not re-opened); physical devices and touch hardware; screen-reader speech; 200% zoom; non-Chrome engines; deployed host; Lighthouse or field performance. `docs/MEDIA-SLOTS.md` is generated and was not regenerated: `mediaSlots.ts` now derives two more reserved named slots (`venue-vega`, `venue-dionis`), so that document’s count of 35 and “seven existing venue names” are stale. All earlier media publication blockers remain.
