@@ -9,6 +9,8 @@
   color: var(--cream-50);
 }
 .coast-hero__media,
+.coast-hero__parallax,
+.coast-hero__zoom,
 .coast-hero__media picture,
 .coast-hero__media img,
 .coast-hero__shade {
@@ -17,6 +19,13 @@
   width: 100%;
   height: 100%;
 }
+.coast-hero__media {
+  overflow: hidden;
+}
+.coast-hero__parallax {
+  inset: -6% 0;
+  height: 112%;
+}
 .coast-hero__media img {
   display: block;
   object-fit: cover;
@@ -24,7 +33,7 @@
 }
 .coast-hero__shade {
   z-index: 1;
-  background: var(--scrim-side), var(--scrim);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 88%, transparent) 0%, color-mix(in srgb, var(--navy-950) 86%, transparent) 27%, color-mix(in srgb, var(--navy-950) 72%, transparent) 46%, color-mix(in srgb, var(--navy-950) 18%, transparent) 65%, transparent 78%), var(--scrim);
 }
 .coast-hero__content {
   position: relative;
@@ -91,6 +100,15 @@
   background: var(--cream-50);
   color: var(--navy-950);
 }
+.coast-hero__line {
+  display: block;
+  overflow: clip;
+  padding-block: .12em;
+  margin-block: -.12em;
+}
+.coast-hero__line-content {
+  display: block;
+}
 .coast-hero__second-line {
   display: block;
 }
@@ -102,6 +120,9 @@
   font-size: .75rem;
   letter-spacing: .16em;
   text-transform: uppercase;
+}
+@media (max-width: 1023px) {
+  .coast-hero__parallax { inset: 0; height: 100%; }
 }
 @media (min-width: 640px) and (max-width: 1023px) {
   .coast-hero__shade { background: var(--scrim-side-tablet), var(--scrim); }

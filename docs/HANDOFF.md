@@ -1,5 +1,12 @@
 # Handoff — redesign-phase3 (updated 2026-10-03)
 
+## Latest task: homepage hero E02 motion - 2026-10-03
+
+- Started clean at `6381693` on `redesign-phase3`; one focused local checkpoint (see `git log -1`). The existing photo opens from a horizon band while its inner layer zooms out; the two existing heading phrases reveal through masks, then subtitle and active CTAs enter. Desktop alone adds a bounded 5% photo parallax. Reduced motion and setup failure retain the complete static presentation; live reduced-motion changes cancel the sequence.
+- The BG desktop first heading phrase wraps and therefore moves as one semantic group rather than independently split visual lines. No content, image, alt, route, CoastRoute/BayMap, header, Plan or Discover change. No new dependency, push or deployment.
+- Evidence: [baseline](baseline.md#hero-e02-opening-and-scroll-motion--2026-10-03), [47/47 report](creative-pass/hero-e02-verification.json), [harness](creative-pass/verify-hero-motion.mjs), four inspected JPEGs (`hero-e02-*.jpg`). Chrome production preview checked BG/EN at 390/1440, BG spot widths 360/768/1920, CTA during opening, keyboard focus, live reduced motion, language/resize, Back scroll, photo coverage and offscreen listener behavior. Build, lint and both diff whitespace checks exit 0.
+- Unmeasured: physical devices, Safari/Firefox, screen-reader speech, 200% zoom, throttled/field performance, deployed behavior and motion video. Media publication blockers remain unresolved.
+
 ## Latest task: BayMap geography correction — 2026-10-03
 
 - Started clean at `ab0bc4b`. Focused correction of the CoastRoute map using the owner's three screenshots as geographical references; one local commit (see `git log -1`). No content, media, routing, motion, timing or breakpoint change; no push or deployment.
