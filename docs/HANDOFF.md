@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-03)
 
+## Latest task: normal-flow hero boundary - 2026-10-03
+
+- Owner rejected the E19 hero/RhythmPicker overlap shown in local checkpoint `1b86d96`. The homepage now scrolls in normal flow: no sticky/shrinking/dimmed hero, photo strip, navy frame, rounded cream sheet or overlap listener. A short decorative hero-photo fade reaches the existing cream RhythmPicker surface; the E02 opening/parallax and E04 light progression remain. Only the E19 section of VISION records the new owner decision. Previous E19 screenshot/report links below are historical, not current behavior.
+- [Baseline and exact changed paths](baseline.md#normal-flow-hero--rhythmpicker-boundary---2026-10-03); [74/74 targeted production-preview checks](creative-pass/home-boundary-verification.json) via [harness](creative-pass/verify-home-boundary.mjs), BG/EN at 390 and 1440 px. Two new inspected JPEGs show the boundary. Build, lint and both whitespace diff checks exit 0. One local checkpoint, no push/deploy/dependency/download.
+- No physical-device, Safari/Firefox, screen-reader, 200% zoom, field/deployed or motion-video verification. Existing media publication blockers remain.
+
 ## Latest task: bounded homepage overlap and light progression - 2026-10-03
 
 - Started clean at `5f8d4c6` on `redesign-phase3`; one scoped local checkpoint, no push or deployment. The hero and RhythmPicker now form one bounded overlap on tall desktop with a 24 px cream sheet, subtle shadow, 1 to 0.96 outer scale and navy dim 0 to 0.16. Focused hero actions stay above it. Mobile, short desktop, reduced motion and setup failure use complete normal flow.

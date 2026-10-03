@@ -689,6 +689,8 @@
 
 ### E19 — Секциите се плъзгат една върху друга
 
+**Owner decision (2026-10-03):** The implemented sticky hero/RhythmPicker overlap was rejected: it left a narrow photo strip and navy frame and made RhythmPicker resemble a modal. For this boundary, normal document flow with a restrained gradient on the hero photograph replaces the overlap. The E19 concept below is historical, not the current implementation.
+
 **Посетителят вижда:** всяка следваща секция на `/` се качва върху предишната като лист хартия: заоблени горни ъгли, лека сянка отгоре; предишната секция леко потъмнява и се смалява (scale 0.96).
 
 **Референция:** Isla Celeste.

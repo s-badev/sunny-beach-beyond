@@ -144,6 +144,7 @@ export function CoastHero() {
         </div>
       </div>
       <div className="coast-hero__shade" aria-hidden="true" />
+      <div className="coast-hero__photo-fade" aria-hidden="true" />
       <div className="coast-container coast-hero__content">
         <div className="coast-hero__copy">
           <p className="coast-hero__eyebrow">{text('hero.eyebrow')}</p>

@@ -35,9 +35,17 @@
   z-index: 1;
   background: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 88%, transparent) 0%, color-mix(in srgb, var(--navy-950) 86%, transparent) 27%, color-mix(in srgb, var(--navy-950) 72%, transparent) 46%, color-mix(in srgb, var(--navy-950) 18%, transparent) 65%, transparent 78%), var(--scrim);
 }
+.coast-hero__photo-fade {
+  position: absolute;
+  z-index: 2;
+  inset: auto 0 0;
+  height: clamp(80px, 8vw, 112px);
+  background: linear-gradient(to bottom, transparent, var(--cream-50));
+  pointer-events: none;
+}
 .coast-hero__content {
   position: relative;
-  z-index: 2;
+  z-index: 3;
   padding-block: 88px 100px;
 }
 .coast-hero__copy {
@@ -128,6 +136,7 @@
   .coast-hero__shade { background: var(--scrim-side-tablet), var(--scrim); }
 }
 @media (max-width: 639px) {
+  .coast-hero__photo-fade { height: 36px; }
   .coast-hero__shade { background: var(--scrim-mobile-text), var(--scrim-side), var(--scrim); }
   .coast-hero p {
     margin-top: 24px;

@@ -11,17 +11,7 @@
 .coast-home:has(.coast-route[data-mode="pinned"][data-light="sunset"]) { --home-scene-edge: color-mix(in srgb, var(--cream-100) 74%, var(--terracotta)); }
 .coast-home:has(.coast-route[data-mode="pinned"][data-light="dusk"]) { --home-scene-edge: var(--home-dusk); }
 
-.coast-home__opening {
-  position: relative;
-  isolation: isolate;
-}
-.coast-home__hero-stage {
-  background: var(--navy-950);
-}
-.coast-home__hero-depth {
-  position: relative;
-}
-.coast-home__opening .rhythm-picker {
+.coast-home .rhythm-picker {
   background: linear-gradient(180deg, var(--cream-50), var(--cream-100) 65%, var(--cream-50));
 }
 .coast-home .place-story {
@@ -33,41 +23,4 @@
 }
 .coast-home .plan-teaser {
   background: linear-gradient(180deg, var(--home-dusk) 0, var(--navy-800) clamp(24px, 5vw, 72px), var(--navy-950) 60%);
-}
-
-@media (min-width: 1024px) and (min-height: 800px) {
-  .coast-home__opening[data-overlap="active"] > .coast-home__hero-stage {
-    position: sticky;
-    z-index: 0;
-    top: calc(var(--site-header-height) + 1px);
-  }
-  .coast-home__opening[data-overlap="active"] .coast-home__hero-depth {
-    transform: scale(var(--home-overlap-scale, 1));
-    transform-origin: center center;
-  }
-  .coast-home__opening[data-overlap="active"] .coast-home__hero-depth::after {
-    position: absolute;
-    z-index: 3;
-    inset: 0;
-    background: var(--navy-950);
-    opacity: var(--home-overlap-dim, 0);
-    content: '';
-    pointer-events: none;
-  }
-  .coast-home__opening[data-overlap="active"] > .rhythm-picker {
-    position: relative;
-    z-index: 1;
-    border-radius: 24px 24px 0 0;
-    box-shadow: 0 -12px 40px color-mix(in srgb, var(--navy-950) 18%, transparent);
-  }
-  /* A focused hero action stays above the covering sheet until focus leaves. */
-  .coast-home__opening[data-overlap="active"] .coast-home__hero-stage:focus-within {
-    z-index: 2;
-  }
-  .coast-home__opening[data-overlap="active"] .coast-home__hero-stage:focus-within .coast-home__hero-depth {
-    transform: none;
-  }
-  .coast-home__opening[data-overlap="active"] .coast-home__hero-stage:focus-within .coast-home__hero-depth::after {
-    opacity: 0;
-  }
 }
