@@ -1,0 +1,184 @@
+.bay-map {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 720 / 680;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--gold-500) 32%, transparent);
+  border-radius: 6px;
+  background: var(--navy-950);
+}
+.bay-map__description {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.bay-map__drawing {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.bay-map__sea {
+  fill: var(--navy-950);
+}
+.bay-map__depth {
+  fill: none;
+  stroke: color-mix(in srgb, var(--cream-50) 9%, transparent);
+  stroke-width: 1.2;
+}
+.bay-map__land {
+  fill: color-mix(in srgb, var(--navy-800) 80%, var(--sea-mist));
+}
+.bay-map__ridge {
+  fill: none;
+  stroke: color-mix(in srgb, var(--cream-50) 34%, transparent);
+  stroke-dasharray: 2 7;
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+.bay-map__coast {
+  fill: none;
+  stroke: color-mix(in srgb, var(--cream-50) 62%, transparent);
+  stroke-width: 1.6;
+}
+.bay-map__sand {
+  fill: none;
+  stroke: color-mix(in srgb, var(--gold-500) 70%, transparent);
+  stroke-linecap: round;
+  stroke-width: 4;
+}
+.bay-map__compass circle {
+  fill: none;
+  stroke: color-mix(in srgb, var(--cream-50) 22%, transparent);
+}
+.bay-map__compass path {
+  fill: color-mix(in srgb, var(--cream-50) 22%, transparent);
+}
+.bay-map__compass .bay-map__needle {
+  fill: var(--gold-500);
+}
+.bay-map__route-ghost,
+.bay-map__route {
+  fill: none;
+  stroke-dasharray: 7 9;
+  stroke-linecap: round;
+}
+.bay-map__route-ghost {
+  stroke: color-mix(in srgb, var(--cream-50) 16%, transparent);
+  stroke-width: 2;
+}
+.bay-map__route {
+  stroke: var(--gold-500);
+  stroke-width: 3.2;
+}
+/* The mask reveals the dashed line along its length; the dashes never march. */
+.bay-map mask path {
+  fill: none;
+  stroke: var(--white);
+  stroke-dasharray: 1 1;
+  stroke-width: 18;
+}
+.bay-map__region {
+  position: absolute;
+  color: color-mix(in srgb, var(--cream-50) 82%, transparent);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(.8125rem, 1.1vw, 1rem);
+  font-style: italic;
+  font-weight: 600;
+  letter-spacing: .04em;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+.bay-map__region--mountains { left: 61%; top: 9%; }
+.bay-map__region--sea { left: 79%; top: 64%; }
+/* The dot sits on the location; only the label carries a pill, so small
+   shapes such as Nessebar's peninsula stay visible. */
+.bay-map__point {
+  position: absolute;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 0 0 8px;
+  background: transparent;
+  color: var(--cream-50);
+  cursor: pointer;
+  font: inherit;
+  font-size: .8125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transform: translate(-15px, -50%);
+  white-space: nowrap;
+}
+.bay-map__point[data-side="left"] {
+  flex-direction: row-reverse;
+  padding: 0 8px 0 0;
+  transform: translate(calc(-100% + 15px), -50%);
+}
+.bay-map__point[data-side="above"],
+.bay-map__point[data-side="below"] {
+  flex-direction: column-reverse;
+  gap: 4px;
+  padding: 4px 0 8px;
+  transform: translate(-50%, calc(-100% + 15px));
+}
+.bay-map__point[data-side="below"] {
+  flex-direction: column;
+  padding: 8px 0 4px;
+  transform: translate(-50%, -15px);
+}
+.bay-map__label {
+  border: 1px solid color-mix(in srgb, var(--cream-50) 26%, transparent);
+  border-radius: 999px;
+  padding: 6px 11px;
+  background: color-mix(in srgb, var(--navy-950) 90%, transparent);
+  transition: border-color var(--motion-fast) ease;
+}
+.bay-map__point:hover .bay-map__label {
+  border-color: color-mix(in srgb, var(--cream-50) 64%, transparent);
+}
+.bay-map__point:focus-visible {
+  outline: 3px solid var(--gold-500);
+  outline-offset: 2px;
+}
+.bay-map__point[data-active="true"] .bay-map__label {
+  border-color: var(--gold-500);
+  background: var(--navy-950);
+}.bay-map__dot {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  border: 2px solid var(--gold-500);
+  border-radius: 50%;
+  background: var(--navy-950);
+  transition: background-color var(--motion-base) var(--ease-out);
+}
+.bay-map__point[data-active="true"] .bay-map__dot {
+  background: var(--gold-500);
+}
+/* One ring when a location becomes active; never a persistent pulse. */
+.bay-map__point[data-active="true"] .bay-map__dot::after {
+  position: absolute;
+  inset: -6px;
+  border: 2px solid var(--gold-500);
+  border-radius: 50%;
+  animation: bay-map-ring .7s var(--ease-out) both;
+  content: '';
+}
+@keyframes bay-map-ring {
+  from { opacity: .9; transform: scale(.5); }
+  to { opacity: 0; transform: scale(1.5); }
+}
+@media (min-width: 1024px) {
+  .bay-map__point { font-size: .875rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bay-map__point[data-active="true"] .bay-map__dot::after { display: none; }
+}
