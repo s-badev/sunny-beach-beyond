@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-03)
 
+## Latest task: bounded homepage overlap and light progression - 2026-10-03
+
+- Started clean at `5f8d4c6` on `redesign-phase3`; one scoped local checkpoint, no push or deployment. The hero and RhythmPicker now form one bounded overlap on tall desktop with a 24 px cream sheet, subtle shadow, 1 to 0.96 outer scale and navy dim 0 to 0.16. Focused hero actions stay above it. Mobile, short desktop, reduced motion and setup failure use complete normal flow.
+- RhythmPicker warms toward CoastRoute; the existing scene owns its four light states and map. A read-only CSS state selector carries its dusk shade into PlaceStory and the navy PlanTeaser; the story eyebrow/hover and mobile teaser gradient were adjusted to preserve text contrast. Reverse scrolling reverses the scene shade. No new phase clock, copy, media, data, global tokens, routes, dependencies, GSAP or extra pinned sections. D2-D4 decisions were not present in the current VISION file; E04/E19 scoped requirements and deviations are in [baseline](baseline.md#homepage-narrative-e19--e04---2026-10-03).
+- [61/61 focused report](creative-pass/home-narrative-verification.json) and [104/104 CoastRoute regression](creative-pass/home-narrative-coast-route-regression.json), Chrome 154 production preview. Four inspected compressed JPEGs and exact checks/limits are listed in baseline. Build, lint, working and staged whitespace diff checks exited 0 before the local commit. Existing media publication blockers persist. No physical-device, other-engine, screen-reader, zoom, field or deployed verification.
+
 ## Latest task: homepage hero E02 motion - 2026-10-03
 
 - Started clean at `6381693` on `redesign-phase3`; one focused local checkpoint (see `git log -1`). The existing photo opens from a horizon band while its inner layer zooms out; the two existing heading phrases reveal through masks, then subtitle and active CTAs enter. Desktop alone adds a bounded 5% photo parallax. Reduced motion and setup failure retain the complete static presentation; live reduced-motion changes cancel the sequence.

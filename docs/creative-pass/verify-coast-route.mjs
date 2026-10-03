@@ -134,6 +134,9 @@ try {
     await b.wait(`location.pathname === '/' && !!document.querySelector('.coast-route')`)
     await sleep(1200)
     s = await read()
+    // The opening reader is deliberately detached in the scene. Compare
+    // listener counts at the same top-of-page position as 'before'.
+    await b.evaluate(`scrollTo({top:0,behavior:'instant'})`); await sleep(400)
     const after = await listeners()
     check(`${language} Discover action and Back return`, discover === '/discover?view=areas&area=nessebar' && s.mode === 'pinned' && s.sceneCount === 1, { discover, mode: s.mode })
     check(`${language} no duplicate listeners after route return`, after.scroll === before.scroll && after.resize === before.resize && after.wheel === before.wheel, { before, after })
@@ -260,7 +263,9 @@ try {
   // ---------- Page metrics (no Lighthouse available) ----------
   for (const width of [390, 1440]) {
     await b.viewport(width, width < 768 ? 844 : 900)
-    await b.nav('/')
+    // A fresh route transition avoids Chrome restoring the previous viewport's
+    // footer scroll position on same-URL navigation (a 0.2389 lab artifact).
+    await b.nav('/discover'); await b.nav('/')
     await b.evaluate(`window.__cls = 0; new PerformanceObserver(l => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value }).observe({ type: 'layout-shift', buffered: true })`)
     for (let y = 0; y < 8; y++) { await b.evaluate(`scrollBy(0, innerHeight * .9)`); await sleep(250) }
     const metrics = await b.evaluate(`new Promise(resolve => new PerformanceObserver(l => { const e = l.getEntries().at(-1); resolve({ lcp: Math.round(e.startTime), lcpElement: e.element?.tagName + '.' + (e.element?.className || ''), cls: +window.__cls.toFixed(4) }) }).observe({ type: 'largest-contentful-paint', buffered: true }))`)
