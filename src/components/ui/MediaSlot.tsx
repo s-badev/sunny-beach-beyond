@@ -9,7 +9,7 @@ import { useMotionPreference } from './useMotionPreference'
 import './MediaSlot.css'
 
 export type SlotSubject = 'beach' | 'place' | 'food' | 'night' | 'bar'
-export function MediaSlot({ media, subject, slotId, placeholderIcon, sizes = '(min-width: 1200px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)' }: { media: DiscoverMedia | null; subject: SlotSubject; slotId: string; placeholderIcon?: LucideIcon; sizes?: string }) {
+export function MediaSlot({ media, subject, slotId, placeholderIcon, animateLoad = true, sizes = '(min-width: 1200px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)' }: { media: DiscoverMedia | null; subject: SlotSubject; slotId: string; placeholderIcon?: LucideIcon; animateLoad?: boolean; sizes?: string }) {
   const [scope, animate] = useAnimate<HTMLSpanElement>()
   const motion = useMotionPreference()
   const { language } = useLanguage()
@@ -22,7 +22,7 @@ export function MediaSlot({ media, subject, slotId, placeholderIcon, sizes = '(m
     <span className="media-slot__placeholder" aria-hidden="true"><Icon size={28} strokeWidth={1.5} /></span>
     {media && <img src={media.small} srcSet={media.variants ? media.variants.map(v => `${v.src} ${v.width}w`).join(', ') : `${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
       sizes={sizes} width={media.width} height={media.height} alt={alt} loading="lazy"
-      onLoad={() => { running.current?.complete(); if (!motion) running.current = animate('img', { opacity: [0, 1] }, { duration: .22 }) }} />}
+      onLoad={() => { running.current?.complete(); if (!motion && animateLoad) running.current = animate('img', { opacity: [0, 1] }, { duration: .22 }) }} />}
     {media?.kind === 'illustrative' && <span className="media-slot__kind">{text('discover.photoIllustrative')}</span>}
   </span>
 }

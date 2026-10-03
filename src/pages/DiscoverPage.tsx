@@ -13,6 +13,7 @@ import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverView } from '../lib/guideContent'
 import { areaMedia, rhythmMedia } from './guideMedia'
 import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
+import { captureAreaPhoto, type AreaPhotoOrigin } from '../motion/areaDetailOpening'
 import './GuidePages.css'
 import './DiscoverPage.css'
 
@@ -37,6 +38,7 @@ export function DiscoverPage() {
   const navigate = useNavigate()
   const location = useLocation()
   const triggerRef = useRef<HTMLElement | null>(null)
+  const photoOriginRef = useRef<AreaPhotoOrigin | null>(null)
   const pushedDetail = useRef<string | null>(null)
   const pendingPlan = useRef<{ to: string; origin: ReturnType<typeof planOrigin> } | null>(null)
   const { language } = useLanguage()
@@ -166,6 +168,7 @@ export function DiscoverPage() {
               aria-label={text('discover.details') + ': ' + title} aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
               onClick={event => {
                 triggerRef.current = event.currentTarget
+                photoOriginRef.current = entry.areaStory ? captureAreaPhoto(event.currentTarget) : null
                 pushedDetail.current = entry.id
                 const next = new URLSearchParams(searchParams)
                 next.set('detail', entry.id)
@@ -183,7 +186,7 @@ export function DiscoverPage() {
           })}
         </div>}
       </div>
-      <DiscoverDetailDialog entry={activeEntry} view={view} onClose={closeDetails} onPlanNavigate={goToPlan} trigger={triggerRef} />
+      <DiscoverDetailDialog entry={activeEntry} view={view} onClose={closeDetails} onPlanNavigate={goToPlan} trigger={triggerRef} photoOriginRef={photoOriginRef} />
     </div>
   )
 }
