@@ -1,7 +1,7 @@
 .bay-map {
   position: relative;
   width: 100%;
-  aspect-ratio: 720 / 680;
+  aspect-ratio: 792 / 640;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--gold-500) 32%, transparent);
   border-radius: 6px;
@@ -50,6 +50,13 @@
   stroke-linecap: round;
   stroke-width: 4;
 }
+.bay-map__marina {
+  fill: none;
+  stroke: color-mix(in srgb, var(--cream-50) 62%, transparent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+}
 .bay-map__compass circle {
   fill: none;
   stroke: color-mix(in srgb, var(--cream-50) 22%, transparent);
@@ -93,8 +100,6 @@
   transform: translate(-50%, -50%);
   white-space: nowrap;
 }
-.bay-map__region--mountains { left: 61%; top: 9%; }
-.bay-map__region--sea { left: 79%; top: 64%; }
 /* The dot sits on the location; only the label carries a pill, so small
    shapes such as Nessebar's peninsula stay visible. */
 .bay-map__point {

@@ -194,7 +194,7 @@
     clip-path: inset(0 -100vmax);
   }
   .coast-route[data-mode="flow"] .bay-map {
-    width: min(100%, calc(28svh * 1.06));
+    width: min(100%, calc(28svh * 1.2375));
     margin-inline: auto;
   }
 }
@@ -268,7 +268,7 @@
   container-type: size;
 }
 .coast-route[data-mode="pinned"] .bay-map {
-  width: min(100cqw, 105.88cqh);
+  width: min(100cqw, 123.75cqh);
 }
 .coast-route[data-mode="pinned"] .coast-route__panels {
   grid-area: panels;

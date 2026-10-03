@@ -35,10 +35,10 @@ const chapters: {
   discover: string
   map: Pick<BayMapPoint, 'x' | 'y' | 'side'>
 }[] = [
-  { id: 'sunny-beach', light: 'day', image: dayImage, smallImage: daySmall, width: 1200, height: 900, discover: '/discover?view=areas&area=sunny-beach', map: { x: 128, y: 292, side: 'right' } },
-  { id: 'nessebar', light: 'afternoon', image: nessebarImage, smallImage: nessebarSmall, width: 1500, height: 643, discover: '/discover?view=areas&area=nessebar', map: { x: 280, y: 502, side: 'below' } },
-  { id: 'sveti-vlas', light: 'sunset', image: marinaImage, smallImage: marinaSmall, width: 1300, height: 732, discover: '/discover?view=areas&area=sveti-vlas', map: { x: 361, y: 150, side: 'left' } },
-  { id: 'elenite', light: 'dusk', image: eleniteDesktop, mobileImage: eleniteMobile, width: 1200, height: 607, mobileWidth: 640, mobileHeight: 480, discover: '/discover?view=areas&area=elenite', map: { x: 596, y: 171, side: 'above' } },
+  { id: 'sunny-beach', light: 'day', image: dayImage, smallImage: daySmall, width: 1200, height: 900, discover: '/discover?view=areas&area=sunny-beach', map: { x: 203, y: 285, side: 'right' } },
+  { id: 'nessebar', light: 'afternoon', image: nessebarImage, smallImage: nessebarSmall, width: 1500, height: 643, discover: '/discover?view=areas&area=nessebar', map: { x: 328, y: 512, side: 'below' } },
+  { id: 'sveti-vlas', light: 'sunset', image: marinaImage, smallImage: marinaSmall, width: 1300, height: 732, discover: '/discover?view=areas&area=sveti-vlas', map: { x: 455, y: 124, side: 'above' } },
+  { id: 'elenite', light: 'dusk', image: eleniteDesktop, mobileImage: eleniteMobile, width: 1200, height: 607, mobileWidth: 640, mobileHeight: 480, discover: '/discover?view=areas&area=elenite', map: { x: 742, y: 168, side: 'above' } },
 ]
 
 const sizes = '(min-width: 1024px) 58vw, (min-width: 768px) 50vw, calc(100vw - 40px)'

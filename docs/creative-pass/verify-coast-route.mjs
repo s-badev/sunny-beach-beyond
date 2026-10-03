@@ -13,8 +13,10 @@ const check = (name, pass, detail = {}) => {
 }
 const evalCli = async expression => (await b.send('Runtime.evaluate', { expression, includeCommandLineAPI: true, returnByValue: true })).result.value
 const listeners = () => evalCli(`({scroll:getEventListeners(window).scroll?.length??0,resize:getEventListeners(window).resize?.length??0,wheel:getEventListeners(window).wheel?.length??0})`)
+// NO_CAPTURE=1 reruns the assertions without replacing committed screenshots;
+// REPORT_NAME writes the report under a separate name.
 const capture = async name => {
-  if (report.captures.includes(name)) return
+  if (process.env.NO_CAPTURE || report.captures.includes(name)) return
   const shot = await b.send('Page.captureScreenshot', { format: 'jpeg', quality: 72 })
   fs.writeFileSync(path.join(out, name), Buffer.from(shot.data, 'base64'))
   report.captures.push(name)
@@ -268,7 +270,7 @@ try {
 } finally {
   b.close()
   report.summary = { total: report.checks.length, passed: report.checks.filter(c => c.pass).length, failures }
-  fs.writeFileSync(path.join(out, 'coast-route-verification.json'), JSON.stringify(report, null, 2) + '\n')
+  fs.writeFileSync(path.join(out, process.env.REPORT_NAME ?? 'coast-route-verification.json'), JSON.stringify(report, null, 2) + '\n')
 }
 console.log(JSON.stringify(report.summary), report.captures)
 if (failures) process.exitCode = 1
