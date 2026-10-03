@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-03)
 
+## Latest task: centered Discover area details - 2026-10-03
+
+- Started clean at `343407e` on `redesign-phase3`. Only the four area-story dialogs now use a centered desktop panel (up to 1240 x 820 px), with the existing photo at 42% and an independently scrolling reading column at 58%; Close and Plan stay accessible. Mobile/tablet keep stacked content, and short desktop windows use a centered stacked fallback. Beach/place/evening details remain compact. The existing data, media, alt, credits, text, URL/history/focus routine, fact counting and motion were retained.
+- [Baseline and exact evidence](baseline.md#centered-discover-area-details---2026-10-03); [92/92 focused Chrome checks](creative-pass/area-composition-verification.json) via [harness](creative-pass/verify-area-composition.mjs), with two matching before/after JPEG pairs. BG/EN 390/1440 covered all four areas; 768/1024/short desktop, compact dialogs, backdrop/drag guard, keyboard/Escape, URL refresh/Back/Forward, reduced motion and contextual Plan return were also checked. Build, lint and working/staged whitespace checks exited 0. One local commit; no push, deployment, dependency or download.
+- Unmeasured: real devices, other engines, screen-reader speech, 200% zoom, field performance and deployed behavior. Media provenance, precise geography and publication rights remain unresolved.
+
 ## Latest task: footer cleanup - 2026-10-03
 
 - Started clean at `60dd2ae` on `redesign-phase3`. Removed only the footer Discover/Plan navigation and four-resort line; the approved sign-off, site-name home link, regional description and copyright remain. The component had no separate attribution, legal notice or credit links to move. Header, translations, pages, data, media and dependencies were unchanged.

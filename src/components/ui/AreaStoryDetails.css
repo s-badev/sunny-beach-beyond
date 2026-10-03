@@ -8,3 +8,6 @@
 .discover-area__history a { display: inline-flex; min-height: 44px; align-items: center; color: var(--navy-950); font-weight: 700; text-decoration-color: var(--gold-700); text-underline-offset: 3px; }
 .discover-area__todo { list-style: disc; }
 .discover-area__practical { border-top: 1px solid color-mix(in srgb, var(--navy-950) 20%, transparent); padding-top: 16px; color: var(--navy-800); }
+@media (min-width: 1024px) and (min-height: 680px) {
+  .discover-dialog[data-presentation="drawer"] .discover-area__facts dd { min-height: 0; font-size: clamp(1.75rem, 2.7vw, 2.25rem); white-space: nowrap; }
+}

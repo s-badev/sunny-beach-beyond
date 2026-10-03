@@ -60,6 +60,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         }, { duration: .22, ease: [.22, 1, .36, 1] }))
       }
       dialog.querySelector('.discover-dialog__content')?.scrollTo(0, 0)
+      dialog.querySelector('.discover-dialog__copy')?.scrollTo(0, 0)
     } else if (dialog.open) {
       openedEntry.current = null
       closing.current = true

@@ -1,0 +1,3793 @@
+{
+  "checkedAt": "2026-10-03T15:02:10.465Z",
+  "settings": {
+    "url": "http://127.0.0.1:4173",
+    "DPR": 1,
+    "throttling": "none",
+    "height": 900
+  },
+  "checks": [
+    {
+      "name": "bg/390/sunny-beach: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 1043.0625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1319.0625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 1043,
+        "copyClientHeight": 1043,
+        "contentScrollHeight": 1259,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Слънчев бряг",
+        "lead": "Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/sunny-beach: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "bg/390/sunny-beach: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 1043.0625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1319.0625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 1043,
+        "copyClientHeight": 1043,
+        "contentScrollHeight": 1259,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Слънчев бряг",
+        "lead": "Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/sunny-beach: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sunny-beach",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/390/nessebar: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 1236.140625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1512.140625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 1236,
+        "copyClientHeight": 1236,
+        "contentScrollHeight": 1452,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Несебър",
+        "lead": "Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/nessebar: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "bg/390/nessebar: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 1236.140625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1512.140625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 1236,
+        "copyClientHeight": 1236,
+        "contentScrollHeight": 1452,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Несебър",
+        "lead": "Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/nessebar: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-nessebar",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/390/sveti-vlas: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 866.390625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1142.390625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 866,
+        "copyClientHeight": 866,
+        "contentScrollHeight": 1082,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Свети Влас",
+        "lead": "Марина Диневи и разходка край кея в Свети Влас.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/sveti-vlas: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "bg/390/sveti-vlas: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 866.390625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1142.390625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 866,
+        "copyClientHeight": 866,
+        "contentScrollHeight": 1082,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Свети Влас",
+        "lead": "Марина Диневи и разходка край кея в Свети Влас.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/sveti-vlas: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sveti-vlas",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/390/elenite: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 631.796875,
+          "top": 276,
+          "right": 390,
+          "bottom": 907.796875,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 632,
+        "copyClientHeight": 632,
+        "contentScrollHeight": 848,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Елените",
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/elenite: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 0,
+        "strip": 0
+      }
+    },
+    {
+      "name": "bg/390/elenite: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 631.796875,
+          "top": 276,
+          "right": 390,
+          "bottom": 907.796875,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 84.421875,
+          "height": 44,
+          "top": 8,
+          "right": 104.421875,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 632,
+        "copyClientHeight": 632,
+        "contentScrollHeight": 848,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Елените",
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "bg/390/elenite: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-elenite",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 837,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Слънчев бряг",
+        "lead": "Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 837,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Слънчев бряг",
+        "lead": "Пясъчен плаж, водни спортове и вечерни забавления край Несебърския залив.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 150,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sunny-beach",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 1012,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Несебър",
+        "lead": "Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 1012,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Несебър",
+        "lead": "Град с над 3000 години история на малък полуостров. Старият Несебър е в списъка на ЮНЕСКО от 1983 г.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 325,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-nessebar",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 747,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Свети Влас",
+        "lead": "Марина Диневи и разходка край кея в Свети Влас.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 747,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Свети Влас",
+        "lead": "Марина Диневи и разходка край кея в Свети Влас.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 60,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sveti-vlas",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "bg/1440/elenite: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 687,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Елените",
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/elenite: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 0,
+        "strip": 0
+      }
+    },
+    {
+      "name": "bg/1440/elenite: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1143.34375,
+          "y": 48,
+          "width": 176.65625,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1143.34375
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 687,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Елените",
+        "lead": "Курортен комплекс на южните склонове на Стара планина, там където планината се спуска към морето.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Регионална крайбрежна снимка; точното място не е потвърдено.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "bg/1440/elenite: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 0,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "bg/1440/elenite: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-elenite",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/390/sunny-beach: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 952.640625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1228.640625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 953,
+        "copyClientHeight": 953,
+        "contentScrollHeight": 1169,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sunny Beach",
+        "lead": "A sandy beach, water sports and evening entertainment by Nessebar Bay.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/sunny-beach: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "en/390/sunny-beach: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 952.640625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1228.640625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 953,
+        "copyClientHeight": 953,
+        "contentScrollHeight": 1169,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sunny Beach",
+        "lead": "A sandy beach, water sports and evening entertainment by Nessebar Bay.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/sunny-beach: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sunny-beach",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/390/nessebar: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 1209.890625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1485.890625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 1210,
+        "copyClientHeight": 1210,
+        "contentScrollHeight": 1426,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar",
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/nessebar: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "en/390/nessebar: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 1209.890625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1485.890625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 1210,
+        "copyClientHeight": 1210,
+        "contentScrollHeight": 1426,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar",
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/nessebar: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-nessebar",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/390/sveti-vlas: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 840.140625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1116.140625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 840,
+        "copyClientHeight": 840,
+        "contentScrollHeight": 1056,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sveti Vlas",
+        "lead": "Marina Dinevi and a walk along the quay in Sveti Vlas.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/sveti-vlas: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "en/390/sveti-vlas: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 840.140625,
+          "top": 276,
+          "right": 390,
+          "bottom": 1116.140625,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 840,
+        "copyClientHeight": 840,
+        "contentScrollHeight": 1056,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sveti Vlas",
+        "lead": "Marina Dinevi and a walk along the quay in Sveti Vlas.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/sveti-vlas: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sveti-vlas",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/390/elenite: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 658.046875,
+          "top": 276,
+          "right": 390,
+          "bottom": 934.046875,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 658,
+        "copyClientHeight": 658,
+        "contentScrollHeight": 874,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Elenite",
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/elenite: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 0,
+        "strip": 0
+      }
+    },
+    {
+      "name": "en/390/elenite: full-screen stacked with bounded photo",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 900,
+          "top": 0,
+          "right": 390,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 767,
+          "top": 60,
+          "right": 390,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 390,
+          "height": 658.046875,
+          "top": 276,
+          "right": 390,
+          "bottom": 934.046875,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 216,
+          "top": 60,
+          "right": 390,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 20,
+          "y": 840,
+          "width": 350,
+          "height": 48,
+          "top": 840,
+          "right": 370,
+          "bottom": 888,
+          "left": 20
+        },
+        "copyScrollHeight": 658,
+        "copyClientHeight": 658,
+        "contentScrollHeight": 874,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Elenite",
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "en/390/elenite: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-elenite",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 807,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sunny Beach",
+        "lead": "A sandy beach, water sports and evening entertainment by Nessebar Bay.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 807,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sunny Beach",
+        "lead": "A sandy beach, water sports and evening entertainment by Nessebar Bay.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 120,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sunny-beach",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/1440/nessebar: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 1012,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar",
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/nessebar: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "en/1440/nessebar: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 1012,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar",
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/nessebar: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 325,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "en/1440/nessebar: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-nessebar",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 721,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sveti Vlas",
+        "lead": "Marina Dinevi and a walk along the quay in Sveti Vlas.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 3,
+        "strip": 1
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 721,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Sveti Vlas",
+        "lead": "Marina Dinevi and a walk along the quay in Sveti Vlas.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 34,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-sveti-vlas",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "en/1440/elenite: content, modal controls and viewport fit",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 687,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Elenite",
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/elenite: facts only when recorded",
+      "pass": true,
+      "actual": {
+        "facts": 0,
+        "strip": 0
+      }
+    },
+    {
+      "name": "en/1440/elenite: centered 42/58 columns",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 820,
+          "top": 40,
+          "right": 1340,
+          "bottom": 860,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 100,
+          "width": 1240,
+          "height": 687,
+          "top": 100,
+          "right": 1340,
+          "bottom": 787,
+          "left": 100
+        },
+        "reading": {
+          "x": 620.796875,
+          "y": 100,
+          "width": 719.1875,
+          "height": 687,
+          "top": 100,
+          "right": 1339.984375,
+          "bottom": 787,
+          "left": 620.796875
+        },
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 48,
+          "width": 114.859375,
+          "height": 44,
+          "top": 48,
+          "right": 1320,
+          "bottom": 92,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        },
+        "copyScrollHeight": 687,
+        "copyClientHeight": 687,
+        "contentScrollHeight": 687,
+        "contentClientHeight": 687,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Elenite",
+        "lead": "A resort complex on the southern slopes of the Balkan Mountains, where the mountains descend to the sea.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "grid"
+      }
+    },
+    {
+      "name": "en/1440/elenite: reading scroll keeps photo, close and Plan visible",
+      "pass": true,
+      "actual": {
+        "scroll": 0,
+        "photo": {
+          "x": 100,
+          "y": 100,
+          "width": 520.796875,
+          "height": 687,
+          "top": 100,
+          "right": 620.796875,
+          "bottom": 787,
+          "left": 100
+        },
+        "bar": {
+          "x": 100,
+          "y": 40,
+          "width": 1240,
+          "height": 60,
+          "top": 40,
+          "right": 1340,
+          "bottom": 100,
+          "left": 100
+        },
+        "action": {
+          "x": 124,
+          "y": 800,
+          "width": 1192,
+          "height": 48,
+          "top": 800,
+          "right": 1316,
+          "bottom": 848,
+          "left": 124
+        }
+      }
+    },
+    {
+      "name": "en/1440/elenite: Escape and focus/scroll/history return",
+      "pass": true,
+      "actual": {
+        "focus": "guide-trigger-area-elenite",
+        "scroll": 0,
+        "idx": 0
+      }
+    },
+    {
+      "name": "768x900: readable stacked fallback",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 900,
+          "top": 0,
+          "right": 768,
+          "bottom": 900,
+          "left": 0
+        },
+        "content": {
+          "x": 0,
+          "y": 60,
+          "width": 768,
+          "height": 767,
+          "top": 60,
+          "right": 768,
+          "bottom": 827,
+          "left": 0
+        },
+        "reading": {
+          "x": 0,
+          "y": 276,
+          "width": 753,
+          "height": 999.9375,
+          "top": 276,
+          "right": 753,
+          "bottom": 1275.9375,
+          "left": 0
+        },
+        "photo": {
+          "x": 0,
+          "y": 60,
+          "width": 753,
+          "height": 216,
+          "top": 60,
+          "right": 753,
+          "bottom": 276,
+          "left": 0
+        },
+        "close": {
+          "x": 20,
+          "y": 8,
+          "width": 73.515625,
+          "height": 44,
+          "top": 8,
+          "right": 93.515625,
+          "bottom": 52,
+          "left": 20
+        },
+        "action": {
+          "x": 24,
+          "y": 840,
+          "width": 720,
+          "height": 48,
+          "top": 840,
+          "right": 744,
+          "bottom": 888,
+          "left": 24
+        },
+        "copyScrollHeight": 1000,
+        "copyClientHeight": 1000,
+        "contentScrollHeight": 1216,
+        "contentClientHeight": 767,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar",
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "1440x600: readable stacked fallback",
+      "pass": true,
+      "actual": {
+        "presentation": "drawer",
+        "panel": {
+          "x": 100,
+          "y": 24,
+          "width": 1240,
+          "height": 552,
+          "top": 24,
+          "right": 1340,
+          "bottom": 576,
+          "left": 100
+        },
+        "content": {
+          "x": 100,
+          "y": 84,
+          "width": 1240,
+          "height": 419,
+          "top": 84,
+          "right": 1340,
+          "bottom": 503,
+          "left": 100
+        },
+        "reading": {
+          "x": 100,
+          "y": 216,
+          "width": 1225,
+          "height": 940.375,
+          "top": 216,
+          "right": 1325,
+          "bottom": 1156.375,
+          "left": 100
+        },
+        "photo": {
+          "x": 100,
+          "y": 84,
+          "width": 1225,
+          "height": 132,
+          "top": 84,
+          "right": 1325,
+          "bottom": 216,
+          "left": 100
+        },
+        "close": {
+          "x": 1205.140625,
+          "y": 32,
+          "width": 114.859375,
+          "height": 44,
+          "top": 32,
+          "right": 1320,
+          "bottom": 76,
+          "left": 1205.140625
+        },
+        "action": {
+          "x": 124,
+          "y": 516,
+          "width": 1192,
+          "height": 48,
+          "top": 516,
+          "right": 1316,
+          "bottom": 564,
+          "left": 124
+        },
+        "copyScrollHeight": 940,
+        "copyClientHeight": 940,
+        "contentScrollHeight": 1072,
+        "contentClientHeight": 419,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar",
+        "lead": "A town with over 3,000 years of history on a small peninsula. Old Nessebar has been on the UNESCO list since 1983.",
+        "factCount": 3,
+        "stripCount": 1,
+        "imageAlt": "Regional coastal photograph; the exact location is unverified.",
+        "textMinimum": 12,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "1024 desktop: fact values fit own columns",
+      "pass": true,
+      "actual": {
+        "copyOverflow": 0,
+        "values": [
+          {
+            "box": {
+              "x": 472.453125,
+              "y": 330.796875,
+              "width": 139.609375,
+              "height": 30.796875,
+              "top": 330.796875,
+              "right": 612.0625,
+              "bottom": 361.59375,
+              "left": 472.453125
+            },
+            "text": {
+              "x": 472.453125,
+              "y": 328.796875,
+              "width": 111.75,
+              "height": 34,
+              "top": 328.796875,
+              "right": 584.203125,
+              "bottom": 362.796875,
+              "left": 472.453125
+            }
+          },
+          {
+            "box": {
+              "x": 632.53125,
+              "y": 330.796875,
+              "width": 139.609375,
+              "height": 30.796875,
+              "top": 330.796875,
+              "right": 772.140625,
+              "bottom": 361.59375,
+              "left": 632.53125
+            },
+            "text": {
+              "x": 632.53125,
+              "y": 328.796875,
+              "width": 46.984375,
+              "height": 34,
+              "top": 328.796875,
+              "right": 679.515625,
+              "bottom": 362.796875,
+              "left": 632.53125
+            }
+          },
+          {
+            "box": {
+              "x": 792.609375,
+              "y": 330.796875,
+              "width": 139.609375,
+              "height": 30.796875,
+              "top": 330.796875,
+              "right": 932.21875,
+              "bottom": 361.59375,
+              "left": 792.609375
+            },
+            "text": {
+              "x": 792.609375,
+              "y": 328.796875,
+              "width": 136.453125,
+              "height": 34,
+              "top": 328.796875,
+              "right": 929.0625,
+              "bottom": 362.796875,
+              "left": 792.609375
+            }
+          }
+        ],
+        "viewportOverflow": 0
+      }
+    },
+    {
+      "name": "opening click guard ignores immediate backdrop press",
+      "pass": true,
+      "actual": {
+        "elapsedMs": 9.399999976158142
+      }
+    },
+    {
+      "name": "desktop: photo click does not close",
+      "pass": true
+    },
+    {
+      "name": "desktop: reading scrollbar edge does not close",
+      "pass": true
+    },
+    {
+      "name": "desktop: keyboard Tab wraps to visible close",
+      "pass": true
+    },
+    {
+      "name": "desktop: keyboard moves into dialog links",
+      "pass": true
+    },
+    {
+      "name": "desktop: drag from text to backdrop does not close",
+      "pass": true
+    },
+    {
+      "name": "desktop: full backdrop press/release closes",
+      "pass": true
+    },
+    {
+      "name": "mobile: one back control and no artificial outside close",
+      "pass": true,
+      "actual": {
+        "back": "flex",
+        "desktop": "none",
+        "height": 44
+      }
+    },
+    {
+      "name": "mobile: back control restores originating card focus",
+      "pass": true
+    },
+    {
+      "name": "beaches: compact dialog unchanged",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "panel": {
+          "x": 410,
+          "y": 193.578125,
+          "width": 620,
+          "height": 512.828125,
+          "top": 193.578125,
+          "right": 1030,
+          "bottom": 706.40625,
+          "left": 410
+        },
+        "content": {
+          "x": 410,
+          "y": 253.578125,
+          "width": 620,
+          "height": 379.828125,
+          "top": 253.578125,
+          "right": 1030,
+          "bottom": 633.40625,
+          "left": 410
+        },
+        "reading": {
+          "x": 410,
+          "y": 469.578125,
+          "width": 620,
+          "height": 163.828125,
+          "top": 469.578125,
+          "right": 1030,
+          "bottom": 633.40625,
+          "left": 410
+        },
+        "photo": {
+          "x": 410,
+          "y": 253.578125,
+          "width": 620,
+          "height": 216,
+          "top": 253.578125,
+          "right": 1030,
+          "bottom": 469.578125,
+          "left": 410
+        },
+        "close": {
+          "x": 895.140625,
+          "y": 201.578125,
+          "width": 114.859375,
+          "height": 44,
+          "top": 201.578125,
+          "right": 1010,
+          "bottom": 245.578125,
+          "left": 895.140625
+        },
+        "action": {
+          "x": 434,
+          "y": 646.40625,
+          "width": 572,
+          "height": 48,
+          "top": 646.40625,
+          "right": 1006,
+          "bottom": 694.40625,
+          "left": 434
+        },
+        "copyScrollHeight": 164,
+        "copyClientHeight": 164,
+        "contentScrollHeight": 380,
+        "contentClientHeight": 380,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Central Sunny Beach",
+        "lead": "Easy access and a busier resort feel.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "places: compact dialog unchanged",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "panel": {
+          "x": 442,
+          "y": 193.578125,
+          "width": 620,
+          "height": 512.828125,
+          "top": 193.578125,
+          "right": 1062,
+          "bottom": 706.40625,
+          "left": 442
+        },
+        "content": {
+          "x": 442,
+          "y": 253.578125,
+          "width": 620,
+          "height": 379.828125,
+          "top": 253.578125,
+          "right": 1062,
+          "bottom": 633.40625,
+          "left": 442
+        },
+        "reading": {
+          "x": 442,
+          "y": 469.578125,
+          "width": 620,
+          "height": 163.828125,
+          "top": 469.578125,
+          "right": 1062,
+          "bottom": 633.40625,
+          "left": 442
+        },
+        "photo": {
+          "x": 442,
+          "y": 253.578125,
+          "width": 620,
+          "height": 216,
+          "top": 253.578125,
+          "right": 1062,
+          "bottom": 469.578125,
+          "left": 442
+        },
+        "close": {
+          "x": 927.140625,
+          "y": 201.578125,
+          "width": 114.859375,
+          "height": 44,
+          "top": 201.578125,
+          "right": 1042,
+          "bottom": 245.578125,
+          "left": 927.140625
+        },
+        "action": {
+          "x": 466,
+          "y": 646.40625,
+          "width": 572,
+          "height": 48,
+          "top": 646.40625,
+          "right": 1038,
+          "bottom": 694.40625,
+          "left": 466
+        },
+        "copyScrollHeight": 164,
+        "copyClientHeight": 164,
+        "contentScrollHeight": 380,
+        "contentClientHeight": 380,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Nessebar Old Town Pier",
+        "lead": "A pause by the water beside the old town.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Illustrative photograph of a harbour with boats.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "night: compact dialog unchanged",
+      "pass": true,
+      "actual": {
+        "presentation": "compact",
+        "panel": {
+          "x": 410,
+          "y": 193.578125,
+          "width": 620,
+          "height": 512.828125,
+          "top": 193.578125,
+          "right": 1030,
+          "bottom": 706.40625,
+          "left": 410
+        },
+        "content": {
+          "x": 410,
+          "y": 253.578125,
+          "width": 620,
+          "height": 379.828125,
+          "top": 253.578125,
+          "right": 1030,
+          "bottom": 633.40625,
+          "left": 410
+        },
+        "reading": {
+          "x": 410,
+          "y": 469.578125,
+          "width": 620,
+          "height": 163.828125,
+          "top": 469.578125,
+          "right": 1030,
+          "bottom": 633.40625,
+          "left": 410
+        },
+        "photo": {
+          "x": 410,
+          "y": 253.578125,
+          "width": 620,
+          "height": 216,
+          "top": 253.578125,
+          "right": 1030,
+          "bottom": 469.578125,
+          "left": 410
+        },
+        "close": {
+          "x": 895.140625,
+          "y": 201.578125,
+          "width": 114.859375,
+          "height": 44,
+          "top": 201.578125,
+          "right": 1010,
+          "bottom": 245.578125,
+          "left": 895.140625
+        },
+        "action": {
+          "x": 434,
+          "y": 646.40625,
+          "width": 572,
+          "height": 48,
+          "top": 646.40625,
+          "right": 1006,
+          "bottom": 694.40625,
+          "left": 434
+        },
+        "copyScrollHeight": 164,
+        "copyClientHeight": 164,
+        "contentScrollHeight": 380,
+        "contentClientHeight": 380,
+        "copyOverflow": 0,
+        "contentOverflow": 0,
+        "pageOverflow": 0,
+        "title": "Night Clubs",
+        "lead": "A louder option around the resort and beach-party zones.",
+        "factCount": 0,
+        "stripCount": 0,
+        "imageAlt": "Illustrative photograph of a DJ console in blue club lighting.",
+        "textMinimum": 15,
+        "buttonCount": 1,
+        "focused": true,
+        "grid": "block"
+      }
+    },
+    {
+      "name": "direct URL: close replaces detail without leaving site",
+      "pass": true
+    },
+    {
+      "name": "refresh + Back/Forward retain URL-owned detail",
+      "pass": true
+    },
+    {
+      "name": "reduced motion: content visible and panel settled",
+      "pass": true
+    },
+    {
+      "name": "area Plan action keeps contextual Discover return",
+      "pass": true
+    },
+    {
+      "name": "Plan BackLink returns to closed area view",
+      "pass": true
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "passed": 92,
+  "failed": 0
+}
