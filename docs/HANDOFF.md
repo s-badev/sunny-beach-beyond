@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-03)
 
+## Latest task: footer cleanup - 2026-10-03
+
+- Started clean at `60dd2ae` on `redesign-phase3`. Removed only the footer Discover/Plan navigation and four-resort line; the approved sign-off, site-name home link, regional description and copyright remain. The component had no separate attribution, legal notice or credit links to move. Header, translations, pages, data, media and dependencies were unchanged.
+- The sign-off remains the visual lead. The lower row now has identity left and copyright right on desktop, and compact stacking on mobile. Chrome 154 production preview was visually inspected in BG/EN at 390 and 1440 px: all four layouts aligned, reached the page bottom and had no horizontal overflow. Build, lint and working/staged whitespace checks exit 0. One local commit; no push or deployment. No new repository verification script or capture was added.
+- Physical-device, screen-reader, other-engine and deployed checks were not performed for this small cleanup. Existing media publication blockers remain.
+
 ## Latest task: normal-flow hero boundary - 2026-10-03
 
 - Owner rejected the E19 hero/RhythmPicker overlap shown in local checkpoint `1b86d96`. The homepage now scrolls in normal flow: no sticky/shrinking/dimmed hero, photo strip, navy frame, rounded cream sheet or overlap listener. A short decorative hero-photo fade reaches the existing cream RhythmPicker surface; the E02 opening/parallax and E04 light progression remain. Only the E19 section of VISION records the new owner decision. Previous E19 screenshot/report links below are historical, not current behavior.
