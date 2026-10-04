@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-04)
 
+## Latest task: Plan photographic presentation - 2026-10-04
+
+- Started clean at `af9eda6` on `redesign-phase3`. CSS-only refinement of `/plan` (`GuidePages.css` Plan rules, `PlanVenues.css`). The photo/itinerary composition is now one 12 px rounded navy surface with a restrained shadow; `overflow: clip` keeps the photo sticky. Rhythm tabs have restrained 8 px outlines; stops lose table rules in favour of spacing, larger 12 px gold-numbered markers and a subtler connector; return guidance is a quiet note. Venues share the 12 px corner (cards 8 px) and align with the composition on mobile; coast links get 8 px photos and lighter rules. No radius token exists, so the established 12/8 px literals were reused. No text, data, media, URL, route or token change.
+- [Baseline and limits](baseline.md#plan-photographic-presentation---2026-10-04); [93/93 focused Chrome checks](creative-pass/plan-presentation-verification.json) via [harness](creative-pass/verify-plan-presentation.mjs), BG/EN 390/1440 across four rhythms plus 768, 1024, 1440×760 and short window. The coordinated rhythm sequence, keyboard tabs, URL/history, contextual return and reduced motion are retained. Build, lint and diff whitespace checks exit 0. One local commit; no push or deployment.
+- Unmeasured: physical devices, Safari/Firefox (including the `overflow: clip` fallback), screen-reader speech, 200% zoom and deployed behavior. Publication-rights blockers persist.
+
 ## Latest task: compact Discover detail motion - 2026-10-04
 
 - Started clean at `3fb2f83` on `redesign-phase3`. Compact beach/place/evening details now read as expanded photo cards: existing locality and one X/mobile-back control sit over the image, which has more room; cream copy and the unchanged Plan link sit below. The illustrative-image label and Commons credits remain visible. Four large area dialogs and their Astra transition are unchanged.
