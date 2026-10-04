@@ -1,6 +1,5 @@
 import { ArrowRight, Search } from 'lucide-react'
-import { useAnimate } from 'framer-motion'
-import { useEffect, useRef } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
 import { discoverHero, mediaForEntry, subjectForEntry } from '../data/discoverMedia'
@@ -32,7 +31,8 @@ function discoverViewUrl(view: DiscoverView, query: string) {
 const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places: areaMedia.nessebar, night: rhythmMedia.night }
 
 export function DiscoverPage() {
-  const [resultsScope, animateResults] = useAnimate<HTMLDivElement>()
+  const resultsScope = useRef<HTMLDivElement | null>(null)
+  const resultAnimations = useRef(new Map<HTMLElement, Animation>())
   const reducedMotion = useMotionPreference()
   const [searchParams, setSearchParams] = useSearchParams()
   const navigate = useNavigate()
@@ -49,15 +49,57 @@ export function DiscoverPage() {
   const results = query ? searchGuideEntries(query) : discoverEntries.filter(entry => entry.view === view && (area === 'all' || entry.areaId === area))
   const activeEntry = results.find(entry => entry.id === searchParams.get('detail')) ?? null
   const resultsKey = `${view}|${area}|${query}|${results.map(entry => entry.id).join(',')}`
-  useEffect(() => {
-    if (!resultsScope.current) return
-    if (reducedMotion) {
-      animateResults(resultsScope.current, { opacity: 1, y: 0 }, { duration: 0 })
-      return
+  const previousResultsKey = useRef(resultsKey)
+
+  const cancelResultAnimations = useCallback((except?: HTMLElement) => {
+    for (const [card, animation] of resultAnimations.current) {
+      if (card === except) continue
+      animation.cancel()
+      resultAnimations.current.delete(card)
     }
-    const controls = animateResults(resultsScope.current, { opacity: [.72, 1], y: [8, 0] }, { duration: .2 })
-    return () => controls.complete()
-  }, [resultsKey, reducedMotion, resultsScope, animateResults])
+  }, [])
+
+  useLayoutEffect(() => {
+    const changed = previousResultsKey.current !== resultsKey
+    previousResultsKey.current = resultsKey
+    cancelResultAnimations()
+    if (!changed || reducedMotion || !resultsScope.current) return
+
+    let visibleIndex = 0
+    for (const card of resultsScope.current.querySelectorAll<HTMLElement>('.discover-result')) {
+      const bounds = card.getBoundingClientRect()
+      if (bounds.bottom <= 0 || bounds.top >= window.innerHeight || bounds.right <= 0 || bounds.left >= window.innerWidth) continue
+      try {
+        const animation = card.animate(
+          [{ opacity: .86, transform: 'translateY(10px)' }, { opacity: 1, transform: 'translateY(0)' }],
+          { duration: 270, delay: Math.min(visibleIndex, 3) * 45, easing: 'ease-out', fill: 'both' },
+        )
+        resultAnimations.current.set(card, animation)
+        void animation.finished.then(() => {
+          if (resultAnimations.current.get(card) === animation) {
+            resultAnimations.current.delete(card)
+            animation.cancel()
+          }
+        }).catch(() => {})
+        visibleIndex += 1
+      } catch {
+        // The CSS resting state stays visible if Web Animations are unavailable.
+      }
+    }
+  }, [resultsKey, reducedMotion, language, cancelResultAnimations])
+
+  useEffect(() => {
+    const onResize = () => cancelResultAnimations()
+    window.addEventListener('resize', onResize)
+    return () => {
+      window.removeEventListener('resize', onResize)
+      cancelResultAnimations()
+    }
+  }, [cancelResultAnimations])
+
+  useEffect(() => {
+    if (!activeEntry) cancelResultAnimations()
+  }, [activeEntry, cancelResultAnimations])
   const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
@@ -168,13 +210,18 @@ export function DiscoverPage() {
               aria-label={text('discover.details') + ': ' + title} aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
               onClick={event => {
                 triggerRef.current = event.currentTarget
+                const openingAnimation = resultAnimations.current.get(event.currentTarget)
+                if (entry.areaStory) openingAnimation?.pause()
+                cancelResultAnimations(entry.areaStory ? event.currentTarget : undefined)
                 photoOriginRef.current = entry.areaStory ? captureAreaPhoto(event.currentTarget) : null
+                if (!photoOriginRef.current && openingAnimation) cancelResultAnimations()
                 pushedDetail.current = entry.id
                 const next = new URLSearchParams(searchParams)
                 next.set('detail', entry.id)
                 setSearchParams(next, { state: markDialogEntry(planOrigin().from, entry.id) })
               }}>
               <span className="discover-result__media"><MediaSlot media={media} subject={subjectForEntry(entry)} slotId={slotIdForEntry(entry)}
+                animateLoad={!entry.areaStory}
                 sizes={results.length === 1 ? '(min-width: 768px) 480px, calc(100vw - 40px)' : '(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)'} /></span>
               <span className="discover-result__body">
                 {(area === 'all' || view === 'areas' || query) && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}

@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-04)
 
+## Latest task: Discover category and result polish - 2026-10-04
+
+- Started clean at `23af9b3` on `redesign-phase3`. Discover's selected view now changes immediately to navy/cream while the gold edge settles over 180 ms. Evening results use a continuous navy surface and dark icon placeholders. The whole-grid fade is removed; only viewport-visible cards enter with a 270 ms / 45 ms stagger capped at 405 ms overall. Area cards pause at their actual position before the existing Astra photo capture; no dialog/history/media source was redesigned.
+- [Baseline, four inspected JPEGs and limitations](baseline.md#discover-category-and-result-polish---2026-10-04); [112/112 focused production Chrome checks](creative-pass/discover-polish-verification.json) via [harness](creative-pass/verify-discover-polish.mjs), BG/EN at 390/1440. Final build, lint and diff whitespace checks exit 0. One scoped local commit, no push, deployment, dependency, data, copy or image change.
+- Physical touch, pointer hover on a device, screen-reader speech, 200% zoom, other browsers, throttled/field performance and deployed behavior remain unmeasured. Media provenance and publication rights remain unresolved.
+
 ## Latest task: coordinated Plan rhythm transition - 2026-10-04
 
 - Started clean at `7d19a28` on `redesign-phase3`. `/plan` keeps URL-owned, replace-state tabs and the approved photo-left/navy-right composition. A 220 ms Framer underline, decoded-image 420 ms crossfade, immediately updated single heading, ordered itinerary/connector reveal and reused venue-card entrance form one approximately 740 ms sequence. The four real stop numbers and all nine venue records/Maps links remain. A failed photo leaves the selected heading on navy; stale decodes cannot overwrite a later choice. Mobile stays in normal flow and short desktop windows do not pin the photo.

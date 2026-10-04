@@ -18,11 +18,11 @@
 .discover-controls__heading h2 { margin: 0; font-size: .875rem; font-weight: 600; }
 .discover-controls__heading a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--navy-950); font-size: .875rem; text-underline-offset: 4px; }
 .discover-views { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
-.discover-view { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: 12px; min-height: 84px; padding: 8px; border: 1px solid color-mix(in srgb, var(--navy-950) 22%, transparent); color: var(--navy-950); text-decoration: none; transition: border-color var(--motion-fast), background var(--motion-fast); }
+.discover-view { display: grid; grid-template-columns: 72px 1fr; align-items: center; gap: 12px; min-height: 84px; padding: 8px; border: 1px solid color-mix(in srgb, var(--navy-950) 22%, transparent); color: var(--navy-950); text-decoration: none; transition: border-color var(--motion-fast), box-shadow var(--motion-fast); }
 .discover-view img { width: 72px; height: 64px; object-fit: cover; }
 .discover-view span { display: grid; gap: 5px; font-weight: 600; font-size: .9375rem; }
 .discover-view small { font-size: .75rem; font-weight: 400; }
-.discover-view[aria-current] { border-color: var(--gold-700); background: var(--cream-100); box-shadow: inset 0 -3px var(--gold-700); }
+.discover-view[aria-current] { border-color: var(--gold-500); background: var(--navy-950); color: var(--cream-50); box-shadow: inset 0 -3px var(--gold-500); }
 .discover-areas { display: flex; flex-wrap: wrap; gap: 4px 8px; padding-top: 12px; }
 .discover-areas a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; border-radius: 24px; color: var(--navy-950); font-size: .8125rem; text-decoration: none; border: 1px solid transparent; }
 .discover-areas a[aria-current] { border-color: var(--gold-700); background: var(--cream-100); }
@@ -42,11 +42,19 @@
 .discover-result:hover, .discover-result:focus-visible { border-color: var(--gold-700); }
 .discover-result:hover .discover-result__media img, .discover-result:focus-visible .discover-result__media img { transform: scale(1.025); }
 .discover-result:hover .discover-result__action svg, .discover-result:focus-visible .discover-result__action svg { transform: translateX(4px); }
+.discover-results[data-view="night"] { padding: 20px; background: var(--navy-950); }
+.discover-results[data-view="night"] .discover-result { border-color: var(--navy-800); }
+.discover-results[data-view="night"] .discover-result:is(:hover, :focus-visible) { border-color: var(--gold-500); }
 .discover-results[data-view="night"] .discover-result__body { background: var(--navy-950); color: var(--cream-50); }
 .discover-results[data-view="night"] :is(.discover-result__title, .discover-result__action) { color: var(--cream-50); }
 .discover-results[data-view="night"] .discover-result__label { color: var(--gold-500); }
+.discover-results[data-view="night"] .media-slot__placeholder { color: var(--gold-500); background: var(--navy-800); }
+.discover-results[data-view="night"] .media-slot__placeholder::before { background: repeating-radial-gradient(ellipse at 28% 76%, transparent 0 24px, var(--gold-500) 25px 26px, transparent 27px 49px); }
+.discover-results[data-view="night"] .discover-result:focus-visible { outline-color: var(--gold-500); }
 .discover-results[data-count="1"] { display: block; max-width: 960px; margin-inline: auto; }
 .discover-results[data-count="1"] .discover-result { width: 100%; }
+.discover-results[data-view="night"][data-count="1"] { max-width: none; }
+.discover-results[data-view="night"][data-count="1"] .discover-result { max-width: 960px; margin-inline: auto; }
 .discover-empty { margin-top: 20px; padding-block: 16px; border-top: 1px solid var(--gold-500); }
 .discover-empty h2 { margin: 0; font: 600 1.75rem/1.2 "Cormorant Garamond", Georgia, serif; }
 .discover-empty p { margin-block: 10px; line-height: 1.6; }
@@ -90,6 +98,7 @@
   .discover-view img { width: 44px; height: 62px; }
   .discover-view span { font-size: .8125rem; }
   .discover-results { grid-template-columns: 1fr; gap: 20px; }
+  .discover-results[data-view="night"] { padding: 16px; }
   .discover-result__body { padding: 20px; }
   .discover-body { padding-top: 16px; }
   .discover-controls__heading a { font-size: .8125rem; }
