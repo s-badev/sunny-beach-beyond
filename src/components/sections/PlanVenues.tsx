@@ -37,14 +37,14 @@ export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: rea
     <section className="guide-page__section guide-venues" data-rhythm={rhythm} aria-labelledby="plan-venues-title" data-no-translate>
       <p className="guide-venues__eyebrow"><Martini size={18} aria-hidden="true" />{text('plan.venuesEyebrow')}</p>
       <h2 id="plan-venues-title">{text('plan.venuesTitle')}</h2>
-      {/* Keyed by rhythm so only the latest selection's cards exist and their entrance restarts. */}
+      {/* Keyed by rhythm so only the latest selection's cards exist. */}
       <ul key={rhythm} className="guide-venues__list" data-count={cards.length}>
         {cards.map(({ venue, media }, index) => {
           const area = localize(venue.area, language)
           const TypeIcon = typeIcon[venue.type]
           const mapsLabel = `${text('plan.openMaps')} — ${text(venue.mapsKind === 'place' ? 'plan.mapsPlace' : 'plan.mapsSearch')}: ${venue.name}, ${area}`
           return (
-            <li className="guide-venues__item motion-rise" key={venue.name} style={{ animationDelay: `${index * 60}ms` }}>
+            <li className="guide-venues__item" key={venue.name} style={{ animationDelay: `${320 + index * 45}ms` }}>
               <article className="venue-card" data-has-image={media ? 'true' : 'false'}>
                 <div className="venue-card__media">
                   <MediaSlot media={media} subject={typeSubject[venue.type]} slotId={venue.photoSlot} placeholderIcon={TypeIcon}

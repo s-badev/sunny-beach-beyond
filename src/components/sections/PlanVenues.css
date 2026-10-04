@@ -9,6 +9,7 @@
 .guide-venues__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; list-style: none; margin: 0; padding: 0; }
 .guide-venues__list[data-count="1"] { grid-template-columns: 1fr; }
 .guide-venues__item { min-width: 0; }
+.guide-page--plan[data-plan-animating] .guide-venues__item { animation: coast-rise 330ms var(--ease-out) both; }
 .guide-venues__note { max-width: 70ch; margin: 24px 0 0; color: color-mix(in srgb, var(--cream-50) 86%, var(--navy-950)); font-size: .8rem; line-height: 1.5; }
 
 .venue-card { display: flex; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid color-mix(in srgb, var(--gold-500) 24%, transparent); border-radius: 12px; background: var(--navy-800); transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out); }
@@ -62,7 +63,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   /* No delayed entrance: the latest cards are visible at once. */
-  .guide-venues__item.motion-rise { animation: none; }
+  .guide-page--plan[data-plan-animating] .guide-venues__item { animation: none; }
   .venue-card, .venue-card:hover, .venue-card:focus-within { transform: none; transition: none; }
   .venue-card .media-slot > img { transform: none !important; }
 }

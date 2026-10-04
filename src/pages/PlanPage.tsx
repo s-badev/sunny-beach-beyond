@@ -1,5 +1,5 @@
-import { motion, useAnimate } from 'framer-motion'
-import { useEffect, useRef } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, useLocation, useSearchParams } from 'react-router-dom'
 import { BackLink } from '../components/navigation/BackLink'
 import { PlanVenues } from '../components/sections/PlanVenues'
@@ -10,9 +10,12 @@ import { planVenues } from '../data/planVenues'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, localize, planForRhythm, planRhythms, planStops, readPlanRhythm } from '../lib/guideContent'
+import type { PlanRhythm } from '../lib/guideContent'
 import type { CopyKey } from '../i18n/copy'
 import { areaMedia, rhythmMedia } from './guideMedia'
 import './GuidePages.css'
+
+const photoSizes = '(min-width: 1024px) 48vw, calc(100vw - 40px)'
 
 export function PlanPage() {
   const [searchParams] = useSearchParams()
@@ -24,21 +27,105 @@ export function PlanPage() {
   const plan = planForRhythm(rhythm)
   const image = rhythmMedia[rhythm]
   const venues = planVenues[rhythm]
-  const [scope, animate] = useAnimate()
-  const shownRhythm = useRef(rhythm)
+  const rootRef = useRef<HTMLDivElement>(null)
+  const routeFrameRef = useRef<HTMLDivElement>(null)
+  const previousSelection = useRef({ rhythm, language })
+  const [photoRhythm, setPhotoRhythm] = useState<PlanRhythm | null>(rhythm)
+  const [photoEpoch, setPhotoEpoch] = useState(0)
+  const shownPhoto = photoRhythm === null ? null : rhythmMedia[photoRhythm]
 
-  // Keep the current selection visible; newer selections complete the preceding entrance first.
+  // The URL and all text update at once. Only the decorative image waits for decoding.
   useEffect(() => {
-    if (shownRhythm.current === rhythm) return
-    shownRhythm.current = rhythm
-    if (reducedMotion) return
-    const entrance = animate('.guide-itinerary__caption, .guide-itinerary__panel',
-      { opacity: [0.84, 1], y: [6, 0] }, { duration: 0.32, ease: 'easeOut' })
-    return () => { entrance.complete() }
-  }, [rhythm, reducedMotion, animate])
+    let active = true
+    let request = 0
+    const load = () => {
+      const ticket = ++request
+      const candidate = new Image()
+      candidate.sizes = photoSizes
+      candidate.srcset = `${image.small} ${image.smallWidth}w, ${image.large} ${image.width}w`
+      const ready = () => { if (active && ticket === request) setPhotoRhythm(rhythm) }
+      const failed = () => { if (active && ticket === request) setPhotoRhythm(null) }
+      if (typeof candidate.decode !== 'function') {
+        candidate.onload = ready
+        candidate.onerror = failed
+      }
+      candidate.src = image.large
+      if (typeof candidate.decode === 'function') candidate.decode().then(ready, failed)
+    }
+    load()
+    return () => { active = false; request += 1 }
+  }, [rhythm, image, language, reducedMotion, photoEpoch])
+
+  // A rhythm change starts one scoped entrance. Language, preference and resize
+  // changes remove it, leaving the current text and list at their resting styles.
+  useLayoutEffect(() => {
+    const root = rootRef.current
+    root?.removeAttribute('data-plan-animating')
+    const changed = previousSelection.current.rhythm !== rhythm
+    previousSelection.current = { rhythm, language }
+    if (!changed || reducedMotion || !root) return
+    root.setAttribute('data-plan-animating', '')
+    const timeout = window.setTimeout(() => root.removeAttribute('data-plan-animating'), 780)
+    return () => {
+      window.clearTimeout(timeout)
+      root.removeAttribute('data-plan-animating')
+    }
+  }, [rhythm, language, reducedMotion])
+
+  // The connector's endpoints follow the actual first and last markers, even
+  // when translated stop text wraps or the available width changes.
+  useLayoutEffect(() => {
+    const frame = routeFrameRef.current
+    if (!frame) return
+    const markers = frame.querySelectorAll<HTMLElement>('.guide-route-list__index')
+    const measure = () => {
+      if (markers.length < 2) return
+      // offset geometry excludes the stop's temporary translateY entrance.
+      const center = (marker: HTMLElement) => {
+        let left = marker.offsetWidth / 2
+        let top = marker.offsetHeight / 2
+        let node: HTMLElement | null = marker
+        while (node && node !== frame) {
+          left += node.offsetLeft
+          top += node.offsetTop
+          node = node.offsetParent as HTMLElement | null
+        }
+        return { left, top }
+      }
+      const first = center(markers[0])
+      const last = center(markers[markers.length - 1])
+      frame.style.setProperty('--route-line-left', `${first.left}px`)
+      frame.style.setProperty('--route-line-top', `${first.top}px`)
+      frame.style.setProperty('--route-line-height', `${Math.max(0, last.top - first.top)}px`)
+      frame.setAttribute('data-line-ready', 'true')
+    }
+    measure()
+    const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(measure)
+    observer?.observe(frame)
+    markers.forEach(marker => observer?.observe(marker))
+    window.addEventListener('resize', measure)
+    return () => { observer?.disconnect(); window.removeEventListener('resize', measure) }
+  }, [rhythm, language])
+
+  // Crossing the mobile/desktop or short-window boundary cancels an in-flight
+  // visual and restarts responsive image selection at the new size.
+  useEffect(() => {
+    const mobile = window.matchMedia('(max-width: 1023px)')
+    const short = window.matchMedia('(max-height: 680px)')
+    const cancel = () => {
+      rootRef.current?.removeAttribute('data-plan-animating')
+      setPhotoEpoch(epoch => epoch + 1)
+    }
+    mobile.addEventListener('change', cancel)
+    short.addEventListener('change', cancel)
+    return () => {
+      mobile.removeEventListener('change', cancel)
+      short.removeEventListener('change', cancel)
+    }
+  }, [])
 
   return (
-    <div ref={scope} className="guide-page guide-page--plan" data-page-path="/plan" data-no-translate>
+    <div ref={rootRef} className="guide-page guide-page--plan" data-page-path="/plan" data-no-translate>
       <BackLink />
       <header className="guide-page__intro">
         <div className="coast-container guide-page__intro-layout">
@@ -52,20 +139,25 @@ export function PlanPage() {
       <div className="coast-container guide-page__body">
         <section className="guide-itinerary" data-rhythm={rhythm} aria-labelledby="plan-example-title">
           <div className="guide-itinerary__photo">
-            <motion.img
-              key={rhythm}
-              src={image.large}
-              srcSet={`${image.small} ${image.smallWidth}w, ${image.large} ${image.width}w`}
-              sizes="(min-width: 1024px) 48vw, calc(100vw - 40px)"
-              width={image.width}
-              height={image.height}
-              loading="eager"
-              alt=""
-              initial={reducedMotion ? false : { opacity: 0.84 }}
-              animate={{ opacity: 1 }}
-              transition={{ duration: reducedMotion ? 0 : 0.32, ease: 'easeOut' }}
-            />
-            <div className="guide-itinerary__caption">
+            <AnimatePresence key={`${language}-${reducedMotion}-${photoEpoch}`} initial={false} mode="sync">
+              {shownPhoto && <motion.img
+                key={photoRhythm}
+                src={shownPhoto.large}
+                srcSet={`${shownPhoto.small} ${shownPhoto.smallWidth}w, ${shownPhoto.large} ${shownPhoto.width}w`}
+                sizes={photoSizes}
+                width={shownPhoto.width}
+                height={shownPhoto.height}
+                loading="eager"
+                alt=""
+                aria-hidden="true"
+                onError={() => { if (photoRhythm === rhythm) setPhotoRhythm(null) }}
+                initial={reducedMotion ? false : { opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: reducedMotion ? 0 : 0.42, ease: 'easeOut' }}
+              />}
+            </AnimatePresence>
+            <div key={rhythm} className="guide-itinerary__caption">
               <p className="guide-page__label">{text('plan.example')}</p>
               <h2 id="plan-example-title">{language === 'bg' ? plan.bgTitle : plan.route.title}</h2>
             </div>
@@ -85,19 +177,27 @@ export function PlanPage() {
                     tab?.focus(); tab?.click()
                   }}>
                   {text(`plan.${choice}` as CopyKey)}
+                  {choice === rhythm && <motion.span className="guide-page__tab-indicator" layoutId="plan-rhythm-indicator"
+                    aria-hidden="true" initial={false}
+                    transition={{ duration: reducedMotion ? 0 : 0.22, ease: 'easeOut' }} />}
                 </Link>
               ))}
             </nav>
             <section id="routes" tabIndex={-1} role="tabpanel" className="guide-itinerary__panel" aria-labelledby={`plan-rhythm-${rhythm}`}>
-              <p className="guide-itinerary__summary">{localize(plan.summary, language)}</p>
-              <h3>{text('plan.exampleStops')}</h3>
-              <ol className="guide-route-list">
-                {planStops(plan, language).map((stop, index) => (
-                  <li key={`${plan.route.id}-${index}`}>
-                    <span>{String(index + 1).padStart(2, '0')}</span>{stop}
-                  </li>
-                ))}
-              </ol>
+              <div key={rhythm} className="guide-itinerary__route-content">
+                <p className="guide-itinerary__summary">{localize(plan.summary, language)}</p>
+                <h3>{text('plan.exampleStops')}</h3>
+                <div ref={routeFrameRef} className="guide-route-list__frame">
+                  <span className="guide-route-list__line" aria-hidden="true" />
+                  <ol className="guide-route-list">
+                    {planStops(plan, language).map((stop, index) => (
+                      <li key={`${plan.route.id}-${index}`} style={{ animationDelay: `${120 + index * 70}ms` }}>
+                        <span className="guide-route-list__index">{String(index + 1).padStart(2, '0')}</span>{stop}
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </div>
               {/* Legacy /notes and direct #tips links land on this existing return guidance. */}
               <p id="tips" tabIndex={-1} className="guide-itinerary__return"><strong>{text('plan.return')}:</strong> {localize(plan.returnNote, language)}</p>
             </section>

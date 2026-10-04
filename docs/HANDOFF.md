@@ -1,4 +1,10 @@
-# Handoff — redesign-phase3 (updated 2026-10-03)
+# Handoff — redesign-phase3 (updated 2026-10-04)
+
+## Latest task: coordinated Plan rhythm transition - 2026-10-04
+
+- Started clean at `7d19a28` on `redesign-phase3`. `/plan` keeps URL-owned, replace-state tabs and the approved photo-left/navy-right composition. A 220 ms Framer underline, decoded-image 420 ms crossfade, immediately updated single heading, ordered itinerary/connector reveal and reused venue-card entrance form one approximately 740 ms sequence. The four real stop numbers and all nine venue records/Maps links remain. A failed photo leaves the selected heading on navy; stale decodes cannot overwrite a later choice. Mobile stays in normal flow and short desktop windows do not pin the photo.
+- [Baseline and four inspected captures](baseline.md#coordinated-plan-rhythm-transition---2026-10-04); [72/72 focused production-preview checks](creative-pass/plan-rhythm-motion-verification.json) via [harness](creative-pass/verify-plan-rhythm-motion.mjs), BG/EN at 390/1440 px, four rhythms, rapid changes, forced stale/failing image, keyboard/focus, URL refresh/history/context, live reduced motion, connector geometry, short window and overflow. Final build, lint and working diff checks exited 0. One scoped local commit; no push, deployment, dependency or media change.
+- Unmeasured: real touch hardware, Safari/Firefox, screen-reader speech, 200% zoom, real network throttling, video/frame-rate smoothness and deployed behavior. Media provenance and publication rights remain unresolved.
 
 ## Latest task: coordinated area-detail opening - 2026-10-03
 
