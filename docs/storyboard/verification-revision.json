@@ -1,0 +1,814 @@
+{
+  "date": "2026-10-04T22:07:22.030Z",
+  "checks": [
+    {
+      "name": "every BG/EN string (52 keys) is verbatim in src/i18n/copy.ts",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "area chapters and facts are verbatim in src/data/areaStories.ts",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "BayMap coastline, relief, route segments, frame and the four anchors are unchanged",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "index.html: no script element or inline event handler",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "index.html: every local file reference exists (19)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "home.html: no script element or inline event handler",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "home.html: every local file reference exists (10)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "index.html: no decorative indices (\"0X / 04\") in any composition",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "home.html: no decorative indices (\"0X / 04\") in any composition",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "home.html: the four rhythm choices carry the existing CoastMark icons (no numerals)",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "name": "Nessebar pause drawing uses verbatim BayMap coastline pieces",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "area names measured separately over the photograph (min 6.12) and the field (min 6.38)",
+      "pass": true,
+      "actual": {
+        "photograph": 6.12,
+        "field": 6.38
+      }
+    },
+    {
+      "name": "minimum rendered text size ≥ 12 px (12)",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "text contrast ≥ 4.5:1 for every measured text element (733)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "home.html 1440×900: no horizontal overflow (page 7738px = 8.6 screens)",
+      "pass": true,
+      "actual": {
+        "overflow": -15,
+        "height": 7738
+      }
+    },
+    {
+      "name": "home.html 1440: Nessebar pause → night with no light band (brightest row luminance 0.039 within ±40 px)",
+      "pass": true,
+      "actual": 0.03948733356860573
+    },
+    {
+      "name": "names readable through all three hand-overs (18 visible name samples, min 6.84)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "scene: one progress runs −1 → 3.6 while the stage stays pinned under the header",
+      "pass": true,
+      "actual": [
+        {
+          "fraction": 0,
+          "k": -1,
+          "top": 68
+        },
+        {
+          "fraction": 0.25,
+          "k": 0.150691,
+          "top": 68
+        },
+        {
+          "fraction": 0.5,
+          "k": 1.3,
+          "top": 68
+        },
+        {
+          "fraction": 0.75,
+          "k": 2.45069,
+          "top": 68
+        },
+        {
+          "fraction": 1,
+          "k": 3.6,
+          "top": 68
+        }
+      ]
+    },
+    {
+      "name": "reduced motion: no pin, five static stages",
+      "pass": true,
+      "actual": {
+        "pinned": "none",
+        "staticStages": 5
+      }
+    },
+    {
+      "name": "home.html 390×844: no horizontal overflow (page 6627px = 7.9 screens)",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "height": 6627
+      }
+    },
+    {
+      "name": "home.html 390: Nessebar pause → night with no light band (brightest row luminance 0.032 within ±40 px)",
+      "pass": true,
+      "actual": 0.031747351782839675
+    },
+    {
+      "name": "mobile: no pinned scene, four chapters in flow, portrait hero source",
+      "pass": true,
+      "actual": {
+        "desktopScene": "none",
+        "chapters": 4,
+        "heroImg": [
+          "hero-mobile-640.webp"
+        ]
+      }
+    }
+  ],
+  "perFrame": {
+    "d1": {
+      "minContrast": 13.94,
+      "minSize": 12
+    },
+    "d2": {
+      "minContrast": 4.73,
+      "minSize": 12
+    },
+    "d3": {
+      "minContrast": 6.15,
+      "minSize": 12
+    },
+    "d4": {
+      "minContrast": 6.26,
+      "minSize": 12
+    },
+    "d5": {
+      "minContrast": 7.82,
+      "minSize": 12
+    },
+    "d6": {
+      "minContrast": 7.82,
+      "minSize": 12
+    },
+    "d7": {
+      "minContrast": 7.25,
+      "minSize": 12
+    },
+    "d8a": {
+      "minContrast": 7.02,
+      "minSize": 12
+    },
+    "d8b": {
+      "minContrast": 5.87,
+      "minSize": 12
+    },
+    "d8c": {
+      "minContrast": 4.63,
+      "minSize": 12
+    },
+    "d9": {
+      "minContrast": 5.18,
+      "minSize": 12
+    },
+    "d10": {
+      "minContrast": 4.84,
+      "minSize": 12
+    },
+    "m1": {
+      "minContrast": 13.94,
+      "minSize": 12
+    },
+    "m2": {
+      "minContrast": 5.24,
+      "minSize": 12
+    },
+    "m3": {
+      "minContrast": 6.26,
+      "minSize": 12
+    },
+    "m4": {
+      "minContrast": 9.33,
+      "minSize": 12
+    },
+    "m5": {
+      "minContrast": 8.27,
+      "minSize": 12
+    },
+    "m6": {
+      "minContrast": 6.73,
+      "minSize": 12
+    },
+    "m7": {
+      "minContrast": 5.17,
+      "minSize": 12
+    },
+    "m8": {
+      "minContrast": 7.22,
+      "minSize": 12
+    },
+    "m9": {
+      "minContrast": 6.15,
+      "minSize": 12
+    }
+  },
+  "nameSurfaces": [
+    {
+      "lang": "en",
+      "frame": "d6",
+      "text": "Sunny Beach",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 11.3,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "d6",
+      "text": "Sunny Beach",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 12.37,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "d7",
+      "text": "Nessebar",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 10.18,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "d7",
+      "text": "Nessebar",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 11.41,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "d8a",
+      "text": "Nessebar",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 9.69,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "d8a",
+      "text": "Nessebar",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 11.02,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "d8b",
+      "text": "Sveti Vlas",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 7.7,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "d8b",
+      "text": "Sveti Vlas",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 6.49,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "d8c",
+      "text": "Elenite",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 6.12,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "d8c",
+      "text": "Elenite",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 6.86,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "m5",
+      "text": "Nessebar",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 8.59,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "m5",
+      "text": "Nessebar",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 8.27,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "m6",
+      "text": "Sveti Vlas",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.97,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "m6",
+      "text": "Sveti Vlas",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.73,
+      "surface": "field"
+    },
+    {
+      "lang": "en",
+      "frame": "m7",
+      "text": "Elenite",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.52,
+      "surface": "photograph"
+    },
+    {
+      "lang": "en",
+      "frame": "m7",
+      "text": "Elenite",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.86,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "d6",
+      "text": "Слънчев бряг",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 11.24,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "d6",
+      "text": "Слънчев бряг",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 12.37,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "d7",
+      "text": "Несебър",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 10.18,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "d7",
+      "text": "Несебър",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 11.41,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "d8a",
+      "text": "Несебър",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 9.69,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "d8a",
+      "text": "Несебър",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 11.02,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "d8b",
+      "text": "Свети Влас",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 7.7,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "d8b",
+      "text": "Свети Влас",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 6.38,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "d8c",
+      "text": "Елените",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 6.19,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "d8c",
+      "text": "Елените",
+      "cls": "",
+      "size": 95.04,
+      "contrast": 6.86,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "m5",
+      "text": "Несебър",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 8.58,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "m5",
+      "text": "Несебър",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 8.27,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "m6",
+      "text": "Свети Влас",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 7.24,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "m6",
+      "text": "Свети Влас",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.75,
+      "surface": "field"
+    },
+    {
+      "lang": "bg",
+      "frame": "m7",
+      "text": "Елените",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.52,
+      "surface": "photograph"
+    },
+    {
+      "lang": "bg",
+      "frame": "m7",
+      "text": "Елените",
+      "cls": "",
+      "size": 51.2,
+      "contrast": 6.86,
+      "surface": "field"
+    }
+  ],
+  "handOver": [
+    {
+      "k": 0.62,
+      "text": "Sunny Beach",
+      "visibleHeight": 84,
+      "contrast": 11.26
+    },
+    {
+      "k": 0.66,
+      "text": "Sunny Beach",
+      "visibleHeight": 54,
+      "contrast": 10.87
+    },
+    {
+      "k": 0.7,
+      "text": "Sunny Beach",
+      "visibleHeight": 25,
+      "contrast": 10.56
+    },
+    {
+      "k": 0.8,
+      "text": "Nessebar",
+      "visibleHeight": 33,
+      "contrast": 11.37
+    },
+    {
+      "k": 0.86,
+      "text": "Nessebar",
+      "visibleHeight": 67,
+      "contrast": 10.5
+    },
+    {
+      "k": 0.92,
+      "text": "Nessebar",
+      "visibleHeight": 87,
+      "contrast": 9.99
+    },
+    {
+      "k": 1.62,
+      "text": "Nessebar",
+      "visibleHeight": 84,
+      "contrast": 9.69
+    },
+    {
+      "k": 1.66,
+      "text": "Nessebar",
+      "visibleHeight": 54,
+      "contrast": 9.5
+    },
+    {
+      "k": 1.7,
+      "text": "Nessebar",
+      "visibleHeight": 25,
+      "contrast": 8.92
+    },
+    {
+      "k": 1.8,
+      "text": "Sveti Vlas",
+      "visibleHeight": 33,
+      "contrast": 9.66
+    },
+    {
+      "k": 1.86,
+      "text": "Sveti Vlas",
+      "visibleHeight": 67,
+      "contrast": 8.67
+    },
+    {
+      "k": 1.92,
+      "text": "Sveti Vlas",
+      "visibleHeight": 87,
+      "contrast": 8.14
+    },
+    {
+      "k": 2.62,
+      "text": "Sveti Vlas",
+      "visibleHeight": 84,
+      "contrast": 7.69
+    },
+    {
+      "k": 2.66,
+      "text": "Sveti Vlas",
+      "visibleHeight": 54,
+      "contrast": 7.43
+    },
+    {
+      "k": 2.7,
+      "text": "Sveti Vlas",
+      "visibleHeight": 26,
+      "contrast": 7.15
+    },
+    {
+      "k": 2.8,
+      "text": "Elenite",
+      "visibleHeight": 33,
+      "contrast": 7.75
+    },
+    {
+      "k": 2.86,
+      "text": "Elenite",
+      "visibleHeight": 68,
+      "contrast": 7.24
+    },
+    {
+      "k": 2.92,
+      "text": "Elenite",
+      "visibleHeight": 87,
+      "contrast": 6.84
+    }
+  ],
+  "continuity": [
+    {
+      "width": 1440,
+      "boundaryY": 6704,
+      "brightestRowLuminance": 0.039
+    },
+    {
+      "width": 390,
+      "boundaryY": 5685,
+      "brightestRowLuminance": 0.032
+    }
+  ],
+  "contrast": {
+    "threshold": 4.5,
+    "method": "text colour vs 5th (dark text) or 95th (light text) percentile background luminance under the element box, text hidden",
+    "measured": 733,
+    "failures": [],
+    "lowest": [
+      {
+        "lang": "en",
+        "frame": "d8c",
+        "text": ".",
+        "cls": "",
+        "size": 38.88,
+        "contrast": 4.63
+      },
+      {
+        "lang": "en",
+        "frame": "d2",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.73
+      },
+      {
+        "lang": "bg",
+        "frame": "d10",
+        "text": "Когато денят става вечер",
+        "cls": "",
+        "size": 12,
+        "contrast": 4.84
+      },
+      {
+        "lang": "bg",
+        "frame": "d2",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.85
+      },
+      {
+        "lang": "en",
+        "frame": "d10",
+        "text": "As day becomes evening",
+        "cls": "",
+        "size": 12,
+        "contrast": 4.93
+      },
+      {
+        "lang": "bg",
+        "frame": "d8c",
+        "text": "бряг",
+        "cls": "sb-acc",
+        "size": 38.88,
+        "contrast": 4.93
+      },
+      {
+        "lang": "en",
+        "frame": "d8c",
+        "text": "coast",
+        "cls": "sb-acc",
+        "size": 38.88,
+        "contrast": 4.95
+      },
+      {
+        "lang": "bg",
+        "frame": "d8c",
+        "text": "Стара планина",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.13
+      },
+      {
+        "lang": "en",
+        "frame": "m7",
+        "text": "Elenite sits on the coast below the sout",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      },
+      {
+        "lang": "en",
+        "frame": "m7",
+        "text": "Elenite sits on the coast below the sout",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      },
+      {
+        "lang": "en",
+        "frame": "m7",
+        "text": "Elenite sits on the coast below the sout",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      },
+      {
+        "lang": "en",
+        "frame": "m7",
+        "text": "Elenite sits on the coast below the sout",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      },
+      {
+        "lang": "en",
+        "frame": "m7",
+        "text": "Elenite sits on the coast below the sout",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      },
+      {
+        "lang": "bg",
+        "frame": "m7",
+        "text": "Елените е на брега под южните склонове н",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      },
+      {
+        "lang": "bg",
+        "frame": "m7",
+        "text": "Елените е на брега под южните склонове н",
+        "cls": "",
+        "size": 16,
+        "contrast": 5.17
+      }
+    ]
+  },
+  "scene": [
+    {
+      "fraction": 0,
+      "k": -1,
+      "top": 68
+    },
+    {
+      "fraction": 0.25,
+      "k": 0.150691,
+      "top": 68
+    },
+    {
+      "fraction": 0.5,
+      "k": 1.3,
+      "top": 68
+    },
+    {
+      "fraction": 0.75,
+      "k": 2.45069,
+      "top": 68
+    },
+    {
+      "fraction": 1,
+      "k": 3.6,
+      "top": 68
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "minTextSize": 12
+}

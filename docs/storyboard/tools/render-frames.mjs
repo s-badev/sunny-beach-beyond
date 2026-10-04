@@ -1,7 +1,9 @@
-// Renders every artboard of docs/storyboard/index.html at 1:1 and writes two
-// labelled contact sheets to docs/storyboard/frames/. Optional first argument:
-// a directory that also receives each frame as a PNG (for close inspection).
-// Run from the repository root: node docs/storyboard/tools/render-frames.mjs [dir]
+// Renders every artboard of docs/storyboard/index.html at 1:1 and writes labelled
+// contact sheets <prefix>-<width>-<lang>.jpg. Earlier sheets are never overwritten
+// unless the same prefix is given. Optional arguments:
+//   [frameDir]  also write each frame as <lang>-<id>.png (for inspection, before/after)
+//   SHEET_PREFIX (default "revision"), SHEET_DIR (default docs/storyboard/frames)
+// Run from the repository root: node docs/storyboard/tools/render-frames.mjs [frameDir]
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -21,7 +23,7 @@ try {
     await b.evaluate('document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r }))))')
     await sleep(400)
     for (const kind of ['d', 'm']) {
-      const frames = await b.evaluate(`[...document.querySelectorAll('.fr--${kind}')].map(f => { const r = f.querySelector('.ab').getBoundingClientRect(); return { id: f.id, title: f.querySelector('figcaption h3').textContent, x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height } })`)
+      const frames = await b.evaluate(`[...document.querySelectorAll('.fr--${kind} .ab[data-frame]')].map(ab => { const r = ab.getBoundingClientRect(); return { id: ab.dataset.frame, title: ab.dataset.title, x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height } })`)
       const shots = []
       for (const f of frames) {
         const r = await b.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: f.x, y: f.y, width: f.w, height: f.h, scale: 1 } })
@@ -37,8 +39,9 @@ try {
         composite.push({ input: label(`${s.id.toUpperCase()} · ${s.title}`, w), left, top })
         composite.push({ input: await sharp(s.buf).resize(w, h).toBuffer(), left, top: top + 34 })
       }
-      fs.mkdirSync(path.join(root, 'frames'), { recursive: true })
-      const file = path.join(root, 'frames', `proposal-${kind === 'd' ? '1440' : '390'}-${lang}.jpg`)
+      const sheetDir = process.env.SHEET_DIR || path.join(root, 'frames')
+      fs.mkdirSync(sheetDir, { recursive: true })
+      const file = path.join(sheetDir, `${process.env.SHEET_PREFIX || 'revision'}-${kind === 'd' ? '1440' : '390'}-${lang}.jpg`)
       await sharp({ create: { width: cols * (w + gap) - gap, height: rows * (h + 34 + gap) - gap, channels: 3, background: '#E6E1D6' } }).composite(composite).jpeg({ quality: 76, mozjpeg: true }).toFile(file)
       console.log(path.relative(process.cwd(), file), shots.length, 'frames')
     }

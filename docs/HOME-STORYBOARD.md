@@ -1,16 +1,85 @@
 # Homepage storyboard: one coastal day
 
-Status: **design proposal awaiting owner approval** (2026-10-04, branch `redesign-phase3`). Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
+Status: **design proposal, revision 1, awaiting owner approval** (2026-10-05, branch `redesign-phase3`). The first proposal is commit `81782e9`. Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
 
-**Open the prototype:** double-click `docs/storyboard/index.html` (Chrome or Edge recommended). It shows the current-state contact sheets, ten desktop and nine mobile composition states with an EN/BG switch, the coast-scene progress diagram, the motion language and two scrollable windows of `docs/storyboard/home.html`, the complete page. In Chrome/Edge the coast scene in `home.html` pins and scrubs with CSS scroll-driven animation; there is no JavaScript in either page. `home.html#bg` shows Bulgarian. For 390 px, open `home.html` with the browser's device toolbar.
+**Open the prototype:** double-click `docs/storyboard/index.html` (Chrome or Edge recommended). The viewer contains:
+- the before/after comparison;
+- the current-state contact sheets;
+- desktop and mobile composition states, with an EN/BG switch;
+- the coast-scene progress diagram and the motion language;
+- two scrollable windows of `docs/storyboard/home.html`, the complete page.
 
-Image sheets of the same frames, for reading without a browser:
+In Chrome/Edge the coast scene in `home.html` pins and scrubs with CSS scroll-driven animation; there is no JavaScript in either page. `home.html#bg` shows Bulgarian. For 390 px, open `home.html` with the browser's device toolbar.
+
+Image sheets, for reading without a browser:
 
 | | Desktop 1440 | Mobile 390 |
 |---|---|---|
 | Current homepage | [current-home-1440-en.jpg](storyboard/current/current-home-1440-en.jpg) | [current-home-390-bg.jpg](storyboard/current/current-home-390-bg.jpg) |
-| Proposal, EN | [proposal-1440-en.jpg](storyboard/frames/proposal-1440-en.jpg) | [proposal-390-en.jpg](storyboard/frames/proposal-390-en.jpg) |
-| Proposal, BG | [proposal-1440-bg.jpg](storyboard/frames/proposal-1440-bg.jpg) | [proposal-390-bg.jpg](storyboard/frames/proposal-390-bg.jpg) |
+| **Revision 1**, EN | [revision-1440-en.jpg](storyboard/frames/revision-1440-en.jpg) | [revision-390-en.jpg](storyboard/frames/revision-390-en.jpg) |
+| **Revision 1**, BG | [revision-1440-bg.jpg](storyboard/frames/revision-1440-bg.jpg) | [revision-390-bg.jpg](storyboard/frames/revision-390-bg.jpg) |
+| **Before/after** (81782e9 → revision 1) | [D5–D9, EN](storyboard/frames/before-after-1440-en.jpg) · [BG](storyboard/frames/before-after-1440-bg.jpg) | [M4–M8, BG](storyboard/frames/before-after-390-bg.jpg) · [EN](storyboard/frames/before-after-390-en.jpg) |
+| First proposal (81782e9, kept unchanged) | [proposal-1440-en.jpg](storyboard/frames/proposal-1440-en.jpg) · [BG](storyboard/frames/proposal-1440-bg.jpg) | [proposal-390-en.jpg](storyboard/frames/proposal-390-en.jpg) · [BG](storyboard/frames/proposal-390-bg.jpg) |
+
+---
+
+## 0. Revision 1: what changed and why
+
+The verdict on 81782e9:
+- **Keep:** the hero, the rhythm pause and the evening finale.
+- **Coast scene:** still read as a map on the left and a rectangular information column on the right.
+- **Dusk and the Nessebar pause:** weak.
+- **Mobile:** too repetitive.
+
+Point by point:
+
+### Reviewer request 1: the coast scene as the centre of the page (D5–D8, timing diagram)
+
+| Request | Done |
+|---|---|
+| Larger, dominant map, less empty cream | The map is now the **ground of the whole stage**: 855 × 691 px at 1440 × 900 (was 472 × 381). Its land bleeds off the top and left edges, and the sea is the light field itself. The title sits on the land like a chart's cartouche; the compass and intro form a legend at the bottom-left. Geography unchanged (verified). |
+| A freer photographic silhouette, one approach for all four areas | One silhouette for every area. It bleeds off the top and right edges. Its left edge is a **shoreline curve** that overlaps the map's eastern edge, ending just east of Elenite so all four places stay visible. Its lower edge **dissolves into the light field**, so there is no hard horizontal edge. |
+| The name connects photograph and field | The 95 px name **straddles the dissolving lower edge**: its upper half is over the photograph, its lower half on the field (ERA principle: giant type crossing image and field). Contrast is measured separately over both surfaces. |
+| Description, facts and action as one group | One left-aligned group directly under the name: paragraph, facts row, then the action. There is no separate right-hand column. |
+| One progress | Unchanged principle. Route, photograph wipe (now inside the silhouette), name, group, map point, compass and light all derive from `k`. The diagram is updated with the name timing (out 0–35%, in 35–80%) and the group switch at 50%. |
+| Elenite | Only its sourced text and action; no fact row. |
+| Settled state of every area | D6 (Sunny Beach) and D8a–c (Nessebar, Sveti Vlas, Elenite) show the final composition of each area. D7 remains the hand-over. |
+| No decorative indices | *01 / 04 … 04 / 04* removed from desktop and mobile (verified: none in either page). |
+
+### Reviewer request 2: dusk and the Nessebar pause (D8c, D9, M7, M8)
+
+| Request | Done |
+|---|---|
+| A deliberate dusk instead of grey-sage | **Dusk:** a muted twilight blue, mixed only from existing tokens: 88% (white 45% + sea-mist 55%) + 12% (navy-800 55% + terracotta 45%). **Late dusk (twilight)** for the pause: navy-800 62% + 38% (sea-mist 60% + terracotta 40%). Both are scene-scoped variables made of token mixes; no new palette colour. The tokens contain no violet hue, so "twilight blue" is the honest result. |
+| Purposeful transition to navy, no band | Elenite's dusk → twilight within the first 150 px of the pause → navy over its last 150 px → the night photograph. All three stay in one blue family. The verifier checks the story→night boundary rows at both widths: brightest row luminance 0.039 (1440) and 0.032 (390), so no light band. |
+| Larger peninsula connected to the headline | One continuous run of the bay coastline (verbatim `BayMap` pieces): the mainland shore, the causeway and the Nessebar peninsula, scaled up so the **peninsula outline encloses the two-line headline**. The causeway and shore run out to the left edge, so the name sits on its own peninsula. |
+| Text ≥ 4.5:1 on rendered pixels | Pause text on twilight is at least 7.22:1 on mobile (M8); the lowest value anywhere in desktop frame D9 is 5.18:1. |
+| Cream strip in M8 | **Diagnosis: a frame artefact, not a prototype bug.** The old M8 artboard contained only the story section; the story is shorter than the artboard, so the artboard's cream background showed below it. In `home.html` the story is followed directly by the navy night section. **Fix:** M8 now includes the following section, and the verifier checks the real boundary in `home.html` at both widths (see above). |
+
+### Reviewer request 3: mobile (M1–M9)
+
+| Request | Done |
+|---|---|
+| No tall strip, mini-map and numeral before every chapter | Removed. After the single overview map, every chapter starts with its own photograph. |
+| Compact place marker next to the name | A small **route glyph** (a dashed tail ending in a gold stop, `aria-hidden`) before each name. It repeats the map's stop mark and dashed route, telling the reader "this is a stop on the route above" without numbers. |
+| Settled text ≥ 4.5:1; the Nessebar frame looked faded | The old M5 showed Nessebar mid-entrance (body at 70% opacity). M5 now shows the settled chapter; its lowest text contrast is 8.27:1. The lowest across all mobile frames is 5.17:1 (M7). |
+| Hero: less sky, shade only behind the text in the lower half | The portrait photograph is anchored to its lower edge and enlarged 1.26× so the city, beach curve and sea fill the frame. The shade now ends at 58% of the height (was 70%), behind a more compact text block. Lowest hero text 5.24:1. |
+| Keep the rhythm icons | Kept (verbatim `CoastMark` SVG). |
+
+### Owner changes
+
+| Change | Done |
+|---|---|
+| No decorative indices; no numerals replacing the rhythm icons | Done everywhere; verified. |
+| Keep the current rhythm icons | The four existing icons, unchanged, at the existing gold-700 / 55% → 100% treatment. |
+| Drop the duplicate rhythm label under the photograph | Done (desktop and mobile). |
+| Hero opening ≈ 850 ms on desktop too (D1, motion table) | 850 ms on every width (was 1,200 ms on desktop). It also starts from a **wide horizon band** (about 26% of the height) instead of a thin strip, so the first frame already shows the coast rather than a navy screen. |
+
+### What could not be verified
+
+- Real motion and smoothness: still frames and scroll samples only, no video.
+- Physical phones and tablets, and Safari and Firefox. Those browsers see the static fallback in `home.html`; the photo silhouette falls back to a polygon where `shape()` is unsupported.
+- Screen-reader output, 200% zoom, reading pace with a person, touch targets inside the prototype, and performance.
 
 ---
 
@@ -20,179 +89,169 @@ Captured from the production preview (`npm run build` + `vite preview`, Chrome 1
 
 ### Critique
 
-- **Stacked containers.** After the hero every photograph is a boxed rectangle inside the same text column: the rhythm photo, the four coast panels, the night photo. The coast scene is three boxes side by side (title block, navy map box, photo-and-text panel). On mobile the coast scene becomes four bordered cards with the same 6 px corners. Nothing touches the page edge except the hero.
-- **Flat scale.** Every section heading is 4.6 rem and every photo about half the content width. After the 136 px hero title, nothing is bigger or smaller by design; the eye gets no step up or down.
-- **No real pause.** The only quiet section, the Nessebar story, reads as a leftover: at 1440 it is a short text block in an empty gradient band that is left over from the scene above (frame 7). The rhythm section, the scene and the teaser all have the same density.
-- **Local, unrelated motion.** The hero opening, the rhythm crossfade, the coast route and the heading rise are each correct but each has its own timing and none hands over to the next. In the coast scene the photo panel swaps on the right while the route draws in a separate box on the left. The map, photo and text change at the same step, but they do not look like one movement.
-- **Mobile hero hides its photograph.** At 390 px the navy shade covers almost the whole portrait image; the first impression is a navy screen with a strip of sky (frame 1).
-- **Light cycle is confined to the scene.** The scene's four light states bleed slightly into the story, but the page as a whole does not read as morning-to-night.
+- **Stacked containers.** After the hero, every photograph is a boxed rectangle inside the same text column: the rhythm photo, the four coast panels and the night photo. The coast scene is three boxes side by side: title block, navy map box, photo-and-text panel. On mobile it becomes four bordered cards. Nothing touches the page edge except the hero.
+- **Flat scale.** Every section heading is 4.6 rem and every photo about half the content width; after the 136 px hero title there is no step up or down.
+- **No real pause.** The Nessebar story reads as a leftover: at 1440 it is a short text block in an empty gradient band.
+- **Local, unrelated motion.** The hero opening, the rhythm crossfade, the coast route and the heading rise each have their own timing, and none hands over to the next.
+- **The mobile hero hides its photograph** under an almost full navy shade.
+- **The light cycle is confined to the coast scene.**
 
 ### Inventory: every homepage section and where it goes
 
 | # | Current section (component) | Content, photographs, links | In the proposal |
 |---|---|---|---|
-| – | Header (`Nav`) | Brand, Discover, Plan, BG/EN, mobile menu | **Unchanged.** Solid navy band, fixed above everything. |
-| 1 | Hero (`CoastHero`) | Eyebrow, H1 *Sunny Beach. / And beyond.*, body, *Discover the coast* → `/discover`, *Plan a day* → `/plan`; `hero-desktop-*`, `hero-mobile-640` | **01 First light.** Same content, same accepted E02 opening. Shade reduced to the text zone; mobile photo visible again. |
-| 2 | Rhythm choice (`RhythmPicker`) | Eyebrow *From the first light*, H2, intro, four choices with body lines, per-rhythm photo (`coast-beach`, `coast-nessebar`, `coast-marina`, `coast-night`), *See places* → per-rhythm Discover URL, *See the plan* → `/plan?rhythm=` | **02 The first pause.** Same content and links. Photo bleeds to the right edge; numerals 01–04 replace the small CoastMark icons (the only visual element removed, see §9). The separate active-rhythm label under the photo is dropped because the selected choice already carries it. |
-| 3 | Coast scene (`CoastRoute` + `BayMap`) | Eyebrow *Along the shore*, H2 *Four directions. One coast.*, intro; bay map with four points, mountains/sea labels, compass; per area: photo (`coast-day`, `coast-nessebar`, `coast-marina`, `coast-elenite`), name, chapter text, up to three sourced facts, *Explore …* → `/discover?view=areas&area=…` | **03 The main scene.** Same content, map geometry and links. One light field instead of boxes; one progress drives route, photo, name, text, compass and light (§5). |
-| 4 | Nessebar story (`PlaceStory`) | Eyebrow *Leave time to wander*, H2 *Nessebar, on foot.*, body, *Find Nessebar places* → `/discover?view=places&area=nessebar`; no photo | **04 The pause.** Kept, not merged: after the busiest scene it is the deliberate rest. Type-only on the dusk field, with the Nessebar peninsula from the same map as one gold line. |
-| 5 | Evening teaser (`PlanTeaser`) | Eyebrow *As day becomes evening*, H2 *Stay for the evening.*, intro, *Plan your day* → `/plan`; `coast-night` | **05 Night and the final call to action.** Same content; the night photograph becomes the second full-bleed moment and *Plan your day* becomes the only gold button at the end. |
-| – | Footer (`Footer`) | Sign-off *The Black Sea, up close.*, brand, coast line, © | **Unchanged**, continuous with the night section's navy. |
-| – | Back-to-top button | Icon button | Unchanged (not drawn in the prototype). |
+| – | Header (`Nav`) | Brand, Discover, Plan, BG/EN, mobile menu | **Unchanged.** Solid navy band. |
+| 1 | Hero (`CoastHero`) | Eyebrow, H1 *Sunny Beach. / And beyond.*, body, *Discover the coast* → `/discover`, *Plan a day* → `/plan`; `hero-desktop-*`, `hero-mobile-640` | **01 First light.** Same content. 850 ms opening from a wide band; shade only behind the text; mobile crop with less sky. |
+| 2 | Rhythm choice (`RhythmPicker`) | Eyebrow, H2, intro, four choices with icons and body lines, per-rhythm photo, *See places*, *See the plan* | **02 The first pause.** Same content, icons and links. The photo bleeds to the right edge. The duplicate active label under the photo is dropped, because the selected choice names it. |
+| 3 | Coast scene (`CoastRoute` + `BayMap`) | Eyebrow, H2, intro; bay map with four points, labels and compass; per area a photo, name, chapter text, up to three sourced facts and *Explore …* | **03 The main scene.** Same content, geometry and links. The map is the ground; the photograph is one silhouette; the name crosses image and field; one progress (§5). No indices. |
+| 4 | Nessebar story (`PlaceStory`) | Eyebrow, H2 *Nessebar, on foot.*, body, *Find Nessebar places*; no photo | **04 The pause.** Kept, at late dusk, with the peninsula outline enclosing the headline. |
+| 5 | Evening teaser (`PlanTeaser`) | Eyebrow, H2 *Stay for the evening.*, intro, *Plan your day*; `coast-night` | **05 Night and the final call to action.** Full-bleed night photograph, copy on the right over the sea. |
+| – | Footer | Sign-off, brand, coast line, © | **Unchanged.** |
+| – | Back-to-top button | Icon button | Unchanged (not drawn). |
 
-No section is removed or merged. No copy, fact, photograph, credit, alt text or URL is added, removed or changed. The prototype uses 52 copy keys and all area chapters and facts verbatim; [tools/verify.mjs](storyboard/tools/verify.mjs) checks them against `src/i18n/copy.ts` and `src/data/areaStories.ts`.
+No section is removed or merged. No copy, fact, photograph, credit, alt text or URL is added, removed or changed. The verifier checks the 52 copy keys, all area chapters and facts, the BayMap geometry, the peninsula drawing and the rhythm icons against `src/`.
 
 ---
 
 ## 2. References
 
-Reference mappings were resolved in [PLAN.md §2](PLAN.md) and [VISION.md §2](VISION.md). Existing static captures from 2026-09-30 are in `docs/creative-pass/reference-*.png`. For this task, Son Daven and ERA Residence were **inspected live** in headless Chrome 154 at 1440 × 900. The study captured opening frames at 0.8–9 s, 22 scroll steps of 450 px (frames 1.3 s apart) and six frames 80–1,600 ms after a single scroll step. Those study frames stayed in a temporary folder and were not added to the repository. No code, assets, wording or exact compositions are copied.
+Reference mappings are in [PLAN.md §2](PLAN.md) and [VISION.md §2](VISION.md). **Recorded observations (2026-10-04):** Son Daven and ERA Residence were inspected live in headless Chrome 154 at 1440 × 900. The study captured opening frames at 0.8–9 s, 22 scroll steps of 450 px and six frames 80–1,600 ms after one scroll step. Those frames were kept in a temporary folder, not in the repository. **In this revision (2026-10-05) no reference was inspected live again;** the stored study frames were re-examined and the recorded observations below were applied. *Isla Celeste* (the E18 coast-scene reference) is a concept video with no URL and could not be inspected. No code, assets, wording, branding or exact compositions are copied. Statements about motion come from comparing sampled frames, not from watching playback.
 
-The **coast-scene reference** in VISION is *Isla Celeste Cruises* (E18, §2.10). It is a concept video with no URL, and the video is not in the repository, so it **could not be inspected**. Below, its line is a documented principle from VISION's description, not an observation.
+### Son Daven
 
-Frame sequences show positions at sampled moments. Statements about motion below come from comparing those frames; I did not watch the sites play in real time.
+1. **One photograph becomes the next field's window**: a full-bleed photo shrinks to an inset inside a sand field. → *Revision 1:* the scene overture grows the first photograph from a window into its final silhouette (D5); the silhouette itself is a window in the bay rather than a panel.
+2. **Two colours in large areas; a text-only chapter as a pause.** → *Revision 1:* the Nessebar pause keeps one field and one line, now at late dusk (D9, M8).
+3. **Local geography as line art at section scale.** → *Revision 1:* the map becomes the stage's ground, about 3.3× the area of the previous map, with land bleeding off the edges (D5–D8).
 
-### Son Daven (section rhythm, local identity, transitions)
+### ERA Residence
 
-1. **One photograph becomes the next section's window.** Over three 450 px steps, the full-bleed hero photograph shrinks to a framed inset inside a sand-coloured field, and an illustrated landscape grows around it. *Why it works:* the eye follows one object across the boundary, so there is no cut. *For us:* the coast-scene overture grows the first area photograph from a framed window to its full size (D5). The hero/rhythm boundary keeps normal flow, because the owner rejected an overlap there on 2026-10-03.
-2. **Two colours in large areas, and a text-only chapter as a pause.** Sand and dark brown alternate as whole sections; the *Prologue* is centred type on an empty field. *Why:* contrast between large calm areas creates rhythm without more elements. *For us:* light fields instead of boxed panels, and the Nessebar story as a type-only pause.
-3. **Local geography as line art at section scale.** A map of the surroundings with labelled landmarks fills the section on the dark field, followed by a large *31 min* figure. *Why:* the place's own shape becomes the identity, not decoration. *For us:* the bay map loses its navy box and becomes line art on the light field, at full plate height.
+1. **The hero photograph outlasts its text; the next colour comes from the photograph.** → hero → rhythm hand-over (D3). *Revision 1:* the dusk blue is drawn toward the dusk photograph's sea and sky tones (token mixes only).
+2. **Giant type crossing the boundary between image and field** (*NEW GOLDEN MILE*). → *Revision 1:* the area name straddles the photograph's dissolving lower edge (D6–D8, M5–M7).
+3. **The location as one continuous coastline line with dots.** → *Revision 1:* the Nessebar pause uses one continuous run of the bay coastline (shore, causeway, peninsula) as its only graphic (D9).
 
-Also observed, and not adopted: a 9-second preloader (an anti-pattern in PLAN §2.2), and smooth-scroll and GSAP libraries (`window.lenis`, `window.gsap` present).
+### Isla Celeste (documented only)
 
-### ERA Residence (photographic scale, coordinated image/text reveals)
-
-1. **The hero photograph outlasts its text.** The title and labels leave within two steps, but the photograph holds the screen for about six steps. A sky-blue arc then rises with text set on its curve; its colour is the photograph's sky. *Why:* the photo gets a quiet moment of its own, and the next colour feels taken from it. *For us:* the hero title fades first, and the hero's sand-coloured edge dissolves into the morning cream of the next section (D3).
-2. **Giant type with a small photograph that grows.** *REAL-LIFE LOCATION* spans the width above a small photo, which expands to full bleed over the next steps. Later, *NEW GOLDEN MILE* crosses the boundary between the image and the field. *Why:* image and words grow in the same movement. *For us:* area names at about 95 px sit on the field directly under their photographs and enter through masks at the same progress as the photo wipe (D7).
-3. **Location as one continuous coastline line.** The coast is a single thin line with dots and travel times, and a small emblem at the centre. In the six frames after one scroll step the line's curve shifts slightly, which suggests it follows scroll inertia. *Why:* one line is legible at a glance and needs no box. *For us:* the coastline, places and labels never move; only the route, the active point and the compass change.
-
-### Isla Celeste Cruises (coast-scene reference, documented only)
-
-- Per VISION §2.10: an illustrated aerial map with a dotted route and named stops, with numbered moments and round photos beside it; sections slide over each other. *For us:* numbered areas (*01 / 04*), and a route that links them in story order and is described as editorial, not a path. The sliding sections are not adopted, because the owner rejected the overlap.
+- A map with a dotted route and numbered moments (VISION §2.10). → The route is kept; numbered moments are **not** adopted (owner: no decorative indices). Mobile marks each place with a route glyph instead.
 
 ---
 
 ## 3. The proposal in one paragraph
 
-The homepage is **one day on the coast**. A full-bleed morning photograph gives way to a calm cream page where you choose a rhythm. The main scene then pins: a line-art bay and an edge-bleeding photograph share one light field. As you scroll, the route draws from area to area, each photograph wipes in from the map side, names rise and the light warms from noon to sunset to dusk. A quiet dusk page about Nessebar lets you breathe. The night photograph and one gold button close the day. One gold line recurs as the motif: the horizon in the hero opening, the route on the map, the Nessebar outline, and the short horizon under the evening headline.
+The homepage is **one day on the coast**. A full-bleed morning photograph opens from a wide horizon band and gives way to a calm cream page where you choose a rhythm. The main scene then pins, and the bay itself becomes the stage:
+- land bleeds off the edges, and the sea is the light field;
+- one photograph, shaped like a stretch of shore, sits over the map's eastern edge and dissolves into the field;
+- each area's name crosses that edge, with its words, facts and action gathered beneath.
+
+As you scroll, the route draws from area to area, each photograph wipes in inside the same silhouette, names rise, and the light warms from noon to sunset, then cools to a twilight blue. Below the scene the light keeps falling. Nessebar's peninsula, drawn from the same map, encloses the words *Nessebar, on foot*. The night photograph and one gold button close the day.
 
 ---
 
 ## 4. Storyboard, top to bottom
 
-Lengths are measured from `home.html` in viewport heights (vh). The 68 px header adds 0.08 vh at the top. Totals: **8.5 screens at 1440 × 900** and **8.2 screens at 390 × 844**. Contrast figures are measured by the verifier ([verification.json](storyboard/verification.json)); they are the lowest values for each section.
+Lengths are measured from `home.html` in viewport heights (vh); the 68 px header adds 0.08 vh. Totals: **8.6 screens at 1440 × 900** and **7.9 screens at 390 × 844** (was 8.2; the mobile chapters are shorter without their strips). Contrast figures are the lowest measured values ([verification-revision.json](storyboard/verification-revision.json)).
 
 ### 01 Hero: first light
 
 | | |
 |---|---|
-| Job | Where am I: the coast, its name, and two ways forward. |
-| Length | 0.92 vh (desktop and mobile). |
-| 1440 | Full-bleed photograph (1672 px source, about 1440 × 832). Text column on the left; navy shade 90% → 88% to 44% width, 68% at 59%, gone by 75%, plus a 112 px dissolve into cream at the bottom. |
-| 390 | Portrait source (640 × 900) full screen. Shade rises only from the bottom (97% → 92% to half height, gone by 70%). Sky, city and horizon stay visible in the top half; two full-width buttons. |
-| Scale | Largest type on the page: H1 136 px desktop, 55 px mobile. Smallest: 12 px eyebrow. Photo 100% of the viewport. |
-| Pause | Before: none (first screen). After: the bottom dissolve and the empty top of the rhythm section, about 0.15 vh of cream. |
-| Light | Morning, natural daylight. Lowest measured text contrast on the photograph: 4.73:1 desktop, 5.31:1 mobile (the gold accent *beyond* / *отвъд*). |
-| Enters | Accepted E02 opening, unchanged: the horizon band opens (1,200 ms desktop / 850 ms mobile, reveal curve), the photo settles from 1.09 to 1, the two lines rise, then body and buttons. |
-| Hands over | Desktop: the photo drifts by at most 5% and the title leaves before the photograph does; the sand edge becomes the cream field. Mobile: crisp edge with a 1 px gold horizon line (replaces the grey navy-to-cream fade). |
-| Continuous | Gold horizon (opening band → hairline). |
+| Job | Where am I: the coast, its name, two ways forward. |
+| Length | 0.92 vh desktop and mobile. |
+| 1440 | Full-bleed photograph. Text column on the left; navy shade 90% → 88% to 44% width, 68% at 59%, gone by 75%; a 112 px dissolve into cream at the bottom. |
+| 390 | Portrait source anchored to its lower edge and enlarged 1.26×: city, beach curve and sea fill the frame and the sky is reduced. The shade sits only behind the compact text block (96% → 90% to 42% height, gone by 58%). Two full-width 48 px buttons. |
+| Scale | H1 136 px desktop, 55 px mobile; smallest 12 px. |
+| Light | Morning. Lowest text contrast on the photograph: the gold accent *beyond* 4.73:1 (EN) and *отвъд* 4.85:1 (BG) on desktop; 5.24:1 on mobile. |
+| Enters | **850 ms on every width**: the photograph opens from a wide horizon band (about 26% of the height, reveal curve) while settling from 1.06 to 1; the title lines rise, then the body and buttons. |
+| Hands over | Desktop: the title leaves before the photograph; the sand edge becomes the cream field. Mobile: a crisp edge with a 1 px gold horizon line. |
 
 ### 02 Rhythm: the first pause
 
 | | |
 |---|---|
-| Job | What kind of day do I want? Four choices, each leading to Discover and Plan. |
+| Job | What kind of day do I want? |
 | Length | 0.92 vh desktop, 1.09 vh mobile. |
-| 1440 | Cream field. Text column 44%: eyebrow, H2, intro, four numbered choices, the two links. Photograph 56% wide × 600 px, bleeding to the right edge and centred vertically. |
-| 390 | Heading and intro, then the photograph edge to edge (390 × 270), then the choices and links, so a tap's result is visible above the thumb. |
-| Scale | Deliberate step down from the hero: 136 → 74 px heading (ratio 1.8), full-bleed → one half-bleed window. Choice names 34 px; smallest 12 px numerals. |
-| Pause | This is the first pause: one field colour and no movement until you choose. |
-| Light | Morning cream (`--cream-50`). Lowest measured text contrast 6.26:1. The field does not change with the choice. |
-| Enters | Reveal pattern (heading lines, then copy, then the photo opening from the bottom), once. |
-| Interaction | Choosing crossfades only the photograph (420 ms) and moves the gold rule (180 ms). Existing keyboard behaviour is kept. |
-| Hands over | Cream continues into the scene's noon field (`--cream-100`), a one-step warmer tone. |
-| Continuous | The cream field; the gold rule becomes the route. |
+| 1440 | Cream field. Text column 44%: eyebrow, H2, intro, four choices with the **existing icons**, two links. Photograph 56% × 600 px, bleeding to the right edge. No label under the photograph. |
+| 390 | Heading, photograph edge to edge, choices with icons, links. |
+| Scale | Step down from the hero: 136 → 74 px heading (1.84×). |
+| Light | Morning cream; lowest text contrast 6.26:1. |
+| Interaction | Choosing crossfades only the photograph (420 ms) and moves the gold rule (180 ms); keyboard behaviour unchanged. |
 
-### 03 Coast scene: four directions, one coast (main scene)
+### 03 Coast scene: four directions, one coast
 
 | | |
 |---|---|
-| Job | Which stretch of coast suits me? The four areas in story order, each with its sourced facts and a Discover link. |
-| Length | Desktop 4.62 vh: a 0.92 vh stage pinned for 3.7 vh of native scrolling. Mobile 4.17 vh in normal flow. |
-| 1440 | One light field across the full width. Left 40%: eyebrow + *01 / 04* index, H2, intro, line-art bay map (≤ 520 px). Right 60%: the photograph bleeding to the top and right edges, 57% of the stage height (474 px at 900, never above 600 px); under it, the area name at 95 px on the field, then text, facts and the action. See §5. |
-| 390 | Overview: heading and the edge-to-edge map with the whole route drawn once. Then four chapters, each with a “where am I” ribbon (*0X / 04* + mini bay), a full-width 4:3 photograph, the name at 53 px on the field, text, facts in two columns and the action. |
-| Scale | Second step up: names at 95 px against the 48 px scene title. Photos are edge-bleeding. Smallest 12 px (fact labels, index). |
-| Pause | Each area is held for 60% of its scroll step with nothing moving; hand-overs take the other 40%. |
-| Light | Noon `--cream-100` → afternoon (cream + 18% gold) → sunset (cream + 26% terracotta) → dusk (cream + 42% sea-mist). Lowest measured text contrast 5.05:1 desktop (the italic *Balkan Mountains* label on sunset), 6.18:1 mobile. The eyebrow is navy-800 here, because gold-700 would fall to about 4.1:1 on sunset. Names sit on the field, never on the photograph. |
-| Enters | Desktop: overture. The stage pins while the first photograph grows from a framed window to full size. Mobile: each chapter enters once (700 ms): the photo opens from the bottom, the name rises, and the ribbon's route segment draws. |
-| Hands over | After Elenite is held, the stage unpins and the dusk field continues into the story. |
-| Continuous | Light field, the gold route, the compass. |
+| Job | Which stretch of coast suits me? The four areas in story order, with sourced facts and a Discover link. |
+| Length | Desktop 4.62 vh: a 0.92 vh stage pinned for 3.7 vh of native scrolling. Mobile 3.74 vh in normal flow. |
+| 1440 | **The map is the ground.** Map 59% of the width (855 × 691 px), anchored top-left so its land bleeds off the top and left. The title *Four directions. One coast.* sits on the land (one line, 39 px); the compass and intro form the legend at the bottom-left. **The photograph** starts at 82% of the map's width (x ≈ 701 px) and runs to the right edge, 60% of the stage height (499 px at 900, at most 560). It bleeds off the top and right, has a shoreline-curved left edge over the map's eastern edge, and its lower 48% dissolves into the field. **The name** (95 px) straddles the dissolved edge. **One group** sits under it: the paragraph, the facts row and the action, left-aligned to the name and at most 540 px wide. |
+| 390 | One overview map, wider than the screen so the land bleeds off the left, with the whole route drawn once; legend with compass. Then four chapters, each: a full-width 4:3 photograph dissolving into the field → route glyph + name (51 px) overlapping that edge → paragraph, facts in two columns, action. No strip, mini-map or numeral. |
+| Scale | Names at 95 px against the 39 px scene title (2.4×). |
+| Pause | Each area held for 60% of its step; hand-overs take 40%. |
+| Light | Noon cream-100 → afternoon (cream-100 + 18% gold-500) → sunset (cream-100 + 26% terracotta) → **dusk (twilight blue, see §0)**. The map's region labels and the eyebrow are navy-950. Lowest text contrast 4.63:1 (the title's full stop over relief lines at dusk). Names measured separately: at least **6.12:1 over the photograph** and **6.38:1 over the field**. During the hand-overs, 18 samples of the visible name glyphs measure at least 6.84:1. |
+| Enters | Desktop overture: the stage pins; the first photograph grows from a rounded window into its silhouette. Mobile: each chapter enters once (700 ms): the photo opens from the bottom and the name rises. |
+| Hands over | After Elenite is held at dusk the stage unpins, and the dusk field continues into the pause. |
+| Continuous | The map, the light field, the gold route, the compass. |
 
-### 04 Nessebar story: the pause
+### 04 Nessebar: the pause at late dusk
 
 | | |
 |---|---|
-| Job | Slow down: what the place feels like on foot. Leads to Nessebar places. |
-| Length | 0.83 vh desktop, 0.85 vh mobile. |
-| 1440 | Dusk field, no photograph. H2 *Nessebar, on foot.* bottom-left at 109 px (the largest type after the hero); body (20 px, 36-character measure) and link in the right column; the Nessebar peninsula and causeway from the bay map, enlarged, as one gold line with a gold point above the body. |
-| 390 | Peninsula line at the top, then eyebrow, H2 (58 px), body and link. |
-| Scale | A big type moment with no image after the most image-heavy scene. |
-| Pause | The whole section is the pause: one field, one line, no motion except its own heading reveal. |
-| Light | Dusk; the bottom 120 px (empty of text) falls to navy. Lowest measured text contrast 6.2:1. |
-| Enters | Reveal pattern; the gold peninsula line draws once (700 ms). |
-| Hands over | Navy at the bottom meets the night photograph's dark sky with no visible seam. |
-| Continuous | The map's geometry (zoomed in on one point), the gold line. |
+| Job | Slow down: what the place feels like on foot. |
+| Length | 0.90 vh desktop, 0.91 vh mobile. |
+| 1440 | Dusk → twilight within 150 px. Eyebrow at the left. The Nessebar peninsula outline (576 px wide, verbatim BayMap pieces, gold-500) **encloses the headline** set in two lines at 92 px; the causeway and mainland shore run out to the left edge in cream at 40%. Body (20 px) and link in the right column. Twilight → navy over the last 150 px. |
+| 390 | Eyebrow, the peninsula enclosing the 43 px two-line headline, the causeway to the left edge, then body and link. |
+| Scale | A type-and-line moment with no photograph, after the most image-heavy scene. |
+| Light | Twilight; cream text, lowest 7.22:1 (M8). |
+| Enters | Reveal pattern; the outline draws once (700 ms). |
+| Hands over | Navy meets the night photograph's dark sky; no light band (checked at both widths). |
+| Continuous | The map's coastline, now zoomed in on one place; the gold line. |
 
 ### 05 Evening and the final call to action
 
 | | |
 |---|---|
-| Job | Keep the evening in mind and go to the plan: the single closing action. |
-| Length | 0.92 vh desktop, 0.85 vh mobile; footer 0.22 vh. |
-| 1440 | Second full-bleed photograph. The copy sits on the **right**, over the dark sea (mirroring the hero's left column), with a shade from the right edge: eyebrow, H2 95 px with gold *evening*, a 72 px gold horizon line, intro, and the gold *Plan your day* button. The lit city stays visible on the left. |
-| 390 | The night photograph (390 × 330) opens out of the navy; text and a full-width gold button follow on navy. |
-| Scale | Third and last step up: full-bleed photograph after the type-only pause. |
-| Pause | After: the footer sign-off on the same navy. |
-| Light | Night. Lowest measured text contrast on this photograph: 4.81:1 desktop (eyebrow), 6.15:1 mobile. |
-| Enters | Reveal pattern; desktop photo parallax ≤ 5%. |
+| Job | Keep the evening in mind; go to the plan. |
+| Length | 0.92 vh desktop, 0.85 vh mobile; footer 0.22 / 0.27 vh. |
+| 1440 | Second full-bleed photograph. Copy on the **right** over the dark sea, shade from the right edge: eyebrow, H2 95 px with gold *evening*, a 72 px gold horizon line, intro, gold *Plan your day*. The lit city stays visible on the left. |
+| 390 | The night photograph opens out of the navy; text and a full-width gold button follow on navy. |
+| Light | Night. Eyebrow on the photograph: 4.93:1 (EN), 4.84:1 (BG); lowest mobile text 6.15:1. |
 | Hands over | Navy continues into the unchanged footer. |
-| Continuous | Navy, the gold horizon. |
 
 ---
 
 ## 5. CoastRoute as the main scene
 
-**Why it stops looking like a changing right-hand block.** The map is no longer a navy box beside a framed panel. Map and photograph share one light field, and the photograph bleeds to the top and right edges of the stage. The name, text and facts belong to the field under the photograph. Most importantly, nothing *swaps*: every change between two areas is one movement driven by one value.
+**Why it now reads as one composition.**
+- The map is not an object on the page; it is the page. Land meets the stage edges, and the sea is the same light field everything else sits on.
+- The photograph is a shaped window set into that bay, overlapping the map's eastern edge, with its lower edge dissolving into the sea colour.
+- The name crosses from photograph to field, and the words, facts and action hang from the name as one group.
+- Nothing swaps: every change between two areas is one movement driven by one value.
 
-**One progress.** Scroll position over the pinned track gives `k` from −1 to 3.6 (linear, native scroll; no snapping or smooth-scroll library):
+**One progress.** Scroll position over the pinned track gives `k` from −1 to 3.6 (linear, native scroll):
 
-- `k ∈ [−1, 0]`, **overture**: the first photograph grows from a framed window (inset 18/30/24/10%, 12 px corners) to its full edge-bleeding size; *Sunny Beach* rises when `k ≥ −0.4`.
-- Area `i` is **held** for `k ∈ [i, i + 0.6]`: nothing moves.
-- The **hand-over** to area `i + 1` takes `k ∈ [i + 0.6, i + 1]`, with local progress `r` from 0 to 1:
-  - **route**: the dashed segment from area `i` to `i + 1` draws with `r` (stroke-dashoffset);
-  - **photograph**: the next photo wipes in from the map side (`clip-path` from the left edge) with `r`, while settling from scale 1.06 to 1; the previous photo stays underneath;
-  - **name**: the outgoing name leaves its mask for `r` 0 → 0.35, and the incoming one rises for `r` 0.35 → 0.8;
-  - **text, facts, index**: the outgoing text fades and rises 10 px out by `r = 0.5`, and the incoming text fades in for `r` 0.5 → 0.7, so the two never overlap;
-  - **map point**: the outgoing point's gold fill fades out and the incoming one fades in, on the same curve as the text;
-  - **light**: the field colour mixes from the old light state to the new one with `r`;
-  - **compass**: the needle turns linearly from −30° to +30° across the whole scene.
-- A diagram of these timings is in the viewer (section 5).
+- `k ∈ [−1, 0]`, **overture:** the photograph grows from a rounded window (inset 18/16/30/30%, 18 px corners) into its silhouette; *Sunny Beach* rises from `k ≈ −0.26`.
+- Area `i` is **held** for `k ∈ [i, i + 0.6]`.
+- The **hand-over** to area `i + 1` runs over `k ∈ [i + 0.6, i + 1]`, with local progress `r` from 0 to 1:
+  - **route:** the dashed segment draws with `r`;
+  - **photograph:** the next photo wipes in from the map side, inside the same silhouette, settling from 1.06 to 1;
+  - **name:** the outgoing name leaves its mask for `r` 0 → 0.35; the incoming one rises for `r` 0.35 → 0.8;
+  - **group:** the outgoing group is out by `r = 0.5`; the incoming group fades in for `r` 0.5 → 0.7;
+  - **map point:** on the same curve as the group;
+  - **light:** mixes with `r`;
+  - **compass:** −30° → +30° across the whole scene.
 
-**Implementation guidance** (for the later stage, not done now):
+**Silhouette, specified.** Bleeds off the top and right. The left edge is a cubic curve from 17% of the photo width at the top to 0% at the bottom, nearly vertical above Elenite's latitude, keeping Elenite's point and label clear. The lower 48% dissolves into the current light colour (0% → 62% → 90% → 100%). It is identical for all four areas; only the photograph changes inside it. Implementation can use CSS `shape()` with a polygon fallback, as in the prototype.
 
-- `k` comes from the existing `scrollFrame`/`stickyProgress` reader in `src/motion/` and is written to one CSS custom property on the stage.
-- All of the above are CSS functions of that property, as in the prototype. Only `transform`, `opacity`, `clip-path`, `stroke-dashoffset` and a field colour change.
-- React state changes only at each text midpoint, which is the existing behaviour; inactive text stays `inert`.
-- Map points stay buttons that jump to a hold (existing `select`); arrow keys keep working.
-- Mode thresholds are unchanged: pinned only at ≥ 1024 × 600, flow below, and the static layout for reduced motion.
+**Implementation guidance (later stage).**
+- `k` comes from the existing `scrollFrame`/`stickyProgress` reader and is written to one CSS custom property; everything above is a CSS function of it.
+- Only `transform`, `opacity`, `clip-path`, `stroke-dashoffset` and the field colour change.
+- React state changes only at text midpoints; inactive groups stay `inert`.
+- Map points remain buttons that jump to a hold, with arrow keys as before.
+- The compass moves from the map's corner to the legend (presentation only).
 
-**Mobile.** No pin and no scrubbing. An overview map with the whole route drawn once, then four chapters in normal flow, each with a mini-map ribbon. Each chapter has one 700 ms entrance: the photo opens from the bottom, the name rises and the ribbon segment draws together. Field colour changes with a 72 px gradient between chapters.
+**Mobile.** No pin, no scrubbing. One overview map, then four chapters with one 700 ms entrance each. A small `aria-hidden` route glyph marks each name as a stop on the route. **Tablet (768–1023 px):** the mobile composition with a wider measure (specified, not drawn).
 
-**Tablet (768–1023 px).** The mobile composition with a wider measure and facts in three columns (specified, not drawn in the prototype). The existing compact sticky map is retired, because the ribbon makes it unnecessary.
+**Reduced motion.** Desktop shows five static stages: the overture end and the four settled areas. Mobile chapters are fully revealed. Light changes are hard steps.
 
-**Reduced motion.** Desktop shows five static stages (overture end and four holds) one under another. Mobile shows chapters fully revealed. The route is fully drawn and light changes are hard steps.
-
-**BayMap geography is preserved.** The prototype uses the exact coastline, sand, marina, relief, depth lines, route segments, local frame (`viewBox 60 0 792 640`) and the four anchors from `BayMap.tsx` and `CoastRoute.tsx`; the verifier checks this. Only the presentation changes: line art on the light field instead of a navy box, and gold-700 route and labels on the field.
+**BayMap geography is preserved:** the coastline, sand, marina, relief, depth lines, route segments, local frame (`viewBox 60 0 792 640`) and the four anchors are verbatim. The map is larger, and its eastern frame edge sits under the photograph; no coastline was extended or redrawn.
 
 ---
 
@@ -200,79 +259,82 @@ Lengths are measured from `home.html` in viewport heights (vh). The 68 px header
 
 | | |
 |---|---|
-| Curves | **ease-out** `cubic-bezier(.22, 1, .36, 1)` (existing `--ease-out`) for anything that enters or settles. **reveal** `cubic-bezier(.76, 0, .24, 1)` (already used by the hero) only for clip/mask openings of photographs. **linear** for every scroll-linked value: the scroll itself is the easing. |
-| Durations | 180 ms micro (hover, focus, pressed; `--motion-fast`). 420 ms base (crossfades, text swaps; `--motion-base`). 700 ms reveal (photo and heading entrances; `--motion-reveal`). 850–1,200 ms for the hero opening only. Stagger 90 ms. No sequence longer than 1.2 s. |
-| One reveal pattern | **“Rise from the horizon”:** heading lines rise from a mask (105% → 0, 700 ms, ease-out, 90 ms stagger). Supporting copy fades and rises 12 px (420 ms, starting 120 ms after the heading). Photographs open from their bottom edge (clip, 700 ms, reveal curve) while settling from 1.06 to 1. It plays once, when the element's top crosses 85% of the viewport. Content is visible if JavaScript fails, because hidden starting states are set by JavaScript. |
-| Maximum parallax | 5% of the image's own height, inside its frame: hero and evening photographs, desktop only. |
-| Never moves | Header; body text after its reveal; buttons and links; the map's coastline, places and labels (only the route, the active point and the compass change); facts (no counting on the homepage); footer. No horizontal page movement, no snapping, no smooth-scroll library, no scroll hijacking. |
-| One main movement per screen | Hero: opening. Rhythm: none until a choice. Scene: the hand-over. Story: none. Evening: none beyond its reveal. |
-| Reduced motion | Final states immediately: no pin, no parallax, no entrances; light changes are hard steps. Live changes cancel running animations (existing pattern). |
+| Curves | **ease-out** `cubic-bezier(.22, 1, .36, 1)` for anything that enters or settles. **reveal** `cubic-bezier(.76, 0, .24, 1)` only for clip/mask openings of photographs. **linear** for every scroll-linked value. |
+| Durations | 180 ms micro · 420 ms base (crossfades, text swaps) · 700 ms reveal (photo and heading entrances) · **850 ms hero opening on every width**. Stagger 90 ms. No sequence longer than 1 s. |
+| One reveal pattern | **“Rise from the horizon”:** heading lines rise from a mask (105% → 0, 700 ms); copy fades and rises 12 px (420 ms, +120 ms); photographs open from their lower edge (700 ms, reveal curve) while settling from 1.06 to 1. Once, at 85% of the viewport. Content stays visible if JavaScript fails. |
+| Maximum parallax | 5% of the image's own height, hero and evening photographs, desktop only. |
+| Never moves | Header, body text after its reveal, buttons and links, the map's coastline/places/labels (only route, active point and compass change), facts, footer. No horizontal page movement, snapping, smooth-scroll library or scroll hijacking. |
+| One main movement per screen | Hero: opening. Rhythm: none until a choice. Scene: the hand-over. Pause: none. Evening: none beyond its reveal. |
+| Reduced motion | Final states immediately; no pin, parallax or entrances; light changes are hard steps. |
 
-GSAP, ScrollTrigger and Lenis are not needed for any of this. The existing native-scroll reader and WAAPI suffice (the CoastRoute motion layer was 1.88 kB gzip when it was added).
+GSAP, ScrollTrigger and Lenis are not needed; the existing native-scroll reader and WAAPI suffice.
 
 ---
 
 ## 7. Visual acceptance criteria
 
-Each criterion is checkable after implementation. The verifier column shows what the prototype already measured; implementation must re-measure on the production build.
+Updated for revision 1. Changed criteria: **A3**, **A5** and **A9**. New criteria: **A13–A17**.
 
-| # | Criterion | Prototype |
+| # | Criterion | Prototype (revision 1) |
 |---|---|---|
-| A1 | At least **two full-bleed photographic moments** on desktop (hero, evening), plus edge-bleeding photographs in the scene. On mobile the hero is full-bleed and every scene photograph is edge to edge. | Yes (D2, D6–D8, D10; M2, M5–M7) |
-| A2 | **At most one card grid** on the homepage. | Zero card grids |
-| A3 | **Deliberate scale jumps:** hero H1 ≥ 1.8× the rhythm H2; area names ≥ 1.8× the scene title; story H2 ≥ 1.4× the rhythm H2. | 136/74 = 1.84; 95/48 = 1.98; 109/74 = 1.47 |
-| A4 | Every section boundary has a **defined hand-over** from §4 (no unexplained hard cut). | 5/5 specified and drawn |
-| A5 | **Text contrast ≥ 4.5:1 everywhere**, including text on photographs and every light state, in BG and EN, measured against rendered pixels (not only token pairs). | 613 text lines, minimum 4.73:1 |
-| A6 | Minimum text size 12 px; touch targets ≥ 44 px. | Minimum rendered text 12 px (measured); targets to be re-measured |
-| A7 | Coast scene: **one progress value** drives route, photo, name, text, map point, compass and light; React state changes only at area midpoints; no setState per frame. | One CSS variable drives all; verified monotonic −1 → 3.6, pinned at 68 px |
-| A8 | **Pauses exist:** each area held ≥ 60% of its scroll step; at least one full section without a photograph or motion (Nessebar story). | Yes |
-| A9 | The page reads as **one story in a 60-second scroll** at a steady pace on desktop: 8.5 screens ≈ 7 s per screen, with the pinned scene readable at that pace. | 8.5 screens desktop, 8.2 mobile; pace to be tested with a person |
-| A10 | **Mobile is its own composition:** no pin, no scrubbing, no horizontal movement; photo visible on the first screen. | Yes |
-| A11 | The light only progresses (morning → night) down the page and back up when scrolling back. | Yes |
-| A12 | BayMap geometry identical to the current code. | Verified |
+| A1 | At least two full-bleed photographic moments on desktop (hero, evening), plus the scene photograph bleeding off two edges; on mobile a full-bleed hero and edge-to-edge chapter photographs. | Yes |
+| A2 | At most one card grid. | Zero |
+| A3 | Deliberate scale jumps: hero H1 ≥ 1.8× rhythm H2, and area names ≥ 1.8× the scene title. *(Changed: the old “story H2 ≥ 1.4× rhythm H2” is dropped, because the headline now sits inside the peninsula drawing at 92 px; the pause is carried by the drawing, not by size.)* | 136/74 = 1.84; 95/39 = 2.44 |
+| A4 | Every section boundary has a defined hand-over. | 5/5 |
+| A5 | Text contrast ≥ 4.5:1 everywhere, BG and EN, on rendered pixels. | 733 text lines, minimum 4.63:1 |
+| A6 | Text ≥ 12 px; touch targets ≥ 44 px. | 12 px minimum measured; targets to be re-measured in implementation |
+| A7 | One progress value drives route, photo, name, group, map point, compass and light; no setState per frame. | Verified monotonic −1 → 3.6, pinned at 68 px |
+| A8 | Pauses: each area held ≥ 60% of its step; one section without photograph or motion. | Yes |
+| A9 | One story in a 60-second scroll at a steady pace. | 8.6 screens desktop, 7.9 mobile; pace not tested with a person |
+| A10 | Mobile is its own composition; photo visible on the first screen. | Yes |
+| A11 | The light only progresses morning → night (and back when scrolling up). | Yes |
+| A12 | BayMap geometry identical to the code. | Verified |
+| A13 | **No decorative indices** anywhere; rhythm choices keep the existing icons. | Verified (0 indices; 4 icons) |
+| A14 | **Area names readable over both surfaces** they cross, settled and during every hand-over. | Photograph ≥ 6.12:1, field ≥ 6.38:1; 18 hand-over samples ≥ 6.84:1 |
+| A15 | **Dusk colours only from token mixes**; dusk → twilight → night without a band of another colour. | Token mixes only; boundary row luminance ≤ 0.039 |
+| A16 | **One photographic silhouette** for all four areas, with no hard horizontal edge above the text. | Yes (D6, D8a–c) |
+| A17 | **Mobile chapters** start with their photograph; no strips, mini-maps or numerals. | Yes (M5–M7) |
 
 ---
 
 ## 8. Fixed constraints for implementation
 
-- **Content:** all BG/EN copy, sourced facts and their sources, alt text, image labels and credits stay exactly as they are; nothing is invented. New UI text (if any is later approved) goes through `useCopy()` in both languages.
-- **URLs and behaviour:** all links and their targets, `?rhythm=` and Discover parameters, contextual back links, focus return and scroll restoration stay unchanged.
-- **Photographs:** the same seven homepage photographs in the same roles; no new image, crop source or credit change. The publication-rights blockers in `docs/media-credits.md` still apply.
-- **Header:** solid navy band, unchanged.
-- **Scroll:** native scrolling. No hijacking, snapping or smooth-scroll library; sticky pinning only for the desktop scene.
-- **Accessibility:** WCAG AA contrast (≥ 4.5:1 for all text, measured on photographs), text ≥ 12 px, touch targets ≥ 44 px, visible focus, keyboard access to every control, `prefers-reduced-motion` gives complete static content, and inactive scene text is `inert`.
-- **Performance:** LCP ≤ 2.5 s on mobile (the hero image stays `fetchpriority="high"` and the opening never delays it); CLS ≤ 0.1; ≤ 600 KB of images on first load of `/`; motion code within the existing budget (no new dependency; the CoastRoute motion layer was 1.88 kB gzip when it was added). Scroll handlers write CSS variables only.
-- **BayMap geography:** coastline, relative positions of the four places, the local frame and the route segments are fixed; only colours, line weights and the container change.
-- **Process:** GSAP/ScrollTrigger/Lenis logic, if ever added, lives only in `src/motion/`; one stage at a time; build, lint and diff checks before every report.
+- **Content:** all BG/EN copy, sourced facts, alt text, labels and credits unchanged; nothing invented.
+- **URLs and behaviour:** links, `?rhythm=`, Discover parameters, contextual back links, focus return and scroll restoration unchanged.
+- **Photographs:** the same seven homepage photographs in the same roles; publication-rights blockers in `docs/media-credits.md` still apply.
+- **Header:** solid navy band. **Scroll:** native; sticky pinning only for the desktop scene.
+- **Accessibility:** ≥ 4.5:1 for all text measured on photographs, text ≥ 12 px, targets ≥ 44 px, visible focus, keyboard access, complete static content under reduced motion, inactive scene text `inert`.
+- **Performance:** LCP ≤ 2.5 s on mobile (hero `fetchpriority="high"`; the opening never delays it), CLS ≤ 0.1, ≤ 600 KB of images on first load, no new dependency.
+- **BayMap geography:** coastline, relative positions, frame and route fixed.
+- **Process:** one stage at a time; build, lint and diff checks before every report.
 
 ### Risks
 
-1. **Photo resolution.** Most homepage photographs are 607–900 px tall. The proposal keeps panels at ≤ 600 px high to avoid upscaling at 1×, but the night photo is about 1.14× upscaled at full bleed, and every photo except the hero is upscaled on 2× and 3× screens. Sharper originals of the same photographs would fix this; that is a media task.
-2. **Contrast margins on photographs are thin** (4.73–4.87:1 for the hero's gold accent and the evening eyebrow). Different crops at other window sizes can drop below 4.5:1. Implementation must measure at 1280, 1440, 1920 and 390 px, and may need a slightly stronger shade.
-3. **The pinned scene at short or wide windows.** The proportions were checked at 1440 × 900 (and the prototype supports 1366 × 768). Very wide or short windows need re-checking; below 600 px of height the existing flow fallback applies.
-4. **Scroll pace.** 3.7 vh of pinned scrolling for four areas may feel long or short to a real reader; the 60/40 hold/hand-over split is a starting value.
-5. **Bulgarian length.** Bulgarian lines are often longer. They fit in every frame, but the scene's text block has little spare height at 768 px of window height.
-6. **Browser support for the prototype only.** CSS scroll-driven animation runs in Chrome and Edge. Other browsers see the static fallback in `home.html`; this does not affect the implementation, which uses the existing JavaScript reader.
+1. **Photo resolution.** The scene photograph is now at most 560 px high, which the 607–900 px sources fill at 1×. The **mobile hero is enlarged 1.26×** from its 640 px source to reduce the sky, so it is slightly soft even at 1× and more so on 2–3× screens. A taller mobile crop source would fix this; that is a media task.
+2. **Thin contrast margins on photographs and dusk relief:** 4.63–4.93:1 for the scene title's full stop at dusk, the hero's gold accent and the evening eyebrow. These must be re-measured at 1280/1440/1920/390 px in implementation.
+3. **`shape()` support.** The curved silhouette uses CSS `shape()` (Chrome/Edge 135+, Safari 18.4+). Elsewhere a seven-point polygon approximates it. Implementation should keep the fallback or use an inline SVG clip.
+4. **Wide or short windows:** the map scales to the stage height and width, but very wide windows leave more field on the right; check at 1920 × 1080 and 1280 × 720.
+5. **Scroll pace:** 3.7 vh of pinned scrolling for four areas is a starting value.
+6. **Prototype browser support:** scroll-driven animation runs in Chrome and Edge; others see the static fallback. This does not affect the implementation.
 
-### What to cut first if time or budget is short
+### What to cut first
 
-1. The overture's growing window (start directly at the Sunny Beach hold).
-2. The photo wipe; use a crossfade at the same progress instead (keep the route, name and light coupling).
-3. The mobile ribbon mini-maps (keep the *0X / 04* index).
-4. The light mixing between states (use hard steps at the midpoint, as reduced motion does).
-5. The gold peninsula drawing in the story.
+1. The overture's growing window.
+2. The photograph wipe (crossfade at the same progress instead).
+3. The light mixing (hard steps at the midpoint).
+4. The causeway and mainland lines in the pause (keep the peninsula outline).
 
-The light fields, one shared progress, the names on the field and the full-bleed evening are the core and should not be cut.
+The map as ground, the single silhouette, the name crossing its edge, one shared progress and the dusk sequence are the core.
 
 ---
 
 ## 9. Decisions for the owner
 
-1. **Approve the overall sequence and composition** (frames D1–D10 and M1–M9), or name the frames to change.
-2. **Rhythm choices:** replace the small CoastMark icons with numerals 01–04 and drop the duplicate active-rhythm label under the photo (proposed), or keep both.
-3. **Evening composition:** copy on the right over the dark sea (proposed, measured readable), or on the left like the hero (needs a much heavier shade over the lit city).
-4. **Mobile hero:** shade only in the bottom half (proposed; photo visible), or keep the current near-full navy cover.
-5. **Optional, needs new copy and was not prototyped:** a small time label in the scene (*09:00 → 23:00*, VISION E04). It would need BG/EN text and a decision; not part of this proposal.
+1. **Approve revision 1** (D1–D10 with D8a–c, M1–M9), or name frames to change.
+2. **Photograph silhouette:** the shoreline-curved, dissolving shape (proposed), or a simpler straight-edged bleed with the same dissolve.
+3. **Mobile route glyph:** keep the small stop glyph before each name (proposed), or names alone.
+4. **Dusk tone:** the twilight blue (proposed). A warmer violet is not possible from the current tokens without adding a colour.
+5. **Optional, not prototyped:** a time label in the scene (*09:00 → 23:00*); it would need new BG/EN copy.
 
 ---
 
@@ -280,21 +342,25 @@ The light fields, one shared progress, the names on the field and the full-bleed
 
 | File | Purpose |
 |---|---|
-| `storyboard/index.html`, `storyboard/viewer.css` | The viewer: contact sheets, composition states with EN/BG switch, diagrams, motion table, scroll windows. |
-| `storyboard/home.html` | The complete proposed page, responsive; the desktop scene scrubs with CSS scroll-driven animation (Chrome/Edge). |
-| `storyboard/storyboard.css` | All compositions. Container queries let the same rules render 1440 and 390 artboards and the full page. Colour values mirror `src/styles/tokens.css`; no token is added. |
-| `storyboard/tools/build.mjs` | Generates both pages; holds the verbatim copy, facts and map geometry (no application import). |
-| `storyboard/tools/capture-current.mjs` | Current-state contact sheets from the production preview. |
-| `storyboard/tools/render-frames.mjs` | Renders every artboard at 1:1 into the `frames/` sheets. |
-| `storyboard/tools/verify.mjs`, `storyboard/verification.json` | Checks: verbatim copy, facts and geometry; no scripts; local files exist; contrast of every text line on rendered pixels; overflow; scene progress; reduced-motion fallback. |
+| `storyboard/index.html`, `storyboard/viewer.css` | Viewer: before/after, contact sheets, composition states (EN/BG), diagrams, motion table, scroll windows. |
+| `storyboard/home.html` | Complete proposed page, responsive; the desktop scene scrubs with CSS scroll-driven animation. |
+| `storyboard/storyboard.css` | All compositions (container queries). Colour values mirror `src/styles/tokens.css`; dusk and twilight are scene-scoped mixes of those tokens. |
+| `storyboard/tools/build.mjs` | Generates both pages from verbatim copy, facts, map geometry and rhythm icons (no application import). |
+| `storyboard/tools/capture-current.mjs` | Current-state contact sheets (unchanged since 81782e9). |
+| `storyboard/tools/render-frames.mjs` | Renders every artboard at 1:1 into sheets (`SHEET_PREFIX`, default `revision`; earlier sheets are never overwritten). |
+| `storyboard/tools/before-after.mjs` | Composes the before/after sheets from frames rendered at 81782e9 and at this revision. |
+| `storyboard/tools/verify.mjs` → `storyboard/verification-revision.json` | All checks below. `verification.json` is the unchanged 81782e9 report. |
 
-**Results (Chrome 154, 2026-10-04):** 14/14 checks pass.
+**Results (Chrome 154, 2026-10-05): 22/22 checks pass.**
+- **Verbatim sources:** 52 copy keys, area chapters and facts, BayMap geometry, the peninsula pieces and the four rhythm icons match `src/`.
+- **Static pages:** no scripts or inline handlers in either page, and all local file references exist.
+- **No decorative indices:** none in either page; the four rhythm icons are present.
+- **Contrast and size:** 733 text lines across 21 artboards in EN and BG, minimum 4.63:1; smallest rendered text 12 px.
+- **Area names on both surfaces:** measured separately; at least 6.12:1 over the photograph and 6.38:1 over the field.
+- **Names during hand-overs:** 18 samples across all three, at least 6.84:1.
+- **Pause → night:** no light band at 1440 or 390.
+- **`home.html`:** no horizontal overflow at either width. At 1440 the scene's progress runs −1 → 3.6 with the stage pinned at 68 px, and reduced motion shows five static stages. At 390 there is no pin, four chapters and the portrait hero.
 
-- **Copy and geometry:** 52 copy keys, all area chapters and facts, and the BayMap geometry match `src/` verbatim.
-- **Static pages:** neither page contains a script element or inline handler, and every local file reference exists.
-- **Contrast and size:** 613 text lines measured across 19 frames in EN and BG; the minimum contrast is 4.73:1 and the smallest rendered text is 12 px.
-- **Full page:** `home.html` has no horizontal overflow at 1440 or 390 px. The scene's progress runs −1 → 3.6 with the stage pinned at 68 px. Reduced motion shows five static stages. Mobile has no pin, four chapters and the portrait hero.
+**How the before/after sheets were made:** every artboard of the unchanged 81782e9 viewer was rendered to PNG before any edit. The revised artboards were rendered after the edits, and the pairs were composed with `before-after.mjs`.
 
-**Not checked:** physical devices, Safari/Firefox (they get the static fallback), screen-reader output, 200% zoom, real reading pace (A9), touch-target sizes inside the prototype, and performance (the prototype is not the application). The prototype buttons and links are not wired to real routes.
-
-The rendered sheets were visually inspected. At 1:1 the frames were checked for clipping, overlap and the hand-over states, and fixed where needed: the name mask timing, the evening column width, the shade strengths and a 10.8 px footer line.
+**Not checked:** real motion and smoothness, physical devices, Safari and Firefox, screen-reader output, 200% zoom, reading pace with a person, touch-target sizes in the prototype, performance. The prototype's links are not wired.

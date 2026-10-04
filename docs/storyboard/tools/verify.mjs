@@ -14,7 +14,7 @@ import { copy, areas, geo } from './build.mjs'
 
 const repo = process.cwd()
 const dir = path.join(repo, 'docs/storyboard')
-const report = { date: new Date().toISOString(), checks: [], perFrame: {}, contrast: { threshold: 4.5, method: 'text colour vs 5th (dark text) or 95th (light text) percentile background luminance under the element box, text hidden', measured: 0, failures: [], lowest: [] }, scene: [] }
+const report = { date: new Date().toISOString(), checks: [], perFrame: {}, nameSurfaces: [], handOver: [], continuity: [], contrast: { threshold: 4.5, method: 'text colour vs 5th (dark text) or 95th (light text) percentile background luminance under the element box, text hidden', measured: 0, failures: [], lowest: [] }, scene: [] }
 const check = (name, pass, actual) => { report.checks.push({ name, pass: Boolean(pass), actual }); if (!pass) console.error('FAIL', name, JSON.stringify(actual).slice(0, 600)) }
 
 // ---- 1. verbatim sources ----
@@ -47,6 +47,20 @@ for (const page of ['index.html', 'home.html']) {
   check(`${page}: every local file reference exists (${refs.length})`, missing.length === 0, missing)
 }
 
+for (const page of ['index.html', 'home.html']) {
+  const html = fs.readFileSync(path.join(dir, page), 'utf8')
+  const indices = [...html.matchAll(/>\s*0\d\s*\/\s*0\d\s*</g)].length
+  check(`${page}: no decorative indices ("0X / 04") in any composition`, indices === 0 && !html.includes('class="sb-mono"'), indices)
+}
+{
+  const html = fs.readFileSync(path.join(dir, 'home.html'), 'utf8')
+  const marks = (html.match(/class="sb-choice__mark"><svg class="coast-mark"/g) || []).length
+  check('home.html: the four rhythm choices carry the existing CoastMark icons (no numerals)', marks === 4, marks)
+  const story = fs.readFileSync(path.join(repo, 'src/components/sections/BayMap.tsx'), 'utf8')
+  const pieces = ['C205 450 214 470 230 486C242 498 256 504 270 506', 'L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516', 'C258 520 246 530 236 542C222 560 204 578 182 592']
+  check('Nessebar pause drawing uses verbatim BayMap coastline pieces', pieces.every(x => geo.coast.includes(x) && html.includes(x)), pieces.filter(x => !html.includes(x)))
+}
+
 // ---- 3. contrast ----
 const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4 }).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0)
 const ratio = (a, b) => (Math.max(a, b) + .05) / (Math.min(a, b) + .05)
@@ -60,10 +74,10 @@ try {
     await b.evaluate(`(() => { const s = document.createElement('style'); s.textContent = '.ab{--z:1 !important}.no-text *{color:transparent !important;-webkit-text-fill-color:transparent !important}.no-text .ab-note{display:none !important}'; document.head.append(s); ${lang === 'bg' ? "document.querySelector('#lang-bg').checked = true;" : ''} })()`)
     await b.evaluate('document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r }))))')
     await sleep(300)
-    const frames = await b.evaluate(`[...document.querySelectorAll('.fr')].map(f => f.id)`)
+    const frames = await b.evaluate(`[...document.querySelectorAll('.ab[data-frame]')].map(ab => ab.dataset.frame)`)
     for (const id of frames) {
       const data = await b.evaluate(`(() => {
-        const ab = document.querySelector('#${id} .ab'), box = ab.getBoundingClientRect(), out = [];
+        const ab = document.querySelector('.ab[data-frame="${id}"]'), box = ab.getBoundingClientRect(), out = [];
         const parse = c => { const m = c.match(/[0-9.]+/g).map(Number); return c.startsWith('color(') ? m.slice(0, 3).map(x => x * 255) : m.slice(0, 3) };
         const content = ab.querySelector('.ab__content').getBoundingClientRect();
         for (const el of ab.querySelectorAll('*')) {
@@ -87,15 +101,22 @@ try {
               const x0 = Math.max(r.left, win.left), y0 = Math.max(r.top, win.top), x1 = Math.min(r.right, win.right), y1 = Math.min(r.bottom, win.bottom);
               // Ignore lines that are cut off by a frame edge or a closed mask.
               if (x1 - x0 < 4 || (y1 - y0) < r.height * .6) continue;
-              out.push({ text: node.textContent.trim().slice(0, 40), cls: String(el.className).slice(0, 40), color: parse(cs.color), size: parseFloat(cs.fontSize), x: x0 - box.left, y: y0 - box.top, w: x1 - x0, h: y1 - y0 });
+              const item = { text: node.textContent.trim().slice(0, 40), cls: String(el.className).slice(0, 40), color: parse(cs.color), size: parseFloat(cs.fontSize), x: x0 - box.left, y: y0 - box.top, w: x1 - x0, h: y1 - y0 };
+              const nameBox = el.closest('.sb-name, .sb-chapter__name');
+              const photo = nameBox && (el.closest('.sb-stage')?.querySelector('.sb-photo') || el.closest('.sb-chapter')?.querySelector('.sb-chapter__photo'));
+              if (photo) {
+                const edge = photo.getBoundingClientRect().bottom - box.top;
+                if (edge > item.y + 3) out.push({ ...item, surface: 'photograph', h: Math.min(item.h, edge - item.y) });
+                if (edge < item.y + item.h - 3) out.push({ ...item, surface: 'field', y: Math.max(item.y, edge), h: item.y + item.h - Math.max(item.y, edge) });
+              } else out.push(item);
             }
           }
         }
         return { box: { x: box.left + scrollX, y: box.top + scrollY, w: box.width, h: box.height }, items: out };
       })()`)
-      await b.evaluate(`document.querySelector('#${id} .ab').classList.add('no-text')`)
+      await b.evaluate(`document.querySelector('.ab[data-frame="${id}"]').classList.add('no-text')`)
       const shot = await b.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: data.box.x, y: data.box.y, width: data.box.w, height: data.box.h, scale: 1 } })
-      await b.evaluate(`document.querySelector('#${id} .ab').classList.remove('no-text')`)
+      await b.evaluate(`document.querySelector('.ab[data-frame="${id}"]').classList.remove('no-text')`)
       const { data: px, info } = await sharp(Buffer.from(shot.data, 'base64')).removeAlpha().raw().toBuffer({ resolveWithObject: true })
       for (const it of data.items) {
         const ls = []
@@ -107,7 +128,8 @@ try {
         const tl = lum(it.color), worst = tl > .18 ? ls[Math.floor((ls.length - 1) * .95)] : ls[Math.floor((ls.length - 1) * .05)]
         const c = ratio(tl, worst)
         report.contrast.measured++
-        const row = { lang, frame: id, text: it.text, cls: it.cls, size: it.size, contrast: Number(c.toFixed(2)) }
+        const row = { lang, frame: id, text: it.text, cls: it.cls, size: it.size, contrast: Number(c.toFixed(2)), ...(it.surface ? { surface: it.surface } : {}) }
+        if (it.surface) report.nameSurfaces.push(row)
         report.contrast.lowest.push(row)
         const pf = report.perFrame[id] ??= { minContrast: 99, minSize: 99 }
         pf.minContrast = Math.min(pf.minContrast, row.contrast); pf.minSize = Math.min(pf.minSize, it.size)
@@ -115,6 +137,8 @@ try {
       }
     }
   }
+  const surf = name => Math.min(...report.nameSurfaces.filter(r => r.surface === name).map(r => r.contrast))
+  check(`area names measured separately over the photograph (min ${surf('photograph')}) and the field (min ${surf('field')})`, surf('photograph') >= 4.5 && surf('field') >= 4.5 && report.nameSurfaces.some(r => r.surface === 'photograph'), { photograph: surf('photograph'), field: surf('field') })
   report.minTextSize = Math.min(...Object.values(report.perFrame).map(f => f.minSize))
   check(`minimum rendered text size ≥ 12 px (${report.minTextSize})`, report.minTextSize >= 12, report.minTextSize)
   report.contrast.lowest = report.contrast.lowest.sort((p, q) => p.contrast - q.contrast).slice(0, 15)
@@ -129,6 +153,18 @@ try {
     const o = await b.evaluate('document.documentElement.scrollWidth - innerWidth')
     const height = await b.evaluate('document.documentElement.scrollHeight')
     check(`home.html ${w}×${h}: no horizontal overflow (page ${height}px = ${(height / h).toFixed(1)} screens)`, o <= 0, { overflow: o, height })
+    // The Nessebar pause hands over to the night section without a light band.
+    {
+      const edge = await b.evaluate("(() => { const s = document.querySelector('.sb-story'); const y = s.getBoundingClientRect().bottom + scrollY; scrollTo({ top: y - innerHeight / 2, behavior: 'instant' }); return y })()")
+      await sleep(250)
+      const mid = await b.evaluate("document.querySelector('.sb-story').getBoundingClientRect().bottom")
+      const shot = await b.send('Page.captureScreenshot', { format: 'png' })
+      const { data: px, info } = await sharp(Buffer.from(shot.data, 'base64')).removeAlpha().raw().toBuffer({ resolveWithObject: true })
+      let worst = 0
+      for (let y = Math.max(0, Math.round(mid - 40)); y < Math.min(info.height, Math.round(mid + 40)); y++) { let sum = 0; for (let x = 0; x < info.width; x += 4) { const i = (y * info.width + x) * 3; sum += lum([px[i], px[i + 1], px[i + 2]]) } worst = Math.max(worst, sum / Math.ceil(info.width / 4)) }
+      report.continuity.push({ width: w, boundaryY: Math.round(edge), brightestRowLuminance: Number(worst.toFixed(3)) })
+      check(`home.html ${w}: Nessebar pause → night with no light band (brightest row luminance ${worst.toFixed(3)} within ±40 px)`, worst < .08, worst)
+    }
     if (w === 1440) {
       const top = await b.evaluate("document.querySelector('.sb-scene__track').getBoundingClientRect().top + scrollY")
       const len = await b.evaluate("document.querySelector('.sb-scene__track').offsetHeight - document.querySelector('.sb-scene__track .sb-stage').offsetHeight")
@@ -138,6 +174,29 @@ try {
         report.scene.push({ fraction: f, ...s })
       }
       const ks = report.scene.map(s => s.k)
+      // Names stay readable through every hand-over: sample k inside each one.
+      await b.evaluate(`document.head.append(Object.assign(document.createElement('style'), { textContent: '.no-text *{color:transparent !important;-webkit-text-fill-color:transparent !important}' }))`)
+      for (const k of [0.62, 0.66, 0.7, 0.8, 0.86, 0.92, 1.62, 1.66, 1.7, 1.8, 1.86, 1.92, 2.62, 2.66, 2.7, 2.8, 2.86, 2.92]) {
+        await b.evaluate(`scrollTo({ top: ${top} - 68 + ${len} * ${(k + 1) / 4.6}, behavior: 'instant' })`); await sleep(220)
+        const lines = await b.evaluate(`(() => { const st = document.querySelector('.sb-scene__track .sb-stage'), out = [];
+          for (const h of st.querySelectorAll('.sb-name h3')) { const clip = h.parentElement.getBoundingClientRect();
+            for (const node of [...h.querySelectorAll('span')].filter(s => s.offsetParent)) { const range = document.createRange(); range.selectNodeContents(node);
+              for (const r of range.getClientRects()) { const y0 = Math.max(r.top, clip.top), y1 = Math.min(r.bottom, clip.bottom); if (y1 - y0 >= 6) out.push({ text: node.textContent, x: r.left, y: y0, w: r.width, h: y1 - y0 }) } } }
+          return out })()`)
+        await b.evaluate("document.querySelector('.sb-scene__track .sb-stage').classList.add('no-text')")
+        const shot = await b.send('Page.captureScreenshot', { format: 'png' })
+        await b.evaluate("document.querySelector('.sb-scene__track .sb-stage').classList.remove('no-text')")
+        const { data: px, info } = await sharp(Buffer.from(shot.data, 'base64')).removeAlpha().raw().toBuffer({ resolveWithObject: true })
+        for (const it of lines) {
+          const ls = []
+          for (let y = Math.floor(it.y); y < Math.min(info.height, it.y + it.h); y += 2) for (let x = Math.max(0, Math.floor(it.x)); x < Math.min(info.width, it.x + it.w); x += 2) { const i = (y * info.width + x) * 3; ls.push(lum([px[i], px[i + 1], px[i + 2]])) }
+          if (!ls.length) continue
+          ls.sort((p, q) => p - q)
+          report.handOver.push({ k, text: it.text, visibleHeight: Math.round(it.h), contrast: Number(ratio(lum([8, 42, 60]), ls[Math.floor((ls.length - 1) * .05)]).toFixed(2)) })
+        }
+      }
+      const hoMin = Math.min(...report.handOver.map(r => r.contrast))
+      check(`names readable through all three hand-overs (${report.handOver.length} visible name samples, min ${hoMin})`, [1, 2, 3].every(i => report.handOver.some(r => r.k > i - .4 && r.k < i)) && hoMin >= 4.5, report.handOver.filter(r => r.contrast < 4.5))
       check('scene: one progress runs −1 → 3.6 while the stage stays pinned under the header', Math.abs(ks[0] + 1) < .06 && Math.abs(ks.at(-1) - 3.6) < .06 && ks.every((k, i) => !i || k > ks[i - 1]) && report.scene.every(s => s.top === 68), report.scene)
       await b.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] }); await sleep(200)
       const rm = await b.evaluate(`({ pinned: getComputedStyle(document.querySelector('.sb-scene__track')).display, staticStages: [...document.querySelectorAll('.sb-scene__static .sb-stage')].filter(s => s.offsetHeight > 0).length })`)
@@ -150,7 +209,7 @@ try {
   }
 } finally {
   b.close()
-  fs.writeFileSync(path.join(dir, 'verification.json'), JSON.stringify(report, null, 2) + '\n')
+  fs.writeFileSync(path.join(dir, 'verification-revision.json'), JSON.stringify(report, null, 2) + '\n')
 }
 console.log(JSON.stringify({ checks: report.checks.length, failed: report.checks.filter(c => !c.pass).map(c => c.name), measured: report.contrast.measured, lowest: report.contrast.lowest.slice(0, 8) }, null, 1))
 if (report.checks.some(c => !c.pass)) process.exitCode = 1
