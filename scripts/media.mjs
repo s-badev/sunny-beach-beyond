@@ -1,6 +1,6 @@
 ﻿import fs from 'node:fs/promises'
 import path from 'node:path'
-import { root, csvPath, inbox, mediaSlots, parseCsv, readManifest, sync, check, list, slotFor, extensions, aiIllustrativeSlots } from './media-core.mjs'
+import { root, csvPath, inbox, mediaSlots, parseCsv, readManifest, sync, replacePublished, check, list, slotFor, extensions, aiIllustrativeSlots } from './media-core.mjs'
 
 async function slots(manifest,credits) {
   const status = slot => manifest[slot.id]?.rightsStatus === 'partial' ? 'photo ready (illustrative; partial rights)' : manifest[slot.id] || slot.legacyReady ? 'photo ready' : 'placeholder'
@@ -20,7 +20,14 @@ try {
   const action = process.argv[2]
   if (action === 'slots') await slots(manifest,credits)
   else if (action === 'sync') {
-    const report = await sync(manifest,credits)
+    const args=process.argv.slice(3)
+    const replaceIndex=args.indexOf('--replace'),sourceIndex=args.indexOf('--source')
+    const replacing=replaceIndex!==-1||sourceIndex!==-1
+    if(replacing&&(replaceIndex===-1||sourceIndex===-1||!args[replaceIndex+1]||!args[sourceIndex+1]||args.length!==4))throw Error('Use sync --replace <published-slot-id> --source <media-src/inbox-or-originals/path>')
+    if(!replacing&&args.length)throw Error('Unknown sync arguments')
+    const report=replacing
+      ?await replacePublished(manifest,credits,{slotId:args[replaceIndex+1],source:args[sourceIndex+1]})
+      :await sync(manifest,credits)
     console.log(JSON.stringify(report,null,2))
     if (report.errors.length) process.exitCode=1
   } else if (action === 'check') {

@@ -13,5 +13,8 @@ export type ManifestPhoto = {
   rightsStatus?: 'partial'; sourcePlatform?: 'Pexels'; intendedScope?: 'academic demo'
   // Optional only for legacy records. Intake version2 requires complete provenance.
   intakeVersion?: 2; sourceSha256?: string; originalFile?: string; provenanceNote?: string; provenance?: MediaProvenance
-  variants: { src: string; file: string; width: number; height: number }[]; credit?: MediaCredit
+  variants: { src: string; file: string; width: number; height: number }[]
+  // Previous derivatives retained after an explicitly approved slot replacement.
+  retainedVariants?: { file: string; width: number; height: number }[]
+  credit?: MediaCredit
 }

@@ -114,6 +114,12 @@ export async function check(manifest,credits,{release=false,stagedFiles=new Map(
       expected.add(v.file)
       try{await validateVariant(stagedFiles.get(v.file)??path.join(photos,v.file),v)}catch(error){errors.push(error.message)}
     }
+    for(const v of item.retainedVariants??[]){
+      if(path.basename(v.file)!==v.file||!v.file.endsWith('.webp')||!v.file.startsWith(id+'-')){errors.push(id+': unsafe retained asset filename');continue}
+      if(expected.has(v.file))errors.push(id+': duplicate retained asset')
+      expected.add(v.file)
+      try{await validateVariant(path.join(photos,v.file),v)}catch(error){errors.push(error.message)}
+    }
   }
   for(const file of await list(photos))if(!expected.has(file))errors.push('Unmanifested asset: '+file)
   // Legacy imports/public files are outside the generated manifest, but are still published assets.
@@ -215,6 +221,95 @@ export async function sync(manifest,credits){
     report.backfilled=backfill.backfilled
     for(const p of prepared){report.published.push({file:p.file,slot:p.slot,widths:p.variants.map(v=>v.width),sourceSha256:p.sourceSha256,original:relative(root,p.archive)});await fs.unlink(p.input).catch(error=>report.warnings.push(p.file+': committed; original also retained in inbox: '+error.message))}
   }catch(error){report.errors.push({error:error.message})}
+  finally{
+    if(!committed){for(const file of [...ownedOutputs,...ownedArchives])await fs.unlink(file);await fs.unlink(tempManifest).catch(error=>{if(error.code!=='ENOENT')throw error})}
+    await removeOwnStage(stage)
+  }
+  return report
+}
+
+function replacementCredit(credits,sourceFile,slotId){
+  const exact=credits.get(sourceFile.toLowerCase())
+  if(exact)return exact
+  const matches=[...credits.values()].filter(row=>row.slot_id===slotId)
+  return matches.length===1?matches[0]:undefined
+}
+
+function replacementSource(source){
+  const resolved=path.resolve(root,source),allowed=[inbox,originals].some(directory=>resolved.startsWith(path.resolve(directory)+path.sep))
+  if(!allowed)throw Error('Replacement source must be inside media-src/inbox or media-src/originals')
+  if(!extensions.test(resolved))throw Error('Replacement source must be JPG, JPEG, PNG or WebP')
+  return resolved
+}
+
+export async function replacePublished(manifest,credits,{slotId,source}){
+  const previous=manifest[slotId],slot=mediaSlots.find(item=>item.id===slotId)
+  if(!slot||!previous)throw Error('Replacement requires an explicitly named, already-published slot: '+slotId)
+  const preflight=await check(manifest,credits)
+  if(preflight.errors.length)throw Error(preflight.errors.join('\n'))
+  const input=replacementSource(source),file=path.basename(input),row=replacementCredit(credits,file,slotId)
+  if(!await exists(input))throw Error('Replacement source does not exist: '+relative(root,input))
+  if(!row)throw Error('Missing credits row for replacement source and slot: '+slotId)
+  if(slotFor(file,row)?.id!==slotId)throw Error('Replacement source credits do not target slot: '+slotId)
+  const invalidReason=invalid(row)
+  if(invalidReason)throw Error('Replacement credits invalid: '+invalidReason)
+
+  const buffer=await fs.readFile(input),observation=observe(buffer,'source'),rule=intakeRule(slot,row,observation)
+  const report={replaced:[],held:[],rejected:[],warnings:[],errors:[],provenanceUnknownLegacy:preflight.provenanceUnknownLegacy}
+  if(rule.status!=='eligible'){
+    report[rule.status].push({file,slot:slot.id,...rule,provenance:observation,provenanceNote:row.provenance_note??''})
+    return report
+  }
+  if(observation.sourceSha256===previous.sourceSha256){
+    report.held.push({file,slot:slot.id,reason:'Replacement source matches the currently published source',provenance:observation})
+    return report
+  }
+  if(observation.c2paPresent)report.warnings.push(file+': C2PA/JUMBF label observed; no trainedAlgorithmicMedia label detected; signatures not validated')
+
+  const token=randomUUID(),stage=path.join(photos,'.media-stage-'+token),tempManifest=manifestPath+'.'+token+'.tmp'
+  const ownedOutputs=[],ownedArchives=[]
+  let committed=false
+  try{
+    const m=await sharp(buffer).metadata(),rotated=[5,6,7,8].includes(m.orientation),w=rotated?m.height:m.width,h=rotated?m.width:m.height
+    if(!w||!h||!completeProvenance(observation))throw Error('Cannot record original dimensions/container/provenance')
+    if(w<slot.minWidth)report.warnings.push(file+`: ${w}px below ${slot.minWidth}px minimum`)
+    if(h>w)report.warnings.push(file+': portrait source, 3:2 crop needs review')
+    const available=Math.floor(Math.min(w,h*1.5)),widths=[640,960,1280,1600].filter(width=>width<=available)
+    if(!widths.length)widths.push(available)
+    await fs.mkdir(stage,{recursive:true});await fs.mkdir(originals,{recursive:true});await fs.mkdir(photos,{recursive:true})
+    const variants=[]
+    for(const width of widths){
+      const filename=`${slot.id}-${observation.sourceSha256.slice(0,12)}-${width}.webp`,height=Math.round(width/1.5),output=path.join(stage,filename)
+      if(await exists(path.join(photos,filename))||await exists(output))throw Error('Refusing to overwrite '+filename)
+      try{await sharp(buffer).rotate().resize(width,height,{fit:'cover',withoutEnlargement:true}).webp({quality:82}).toFile(output)}catch(error){throw Error('Conversion failed: '+error.message)}
+      const variant={src:'',file:filename,width,height};await validateVariant(output,variant);variants.push(variant)
+    }
+
+    let archive=input
+    if(!input.startsWith(path.resolve(originals)+path.sep)){
+      archive=path.join(originals,file)
+      if(await exists(archive))archive=path.join(originals,`${path.parse(file).name}-${observation.sourceSha256.slice(0,12)}${path.extname(file)}`)
+      if(await exists(archive))throw Error('Original archive collision; source remains in place')
+    }
+    const checkedAt=new Date().toISOString().slice(0,10),changes=[row.changes,'Orientation normalized; centre crop3:2; resize; WebP quality82; EXIF/GPS stripped.'].filter(Boolean).join(' ')
+    const retainedVariants=[...(previous.retainedVariants??[]),...previous.variants.map(({file,width,height})=>({file,width,height}))]
+      .filter((variant,index,all)=>all.findIndex(item=>item.file===variant.file)===index)
+    const candidate={...manifest,[slotId]:{slotId,file:row.file,kind:row.kind,author:row.author,license:row.license,sourceUrl:row.source_url,alt:altFor(row,slot),checkedAt,changes,
+      verification:isPartialDemo(row)?'owner statement; academic-demo partial rights; exact depiction not independently verified':'owner declaration; rights and exact location not independently verified',
+      rightsStatus:row.rights_status||undefined,sourcePlatform:row.source_platform||undefined,intendedScope:row.intended_scope||undefined,
+      intakeVersion:2,sourceSha256:observation.sourceSha256,originalFile:relative(root,archive),provenance:observation,provenanceNote:row.provenance_note??'',variants,retainedVariants,credit:requiredCredit(row,slot,checkedAt,changes)}}
+    const stagedFiles=new Map(variants.map(variant=>[variant.file,path.join(stage,variant.file)]))
+    const finalChecks=await check(candidate,credits,{stagedFiles})
+    if(finalChecks.errors.length)throw Error(finalChecks.errors.join('\n'))
+    await fs.writeFile(tempManifest,renderManifest(candidate),{flag:'wx'})
+    const handle=await fs.open(tempManifest,'r+');try{await handle.sync()}finally{await handle.close()}
+    if(sha256(await fs.readFile(input))!==observation.sourceSha256)throw Error('Source changed during replacement: '+relative(root,input))
+    if(archive!==input){await fs.link(input,archive);ownedArchives.push(archive)}
+    for(const variant of variants){const destination=path.join(photos,variant.file);await fs.link(path.join(stage,variant.file),destination);ownedOutputs.push(destination)}
+    await fs.rename(tempManifest,manifestPath);committed=true;Object.assign(manifest,candidate)
+    report.replaced.push({file:row.file,slot:slot.id,widths:variants.map(variant=>variant.width),sourceSha256:observation.sourceSha256,original:relative(root,archive),retainedVariants:retainedVariants.map(variant=>variant.file)})
+    if(input.startsWith(path.resolve(inbox)+path.sep))await fs.unlink(input).catch(error=>report.warnings.push(file+': committed; original also retained in inbox: '+error.message))
+  }catch(error){report.errors.push({file,error:error.message})}
   finally{
     if(!committed){for(const file of [...ownedOutputs,...ownedArchives])await fs.unlink(file);await fs.unlink(tempManifest).catch(error=>{if(error.code!=='ENOENT')throw error})}
     await removeOwnStage(stage)

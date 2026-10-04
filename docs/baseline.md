@@ -1,6 +1,15 @@
 # Phase 0 baseline — Sunny Beach & Beyond
 
-Latest checkpoint: [Compact Discover detail motion](#compact-discover-detail-motion---2026-10-04).
+Latest checkpoint: [Funny Pub media replacement](#funny-pub-media-replacement---2026-10-04).
+
+## Funny Pub media replacement — 2026-10-04
+
+- Started from a clean `redesign-phase3` worktree at `7f31cfc13b4aceb1e8c5eb83bf8789335f5e55d5`. The owner-supplied `media-src/originals/venue-funny-pub.jpg` is 1920×1330, 841,651 bytes and SHA-256 `5783b67588791cfefdc6df7fe9ca9501a9a7aeae3be98468ee7adf14fdbd54eb`. The existing `venue-the-funny-pub` photoSlot and credits row were retained; its partial Pexels academic-demo status, unknown author/source URL and existing BG/EN alt wording remain unchanged.
+- Supported command: `npm.cmd run media:sync -- --replace venue-the-funny-pub --source media-src/originals/venue-funny-pub.jpg`. It requires an explicit published slot and a source under `media-src/inbox` or `media-src/originals`, then runs the existing credit, eligibility, provenance, conversion and complete-manifest checks. Source bytes are rechecked before the atomic manifest update. New outputs use the source hash; prior variants remain intact and are recorded as validated `retainedVariants`. Ordinary intake still holds attempts to overwrite a published slot.
+- Published variants: `venue-the-funny-pub-5783b6758879-640.webp`, `-960.webp`, `-1280.webp` and `-1600.webp`. The prior four `b4be1c47444a` variants remain byte-identical. Every other manifest record and existing published photo remained unchanged; no credit, UI, venue data, photoSlot, copy, alt, label, map, layout, dependency or unrelated image changed.
+- Temporary fixtures passed **14/14** checks: successful replacement; complete provenance/new hash and retained-old-variant validation; default media check; a corrupt but metadata-readable PNG caused a real Sharp conversion failure while the manifest, source and output set stayed unchanged; ordinary sync retained its published-slot HOLD; manifest and all pre-existing images were restored byte-for-byte; no transaction files remained. Fixtures and the temporary test helper were removed before the real operation.
+- Final `npm.cmd run media:check`, `npm.cmd run build`, `npm.cmd run lint` and `git diff --check` exited **0**. Media check reports 15 published slots and 45 validated assets (41 current plus four retained Funny Pub variants). Production Chrome checks passed in BG/EN at 390 and 1440 px: Night contained two cards; The Funny Pub loaded a `5783b6758879` derivative; Bedroom Beach Club retained its `a284a084f252` derivative; both preserved their localized illustrative labels, alt text, venue-type labels and one Maps action; no horizontal overflow. One mobile BG and one desktop EN temporary capture were visually inspected and not committed.
+- Unmeasured: physical mobile hardware, Safari/Firefox, screen-reader speech, zoom, field/deployed delivery and publication rights. `media:check` validates the provenance record structure and asset integrity; it does not clear the partial-rights record or legacy provenance blockers. No push or deployment.
 
 ## Plan photographic presentation — 2026-10-04
 

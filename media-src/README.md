@@ -10,6 +10,16 @@ No image rights are granted by dropping a file here. Public release still requir
 
 Generated TS imports in `src/data/mediaManifest.generated.ts` and derivatives in `src/assets/photos/` are committed with this CSV. Never hand-edit the manifest. Original uploads stay ignored/local; back them up separately. Credit defaults use the record title for actual media, with explicit regional/illustrative context for those kinds; override both alt fields with accurate visual descriptions. CC attribution includes title, author, source, license link and edits. License version/link may be specified in changes (e.g. `CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/`). Converted files keep the declared license; the pipeline does not relicense them.
 
+## Explicit replacement of a published slot
+
+After the owner approves one specific published slot and source, run:
+
+```powershell
+npm.cmd run media:sync -- --replace <slot-id> --source <media-src/inbox-or-originals/path>
+```
+
+Both flags are required. The slot must already be published, the source must be inside `media-src/inbox/` or `media-src/originals/`, and its credits must resolve to that exact slot. Replacement runs the normal credits, provenance, AI declaration, conversion and complete-manifest checks. New hash-named variants and a temporary manifest are prepared before publication; source bytes are rechecked immediately before the atomic manifest change. A failed conversion or validation leaves the previous manifest and outputs in place and removes only transaction-owned temporary/new files. Previous variants remain on disk and are recorded as validated `retainedVariants`; ordinary `media:sync` continues to hold accidental attempts to overwrite a published slot.
+
 ## Academic-demo partial-rights intake (2026-10-02)
 
 The extended CSV columns are `slot_id,rights_status,source_platform,intended_scope`. They are optional for standard intake. The only accepted partial-rights combination is an owner-authorized academic-demo record with all of these exact conditions: `kind=illustrative`, `author=unknown`, `license=Pexels License`, blank `source_url`, an existing explicit `slot_id`, `rights_status=partial`, `source_platform=Pexels`, `intended_scope=academic demo`, BG/EN alt text and a provenance note. This path records uncertainty; it does not fabricate attribution or clear publication rights.
