@@ -1,0 +1,464 @@
+{
+  "checkedAt": "2026-10-04T10:18:42.871Z",
+  "settings": {
+    "preview": "http://127.0.0.1:4173",
+    "widths": [
+      390,
+      1440
+    ],
+    "height": 900,
+    "dpr": 1,
+    "throttling": "none"
+  },
+  "checks": [
+    {
+      "name": "bg/390/beach-central shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central close receives focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central close returns image",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier close receives focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier close returns image",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/390/place-pier close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs close receives focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs illustrative label clears locality",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs close returns image",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central close receives focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central close returns image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier close receives focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier close returns image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/place-pier close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs close receives focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs illustrative label clears locality",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs close returns image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central close receives focus",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central close returns image",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier close receives focus",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier close returns image",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/390/place-pier close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs close receives focus",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs illustrative label clears locality",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs close returns image",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central close receives focus",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central close returns image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier close receives focus",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier close returns image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/1440/place-pier close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs shared photo opens in compact modal",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs close and Plan visible over photo",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs close receives focus",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs opening settles and cleans temporary layer",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs illustrative label clears locality",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs close returns image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs return targets current card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs close restores focus, scroll, URL and image",
+      "pass": true
+    },
+    {
+      "name": "early Escape cancels opening and restores source",
+      "pass": true
+    },
+    {
+      "name": "rapid reopen works",
+      "pass": true
+    },
+    {
+      "name": "direct URL uses local reveal",
+      "pass": true
+    },
+    {
+      "name": "refresh of direct detail retains local reveal",
+      "pass": true
+    },
+    {
+      "name": "direct close removes detail without a dangling entry",
+      "pass": true
+    },
+    {
+      "name": "Commons author/license/source credit remains visible",
+      "pass": true
+    },
+    {
+      "name": "browser Back closes compact detail",
+      "pass": true
+    },
+    {
+      "name": "browser Forward reopens with local reveal",
+      "pass": true
+    },
+    {
+      "name": "outside-to-inside drag does not close",
+      "pass": true
+    },
+    {
+      "name": "guarded backdrop activation closes",
+      "pass": true
+    },
+    {
+      "name": "live reduced motion settles opening",
+      "pass": true
+    },
+    {
+      "name": "reduced motion opens without animation",
+      "pass": true
+    },
+    {
+      "name": "reduced motion closes immediately",
+      "pass": true
+    },
+    {
+      "name": "opening while card entrance runs uses current source",
+      "pass": true
+    },
+    {
+      "name": "resize cancels temporary opening layer",
+      "pass": true
+    },
+    {
+      "name": "missing source uses local reveal",
+      "pass": true
+    },
+    {
+      "name": "photo-less placeholder remains visible in synthetic fixture",
+      "pass": true
+    },
+    {
+      "name": "missing source closes with local fade",
+      "pass": true
+    },
+    {
+      "name": "short mobile viewport keeps controls within screen",
+      "pass": true
+    },
+    {
+      "name": "large area composition and Astra unchanged",
+      "pass": true
+    },
+    {
+      "name": "offscreen card uses close fade without forced target",
+      "pass": true
+    },
+    {
+      "name": "Plan navigation does not wait for closing travel",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "docs/creative-pass/compact-detail-settled-bg-390.jpg",
+    "docs/creative-pass/compact-detail-opening-en-1440.jpg",
+    "docs/creative-pass/compact-detail-closing-en-1440.jpg",
+    "docs/creative-pass/compact-detail-evening-en-1440.jpg"
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "passed": 110,
+  "failed": 0
+}

@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-04)
 
+## Latest task: compact Discover detail motion - 2026-10-04
+
+- Started clean at `3fb2f83` on `redesign-phase3`. Compact beach/place/evening details now read as expanded photo cards: existing locality and one X/mobile-back control sit over the image, which has more room; cream copy and the unchanged Plan link sit below. The illustrative-image label and Commons credits remain visible. Four large area dialogs and their Astra transition are unchanged.
+- A loaded, matching card photo travels in the native dialog top layer for 500 ms and hands off by 550 ms; close returns it to the card's current visible image bounds in 320 ms. Direct, missing/offscreen, mismatched or unready images use local reveal/fade; reduced motion is immediate. Temporary layers clean up on interruption. [Baseline, exact files, four inspected captures and limits](baseline.md#compact-discover-detail-motion---2026-10-04); [110/110 focused production Chrome checks](creative-pass/compact-detail-motion-verification.json) via [harness](creative-pass/verify-compact-detail-motion.mjs), BG/EN 390/1440. Build, lint and whitespace diff checks exit 0. One local commit, no push, deployment, dependency, media or data change.
+- Current compact records all have photos; photo-less appearance was checked with a synthetic DOM fixture. Slow-network image failure, physical touch, screen-reader speech, zoom, other browsers and deployed behavior remain unmeasured. Publication-rights blockers persist.
+
 ## Latest task: Discover category and result polish - 2026-10-04
 
 - Started clean at `23af9b3` on `redesign-phase3`. Discover's selected view now changes immediately to navy/cream while the gold edge settles over 180 ms. Evening results use a continuous navy surface and dark icon placeholders. The whole-grid fade is removed; only viewport-visible cards enter with a 270 ms / 45 ms stagger capped at 405 ms overall. Area cards pause at their actual position before the existing Astra photo capture; no dialog/history/media source was redesigned.

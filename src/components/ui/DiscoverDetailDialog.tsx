@@ -11,6 +11,7 @@ import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
 import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpening'
+import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetailMotion'
 import './DiscoverDetailDialog.css'
 
 type Props = { entry: DiscoverEntry | null; view: DiscoverView; onClose: () => void; onPlanNavigate: (to: string, focusId?: string) => void; trigger: RefObject<HTMLElement | null>; photoOriginRef: RefObject<AreaPhotoOrigin | null> }
@@ -71,6 +72,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
     let cancelled = false
     const controls: ReturnType<typeof animate>[] = []
     let stopOpening: (() => void) | undefined
+    let stopClosing: (() => void) | undefined
     const restoreFocus = () => {
       if (trigger.current?.isConnected) trigger.current.focus({ preventScroll: true })
       else if (visibleEntry) document.getElementById(`guide-trigger-${visibleEntry.id}`)?.focus({ preventScroll: true })
@@ -90,7 +92,6 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         dialog.querySelector('.discover-dialog__content')?.scrollTo(0, 0)
         dialog.querySelector('.discover-dialog__copy')?.scrollTo(0, 0)
       }
-      const desktop = window.matchMedia('(min-width: 1024px)').matches
       if (reducedMotion || entry.areaStory || !fresh) {
         const panel = dialog.querySelector<HTMLElement>('.discover-dialog__panel')
         const backdrop = dialog.querySelector<HTMLElement>('.discover-dialog__backdrop')
@@ -98,10 +99,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         if (backdrop) backdrop.style.opacity = '1'
         if (entry.areaStory && fresh && !reducedMotion) stopOpening = openAreaDetail(dialog, photoOriginRef.current)
       } else {
-        controls.push(animate('.discover-dialog__backdrop', { opacity: [0, 1] }, { duration: .16 }))
-        controls.push(animate('.discover-dialog__panel', {
-          opacity: [0, 1], x: [desktop ? 32 : 0, 0], y: [desktop ? 0 : 12, 0],
-        }, { duration: .22, ease: [.22, 1, .36, 1] }))
+        stopOpening = openCompactDetail(dialog, photoOriginRef.current)
       }
       photoOriginRef.current = null
     } else if (dialog.open) {
@@ -109,16 +107,20 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
       closing.current = true
       backdropDown.current = null
       if (reducedMotion) { dialog.close(); restoreFocus(); return }
-      const close = async () => {
-        controls.push(animate('.discover-dialog__backdrop', { opacity: 0 }, { duration: .16 }))
-        const exit = animate('.discover-dialog__panel', { opacity: 0, x: 16 }, { duration: .16 })
-        controls.push(exit)
-        await exit
-        if (!cancelled) { dialog.close(); restoreFocus() }
+      if (visibleEntry && !visibleEntry.areaStory) {
+        stopClosing = closeCompactDetail(dialog, trigger.current, () => { if (!cancelled) { dialog.close(); restoreFocus() } })
+      } else {
+        const close = async () => {
+          controls.push(animate('.discover-dialog__backdrop', { opacity: 0 }, { duration: .16 }))
+          const exit = animate('.discover-dialog__panel', { opacity: 0, x: 16 }, { duration: .16 })
+          controls.push(exit)
+          await exit
+          if (!cancelled) { dialog.close(); restoreFocus() }
+        }
+        void close()
       }
-      void close()
     }
-    return () => { cancelled = true; stopOpening?.(); controls.forEach(control => control.stop()) }
+    return () => { cancelled = true; stopOpening?.(); stopClosing?.(); controls.forEach(control => control.stop()) }
   }, [entry, reducedMotion, animate, scope, trigger, photoOriginRef, visibleEntry, language])
 
   const media = visibleEntry ? mediaForEntry(visibleEntry) : null
@@ -170,7 +172,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         </div>
         <div className="discover-dialog__content">
         {visibleEntry && <figure className="discover-dialog__media">
-          <MediaSlot media={media} subject={subjectForEntry(visibleEntry)} slotId={slotIdForEntry(visibleEntry)} animateLoad={!visibleEntry.areaStory} sizes="(min-width: 768px) 620px, calc(100vw - 32px)" />
+          <MediaSlot media={media} subject={subjectForEntry(visibleEntry)} slotId={slotIdForEntry(visibleEntry)} animateLoad={false} sizes="(min-width: 768px) 620px, calc(100vw - 32px)" />
           {media?.credit && <figcaption className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a><span>{text('discover.photoEdited')}</span></figcaption>}
         </figure>}
         <div className="discover-dialog__copy">

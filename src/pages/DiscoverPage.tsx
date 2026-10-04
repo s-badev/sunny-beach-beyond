@@ -13,6 +13,7 @@ import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readArea
 import { areaMedia, rhythmMedia } from './guideMedia'
 import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
 import { captureAreaPhoto, type AreaPhotoOrigin } from '../motion/areaDetailOpening'
+import { captureCompactPhoto } from '../motion/compactDetailMotion'
 import './GuidePages.css'
 import './DiscoverPage.css'
 
@@ -211,9 +212,9 @@ export function DiscoverPage() {
               onClick={event => {
                 triggerRef.current = event.currentTarget
                 const openingAnimation = resultAnimations.current.get(event.currentTarget)
-                if (entry.areaStory) openingAnimation?.pause()
-                cancelResultAnimations(entry.areaStory ? event.currentTarget : undefined)
-                photoOriginRef.current = entry.areaStory ? captureAreaPhoto(event.currentTarget) : null
+                openingAnimation?.pause()
+                cancelResultAnimations(event.currentTarget)
+                photoOriginRef.current = entry.areaStory ? captureAreaPhoto(event.currentTarget) : captureCompactPhoto(event.currentTarget)
                 if (!photoOriginRef.current && openingAnimation) cancelResultAnimations()
                 pushedDetail.current = entry.id
                 const next = new URLSearchParams(searchParams)
