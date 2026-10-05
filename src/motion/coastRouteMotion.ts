@@ -1,11 +1,11 @@
 import { clamp01, onScrollFrame, stickyProgress, stickyScrollTarget } from './scrollFrame'
-import { prefersReducedMotion, sceneQueries, type SceneMode } from './sceneMode'
+import { prefersReducedMotion, type SceneMode } from './sceneMode'
 
 type CoastRouteOptions = {
   mode: SceneMode
   root: HTMLElement
-  track: HTMLElement
-  stage: HTMLElement
+  track: HTMLElement | null
+  stage: HTMLElement | null
   map: HTMLElement
   steps: number
   onActive: (index: number) => void
@@ -13,73 +13,77 @@ type CoastRouteOptions = {
 
 export type CoastRouteController = { select: (index: number) => void; destroy: () => void }
 
-// Share of each pinned step that holds still before the line draws onward.
-const HOLD = .08
-// Pinned selection lands just inside its step so the line has arrived.
-const LANDING = .04
+// One progress for the pinned scene: k runs 0 → 3.6 over the sticky track.
+// Area i is held for k ∈ [i, i + .6]; the hand-over to i + 1 takes k ∈ [i + .6, i + 1].
+// CSS derives route, photograph, name, group, map point, compass and light from --k.
+export const K_MAX = 3.6
+const HANDOVER = .4
+// Selecting an area scrolls to the middle of its hold.
+const HOLD_MIDDLE = .3
+
+// Local hand-over progress into area i (0 before, 1 once it has arrived).
+const arrival = (k: number, i: number) => clamp01((k - (i - HANDOVER)) / HANDOVER)
+// The active area (for React: inert groups, aria-current) changes at each hand-over midpoint.
+const activeAt = (k: number, steps: number) => { let index = 0; for (let i = 1; i < steps; i++) if (arrival(k, i) >= .5) index = i; return index }
 
 export function startCoastRoute({ mode, root, track, stage, map, steps, onActive }: CoastRouteOptions): CoastRouteController {
-  const segments = [...root.querySelectorAll<SVGPathElement>('[data-route-segment]')]
-  const panels = [...root.querySelectorAll<HTMLElement>('[data-area-panel]')]
-  if (panels.length !== steps || segments.length !== steps - 1) throw new Error('Coast route markup is incomplete')
+  const segments = [...map.querySelectorAll<SVGPathElement>('[data-route-segment]')]
+  if (segments.length !== steps - 1) throw new Error('Coast route markup is incomplete')
+  const chapters = [...root.querySelectorAll<HTMLElement>('[data-chapter]')]
+  if (mode !== 'pinned' && chapters.length !== steps) throw new Error('Coast route chapters are incomplete')
+  if (mode === 'pinned' && (!track || !stage)) throw new Error('Coast route stage is missing')
 
   const cleanups: (() => void)[] = []
   let active = -1
-  // While a map selection scrolls, the selected area stays displayed so
-  // intermediate areas do not flash past; any user scroll input releases it.
+  // While a map selection scrolls, the selected area stays displayed so intermediate areas
+  // do not flash past; any user scroll input releases it. The latest selection wins.
   let lock: { index: number; y: number } | null = null
   let idle = 0
-
-  const setActive = (index: number) => {
-    if (index === active) return
-    active = index
-    onActive(index)
-  }
+  const setActive = (index: number) => { if (index !== active) { active = index; onActive(index) } }
   const release = () => { lock = null; clearTimeout(idle) }
   const holdLock = () => { clearTimeout(idle); idle = window.setTimeout(() => { release(); read() }, 250) }
   const setSegment = (segment: SVGPathElement, visible: number) => { segment.style.strokeDashoffset = String(1 - clamp01(visible)) }
   const headerBottom = () => document.querySelector('.coast-nav')?.getBoundingClientRect().bottom ?? 0
-  const tabletSticky = () => window.matchMedia(sceneQueries.tabletSticky).matches
 
   let read = () => {}
-
-  if (mode === 'pinned') {
+  if (mode === 'pinned' && track && stage) {
     read = () => {
-      const progress = stickyProgress(track, stage)
-      segments.forEach((segment, index) => setSegment(segment, (progress - (index / steps + HOLD)) / (1 / steps - HOLD)))
-      root.style.setProperty('--route-progress', progress.toFixed(4))
+      const k = stickyProgress(track, stage) * K_MAX
+      stage.style.setProperty('--k', k.toFixed(4))
+      segments.forEach((segment, index) => setSegment(segment, arrival(k, index + 1)))
       if (lock) {
         if (Math.abs(window.scrollY - lock.y) < 2) release()
         else return setActive(lock.index)
       }
-      setActive(Math.min(steps - 1, Math.floor(progress * steps)))
+      setActive(activeAt(k, steps))
     }
   } else if (mode === 'flow') {
-    let revealed = false
+    // The whole connection draws once when the overview map is seen; each chapter enters once.
     const reveal = new IntersectionObserver(entries => {
       if (!entries.some(entry => entry.isIntersecting)) return
-      revealed = true
       reveal.disconnect()
-      read()
+      root.dataset.routeDrawn = 'true'
+      segments.forEach(segment => setSegment(segment, 1))
     }, { threshold: .35 })
     reveal.observe(map)
-    cleanups.push(() => reveal.disconnect())
+    const enter = new IntersectionObserver(entries => {
+      for (const entry of entries) if (entry.isIntersecting) { (entry.target as HTMLElement).dataset.entered = 'true'; enter.unobserve(entry.target) }
+    }, { rootMargin: '0px 0px -15% 0px' })
+    chapters.forEach(chapter => enter.observe(chapter))
+    cleanups.push(() => { reveal.disconnect(); enter.disconnect() })
     read = () => {
-      const sticky = tabletSticky()
-      root.dataset.routeReveal = sticky ? 'follow' : 'once'
-      const line = sticky ? map.getBoundingClientRect().bottom : headerBottom()
-      const reference = line + (window.innerHeight - line) * .35
+      const reference = headerBottom() + (window.innerHeight - headerBottom()) * .35
       let current = 0
-      panels.forEach((panel, index) => { if (panel.getBoundingClientRect().top <= reference) current = index })
+      chapters.forEach((chapter, index) => { if (chapter.getBoundingClientRect().top <= reference) current = index })
       if (lock) {
         if (Math.abs(window.scrollY - lock.y) < 2) release()
         else current = lock.index
       }
-      // A sticky map follows the visible panel; otherwise the whole connection
-      // draws once when the overview map enters the viewport.
-      segments.forEach((segment, index) => setSegment(segment, sticky ? Number(index < current) : Number(revealed)))
       setActive(current)
     }
+  } else {
+    // Static: the complete, motionless scene.
+    segments.forEach(segment => setSegment(segment, 1))
   }
 
   if (mode !== 'static') {
@@ -96,14 +100,14 @@ export function startCoastRoute({ mode, root, track, stage, map, steps, onActive
     const target = Math.max(0, Math.min(steps - 1, index))
     const behavior: ScrollBehavior = prefersReducedMotion() ? 'instant' : 'smooth'
     let y: number
-    if (mode === 'pinned') {
-      y = stickyScrollTarget(track, stage, target / steps + LANDING)
+    if (mode === 'pinned' && track && stage) {
+      y = stickyScrollTarget(track, stage, (target + HOLD_MIDDLE) / K_MAX)
     } else {
-      const sticky = mode === 'flow' && tabletSticky()
-      const clearance = sticky ? map.getBoundingClientRect().bottom : headerBottom()
-      y = panels[target].getBoundingClientRect().top + window.scrollY - clearance - 16
-      // When the map scrolls away, continue keyboard navigation from the panel.
-      if (!sticky) panels[target].querySelector<HTMLElement>('[data-panel-heading]')?.focus({ preventScroll: true })
+      const chapter = chapters[target]
+      y = chapter.getBoundingClientRect().top + window.scrollY - headerBottom() - 16
+      // The overview map scrolls away: keyboard navigation continues from the chosen chapter.
+      chapter.querySelector<HTMLElement>('[data-chapter-heading]')?.focus({ preventScroll: true })
+      chapter.dataset.entered = 'true'
     }
     y = Math.max(0, Math.min(y, document.documentElement.scrollHeight - window.innerHeight))
     if (mode !== 'static') { lock = { index: target, y }; holdLock() }
@@ -117,8 +121,8 @@ export function startCoastRoute({ mode, root, track, stage, map, steps, onActive
       release()
       cleanups.forEach(cleanup => cleanup())
       segments.forEach(segment => segment.style.removeProperty('stroke-dashoffset'))
-      root.style.removeProperty('--route-progress')
-      delete root.dataset.routeReveal
+      stage?.style.removeProperty('--k')
+      delete root.dataset.routeDrawn
     },
   }
 }

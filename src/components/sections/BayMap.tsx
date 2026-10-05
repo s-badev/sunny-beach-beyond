@@ -19,6 +19,9 @@ type BayMapProps = {
   selectOnArrow: boolean
   onSelect: (index: number) => void
   mapRef?: Ref<HTMLDivElement>
+  // 'field': the homepage scene's light-field presentation (line art on the shared light;
+  // the compass moves to the scene legend). Geometry and interaction are identical.
+  variant?: 'panel' | 'field'
 }
 
 // One local frame for coastline, relief, connection and location anchors,
@@ -69,7 +72,7 @@ const height = frame.height
 // HTML overlays use the same frame as the drawing, so anchors stay on their shapes.
 const place = (x: number, y: number) => ({ left: `${(x - frame.x) / width * 100}%`, top: `${(y - frame.y) / height * 100}%` })
 
-export function BayMap({ points, active, selectOnArrow, onSelect, mapRef }: BayMapProps) {
+export function BayMap({ points, active, selectOnArrow, onSelect, mapRef, variant = 'panel' }: BayMapProps) {
   const text = useCopy()
   const id = useId()
   const buttons = useRef<(HTMLButtonElement | null)[]>([])
@@ -88,7 +91,7 @@ export function BayMap({ points, active, selectOnArrow, onSelect, mapRef }: BayM
   }
 
   return (
-    <div ref={mapRef} className="bay-map" role="group" aria-label={text('chapters.mapLabel')} aria-describedby={descriptionId} data-bay-map data-no-translate>
+    <div ref={mapRef} className={variant === 'field' ? 'bay-map bay-map--field' : 'bay-map'} role="group" aria-label={text('chapters.mapLabel')} aria-describedby={descriptionId} data-bay-map data-no-translate>
       <p id={descriptionId} className="bay-map__description">{text('chapters.mapDescription')}</p>
       <svg className="bay-map__drawing" viewBox={`${frame.x} ${frame.y} ${width} ${height}`} aria-hidden="true" focusable="false">
         <defs>

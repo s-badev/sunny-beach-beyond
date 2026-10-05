@@ -1,4 +1,12 @@
 .coast-home {
+  /* The day's light, homepage only, mixed from existing tokens (no new token): noon → warm
+     afternoon → sunset → a twilight-blue dusk (still light enough for navy text), then a deep
+     twilight for the Nessebar pause before the navy night. */
+  --light-noon: var(--cream-100);
+  --light-afternoon: color-mix(in srgb, var(--cream-100) 82%, var(--gold-500));
+  --light-sunset: color-mix(in srgb, var(--cream-100) 74%, var(--terracotta));
+  --light-dusk: color-mix(in srgb, color-mix(in srgb, var(--white) 45%, var(--sea-mist)) 88%, color-mix(in srgb, var(--navy-800) 55%, var(--terracotta)));
+  --light-twilight: color-mix(in srgb, var(--navy-800) 62%, color-mix(in srgb, var(--sea-mist) 60%, var(--terracotta)));
   --home-dusk: color-mix(in srgb, var(--cream-100) 58%, var(--sea-mist));
   --home-scene-edge: var(--cream-50);
   background: var(--cream-50);

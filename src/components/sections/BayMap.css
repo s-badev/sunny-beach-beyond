@@ -187,3 +187,50 @@
 @media (prefers-reduced-motion: reduce) {
   .bay-map__point[data-active="true"] .bay-map__dot::after { display: none; }
 }
+
+/* ---------- Field presentation (homepage coast scene) ----------
+   The same drawing as line art on the scene's shared light field: no box, navy lines,
+   the gold route. The compass is shown in the scene legend instead. */
+.bay-map--field {
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.bay-map--field .bay-map__drawing { overflow: visible; }
+.bay-map--field .bay-map__sea { fill: transparent; }
+.bay-map--field .bay-map__land { fill: color-mix(in srgb, var(--navy-950) 8%, transparent); }
+.bay-map--field .bay-map__coast { stroke: var(--navy-950); stroke-width: 1.6; }
+.bay-map--field .bay-map__ridge { stroke: color-mix(in srgb, var(--navy-950) 24%, transparent); stroke-dasharray: none; stroke-width: 1; }
+.bay-map--field .bay-map__depth { stroke: color-mix(in srgb, var(--navy-950) 20%, transparent); stroke-dasharray: 2 6; stroke-width: 1; }
+.bay-map--field .bay-map__sand { stroke: var(--gold-500); stroke-width: 5; }
+.bay-map--field .bay-map__marina { stroke: var(--navy-950); stroke-width: 1.4; }
+.bay-map--field .bay-map__compass { display: none; }
+.bay-map--field .bay-map__route-ghost { stroke: color-mix(in srgb, var(--navy-950) 24%, transparent); stroke-dasharray: 5 7; stroke-width: 1.6; }
+.bay-map--field .bay-map__route { stroke: var(--gold-700); stroke-width: 3; stroke-dasharray: 8 7; }
+.bay-map--field mask path { stroke-width: 14; }
+.bay-map--field .bay-map__region { color: var(--navy-950); }
+.bay-map--field .bay-map__point { color: var(--navy-950); }
+.bay-map--field .bay-map__label,
+.bay-map--field .bay-map__point[data-active="true"] .bay-map__label {
+  border: 0;
+  border-radius: 0;
+  padding: 2px 0;
+  background: transparent;
+  font-size: .875rem;
+  font-weight: 600;
+}
+.bay-map--field .bay-map__point:hover .bay-map__label,
+.bay-map--field .bay-map__point[data-active="true"] .bay-map__label {
+  text-decoration: underline;
+  text-decoration-color: var(--gold-700);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.bay-map--field .bay-map__dot {
+  border-color: var(--navy-950);
+  background: var(--scene-light, var(--cream-50));
+}
+.bay-map--field .bay-map__point[data-active="true"] .bay-map__dot { background: var(--gold-700); }
+.bay-map--field .bay-map__point[data-active="true"] .bay-map__dot::after { border-color: var(--gold-700); }
+.bay-map--field .bay-map__point:focus-visible { outline-color: var(--navy-950); }

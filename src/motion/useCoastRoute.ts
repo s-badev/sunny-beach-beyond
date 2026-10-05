@@ -10,8 +10,8 @@ type CoastRouteRefs = {
 }
 
 // Scoped scene lifecycle: one controller per mode, destroyed on breakpoint,
-// reduced-motion or route changes (StrictMode's double mount included).
-export function useCoastRoute(refs: CoastRouteRefs, steps: number, onActive: (index: number) => void) {
+// reduced-motion, language or route changes (StrictMode's double mount included).
+export function useCoastRoute(refs: CoastRouteRefs, steps: number, onActive: (index: number) => void, language: string) {
   const preferred = useSceneMode()
   const [failed, setFailed] = useState<SceneMode | null>(null)
   const mode: SceneMode = failed === preferred ? 'static' : preferred
@@ -21,7 +21,7 @@ export function useCoastRoute(refs: CoastRouteRefs, steps: number, onActive: (in
 
   useLayoutEffect(() => {
     const { root, track, stage, map } = refs
-    if (!root.current || !track.current || !stage.current || !map.current) return
+    if (!root.current || !map.current) return
     let instance: CoastRouteController
     try {
       instance = startCoastRoute({ mode, root: root.current, track: track.current, stage: stage.current, map: map.current, steps, onActive: index => latest.current(index) })
@@ -33,11 +33,11 @@ export function useCoastRoute(refs: CoastRouteRefs, steps: number, onActive: (in
     }
     controller.current = instance
     return () => { instance.destroy(); controller.current = null }
-  }, [mode, refs, steps])
+  }, [mode, refs, steps, language])
 
   const select = useCallback((index: number) => {
     if (controller.current) return controller.current.select(index)
-    refs.root.current?.querySelectorAll<HTMLElement>('[data-area-panel]')[index]?.scrollIntoView({ block: 'start' })
+    refs.root.current?.querySelectorAll<HTMLElement>('[data-chapter]')[index]?.scrollIntoView({ block: 'start' })
     latest.current(index)
   }, [refs])
 
