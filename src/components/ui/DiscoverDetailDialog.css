@@ -41,6 +41,8 @@
 .discover-dialog[data-area-opening="travel"] .discover-dialog__media .media-slot__placeholder { visibility: hidden; }
 .discover-dialog__flight { position: absolute; z-index: 2; overflow: hidden; pointer-events: none; }
 .discover-dialog__flight > img { display: block; width: 100%; height: 100%; object-fit: cover; transition: none; }
+.discover-dialog__media .media-slot[data-compact-stand-in] { background: var(--compact-stand-in) var(--compact-stand-in-position, 50% 50%) / cover no-repeat var(--cream-100); }
+.discover-dialog__media .media-slot[data-compact-stand-in] .media-slot__placeholder { visibility: hidden; }
 .discover-dialog__compact-flight { position: absolute; z-index: 2; overflow: hidden; pointer-events: none; }
 .discover-dialog__compact-flight > img { display: block; width: 100%; height: 100%; object-fit: cover; transition: none; }
 @media (min-width: 1024px) { .discover-dialog__panel { width: min(620px, 100%); } }
