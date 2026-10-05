@@ -1,5 +1,29 @@
 # Handoff — redesign-phase3 (updated 2026-10-05)
 
+## Latest task: coast title and evening-boundary continuity - 2026-10-05
+
+- **Start and reference.** Started clean at `5aa788e`. The reference was the owner's 28.67 s Bandicam desktop recording, read with headless Chrome and not copied; its frames are in `creative-pass/coast-continuity/owner-recording-*.jpg`.
+- **Causes.**
+  - The area names slid through an `overflow: clip` mask scrubbed by scroll, so the mask edge cut the letters (72/126 sampled positions).
+  - The type-only pause was a 90svh block around about 220 px of text.
+  - The pause ended in pure navy right above the night photo's own top fade, which made a dark stripe and a straight edge.
+- **Fix (CSS only).**
+  - Names now change as whole words: fade plus a 12–20 px rise, still driven by `--k` and timed with their text groups.
+  - The pause is sized by its content.
+  - The evening slides up under the pause by `--evening-bleed` (260/120 px). Across that overlap the twilight thins out over the photo.
+  - Composition, copy, links, photos and the footer are unchanged.
+- **Results.**
+
+  | Measure | Before | After |
+  | --- | --- | --- |
+  | Clipped title fragments | 72 | 0 |
+  | Pause height | 810 px | 688 px |
+  | Longest flat run | 466 px | 314 px |
+  | Evening text reached | — | 382 px sooner |
+
+  Whole-page regression 494/494. Build, lint and `git diff --check` exit 0. Details are in the [baseline](baseline.md#coast-title-and-evening-boundary-continuity---2026-10-05).
+- **Not verified.** These are scroll-sampled frames; there is no new real-time recording. Devices, other browsers and screen readers remain unmeasured. One local commit; no push or deployment.
+
 ## Latest task: homepage redesign implementation - 2026-10-05
 
 - **Start and status.** Started clean at `4702bd2` on `redesign-phase3`. Implemented the owner-instructed homepage from `HOME-STORYBOARD.md` and the newest prototype `home-r3.html`. That instruction supersedes the storyboard's historical "not approved / no implementation" status; the reconciliation is in baseline, and the storyboard file was not edited. Three local commits:

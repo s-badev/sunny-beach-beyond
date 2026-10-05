@@ -194,11 +194,14 @@
   top: calc(var(--ph) - var(--name) * .74);
 }
 .coast-route__names { display: grid; }
+/* Each name changes as one whole word, never cut by a mask: it fades out (rising 12 px) with its
+   text group, and the next fades in (rising from 20 px) with the next group. --out / --in are
+   eased (smoothstep) shares of the hand-over r, so a pause in scrolling leaves a complete word.
+   Outgoing name: r .20 → .45 (its group is gone by .5); incoming: r .45 → .75 (group .5 → .7). */
 .coast-route__name {
   grid-area: 1 / 1;
-  overflow: clip;
-  padding-bottom: .16em;
-  margin-bottom: -.12em;
+  --out: calc(var(--out-l, 0) * var(--out-l, 0) * (3 - 2 * var(--out-l, 0)));
+  --in: calc(var(--in-l, 1) * var(--in-l, 1) * (3 - 2 * var(--in-l, 1)));
 }
 .coast-route__name h3 {
   margin: 0;
@@ -210,11 +213,14 @@
   letter-spacing: -.01em;
   white-space: nowrap;
 }
-/* Outgoing name leaves its mask for r 0 → .35; incoming rises for r .35 → .8. */
-.coast-route__name[data-i="0"] h3 { transform: translateY(calc(-1 * clamp(0, var(--r1) / .35, 1) * 122%)); }
-.coast-route__name[data-i="1"] h3 { transform: translateY(calc((1 - clamp(0, (var(--r1) - .35) / .45, 1)) * 122% - clamp(0, var(--r2) / .35, 1) * 122%)); }
-.coast-route__name[data-i="2"] h3 { transform: translateY(calc((1 - clamp(0, (var(--r2) - .35) / .45, 1)) * 122% - clamp(0, var(--r3) / .35, 1) * 122%)); }
-.coast-route__name[data-i="3"] h3 { transform: translateY(calc((1 - clamp(0, (var(--r3) - .35) / .45, 1)) * 122%)); }
+.coast-route__name[data-i="0"] { --out-l: clamp(0, (var(--r1) - .2) / .25, 1); }
+.coast-route__name[data-i="1"] { --in-l: clamp(0, (var(--r1) - .45) / .3, 1); --out-l: clamp(0, (var(--r2) - .2) / .25, 1); }
+.coast-route__name[data-i="2"] { --in-l: clamp(0, (var(--r2) - .45) / .3, 1); --out-l: clamp(0, (var(--r3) - .2) / .25, 1); }
+.coast-route__name[data-i="3"] { --in-l: clamp(0, (var(--r3) - .45) / .3, 1); }
+.coast-route__name h3 {
+  opacity: calc(var(--in) * (1 - var(--out)));
+  translate: 0 calc((1 - var(--in)) * 20px - var(--out) * 12px);
+}
 .coast-route__groups {
   display: grid;
   max-width: 540px;

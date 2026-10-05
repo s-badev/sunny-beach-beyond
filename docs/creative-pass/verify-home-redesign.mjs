@@ -10,7 +10,8 @@ import { pathToFileURL } from 'node:url'
 import { browser, sleep } from './browser.mjs'
 
 const root = process.cwd()
-const outDir = path.join(root, 'docs/creative-pass/home-redesign')
+// OUT_DIR keeps a later regression run from overwriting this task's committed evidence.
+const outDir = path.join(root, process.env.OUT_DIR || 'docs/creative-pass/home-redesign')
 const frameDir = process.argv[2] || fs.mkdtempSync(path.join(os.tmpdir(), 'home-redesign-frames-'))
 fs.mkdirSync(outDir, { recursive: true })
 fs.mkdirSync(frameDir, { recursive: true })
@@ -42,7 +43,7 @@ window.__coast = () => {
   const sec = __q('.coast-route'), st = __q('.coast-route__stage');
   const k = st ? parseFloat(getComputedStyle(st).getPropertyValue('--k')) || 0 : null;
   const groups = [...document.querySelectorAll('.coast-route__group')].map(g => ({ op: +getComputedStyle(g).opacity, inert: g.inert }));
-  const names = [...document.querySelectorAll('.coast-route__name')].map(n => { const h = n.querySelector('h3'); return { ty: new DOMMatrix(getComputedStyle(h).transform).m42, h: h.offsetHeight, inert: n.inert, text: h.textContent } });
+  const names = [...document.querySelectorAll('.coast-route__name')].map(n => { const h = n.querySelector('h3'); return { ty: new DOMMatrix(getComputedStyle(h).transform).m42, op: +getComputedStyle(h).opacity, h: h.offsetHeight, inert: n.inert, text: h.textContent } });
   const segs = [...document.querySelectorAll('[data-route-segment]')].map(p => +(p.style.strokeDashoffset || 0));
   const points = [...document.querySelectorAll('.coast-route .bay-map__point')];
   return { mode: sec.dataset.mode, light: sec.dataset.light, k, groups, names, segs, active: points.findIndex(p => p.dataset.active === 'true'), maps: sec.querySelectorAll('.bay-map').length };
@@ -278,7 +279,7 @@ for (const lang of ['en', 'bg']) for (const [w, h] of [[1440, 900], [1920, 1080]
     const s = await evaluate('__coast()')
     const geo = await evaluate(`(() => { const st = __r('.coast-route__stage'), g = __r(document.querySelectorAll('.coast-route__group')[${i}]), n = __r(document.querySelectorAll('.coast-route__name h3')[${i}]), lg = __r('.coast-route__stage .coast-route__legend'), tt = __r('.coast-route__title'), pts = [...document.querySelectorAll('.coast-route .bay-map__point')].map(__r), act = document.querySelectorAll('.coast-route__group')[${i}].querySelector('a');
       return { st, g, n, lg, tt, clipped: g.b > st.b - 4 || n.r > st.r || g.r > st.r, legendHit: __inter(lg, g) + __inter(lg, n) + pts.reduce((a, p) => a + __inter(lg, p), 0), titleHit: pts.reduce((a, p) => a + __inter(tt, p), 0) + __inter(tt, n), action: act.getAttribute('href'), facts: document.querySelectorAll('.coast-route__group')[${i}].querySelectorAll('dl div').length, minFont: Math.min(...[...__q('.coast-route__stage').querySelectorAll('p,dt,dd,a,.bay-map__label')].map(e => parseFloat(getComputedStyle(e).fontSize))) } })()`)
-    const ok = s.active === i && s.light === lights[i] && s.groups.every((g, j) => j === i ? g.op > .99 && !g.inert : g.op < .01 && g.inert) && s.names.every((n, j) => j === i ? Math.abs(n.ty) < 1 : Math.abs(n.ty) >= n.h * .9) && s.segs.every((o, j) => j < i ? o < .001 : o > .999) && s.maps === 1
+    const ok = s.active === i && s.light === lights[i] && s.groups.every((g, j) => j === i ? g.op > .99 && !g.inert : g.op < .01 && g.inert) && s.names.every((n, j) => j === i ? n.op > .99 : n.op < .01) && s.segs.every((o, j) => j < i ? o < .001 : o > .999) && s.maps === 1
     check('coast', `settled ${ids[i]} (${tag}): name, group, light, route, map point`, ok, { k: s.k, active: s.active, light: s.light, groups: s.groups.map(g => g.op.toFixed(2)), segs: s.segs })
     check('coast', `settled ${ids[i]} (${tag}): nothing clipped or overlapping, ≥12 px text`, !geo.clipped && geo.legendHit === 0 && geo.titleHit === 0 && geo.minFont >= 12, { clipped: geo.clipped, legendHit: geo.legendHit, titleHit: geo.titleHit, g: geo.g, st: geo.st, minFont: geo.minFont })
     check('coast', `settled ${ids[i]} (${tag}): Discover action and up to 3 facts (Elenite none)`, geo.action === `/discover?view=areas&area=${ids[i]}` && (i === 3 ? geo.facts === 0 : geo.facts > 0 && geo.facts <= 3), { action: geo.action, facts: geo.facts })

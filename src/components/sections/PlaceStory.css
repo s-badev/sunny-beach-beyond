@@ -1,8 +1,24 @@
 /* 04 Nessebar pause: type only, in the deep twilight. The dusk at the end of the coast scene
-   falls to twilight within 150px and to the navy night at the section's foot. */
+   deepens to twilight above the eyebrow. The evening section slides up under this section's
+   last --evening-bleed (HomePage.css), where the twilight thins out (eased) over the night
+   photograph, so the photograph emerges from the twilight without a band or a straight edge.
+   The section sits above the evening so that overlap stays a fade, not a cut. */
 .place-story {
-  padding-block: 120px 150px;
-  background: linear-gradient(180deg, var(--light-dusk, var(--navy-800)) 0, var(--light-twilight, var(--navy-800)) 150px, var(--light-twilight, var(--navy-800)) calc(100% - 150px), var(--navy-950) 100%);
+  --bleed: var(--evening-bleed, 0px);
+  --tw: var(--light-twilight, var(--navy-800));
+  position: relative;
+  z-index: 1;
+  padding-block: 104px calc(var(--bleed) + 64px);
+  background: linear-gradient(180deg,
+    var(--light-dusk, var(--navy-800)) 0,
+    color-mix(in srgb, var(--light-dusk, var(--navy-800)) 55%, var(--tw)) 36px,
+    var(--tw) 96px,
+    var(--tw) calc(100% - var(--bleed)),
+    color-mix(in srgb, var(--tw) 94%, transparent) calc(100% - var(--bleed) * .8),
+    color-mix(in srgb, var(--tw) 78%, transparent) calc(100% - var(--bleed) * .6),
+    color-mix(in srgb, var(--tw) 52%, transparent) calc(100% - var(--bleed) * .4),
+    color-mix(in srgb, var(--tw) 22%, transparent) calc(100% - var(--bleed) * .2),
+    transparent 100%);
   color: var(--cream-50);
 }
 .place-story .home-eyebrow {
@@ -40,11 +56,9 @@
   color: var(--gold-500);
 }
 @media (min-width: 1024px) {
+  /* A deliberate pause sized by its content, not by the viewport: no empty screenful. */
   .place-story {
-    display: flex;
-    min-height: 90svh;
-    align-items: center;
-    padding-block: 150px 190px;
+    padding-block: 136px calc(var(--bleed) + 64px);
   }
   .place-story__layout {
     display: grid;

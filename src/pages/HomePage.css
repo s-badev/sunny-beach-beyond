@@ -12,8 +12,11 @@
   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
 }
 
-/* The coast scene ends at dusk in every mode, the Nessebar pause starts from that dusk and ends in
-   the night, and the evening and the footer continue in navy: no cream band after the coast. */
+/* The coast scene ends at dusk in every mode, the Nessebar pause starts from that dusk and deepens
+   to twilight, and the evening photograph emerges from it into the navy footer: no cream band.
+   The evening section overlaps the pause's foot by this much (coordinated by both sections). */
+.coast-home { --evening-bleed: 120px; }
+@media (min-width: 1024px) { .coast-home { --evening-bleed: 260px; } }
 .coast-home .rhythm-picker {
   background: linear-gradient(180deg, var(--cream-50), var(--cream-100) 65%, var(--cream-50));
 }

@@ -1676,3 +1676,50 @@ Frames are timed or scroll-sampled screenshots; **smoothness was not verified by
 - The previous [coast-route harness](creative-pass/verify-coast-route.mjs) targets the replaced panel markup; this task's harness supersedes it.
 - Unmeasured: physical devices, Safari/Firefox, screen-reader speech, 200% zoom, field performance, deployed behaviour and motion smoothness.
 - Media provenance and publication-rights blockers are unchanged.
+
+## Coast title and evening-boundary continuity - 2026-10-05
+
+**Starting state and reference.** Clean `redesign-phase3` at `5aa788e`. The reference was the owner's 28.67 s desktop recording, `Documents/Bandicam/bandicam 2026-10-05 21-10-39-479.mp4` (1888 × 904, hero already settled), read with headless Chrome. The video was not copied into the repository; frames from its two intervals are kept as [title 13.6–16 s](creative-pass/coast-continuity/owner-recording-title-13.6-16s.jpg) and [evening 18.5–21 s](creative-pass/coast-continuity/owner-recording-evening-18.5-21s.jpg).
+
+**Diagnosed causes.**
+- **Cut letters.** Each area name sat in an `overflow: clip` mask and slid 122 % of its height through it. The slide was scrubbed by scroll progress `--k`. No competing animation system and no stale state were involved. The mask's lower edge sliced the letters for most of every hand-over: 72 of 126 sampled positions showed a fully opaque but partly clipped name, outgoing or incoming. When scrolling slows or pauses, the fragment stays still. The photo wipe never has this problem because it moves a soft, dissolving edge.
+- **Empty interval.** The pause was `min-height: 90svh` (810 px at 1440 × 900) around 197–228 px of content. Up to 74 % of the viewport was flat, and the longest flat run was 466 px.
+- **Straight edge.** The pause ended in pure navy (twilight → navy over its last 150 px). The night photo began at the section edge with its own navy-to-transparent top fade, so a dark navy stripe separated the twilight from the brighter photo sky.
+
+**Corrections (CSS only).**
+- [CoastRoute.css](../src/components/sections/CoastRoute.css): no mask. The outgoing name fades and rises 12 px over hand-over r 0.20–0.45, as its text group leaves. The incoming name fades in from 20 px below over r 0.45–0.75, as its group arrives. Both use smoothstep easing, still derived from `--k`, so a paused scroll leaves a whole, partly transparent word. Composition, large type crossing the photo's dissolving edge, the photo wipe, groups, inert state and selection logic are unchanged.
+- [HomePage.css](../src/pages/HomePage.css): a shared `--evening-bleed` (260 px desktop, 120 px below 1024 px).
+- [PlaceStory.css](../src/components/sections/PlaceStory.css): the 90svh minimum is gone; the pause is sized by its content (desktop padding 136 px above, 64 px plus the overlap below). The dusk deepens to twilight above the eyebrow, and the last `--evening-bleed` thins out (eased) over the photo. The section stacks above the evening.
+- [PlanTeaser.css](../src/components/sections/PlanTeaser.css): the evening slides up under the pause by `--evening-bleed`. It has no top fade of its own, and its photo's top edge is hidden under fully opaque twilight. The desktop height is unchanged, so the overlap covers upper sky rather than adding sky; the text stays on the sea at the right. On mobile and tablet the photo grows by half the overlap.
+- Copy, links, photos, srcset, alt text, facts, components, motion helpers and the footer are unchanged.
+
+**Measured before → after.** [Harness](creative-pass/verify-coast-continuity.mjs); [before](creative-pass/coast-continuity/before.json) and [after](creative-pass/coast-continuity/after.json) at BG/EN 1440 × 900, run against the saved pre-change build and the new build.
+
+| Measure | Before | After |
+| --- | --- | --- |
+| Clipped title fragments (126 positions per language, forward and reverse, every 0.05 of each hand-over) | 72 | 0 |
+| Visible name, text group and photo belonging to different areas | — | never |
+| Pause height | 810 px | 688 px (BG) / 657 px (EN) |
+| Scroll to reach the evening text | — | 382 px shorter |
+| Peak flat share of the viewport | 0.74 | 0.66 |
+| Longest flat run | 466 px | 314 px (BG) / 295 px (EN) |
+
+The remaining flat rows are mostly the photo's own dark night sky. In the text-free brightness profile, the sharpest 6 px step is no longer at a section boundary. It now lies inside the photo at the skyline (0.0049); before, it was at the start of the navy band (0.0038).
+
+**Regression.** The whole-page [harness](creative-pass/verify-home-redesign.mjs) (settled-name check now opacity-based; new `OUT_DIR` option) passed [494/494](creative-pass/coast-continuity/regression/verification.json). It covered:
+- all four areas settled and the forward/reverse sweeps;
+- rapid selection (latest wins), keyboard, Discover/Back and language switching;
+- 390/360/768/1440×640/1280×600 flow chapters;
+- live reduced motion, setup failures and blocked images;
+- end-sequence brightness;
+- overflow at every width: `scrollWidth = clientWidth`, and `innerWidth` equals the requested width in mobile emulation.
+
+Contrast: the lowest evening text is the eyebrow at p05 4.94 (lowest single pixel 4.36). The pause's cream text sits on twilight (≈ 7.2:1 by token calculation). No console errors. Lab mobile load CLS was 0.025. That kept sheet set is [handover forward](creative-pass/coast-continuity/regression/coast-handover-fwd.jpg) and [reverse](creative-pass/coast-continuity/regression/coast-handover-rev.jpg), [end sequence EN](creative-pass/coast-continuity/regression/end-en.jpg) and [BG](creative-pass/coast-continuity/regression/end-bg.jpg), [mobile flow](creative-pass/coast-continuity/regression/coast-flow-bg.jpg) and [fallback states](creative-pass/coast-continuity/regression/states.jpg). The report's `sheets` list also names sheets that were not kept.
+
+**Inspected comparison frames (same positions before/after).**
+- Titles: [BG](creative-pass/coast-continuity/cmp-title-bg.jpg) and [EN](creative-pass/coast-continuity/cmp-title-en.jpg), hand-over 30–80 %.
+- All three [hand-overs mid-way, BG](creative-pass/coast-continuity/after-handovers-bg.jpg).
+- Exit sequence: [BG](creative-pass/coast-continuity/cmp-end-bg.jpg) and [EN](creative-pass/coast-continuity/cmp-end-en.jpg), at the same document offsets from the end of the coast track.
+- [Short windows](creative-pass/coast-continuity/short-windows-after.jpg) at 1440×640 and 1280×600.
+
+**Limitations.** These are scroll-sampled frames: real-time smoothness was not verified by a new recording (no capture tool here). The owner's recording is desktop with the hero settled; it measures neither hero loading nor mobile performance. Physical devices, Safari/Firefox and screen readers remain unmeasured.

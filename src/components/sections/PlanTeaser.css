@@ -1,6 +1,10 @@
-/* 05 Evening. Mobile: the photograph first, fading into the navy at both edges, then the text.
+/* 05 Evening. The section slides up under the Nessebar pause by --evening-bleed: its photograph
+   emerges from the pause's thinning twilight, so it has no top fade or edge of its own.
+   Mobile: the photograph first, fading into the navy at its foot, then the text.
    Desktop: the photograph fills the section; the text sits on the sea at the right over a shade. */
 .plan-teaser {
+  --bleed: var(--evening-bleed, 0px);
+  margin-top: calc(-1 * var(--bleed));
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -9,7 +13,8 @@
 }
 .plan-teaser__photo {
   position: relative;
-  height: 330px;
+  /* Half of the overlap is added, so the clear part of the photograph stays about as tall. */
+  height: calc(330px + var(--bleed) / 2);
   overflow: hidden;
 }
 .plan-teaser__photo img {
@@ -23,7 +28,7 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, var(--navy-950) 0, transparent 22%, transparent 70%, var(--navy-950) 100%);
+  background: linear-gradient(180deg, transparent 70%, var(--navy-950) 100%);
 }
 .plan-teaser__copy {
   padding-block: 8px 56px;
@@ -69,11 +74,13 @@
   background: var(--cream-50);
 }
 @media (min-width: 768px) and (max-width: 1023px) {
-  .plan-teaser__photo { height: 420px; }
+  .plan-teaser__photo { height: calc(420px + var(--bleed) / 2); }
   .plan-teaser__all { width: auto; min-width: 240px; }
 }
 @media (min-width: 1024px) {
   .plan-teaser {
+    /* Same height as before the overlap: the photograph's upper sky, not extra sky, lies under the
+       pause's thinning twilight, and the text stays on the sea. */
     height: max(680px, calc(100svh - var(--site-header-height)));
   }
   .plan-teaser__photo {
@@ -86,7 +93,7 @@
   }
   .plan-teaser__photo::after {
     background:
-      linear-gradient(180deg, var(--navy-950) 0, transparent 16%, transparent 86%, var(--navy-950) 100%),
+      linear-gradient(180deg, transparent 86%, var(--navy-950) 100%),
       linear-gradient(270deg, color-mix(in srgb, var(--navy-950) 90%, transparent) 0%, color-mix(in srgb, var(--navy-950) 88%, transparent) 50%, color-mix(in srgb, var(--navy-950) 40%, transparent) 64%, transparent 74%);
   }
   .plan-teaser__copy {
