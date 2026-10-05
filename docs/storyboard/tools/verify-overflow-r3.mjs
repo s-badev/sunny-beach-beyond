@@ -9,6 +9,9 @@ const phase = process.argv[2]
 if (!['before', 'after', 'compare'].includes(phase)) throw Error('Use before | after | compare (new task-specific reports only)')
 const dir = path.resolve('docs/storyboard'), file = path.join(dir, 'home-r3.html')
 const prefix = process.env.SB_OVERFLOW_PREFIX || 'overflow-r3'
+const focusedNessebar = process.env.SB_OVERFLOW_SCOPE === 'nessebar'
+if (process.env.SB_OVERFLOW_SCOPE && !focusedNessebar) throw Error('Unknown scope; use nessebar or omit SB_OVERFLOW_SCOPE')
+if (focusedNessebar && phase !== 'after') throw Error('Focused recheck uses after only; historical before/compare evidence remains unchanged')
 if (!/^[a-zA-Z0-9-]+$/.test(prefix)) throw Error('Evidence prefix must contain only letters, digits or hyphens')
 if (phase === 'compare') {
   const before = JSON.parse(fs.readFileSync(path.join(dir, `${prefix}-before.json`), 'utf8'))
@@ -40,7 +43,7 @@ const profiles = [
   { width: 768, height: 1024, mobile: false, mode: 'desktop' },
   { width: 1024, height: 900, mobile: false, mode: 'desktop' },
   { width: 1440, height: 900, mobile: false, mode: 'desktop' },
-]
+].filter(profile=>!focusedNessebar||[390,768].includes(profile.width))
 const report = { checkedDate: '2026-10-05', phase, page: 'docs/storyboard/home-r3.html', settings: { dpr: 1, throttling: 'none', desktop: 'CDP desktop-mode viewport, mobile:false; overlay-style scrollbars hidden via Emulation.setScrollbarsHidden; document scroll dimensions remain measurable', mobile: 'mobile:true with width=device-width, initial-scale=1 meta', browserWindow: 'Exact CSS viewport override in headless Chrome; native physical browser window not tested' }, rows: [], diagnostics: [], focus: [], captures: [], geometry: [] }
 const b = await browser()
 const metrics = `(() => { const d=document.documentElement; return { scrollWidth:d.scrollWidth, clientWidth:d.clientWidth, innerWidth, visualViewportScale:visualViewport?.scale??null, visualViewportWidth:visualViewport?.width??null, scrollX, scrollY, viewportMeta:document.querySelector('meta[name="viewport"]')?.content } })()`
@@ -72,7 +75,7 @@ try {
   report.browser = await b.send('Browser.getVersion')
   for (const profile of profiles) for (const language of ['bg', 'en']) {
     await open(profile, language)
-    const samples = await positions(profile.width)
+    const samples = (await positions(profile.width)).filter(position=>!focusedNessebar||['top','coast-overview','nessebar-type-fallback','evening','bottom'].includes(position.name))
     for (const position of samples) {
       await b.evaluate(`scrollTo({left:0,top:${position.y},behavior:'instant'})`)
       await sleep(position.name.endsWith('settled') ? 750 : 80)
@@ -90,7 +93,7 @@ try {
         await b.evaluate("document.querySelector('.cp-brand').focus({preventScroll:true})")
         const focus = await b.evaluate(`(()=>{const a=document.activeElement,r=a.getBoundingClientRect(),c=getComputedStyle(a);return {selector:a.className,outline:c.outlineStyle,outlineWidth:c.outlineWidth,left:r.left,right:r.right,withinViewport:r.left>=6&&r.right<=document.documentElement.clientWidth-6,overviewControls:document.querySelectorAll('.sb-coastm__overview :is(a,button,input,[tabindex])').length}})()`)
         report.focus.push({ language, requestedWidth: profile.width, mode: profile.mode, ...focus, pass: focus.outline === 'solid' && focus.withinViewport })
-        if (language === 'bg' && profile.mode === 'desktop') {
+        if (!focusedNessebar && language === 'bg' && profile.mode === 'desktop') {
           const name = `frames/${prefix}-${phase}-bg-${profile.width}.jpg`
           const destination = path.join(dir, name)
           if (fs.existsSync(destination)) throw Error('Refusing to overwrite capture: '+destination)

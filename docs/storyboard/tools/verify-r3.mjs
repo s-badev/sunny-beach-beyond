@@ -1,9 +1,9 @@
 // Focused verification of revision 3 (with the 3b and 3c corrections). Run from the repository root after build-r3.mjs:
-//   node docs/storyboard/tools/verify-r3.mjs   → docs/storyboard/verification-revision-3c.json
+//   SB_R3_SCOPE=nessebar node docs/storyboard/tools/verify-r3.mjs → verification-nessebar-approved.json
 // (verification-revision-3.json and verification-revision-3b.json are the unchanged reports of 34720ad and 8f007a6.)
 // General checks (verbatim copy, BayMap geometry, artboard contrast, coast scene, pause → night) run through
 //   SB_INDEX=index-r3.html SB_HOME=home-r3.html SB_REPORT=verification-revision-3-general.json node docs/storyboard/tools/verify.mjs
-// Each check has a status: pass, fail, or blocked (cannot be decided without the owner's aerial reference).
+// Historical reports remain unchanged. Current Nessebar criteria follow the owner's 2026-10-05 decision.
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -11,24 +11,30 @@ import { pathToFileURL } from 'node:url'
 import sharp from 'sharp'
 import { browser, sleep } from '../../creative-pass/browser.mjs'
 import { destinations, groupLabel, nessebar, rejectedNessebar, attempts, handoffSpan } from './build-r3.mjs'
+import { copy } from './build.mjs'
 
 const repo = process.cwd(), dir = path.join(repo, 'docs/storyboard')
-const report = { date: new Date().toISOString(), inputs: { nessebarReference: 'owner-supplied local aerial reference outside the repository (C:/Users/Administrator/SunnyBeachProjects/nessebar-aerial-reference.jpg.jpg); used only for proportions and coastline structure; never copied, embedded or read by this script', nessebarGeometry: 'revision 3c: the live interlude is a type-only fallback candidate; two illustration attempts (tools/build-r3.mjs, attempts) were rejected visually and appear only in evidence frames' }, checks: [], measurements: {}, samples: {} }
+const focusedNessebar = process.env.SB_R3_SCOPE === 'nessebar'
+if (process.env.SB_R3_SCOPE && !focusedNessebar) throw Error('Unknown scope; use nessebar or omit SB_R3_SCOPE')
+const reportPath = path.resolve(dir, process.env.SB_R3_REPORT || 'verification-nessebar-approved.json')
+if (fs.existsSync(reportPath)) throw Error('Refusing to overwrite evidence: ' + reportPath)
+const report = { date: new Date().toISOString(), inputs: { page: 'home-r3.html', scope: focusedNessebar ? 'approved Nessebar interlude only' : 'revision 3 focused checks', ownerDecision: '2026-10-05: final type-only interlude, not whole-homepage approval or implementation authorization', nessebarGeometry: 'no drawing in the live interlude; rejected attempts remain historical evidence only' }, checks: [], measurements: {}, samples: {} }
 const check = (group, name, status, actual) => { const s = status === true ? 'pass' : status === false ? 'fail' : status; report.checks.push({ group, name, status: s, ...(s === 'pass' ? {} : { actual }) }); if (s !== 'pass') console.error(s.toUpperCase(), name, JSON.stringify(actual)?.slice(0, 500)) }
 const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4 }).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0)
 const ratio = (a, b) => (Math.max(a, b) + .05) / (Math.min(a, b) + .05)
 const round = n => Number(Number(n).toFixed(2))
 const inter = (a, b) => a && b ? Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y)) : 0
 
-// ---- Nessebar: static facts (revision 3c: type-only fallback candidate on the live page) ----
+// ---- Nessebar: current approved type-only composition ----
 {
   const home = fs.readFileSync(path.join(dir, 'home-r3.html'), 'utf8')
   const storyHtml = home.slice(home.indexOf('<section class="sb-story'), home.indexOf('</section>', home.indexOf('<section class="sb-story')))
   const drawing = storyHtml.replace(/<svg class="sb-arrow"[\s\S]*?<\/svg>/g, '')
-  check('nessebar', 'the live interlude is the type-only fallback candidate: no illustration and no outline of any revision (not the BayMap path, not 3b, not the attempts)', storyHtml.includes('ns-story--type') && !/<svg|<path/i.test(drawing) && !storyHtml.includes(rejectedNessebar) && !storyHtml.includes(nessebar.peninsula), null)
+  check('nessebar', 'approved type-only interlude: no illustration or outline of any revision (link arrow retained)', storyHtml.includes('ns-story--type') && !/<svg|<path/i.test(drawing) && !storyHtml.includes(rejectedNessebar) && !storyHtml.includes(nessebar.peninsula), null)
   check('nessebar', 'no reference pixels, raster images, map labels, roads or POIs in the interlude', !/<image|<img|google|maps\.|<text|data:image/i.test(storyHtml), null)
   check('nessebar', 'the aerial reference is not in the repository', !fs.readdirSync(dir, { recursive: true }).some(n => /nessebar-aerial/i.test(String(n))), null)
-  check('nessebar', 'geographic illustration requirement', 'blocked', 'not fulfilled: two drawing attempts were rejected on visual inspection (fish/drumstick reading, dominant south-western lobe, fan-like mainland edge); see HOME-STORYBOARD.md §0c and the recommendation to use an openly licensed coastline')
+  const viewer = fs.readFileSync(path.join(dir, 'index-r3.html'), 'utf8')
+  check('nessebar', 'current viewer has neutral interlude labels and explicitly limits approval to this composition', !/fallback candidate|not approved.*type-only/i.test(viewer) && viewer.includes('Nessebar interlude') && viewer.includes('whole homepage not approved'), null)
 }
 // Shape analysis of a path sampled in the browser. Same thresholds as revision 3 for elongation, causeway,
 // asymmetry and ellipse; new explicit tests for the harbour lobe and the southern indentation. The rejected
@@ -79,7 +85,7 @@ const identity = (g, record) => {
 
 // ---- Live pages ----
 const css = fs.readFileSync(path.join(dir, 'storyboard-r3.css'), 'utf8')
-const failurePage = (() => {
+const failurePage = focusedNessebar ? null : (() => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'sb-r3-fail-'))
   const html = fs.readFileSync(path.join(dir, 'home-r3.html'), 'utf8').replace('<head>', `<head><base href="${pathToFileURL(dir).href}/">`).replace('<link rel="stylesheet" href="storyboard-r3.css">', `<style>${css.replace('@supports (animation-timeline: scroll())', '@supports (animation-timeline: unsupported-timeline-for-test())')}</style>`)
   fs.writeFileSync(path.join(tmp, 'failure.html'), html); return path.join(tmp, 'failure.html')
@@ -126,8 +132,78 @@ async function seaFraction(centre, radius) {
   }
   return all ? sea / all : 0
 }
+async function verifyApprovedInterlude(w, h, lang) {
+  const tag = `${lang}/${w}`, file = path.join(dir, 'home-r3.html')
+  await b.send('Emulation.setScrollbarsHidden', { hidden: true })
+  await open(file, w, h, lang)
+  const ns = await b.evaluate(`(() => {
+    const s=document.querySelector('.sb-story'); s.scrollIntoView({block:'start',behavior:'instant'});
+    const title=s.querySelector('.ns-title'), p=s.querySelector('.sb-story__body p'), a=s.querySelector('.sb-link'), eyebrow=s.querySelector('.sb-eyebrow');
+    const rect=e=>{const r=e.getBoundingClientRect();return {left:r.left,right:r.right,top:r.top,bottom:r.bottom,width:r.width,height:r.height}}, sr=rect(s);
+    const visible=e=>e.getClientRects().length&&getComputedStyle(e).display!=='none';
+    const texts=[...s.querySelectorAll('.sb-eyebrow,.ns-title,p,.sb-link')].filter(visible).map(e=>({text:e.innerText,fontSize:parseFloat(getComputedStyle(e).fontSize),lineHeight:getComputedStyle(e).lineHeight,...rect(e)}));
+    const glyphs=[...s.querySelectorAll('*')].flatMap(e=>[...e.childNodes]).filter(n=>n.nodeType===3&&n.textContent.trim()&&visible(n.parentElement)).flatMap(n=>{const r=document.createRange();r.selectNodeContents(n);return [...r.getClientRects()].map(x=>({text:n.textContent.trim(),left:x.left,right:x.right,top:x.top,bottom:x.bottom}))});
+    const d=document.documentElement, c=getComputedStyle(a), tc=getComputedStyle(title), pc=getComputedStyle(p);
+    return {viewport:{scrollWidth:d.scrollWidth,clientWidth:d.clientWidth,innerWidth,scale:visualViewport.scale},section:sr,texts,glyphs,
+      copy:{label:eyebrow.querySelector('[data-l="${lang}"]').textContent,title:[...title.querySelector('[data-l="${lang}"]').children].map(e=>e.textContent).join(' '),body:p.querySelector('[data-l="${lang}"]').textContent,action:a.querySelector('[data-l="${lang}"]').textContent,href:a.getAttribute('href')},
+      hierarchy:{headline:parseFloat(tc.fontSize),paragraph:parseFloat(pc.fontSize),link:parseFloat(c.fontSize),eyebrow:rect(eyebrow).top,title:rect(title).top,body:rect(p).top,action:rect(a).top},
+      underline:{style:c.borderBottomStyle,width:parseFloat(c.borderBottomWidth),color:c.borderBottomColor},drawings:[...s.querySelectorAll('svg')].filter(e=>!e.classList.contains('sb-arrow')).length,
+      nextSection:s.nextElementSibling.className,background:getComputedStyle(s).backgroundImage,eveningBackground:getComputedStyle(s.nextElementSibling).backgroundColor}
+  })()`)
+  report.measurements[tag] = ns
+  const expected = Object.fromEntries(['label','title','body','action'].map(key=>[key,copy['story.'+key][lang]]))
+  check('nessebar', `${tag}: exact existing BG/EN copy and unchanged prototype link destination`, Object.entries(expected).every(([key,value])=>ns.copy[key]===value)&&ns.copy.href==='#', ns.copy)
+  check('nessebar', `${tag}: headline dominant within interlude, clear reading hierarchy`, ns.hierarchy.headline>ns.hierarchy.paragraph*2&&ns.hierarchy.headline>ns.hierarchy.link*2&&ns.hierarchy.eyebrow<ns.hierarchy.title&&ns.hierarchy.body<ns.hierarchy.action&&(w>=1024||ns.hierarchy.title<ns.hierarchy.body), ns.hierarchy)
+  check('nessebar', `${tag}: all visible text at least 12 px, no glyph clipping or horizontal overflow`, ns.texts.every(t=>t.fontSize>=12)&&ns.glyphs.length>0&&ns.glyphs.every(r=>r.left>=-1&&r.right<=w+1&&r.top>=ns.section.top-1&&r.bottom<=ns.section.bottom+1)&&ns.viewport.scrollWidth<=ns.viewport.clientWidth+1&&ns.viewport.clientWidth===w&&ns.viewport.innerWidth===w&&Math.abs(ns.viewport.scale-1)<.001, ns)
+  check('nessebar', `${tag}: no decorative contour; intended link underline preserved; evening follows`, ns.drawings===0&&ns.underline.style==='solid'&&ns.underline.width>=1&&ns.nextSection.includes('sb-evening'), ns)
+  const contrasts=await textContrast('.sb-story :is(.sb-eyebrow,.ns-title,p,.sb-link)')
+  report.measurements[tag].renderedTextContrast=contrasts
+  check('nessebar', `${tag}: rendered dusk text and link contrast at least 4.5:1`, contrasts.length>3&&contrasts.every(c=>c.contrast>=4.5), contrasts)
+  await b.key('Tab'); await b.evaluate("document.querySelector('.sb-story .sb-link').focus({preventScroll:true})")
+  const focus=await b.evaluate(`(()=>{const a=document.activeElement,c=getComputedStyle(a),r=a.getBoundingClientRect();return {link:a.matches('.sb-story .sb-link'),focusVisible:a.matches(':focus-visible'),outline:c.outlineStyle,width:parseFloat(c.outlineWidth),color:c.outlineColor,top:r.top,bottom:r.bottom,left:r.left,right:r.right}})()`)
+  // Native outline:auto is painted by Chrome; computed color/width alone cannot establish visibility.
+  // Compare the rendered outer ring with the same pixels after blur (no new evidence image).
+  const scroll=await b.evaluate('({x:scrollX,y:scrollY})')
+  const clip={x:Math.floor(focus.left+scroll.x)-4,y:Math.floor(focus.top+scroll.y)-4,width:Math.ceil(focus.right-focus.left)+8,height:Math.ceil(focus.bottom-focus.top)+8,scale:1}
+  const focused=await sharp(Buffer.from((await b.send('Page.captureScreenshot',{format:'png',clip})).data,'base64')).removeAlpha().raw().toBuffer({resolveWithObject:true})
+  await b.evaluate('document.activeElement.blur()')
+  const unfocused=await sharp(Buffer.from((await b.send('Page.captureScreenshot',{format:'png',clip})).data,'base64')).removeAlpha().raw().toBuffer()
+  const ring=[]
+  for(let y=0;y<focused.info.height;y++)for(let x=0;x<focused.info.width;x++){
+    if(x>=4&&x<focused.info.width-4&&y>=4&&y<focused.info.height-4)continue
+    const i=(y*focused.info.width+x)*3,A=[...focused.data.subarray(i,i+3)],B=[...unfocused.subarray(i,i+3)]
+    if(A.some((v,k)=>Math.abs(v-B[k])>8))ring.push(ratio(lum(A),lum(B)))
+  }
+  focus.paintedRing={changedOuterPixels:ring.length,pixelsAtLeast3to1:ring.filter(r=>r>=3).length,maxContrast:ring.length?round(Math.max(...ring)):null,method:'Focused versus blurred outer 4 px ring, same rendered dusk background'}
+  report.measurements[tag].keyboardFocus=focus
+  check('nessebar', `${tag}: keyboard focus ring visibly painted and within viewport`, focus.link&&focus.focusVisible&&focus.outline!=='none'&&focus.width>0&&focus.paintedRing.pixelsAtLeast3to1>=20&&focus.top>=68&&focus.bottom<=h&&focus.left>=4&&focus.right<=w-4, focus)
+  // Actual scrolling in both directions; geometry is diagnostic, not a visual-smoothness assertion.
+  const positions=await b.evaluate(`(()=>{const s=document.querySelector('.sb-story'),e=document.querySelector('.sb-evening'),c=e.querySelector('.sb-evening__copy');return {start:s.offsetTop,boundary:e.offsetTop,eveningCopy:c.getBoundingClientRect().top+scrollY}})()`)
+  const samples=[]
+  for(const y of [positions.start,positions.boundary-h*.6,positions.boundary-180,positions.eveningCopy-120,positions.boundary-180,positions.start]){
+    await b.evaluate(`scrollTo({top:${y},behavior:'instant'})`);await sleep(100)
+    samples.push(await b.evaluate("({scrollY,scrollWidth:document.documentElement.scrollWidth,clientWidth:document.documentElement.clientWidth})"))
+  }
+  report.samples[tag]={positions,scrollTraversal:samples,visualJudgment:'not determined by automated geometry or a row-by-row pixel statistic; inspect the scrollable page',motionSmoothness:'unmeasured without video'}
+  await b.evaluate("document.querySelector('.sb-evening__copy').scrollIntoView({block:'center',behavior:'instant'})")
+  const eveningContrast=await textContrast('.sb-evening h2')
+  report.measurements[tag].eveningHeadingContrast=eveningContrast
+  check('nessebar', `${tag}: evening heading readable, rendered contrast at least 4.5:1`, eveningContrast.length>=2&&eveningContrast.every(c=>c.contrast>=4.5), eveningContrast)
+  if(process.env.SB_R3_CAPTURES==='1'&&((w===1440&&lang==='bg')||(w===390&&lang==='en'))){
+    await b.evaluate(`scrollTo({top:${positions.start+80},behavior:'instant'});document.activeElement.blur()`);await sleep(100)
+    const name=`frames/nessebar-approved-${lang}-${w}.jpg`, destination=path.join(dir,name)
+    if(fs.existsSync(destination))throw Error('Refusing to overwrite capture: '+destination)
+    const shot=await b.send('Page.captureScreenshot',{format:'jpeg',quality:78,captureBeyondViewport:false})
+    fs.writeFileSync(destination,Buffer.from(shot.data,'base64'))
+    report.measurements[tag].capture=name
+  }
+}
 try {
   report.browser = (await b.send('Browser.getVersion')).product
+  if (focusedNessebar) {
+    report.settings={dpr:1,throttling:'none',viewports:'390x844 mobile:true; 1440x900 mobile:false; CDP exact CSS viewport, scrollbar chrome hidden without hiding overflow',contrastMethod:'Existing rendered-background screenshot sampler, glyphs hidden; 95th-percentile background luminance beneath light text; not field data',linkLimitation:'Existing static prototype href="#" is preserved; no application destination is wired by this decision sync'}
+    for(const [w,h]of [[390,844],[1440,900]])for(const lang of ['bg','en'])await verifyApprovedInterlude(w,h,lang)
+  } else {
   {
     await b.send('Page.navigate', { url: 'about:blank' }); await sleep(100)
     const sample = d => b.evaluate(`(() => { const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path'); p.setAttribute('d', ${JSON.stringify(d)}); svg.append(p); document.body.append(svg); const L = p.getTotalLength(), out = []; for (let i = 0; i <= 2400; i++) { const q = p.getPointAtLength(L * i / 2400); out.push([q.x, q.y]) } svg.remove(); return out })()`)
@@ -266,29 +342,14 @@ try {
       if (kindName === 'reduced motion') await b.send('Emulation.setEmulatedMedia', { features: [] })
     }
 
-    // Nessebar interlude, live (type-only fallback candidate).
-    await open(path.join(dir, 'home-r3.html'), w, h, lang)
-    const ns = await b.evaluate(`(() => { const s = document.querySelector('.sb-story'); s.scrollIntoView({ block: 'start', behavior: 'instant' });
-      const device = ${w} >= 1024 ? document.documentElement.clientWidth : ${w};
-      const beyond = [...s.querySelectorAll('*')].filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.right > device + .5 }).map(e => String(e.className.baseVal ?? e.className));
-      const top = q => Math.round(s.querySelector(q).getBoundingClientRect().top);
-      const order = { eyebrow: top('.sb-eyebrow'), title: top('.ns-title'), paragraph: top('.sb-story__body p'), action: top('.sb-link') };
-      const t = s.querySelector('.ns-title').getBoundingClientRect(), foreign = [];
-      for (let x = t.left + 2; x < t.right; x += 12) for (let y = t.top + 2; y < t.bottom; y += 8) { const e = document.elementFromPoint(x, y); if (e && !s.contains(e)) foreign.push(String(e.className.baseVal ?? e.className) || e.tagName) }
-      const lines = [...s.querySelectorAll('svg')].filter(v => !v.classList.contains('sb-arrow')).length;
-      return { device, beyond, order, foreign: [...new Set(foreign)], lines, pageLayoutWidth: innerWidth } })()`)
-    if (w === 390) report.measurements[`${tag} page layout width`] = { innerWidth: ns.pageLayoutWidth, note: ns.pageLayoutWidth > 390 ? 'the page as a whole is wider than 390 px because of the coast-scene overview map (pre-existing in revisions 1–3, same source as the 768 px blocker); the interlude itself stays within 390 px' : '' }
-    check('nessebar', `${tag}: interlude stays within the device width (${ns.device} px); no horizontal overflow from the interlude`, ns.beyond.length === 0, ns.beyond)
-    check('nessebar', `${tag}: no line or drawing in the interlude, and nothing from an earlier section paints over the headline`, ns.lines === 0 && ns.foreign.length === 0, ns)
-    check('nessebar', `${tag}: reading order eyebrow → headline → paragraph → action`, ns.order.eyebrow < ns.order.title && (w >= 1024 || ns.order.title < ns.order.paragraph) && ns.order.paragraph < ns.order.action, ns.order)
-    const nc = await textContrast('.sb-story :is(.sb-eyebrow, .ns-title, p, .sb-link)')
-    check('nessebar', `${tag}: interlude text ≥ 4.5:1 (min ${Math.min(...nc.map(x => x.contrast))})`, nc.length > 3 && nc.every(x => x.contrast >= 4.5), nc.filter(x => x.contrast < 4.5))
+    await verifyApprovedInterlude(w, h, lang)
+  }
   }
 } finally {
   b.close()
   const by = s => report.checks.filter(c => c.status === s).length
   report.summary = { pass: by('pass'), fail: by('fail'), blocked: by('blocked'), total: report.checks.length }
-  fs.writeFileSync(path.resolve(dir, process.env.SB_R3_REPORT || 'verification-revision-3c.json'), JSON.stringify(report, null, 1) + '\n')
+  fs.writeFileSync(reportPath, JSON.stringify(report, null, 1) + '\n')
   console.log(JSON.stringify(report.summary))
 }
 if (report.checks.some(c => c.status === 'fail')) process.exitCode = 1

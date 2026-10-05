@@ -1,4 +1,4 @@
-// Revision 3: compass over the sea with a crossfade handoff, and a geographic Nessebar interlude.
+// Revision 3: compass over the sea with a crossfade handoff, and the owner-approved type-only Nessebar interlude.
 // Generates docs/storyboard/home-r3.html and index-r3.html. Run from the repository root:
 //   node docs/storyboard/tools/build-r3.mjs
 // Revision-1 and revision-2 files are only read. Everything after the hero is revision 1's generated
@@ -78,7 +78,7 @@ const hero = demoFocus => `<section class="sb-hero cp-hero" aria-labelledby="sb-
 </section>`
 
 // ---------- 04 Nessebar interlude ----------
-// Revision 3c. The live page shows a TYPE-ONLY pause as a fallback candidate (not approved): two attempts at
+// Owner-approved 2026-10-05: the live page shows the final TYPE-ONLY interlude. Historically, two attempts at
 // a self-contained top-down illustration did not meet the owner's visual criteria (see HOME-STORYBOARD.md
 // §0c). The attempts are kept below only to render the rejected evidence frames.
 //
@@ -119,7 +119,7 @@ const attemptSvg = id => {
   <path class="ns-land" d="${nessebar.peninsula}Z"/><path class="ns-coast" d="${nessebar.peninsula}"/>
 </svg>`
 }
-// variant: 'type' (live page: fallback candidate) or 'a1' / 'a2' (rejected attempts, evidence only).
+// variant: 'type' (live page: owner-approved composition) or 'a1' / 'a2' (rejected attempts, evidence only).
 const story = (variant = 'type') => `<section class="sb-story ns-story ns-story--${variant === 'type' ? 'type' : 'figure'}" aria-labelledby="sb-story-title">
   <div class="ns-text sb-wrap">
     <p class="sb-eyebrow">${t('story.label')}</p>
@@ -161,7 +161,7 @@ const frames = {
     { id: 'c4', title: 'Completed: header mark only (h = 1)', h: 1, text: 'The compass group is gone; the header mark is the only compass. The brand name, Discover, Plan and BG/EN never move.' },
     { id: 'c5', title: 'Keyboard focus on a destination', focus: 'sveti-vlas', text: 'Focus on Sveti Vlas: a 3 px gold ring that stays inside the viewport, an emphasised chip and the needle turned toward it. Hover and focus act only in the stable state (opening finished, page at the top).' },
     { id: 'c6', title: 'Reduced motion / initialization failure', live: false, text: 'The completed hero at once with the header mark and the four destinations as a static row of links; no compass group.' },
-    { id: 'n1', title: 'FALLBACK CANDIDATE (not approved): type-only Nessebar pause', body: 'type', text: 'Two attempts at a self-contained illustration did not meet the visual criteria, so the live page shows the pause as type only for the owner’s review: the headline large on the left, the paragraph and action on the right, on the twilight field. It does not fulfil the geographic-illustration requirement.' },
+    { id: 'n1', title: 'Nessebar interlude', body: 'type', text: 'Owner-approved interlude composition (2026-10-05): the existing headline large on the left, the existing paragraph and link on the right, on the twilight field, followed by evening. No drawing. This approval does not extend to the whole homepage or application implementation.' },
     { id: 'n2', title: 'Rejected attempt 2: illustration (warm land, wider mainland)', body: 'a2', text: 'Fully visible, 44% of the width, nothing clipped, no overlap with the text, land and coastline ≥ 3:1. Rejected visually: with the land fill the peninsula reads as a fish or drumstick with the south-western lobe hanging below, and the faded mainland reads as a fan.' },
     { id: 'n3', title: 'Rejected attempt 1: illustration (grey land, short mainland edge)', body: 'a1', text: 'The same peninsula with a short mainland edge: the edge reads as a flared funnel, and the shape as a lump on a stick. Rejected.' },
   ],
@@ -173,7 +173,7 @@ const frames = {
     { id: 'c4', title: 'Completed (h = 1)', h: 1, text: 'Header mark only; the hero copy and actions are complete.' },
     { id: 'c5', title: 'Keyboard focus', focus: 'sunny-beach', text: 'Focus on Sunny Beach; all four targets stay inside 390 px without overlapping.' },
     { id: 'c6', title: 'Reduced motion / initialization failure (view shifted to the hero’s lower edge)', live: false, view: 330, text: 'Completed hero with the header mark and, directly below it, the four destinations as a static strip. The rhythm section follows on the page (the cream below is the end of this artboard).' },
-    { id: 'n1', title: 'FALLBACK CANDIDATE (not approved): type-only pause', body: 'type', text: 'Headline, paragraph and action stacked on the twilight field. Not approved; it does not fulfil the illustration requirement.' },
+    { id: 'n1', title: 'Nessebar interlude', body: 'type', text: 'Owner-approved interlude composition (2026-10-05): the existing headline, paragraph and link stacked on the twilight field, followed by evening. No drawing. The whole homepage remains awaiting approval.' },
     { id: 'n2', title: 'Rejected attempt 2 (stacked: headline, illustration, paragraph, action)', body: 'a2', text: 'The mobile stack worked (whole tip and causeway, no overflow); the shape did not.' },
   ],
 }
@@ -188,7 +188,7 @@ const indexHtml = () => `<!doctype html><html lang="en"><head><meta charset="utf
 <header class="vw-head"><div>
   <p class="vw-kicker">Sunny Beach &amp; Beyond · design proposal, revision 3 (with 3b and 3c corrections), for visual approval · 2026-10-05</p>
   <h1>Compass over the sea · Nessebar interlude</h1>
-  <p class="vw-lede">Revision 3 corrects two parts of revision 2 and leaves the rest of the page unchanged. Static HTML/CSS/SVG; nothing is implemented in the application. Read with <a href="../HOME-STORYBOARD.md">HOME-STORYBOARD.md</a> §0b and §0c (Nessebar: type-only fallback candidate, not approved). Earlier viewers: <a href="index-r2.html">revision 2</a>, <a href="index.html">revision 1</a>.</p>
+  <p class="vw-lede">Revision 3 corrects two parts of revision 2 and leaves the rest of the page unchanged. Static HTML/CSS/SVG; nothing is implemented in the application. Read with <a href="../HOME-STORYBOARD.md">HOME-STORYBOARD.md</a> §0b and §0c (Nessebar interlude: type-only composition approved by the owner on 2026-10-05; whole homepage not approved). Earlier viewers: <a href="index-r2.html">revision 2</a>, <a href="index.html">revision 1</a>.</p>
   <nav class="vw-toc"><a href="#desktop">Desktop 1440</a><a href="#mobile">Mobile 390</a><a href="#evidence">Evidence</a><a href="#scroll">Scroll it</a></nav>
   <div class="vw-lang" role="group" aria-label="Copy language"><label for="lang-en">EN</label><label for="lang-bg">BG</label></div>
 </div></header>
@@ -197,9 +197,9 @@ const indexHtml = () => `<!doctype html><html lang="en"><head><meta charset="utf
 <section id="mobile"><h2>Mobile 390 × 844</h2><div class="vw-frames vw-frames--m">${frames.m.map(f => frameHtml(f, 'm')).join('')}</div></section>
 <section id="evidence"><h2>Evidence (rendered from the live pages)</h2>
   <div class="vw-sheets"><figure><img src="frames/revision-3-compass-handoff-1440-en.jpg" alt="Desktop handoff sequence while scrolling, English"><figcaption>Desktop handoff, EN</figcaption></figure><figure><img src="frames/revision-3-compass-handoff-390-en.jpg" alt="Mobile handoff sequence while scrolling, English"><figcaption>Mobile handoff, EN (rendered at 34720ad, before the 3b crop; the crossfade is unchanged)</figcaption></figure></div>
-  <div class="vw-sheets"><figure><img src="frames/revision-3c-nessebar-comparison-1440.jpg" alt="Revision 3b, attempt 1, attempt 2 and the type-only fallback at 1440 px"><figcaption>Nessebar 1440: 3b (rejected) → attempt 1 → attempt 2 (both rejected) → type-only fallback candidate (also <a href="frames/revision-3c-nessebar-comparison-390.jpg">390</a>)</figcaption></figure><figure><img src="frames/revision-3b-nessebar-before-after.jpg" alt="Rejected rounded Nessebar outline beside the revision-3b outline"><figcaption>Earlier: rounded outline → revision 3b outline (both rejected)</figcaption></figure></div>
+  <div class="vw-sheets"><figure><img src="frames/revision-3c-nessebar-comparison-1440.jpg" alt="Revision 3b, attempt 1, attempt 2 and the type-only fallback at 1440 px"><figcaption>Nessebar 1440: 3b (rejected) → attempt 1 → attempt 2 (both rejected) → type-only composition (approved 2026-10-05; historical captures, also <a href="frames/revision-3c-nessebar-comparison-390.jpg">390</a>)</figcaption></figure><figure><img src="frames/revision-3b-nessebar-before-after.jpg" alt="Rejected rounded Nessebar outline beside the revision-3b outline"><figcaption>Earlier: rounded outline → revision 3b outline (both rejected)</figcaption></figure></div>
   <div class="vw-sheets"><figure><img src="frames/revision-3b-compass-390-crop-options.jpg" alt="Mobile crop options A and B"><figcaption>Mobile crop A (selected) and B</figcaption></figure></div>
-  <div class="vw-sheets"><figure><img src="frames/revision-3c-nessebar-fallback-1440-en.jpg" alt="Type-only Nessebar pause at 1440 px, English"><figcaption>Fallback candidate (not approved), 1440 EN · <a href="frames/revision-3c-nessebar-fallback-1440-bg.jpg">BG</a></figcaption></figure><figure><img src="frames/revision-3c-nessebar-fallback-390-bg.jpg" alt="Type-only Nessebar pause at 390 px, Bulgarian"><figcaption>Fallback candidate (not approved), 390 BG · <a href="frames/revision-3c-nessebar-fallback-390-en.jpg">EN</a> · <a href="frames/revision-3b-compass-390-bg.jpg">mobile compass, crop A</a></figcaption></figure></div>
+  <div class="vw-sheets"><figure><img src="frames/revision-3c-nessebar-fallback-1440-en.jpg" alt="Type-only Nessebar pause at 1440 px, English"><figcaption>Nessebar interlude, 1440 EN (historical capture) · <a href="frames/revision-3c-nessebar-fallback-1440-bg.jpg">BG</a></figcaption></figure><figure><img src="frames/revision-3c-nessebar-fallback-390-bg.jpg" alt="Type-only Nessebar pause at 390 px, Bulgarian"><figcaption>Nessebar interlude, 390 BG (historical capture) · <a href="frames/revision-3c-nessebar-fallback-390-en.jpg">EN</a> · <a href="frames/revision-3b-compass-390-bg.jpg">mobile compass, crop A</a></figcaption></figure></div>
   <p>Revision 3b Nessebar frames (rejected composition): <a href="frames/revision-3b-nessebar-1440-bg.jpg">1440 BG</a>, <a href="frames/revision-3b-nessebar-shape-only-1440.jpg">shape only</a>, <a href="frames/revision-3b-nessebar-390-bg.jpg">390 BG</a>.</p>
 </section>
 <section id="scroll"><h2>Scroll the prototype</h2>

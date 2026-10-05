@@ -1,6 +1,6 @@
 # Homepage storyboard: one coastal day
 
-Status: **design proposal, revision 3 with the 3b completion, awaiting owner visual approval** (2026-10-05, branch `redesign-phase3`). Revision 3 is commit `34720ad`, revision 2 `d74ec89`, revision 1 `e19f2c6`, the first proposal `81782e9`. Revision 3b (§0c) completes the Nessebar geometry, the mobile crop and the motion specification. The compass correction is provisionally accepted; the Nessebar silhouette and the mobile crop still need the owner's visual approval. The homepage storyboard as a whole is **not** owner-approved and **not production-ready**. The [390/768 px overflow blockers](#implementation-blocker-768-px-horizontal-overflow) are now resolved by strict live-page checks; the outstanding illustration requirement and owner approval remain. Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
+Status: **design proposal, revision 3 with subsequent corrections, awaiting approval of the whole homepage** (2026-10-05, branch `redesign-phase3`). Revision 3 is commit `34720ad`, revision 2 `d74ec89`, revision 1 `e19f2c6`, the first proposal `81782e9`. The compass intro, mobile crop, deeper dusk, enlarged coast map, removal of decorative indices and shorter hero opening are already incorporated. The compass correction is provisionally accepted. **The owner approved the type-only Nessebar interlude as its final storyboard composition on 2026-10-05** (§0c); no peninsula drawing, coastline outline or further drawing attempts are required. This decision applies only to that interlude. The homepage storyboard as a whole is **not** owner-approved and **not production-ready**, and this decision does not authorize application implementation. The [390/768 px overflow blockers](#implementation-blocker-768-px-horizontal-overflow) remain resolved by `f511567`. Nothing in `src/` has changed.
 
 **Open revision 3 (3b):** double-click `docs/storyboard/index-r3.html` (Chrome or Edge) for the desktop and mobile frames (EN/BG switch), the evidence and scrollable windows. The complete page is `docs/storyboard/home-r3.html` (`#bg` for Bulgarian). Reload it to replay the 850 ms load entrance; scroll to see the header handoff.
 
@@ -88,15 +88,15 @@ The reference is not copied, embedded or committed. No pixels, map styling, road
 - Mobile uses the same path at full width, with the eastern tip and harbour lobe intact and no stretching.
 - Twilight background, copy, action and the continuous transition into night are unchanged: boundary luminance 0.039 / 0.032, with no cream strip.
 
-### Nessebar interlude, revision 3c: illustration attempts and the type-only fallback candidate
+### Nessebar interlude: approved type-only composition; historical revision-3c attempts
 
-**Status: the geographic-illustration requirement is NOT fulfilled.** The page shows a **type-only pause as a fallback candidate** for the owner's review. It is **not approved**.
+**Owner decision, 2026-10-05: approved.** The type-only pause is the final Nessebar composition for this storyboard: the existing headline, paragraph and link, followed by the transition into evening. Retain the existing eyebrow. No peninsula illustration, coastline outline or further drawing attempts. This supersedes the illustration requirement and its blocked criterion, not the approval status of the whole homepage or the application implementation gate.
 
 **The thin lines near the 3b headline were real, not a capture artefact.** In the scrollable page they were the interlude's own mainland-shore strokes (`.ns-ground`), drawn behind the headline's left side. Nothing from the preceding coast scene enters the interlude: no element of an earlier section paints inside it, at rest or while scrolling across the boundary, at 1440 or 390. In revision 3c the interlude contains no line at all, and the verifier confirms nothing paints over the headline.
 
 **Two drawing attempts (the limit), both rejected on visual inspection.**
 
-The composition brief:
+The historical, rejected illustration brief (superseded by the owner decision above):
 - **Desktop:** text on the left (eyebrow, headline, paragraph, action); on the right, a self-contained illustration of the whole peninsula.
   - A restrained land fill and a thin cream coastline on the dusk field.
   - No border, card or panel.
@@ -122,26 +122,26 @@ Both attempts passed every shape metric (elongation, causeway, asymmetry, ellips
 - With so few points, the balance between the bulbous eastern body, the long causeway and the lobe tips into animal or object readings.
 - The judgement is about the exact coastline proportions, which a by-eye drawing from a screenshot cannot settle reliably.
 
-**Recommended route to a reliable outline.**
+**Historical suggestion for a reliable outline — superseded, not a current requirement.** No further drawing is requested or authorized by this decision.
 - **Source:** the OpenStreetMap coastline for Nessebar (natural=coastline ways, or the processed land polygons from osmdata.openstreetmap.de). It is openly licensed under the ODbL.
 - **Attribution:** a rendered illustration is a Produced Work and needs the visible attribution "© OpenStreetMap contributors".
 - **Processing:** simplify it once (for example Douglas–Peucker / Visvalingam in mapshaper) to about 30–60 points, at a scale fixed by the measured coastline rather than by eye, and document the source, date and simplification tolerance.
 - **Avoid:** Natural Earth is too coarse at this scale, and Google or other proprietary map imagery must not be traced.
 
-**The fallback candidate (type only).**
+**The approved composition (type only).**
 
 | | |
 |---|---|
 | Desktop | The eyebrow and a large headline (5–6.8 rem) on the left; the paragraph and action on the right, sharing a baseline area. The content row is centred in the 90 vh section. |
-| Mobile | Eyebrow, headline, paragraph, action. |
+| Mobile | Eyebrow, headline, existing paragraph and existing link stacked in normal reading order, followed by the transition into evening. |
 | Copy and behaviour | Copy, link, the twilight field and the continuous transition into night are unchanged (boundary luminance 0.039 / 0.032; no cream strip). |
-| Text contrast | ≥ 7.22:1. |
+| Text contrast | Current rendered-background checks: minimum 5.62:1 mobile, 7.22:1 desktop (see decision verification below). |
 | Width | The interlude stays within the device width at 1440 and 390. |
 
-Captures: [1440 EN](storyboard/frames/revision-3c-nessebar-fallback-1440-en.jpg), [1440 BG](storyboard/frames/revision-3c-nessebar-fallback-1440-bg.jpg), [390 EN](storyboard/frames/revision-3c-nessebar-fallback-390-en.jpg), [390 BG](storyboard/frames/revision-3c-nessebar-fallback-390-bg.jpg).
+Historical captures (original candidate labels retained): [1440 EN](storyboard/frames/revision-3c-nessebar-fallback-1440-en.jpg), [1440 BG](storyboard/frames/revision-3c-nessebar-fallback-1440-bg.jpg), [390 EN](storyboard/frames/revision-3c-nessebar-fallback-390-en.jpg), [390 BG](storyboard/frames/revision-3c-nessebar-fallback-390-bg.jpg).
 
-**Verification (Chrome 154).**
-- **Focused, [`verification-revision-3c.json`](storyboard/verification-revision-3c.json): 101 pass, 0 fail, 1 blocked.** The blocked item is the geographic-illustration requirement, honestly unmet. The checks cover:
+**Historical verification (Chrome 154; unchanged reports, before owner approval).**
+- **Focused, [`verification-revision-3c.json`](storyboard/verification-revision-3c.json): 101 pass, 0 fail, 1 blocked.** The illustration was absent, so the then-current geographic-illustration criterion was blocked. The 2026-10-05 owner decision supersedes that criterion; it is not a current blocker. The checks cover:
   - the type-only interlude contains no illustration and no outline of any revision;
   - no reference pixels;
   - the reference is not in the repository;
@@ -159,6 +159,39 @@ Captures: [1440 EN](storyboard/frames/revision-3c-nessebar-fallback-1440-en.jpg)
 **Limitations.**
 - **Historical page-width finding at 390 px.** The page was about 23 px wider than 390 px because of the coast-scene overview map. Mobile Chrome expanded `innerWidth` to 413 px, so `scrollWidth − innerWidth` reported 0. The 2026-10-05 correction below resolves it using `scrollWidth − clientWidth` and an explicit check of the requested CSS viewport; the interlude itself was already within 390 px.
 - **Not tested here:** physical devices, other browsers and screen readers.
+
+### Owner decision verification: type-only Nessebar, 2026-10-05
+
+Preflight: clean `redesign-phase3`, root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, HEAD `f5115677ff778283c5bd560b2107c75e499594be`. This update changes current decision wording, viewer captions and verification criteria only. The live `home-r3.html`, its CSS, application source and existing historical frames/reports are unchanged. The generator captions match the viewer so regeneration does not reinstate candidate labels. Rejected drawings remain historical evidence, not pending work.
+
+**Current criteria:** dominant headline within the interlude; clear paragraph/link hierarchy; exact existing BG/EN copy and destination; visible text ≥ 12 px; no clipping/overflow; rendered text/link contrast ≥ 4.5:1; visibly painted keyboard focus; no decorative contour; intended link underline retained; dusk hands over into evening without a foreign-colour band, cream strip or visible seam; readable evening heading. Visual transition judgment is separate from automated geometry and contrast checks. The headline need not be the largest on the whole homepage.
+
+**Automated:** [current focused results](storyboard/verification-nessebar-approved-current.json), **32/32 pass, 0 blocked**, exit 0. Existing `tools/verify-r3.mjs`, scope `nessebar`, live file page; Chrome 154.0.8037.93, DPR 1, no throttling, exact CDP viewports 390 × 844 (mobile) and 1440 × 900 (desktop), both languages. Scrollbar chrome is hidden without hiding document overflow. To rerun, choose a fresh report filename:
+
+```powershell
+$env:SB_R3_SCOPE='nessebar'
+$env:SB_R3_REPORT='verification-nessebar-recheck.json'
+node docs/storyboard/tools/verify-r3.mjs
+```
+
+Captures are opt-in (`SB_R3_CAPTURES=1`), limited to the two fixed paths below, and refuse overwrite. The default does not generate captures. Native `outline:auto` is checked by comparing the painted outer ring before/after blur against the same rendered background, rather than assuming a custom solid outline. Contrast uses the existing screenshot sampler with glyphs hidden and the 95th-percentile background luminance under light text; these are lab measurements, not field data.
+
+| Live profile | Headline / paragraph / link / smallest text | Minimum sampled interlude contrast | Minimum sampled evening heading contrast | Horizontal overflow |
+|---|---|---|---|---|
+| BG, 390 | 42.9 / 16.8 / 14 / 12 px | 5.62:1 | 6.15:1 | 0 px |
+| EN, 390 | 42.9 / 16.8 / 14 / 12 px | 5.62:1 | 6.15:1 | 0 px |
+| BG, 1440 | 103.68 / 19.2 / 14 / 12 px | 7.22:1 | 5.44:1 | 0 px |
+| EN, 1440 | 103.68 / 19.2 / 14 / 12 px | 7.22:1 | 5.80:1 | 0 px |
+
+All four profiles retain the approved copy, reading hierarchy, link underline and contour-free composition. Keyboard focus stays inside the viewport; the painted ring has 450–514 outer pixels at ≥ 3:1 against the unfocused background. The existing prototype link is still `href="#"`: its label and destination match the existing prototype; application navigation is **not wired or verified** by this decision sync.
+
+**Strict overflow consistency:** [new focused recheck](storyboard/overflow-nessebar-approved-after.json), **30/30 rows and 6/6 focus checks pass**, exit 0. Reused `tools/verify-overflow-r3.mjs` with `SB_OVERFLOW_SCOPE=nessebar`, `SB_OVERFLOW_PREFIX=overflow-nessebar-approved`, argument `after`. Only BG/EN at 390 (desktop and mobile emulation) and 768 (desktop) were rerun, at top, coast overview, Nessebar interlude, evening and bottom. The strict harness still includes the interlude, retains the ≤ 1 px rounding allowance, rejects viewport expansion and records scale 1. All new samples have `scrollWidth = clientWidth = innerWidth = requested width`; horizontal scroll attempts remain at 0. The full earlier matrix and `f511567` evidence are untouched. Use a fresh prefix for another recheck.
+
+**Visual judgment:** inspected the two new compressed, settled captures from the scrollable live page: [BG desktop](storyboard/frames/nessebar-approved-bg-1440.jpg) and [EN mobile](storyboard/frames/nessebar-approved-en-390.jpg). The headline dominates its paragraph/link; there is no candidate label or decorative contour. The rendered dusk-to-evening boundary has no foreign-colour band, cream strip or visible seam in these views. Live CDP scroll traversal in both directions is recorded for all four BG/EN profiles; it is not a video or a subjective motion-quality test. No single pixel-row statistic is used as proof of visual smoothness.
+
+**Harness diagnostics, preserved separately:** [initial run](storyboard/verification-nessebar-approved.json), exit 1 (24 pass / 8 fail), compared CSS-uppercase eyebrow `innerText` with case-preserved copy and incorrectly required a custom solid 2 px focus outline. [Second run](storyboard/verification-nessebar-approved-final.json), exit 1 (28 pass / 4 fail), corrected DOM copy comparison but used viewport coordinates for a document-coordinate screenshot clip. The final run corrects that clip and measures actual native focus painting. These were verifier errors, not UI changes; the final assertions still require exact copy, visible focus and ≥ 4.5:1 text/link contrast.
+
+`git diff --check`: exit 0. Script syntax checks: exit 0. **Unmeasured:** video/continuous-scroll smoothness, manual visual review of the other two language/viewport combinations, physical devices/native narrow windows, other browsers, screen readers and zoom. Application build/lint are not rerun for this static decision update; no application, CSS or dependency change. Whole-homepage approval and implementation authorization remain outstanding.
 
 ### Mobile compass crop (390 px)
 
@@ -209,7 +242,7 @@ Hover and focus act only in the stable state (entrance finished, page at the top
 
 ### Implementation blocker: 768 px horizontal overflow
 
-**Zero horizontal overflow is required before the homepage design is implemented in the application.** Both reported blockers below are now **resolved for the tested Chrome profiles**. This does not approve the storyboard or fulfil the outstanding Nessebar geographic-illustration requirement.
+**Zero horizontal overflow is required before the homepage design is implemented in the application.** Both reported blockers below are now **resolved for the tested Chrome profiles**. This does not approve the whole storyboard. The owner separately approved the type-only Nessebar interlude on 2026-10-05, superseding its illustration requirement.
 
 | | |
 |---|---|
@@ -244,7 +277,7 @@ The enumeration also finds the intentionally enlarged `.sb-hero__img.sb-only-m` 
 - [Strict harness](storyboard/tools/verify-overflow-r3.mjs): `node docs/storyboard/tools/verify-overflow-r3.mjs before`, then `after`, then `compare`. It refuses to overwrite this task's evidence; future runs can set a new `SB_OVERFLOW_PREFIX` (for example `overflow-r3-recheck`) to write separate files. [Before](storyboard/overflow-r3-before.json): **52 pass / 112 fail**, exit 1 as expected. [After](storyboard/overflow-r3-after.json): **164/164 pass**, exit 0. The complete rows record language, requested width, scroll position, scrollWidth, clientWidth, innerWidth, visualViewport width/scale and pass/fail. Both languages cover 360, 390 (desktop mode and mobile emulation), 768, 1024 and 1440 at top, rhythm start, each area's start and settled position, Nessebar type-only fallback, evening and bottom; mobile/tablet also checks the overview.
 - Exact desktop CSS widths use CDP `mobile:false` and overlay-style scrollbars (`Emulation.setScrollbarsHidden`); hiding scrollbar chrome leaves scrollWidth and horizontal scrolling measurable. Mobile mode uses `mobile:true` with the unchanged `width=device-width, initial-scale=1` meta tag. At all final positions `scrollWidth = clientWidth = innerWidth = requested width`, scale 1. A separate classic-scrollbar 768 diagnostic preserves the original 7 px finding. Native physical browser windows at 390 px are **unmeasured**; the headless window manager enforces a 500 px minimum outer window, so the exact desktop-mode CSS viewport was supplied through CDP.
 - [Geometry/focus comparison](storyboard/overflow-r3-integrity.json): **17/17 pass**. Before/after SVG paths, viewBox, map bounds and label rectangles match exactly at 390/768 in both languages; all four labels remain visible. The six measured keyboard focus outlines remain solid and inside the viewport. Attempts to scroll horizontally now leave `scrollX = 0`. The type-only fallback is retained. The overview is decorative and contains no interactive controls; application-style map selection is not implemented in this static prototype.
-- Existing `verify.mjs`, with `SB_INDEX=index-r3.html`, `SB_HOME=home-r3.html`, `SB_REPORT=verification-overflow-r3-general.json`: [**22/22 pass**](storyboard/verification-overflow-r3-general.json), exit 0; 492 text lines, minimum contrast 4.72:1, BayMap/copy/chapters unchanged, desktop progress/pin and reduced-motion stages retained. Its live-page overflow assertion now compares clientWidth and rejects viewport expansion. Existing `verify-r3.mjs`, with `SB_R3_REPORT=verification-overflow-r3-focused.json`: [**101 pass, 0 fail, 1 blocked**](storyboard/verification-overflow-r3-focused.json), exit 0. The blocked geographic illustration requirement remains explicitly unmet. Its overflow measurement also uses clientWidth; the added output option preserves prior reports. `git diff --check` passes.
+- Existing `verify.mjs`, with `SB_INDEX=index-r3.html`, `SB_HOME=home-r3.html`, `SB_REPORT=verification-overflow-r3-general.json`: [**22/22 pass**](storyboard/verification-overflow-r3-general.json), exit 0; 492 text lines, minimum contrast 4.72:1, BayMap/copy/chapters unchanged, desktop progress/pin and reduced-motion stages retained. Its live-page overflow assertion now compares clientWidth and rejects viewport expansion. Existing `verify-r3.mjs`, with `SB_R3_REPORT=verification-overflow-r3-focused.json`: [**101 pass, 0 fail, 1 blocked**](storyboard/verification-overflow-r3-focused.json), exit 0. Historical result: the illustration was absent; the owner decision above now supersedes that blocked criterion. Its overflow measurement also uses clientWidth; the added output option preserves prior reports. `git diff --check` passes.
 - Four new matching frames, all visually inspected: [390 before](storyboard/frames/overflow-r3-before-bg-390.jpg) / [after](storyboard/frames/overflow-r3-after-bg-390.jpg), [768 before](storyboard/frames/overflow-r3-before-bg-768.jpg) / [after](storyboard/frames/overflow-r3-after-bg-768.jpg). The coastline and relative location positions remain unchanged; labels/readable text/focus remain visible and no content is newly clipped. Captures show composition, while the live scrollWidth and scrollX checks establish the overflow result.
 - Unmeasured: physical devices/native narrow browser windows, Safari/Firefox, screen-reader output, 200% zoom and motion smoothness. No source, application, data, media, translation, token, dependency, ROADMAP, baseline or HANDOFF change; no downloads, push or deployment. Earlier evidence remains intact. The storyboard is **not approved**.
 
@@ -365,7 +398,7 @@ Verified at 1440 and 390, BG and EN, over 51 scroll samples:
 
 ### 4. Nessebar interlude: geographic illustration, not a frame
 
-> **Superseded by revision 3b (§0c):** the composition below is kept, but the outline described here (the BayMap fallback) is now a **rejected direction**, replaced by the geographic silhouette.
+> **Historical, superseded:** revision 3b replaced the BayMap fallback below with a geographic silhouette; that silhouette was also rejected. The owner's 2026-10-05 final decision (§0c) is type only, with no drawing. The following record describes the earlier proposal, not current requirements.
 
 **The distinction.** A geographic illustration has its own outline and proportions, and the typography adapts to it. A decorative frame is shaped around the text. Revisions 1–2 were effectively the second, so revision 3 reverses the relationship:
 - The outline is drawn at **one uniform scale** in its own SVG frame (`preserveAspectRatio` default, never `none`), so the type cannot reshape it.
@@ -697,7 +730,7 @@ The homepage is **one day on the coast**. A full-bleed morning photograph opens 
 - one photograph, shaped like a stretch of shore, sits over the map's eastern edge and dissolves into the field;
 - each area's name crosses that edge, with its words, facts and action gathered beneath.
 
-As you scroll, the route draws from area to area, each photograph wipes in inside the same silhouette, names rise, and the light warms from noon to sunset, then cools to a twilight blue. Below the scene the light keeps falling. Nessebar's peninsula, drawn from the same map, encloses the words *Nessebar, on foot*. The night photograph and one gold button close the day.
+As you scroll, the route draws from area to area, each photograph wipes in inside the same silhouette, names rise, and the light warms from noon to sunset, then cools to a twilight blue. Below the scene the light keeps falling. The approved type-only Nessebar pause presents its headline, existing paragraph and link without a drawing. The night photograph and one gold button close the day.
 
 ---
 
@@ -751,13 +784,13 @@ Lengths are measured from `home.html` in viewport heights (vh); the 68 px header
 |---|---|
 | Job | Slow down: what the place feels like on foot. |
 | Length | 0.90 vh desktop, 0.91 vh mobile. |
-| 1440 | Dusk → twilight within 150 px. Eyebrow at the left. The Nessebar peninsula outline (576 px wide, verbatim BayMap pieces, gold-500) **encloses the headline** set in two lines at 92 px; the causeway and mainland shore run out to the left edge in cream at 40%. Body (20 px) and link in the right column. Twilight → navy over the last 150 px. **Rejected in revision 3 (§0b):** the enclosing oval reads as a speech bubble; the outline must not frame the type. |
-| 390 | Eyebrow, the peninsula enclosing the 43 px two-line headline, the causeway to the left edge, then body and link. |
-| Scale | A type-and-line moment with no photograph, after the most image-heavy scene. |
+| 1440 | Approved type-only composition: eyebrow and dominant two-line headline left; existing paragraph and link right. Dusk → twilight within 150 px, twilight → navy over the last 150 px, then evening. No drawing. |
+| 390 | Eyebrow, headline, existing paragraph and link stacked, then the transition into evening. No drawing. |
+| Scale | A typographic pause with no photograph or contour, after the most image-heavy scene. Headline dominant within this interlude, not necessarily the largest on the page. |
 | Light | Twilight; cream text, lowest 7.22:1 (M8). |
-| Enters | Reveal pattern; the outline draws once (700 ms). |
+| Enters | Existing type-only presentation; no outline animation or new motion required. |
 | Hands over | Navy meets the night photograph's dark sky; no light band (checked at both widths). |
-| Continuous | The map's coastline, now zoomed in on one place; the gold line. |
+| Continuous | The dusk field hands over to evening; the link retains its intended underline. |
 
 ### 05 Evening and the final call to action
 
@@ -878,7 +911,7 @@ Updated for revision 1. Changed criteria: **A3**, **A5** and **A9**. New criteri
 1. The overture's growing window.
 2. The photograph wipe (crossfade at the same progress instead).
 3. The light mixing (hard steps at the midpoint).
-4. The causeway and mainland lines in the pause (keep the peninsula outline).
+The Nessebar pause already has no drawing, under the owner's 2026-10-05 decision; no further drawing removal or replacement is pending.
 
 The map as ground, the single silhouette, the name crossing its edge, one shared progress and the dusk sequence are the core.
 
