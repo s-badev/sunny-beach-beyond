@@ -48,33 +48,15 @@ export function RhythmPicker() {
     buttons.current[next]?.focus()
   }
 
+  // Order: heading, photograph, choices, links. Mobile reads it top to bottom; desktop places
+  // the photograph in a right-hand column that bleeds to the viewport edge.
   return (
     <section id="rhythm" tabIndex={-1} className="rhythm-picker" data-rhythm={selected} aria-labelledby="rhythm-title" data-no-translate>
-      <div className="coast-container rhythm-picker__layout">
-        <div className="rhythm-picker__copy">
+      <div className="rhythm-picker__layout">
+        <div className="rhythm-picker__head">
           <p className="home-eyebrow">{text('journey.start')}</p>
           <h2 id="rhythm-title" key={text('rhythm.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('rhythm.title')} word={text('rhythm.accentWord')} /></h2>
           <p className="rhythm-picker__intro">{text('rhythm.intro')}</p>
-          <div className="rhythm-picker__choices" role="group" aria-label={text('rhythm.title')}>
-            {rhythms.map((rhythm, index) => (
-              <button
-                key={rhythm.id}
-                ref={(node) => { buttons.current[index] = node }}
-                type="button"
-                className="rhythm-picker__choice coast-focus"
-                aria-pressed={selected === rhythm.id}
-                onClick={() => setSelected(rhythm.id)}
-                onKeyDown={(event) => onArrowKey(event, index)}
-              >
-                <span className="rhythm-picker__choice-mark"><CoastMark kind={rhythm.id} /></span>
-                <span className="rhythm-picker__choice-text">
-                  <strong>{text(`rhythm.${rhythm.id}` as CopyKey)}</strong>
-                  <span>{text(`rhythm.${rhythm.id}.body` as CopyKey)}</span>
-                </span>
-                <ArrowUpRight size={20} aria-hidden="true" />
-              </button>
-            ))}
-          </div>
         </div>
         <div className="rhythm-picker__visual">
           <div className="rhythm-picker__image" aria-hidden="true">
@@ -83,23 +65,43 @@ export function RhythmPicker() {
                 key={rhythm.id}
                 src={rhythm.image}
                 srcSet={`${rhythm.smallImage} 700w, ${rhythm.image} ${rhythm.width}w`}
-                sizes="(min-width: 768px) 48vw, calc(100vw - 40px)"
+                sizes="(min-width: 1024px) 56vw, 100vw"
                 width={rhythm.width}
                 height={rhythm.height}
                 alt=""
                 loading="lazy"
                 initial={false}
                 animate={{ opacity: selected === rhythm.id ? 1 : 0 }}
-                transition={{ duration: reducedMotion ? 0 : 0.38, ease: 'easeOut' }}
+                transition={{ duration: reducedMotion ? 0 : 0.42, ease: 'easeOut' }}
                 style={{ zIndex: selected === rhythm.id ? 1 : 0 }}
               />
             ))}
           </div>
-          <div className="rhythm-picker__actions">
-            <span>{text(`rhythm.${selected}` as CopyKey)}</span>
-            <Link className="coast-focus" to={active.discover}>{text('rhythm.places')} <ArrowUpRight size={18} aria-hidden="true" /></Link>
-            <Link className="coast-focus" to={`/plan?rhythm=${selected}`}>{text('rhythm.plan')} <ArrowUpRight size={18} aria-hidden="true" /></Link>
-          </div>
+        </div>
+        <div className="rhythm-picker__choices" role="group" aria-label={text('rhythm.title')}>
+          {rhythms.map((rhythm, index) => (
+            <button
+              key={rhythm.id}
+              ref={(node) => { buttons.current[index] = node }}
+              type="button"
+              className="rhythm-picker__choice coast-focus"
+              aria-pressed={selected === rhythm.id}
+              onClick={() => setSelected(rhythm.id)}
+              onKeyDown={(event) => onArrowKey(event, index)}
+            >
+              <span className="rhythm-picker__choice-mark"><CoastMark kind={rhythm.id} /></span>
+              <span className="rhythm-picker__choice-text">
+                <strong>{text(`rhythm.${rhythm.id}` as CopyKey)}</strong>
+                <span>{text(`rhythm.${rhythm.id}.body` as CopyKey)}</span>
+              </span>
+              <ArrowUpRight size={20} aria-hidden="true" />
+            </button>
+          ))}
+        </div>
+        {/* The selected choice names the rhythm; no duplicate label under the photograph. */}
+        <div className="rhythm-picker__actions">
+          <Link className="coast-focus" to={active.discover}>{text('rhythm.places')} <ArrowUpRight size={18} aria-hidden="true" /></Link>
+          <Link className="coast-focus" to={`/plan?rhythm=${selected}`}>{text('rhythm.plan')} <ArrowUpRight size={18} aria-hidden="true" /></Link>
         </div>
       </div>
     </section>

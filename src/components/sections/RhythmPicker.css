@@ -1,13 +1,20 @@
+/* 02 Rhythm: the first pause — a cream field after the full-bleed hero. */
 .rhythm-picker {
   scroll-margin-top: 88px;
-  padding-block: clamp(64px, 7vw, 100px) 56px;
+  padding-block: clamp(48px, 7vw, 100px) 56px;
   background: var(--cream-50);
 }
 .rhythm-picker__layout {
   display: grid;
-  gap: clamp(32px, 5vw, 80px);
-  align-items: center;
+  width: min(calc(100% - 2 * var(--gutter)), 1280px);
+  margin-inline: auto;
+  grid-template-areas: "head" "photo" "choices" "links";
+  row-gap: 28px;
 }
+.rhythm-picker__head { grid-area: head; }
+.rhythm-picker__visual { grid-area: photo; min-width: 0; }
+.rhythm-picker__choices { grid-area: choices; border-top: 1px solid var(--cream-100); }
+.rhythm-picker__actions { grid-area: links; }
 .home-eyebrow {
   margin: 0 0 16px;
   color: var(--gold-700);
@@ -27,11 +34,8 @@
 }
 .rhythm-picker__intro {
   max-width: 42ch;
-  margin: 20px 0 30px;
+  margin: 20px 0 0;
   color: var(--navy-800);
-}
-.rhythm-picker__choices {
-  border-top: 1px solid var(--cream-100);
 }
 .rhythm-picker__choice {
   display: grid;
@@ -41,7 +45,7 @@
   align-items: center;
   border: 0;
   border-bottom: 1px solid var(--cream-100);
-  padding: 20px 0;
+  padding: 18px 0;
   background: transparent;
   color: var(--navy-950);
   cursor: pointer;
@@ -70,14 +74,12 @@
   font-size: .9rem;
   line-height: 1.45;
 }
-.rhythm-picker__visual {
-  min-width: 0;
-}
+/* Mobile: the photograph runs edge to edge between the heading and the choices. */
 .rhythm-picker__image {
   position: relative;
-  min-height: 340px;
+  aspect-ratio: 3 / 2;
+  margin-inline: calc(-1 * var(--gutter));
   overflow: hidden;
-  border-radius: 4px;
   background: var(--navy-800);
 }
 .rhythm-picker__image img {
@@ -90,17 +92,8 @@
 .rhythm-picker__actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 20px;
+  gap: 10px 24px;
   align-items: center;
-  padding-top: 20px;
-}
-.rhythm-picker__actions > span {
-  margin-right: auto;
-  color: var(--gold-700);
-  font-size: .75rem;
-  font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
 }
 .rhythm-picker__actions a {
   display: inline-flex;
@@ -134,35 +127,48 @@
 .rhythm-picker__choice > svg {
   transition: transform 180ms;
 }
-.rhythm-picker[data-rhythm="night"] .rhythm-picker__visual {
-  background: var(--navy-950);
+@media (min-width: 640px) and (max-width: 1023px) {
+  .rhythm-picker__image { aspect-ratio: 16 / 9; }
 }
-.rhythm-picker[data-rhythm="night"] .rhythm-picker__actions {
-  padding: 16px 20px 20px;
-}
-.rhythm-picker[data-rhythm="night"] .rhythm-picker__actions :is(a,span) {
-  color: var(--cream-50);
-}
-@media (min-width: 900px) {
+/* Desktop: text column 44%; the photograph (56%, up to 600 px tall) bleeds to the right edge. */
+@media (min-width: 1024px) {
+  .rhythm-picker {
+    display: flex;
+    align-items: center;
+    min-height: max(680px, calc(100svh - var(--site-header-height)));
+    padding-block: 64px;
+  }
   .rhythm-picker__layout {
-    grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+    width: 100%;
+    grid-template-columns: minmax(0, 44%) minmax(0, 56%);
+    grid-template-areas: "head photo" "choices photo" "links photo";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 0;
+    row-gap: 24px;
+    padding-left: max(var(--gutter), (100% - 1280px) / 2);
+  }
+  .rhythm-picker__head,
+  .rhythm-picker__choices,
+  .rhythm-picker__actions {
+    padding-right: clamp(32px, 4vw, 72px);
+  }
+  .rhythm-picker__visual {
+    align-self: center;
   }
   .rhythm-picker__image {
-    min-height: 540px;
+    aspect-ratio: auto;
+    height: min(600px, calc((100svh - var(--site-header-height)) * .72));
+    margin: 0;
   }
-}
-@media (max-width: 899px) {
-  .rhythm-picker__image {
-    aspect-ratio: 3 / 2;
-    min-height: 0;
+  .rhythm-picker h2 {
+    font-size: clamp(3rem, 4.4vw, 4.4rem);
   }
+  .rhythm-picker__intro { margin-top: 14px; }
+  .rhythm-picker__choice { padding-block: 12px; }
 }
 @media (max-width: 480px) {
   .rhythm-picker__choice {
     padding-block: 14px;
-  }
-  .rhythm-picker__actions > span {
-    width: 100%;
   }
 }
 @media (prefers-reduced-motion: reduce) {

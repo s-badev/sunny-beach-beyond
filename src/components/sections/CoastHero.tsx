@@ -1,124 +1,58 @@
 import { useLayoutEffect, useRef } from 'react'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Compass } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import heroMobile from '../../assets/optimized/hero-mobile-640.webp'
 import hero960 from '../../assets/optimized/hero-desktop-960.webp'
 import hero1440 from '../../assets/optimized/hero-desktop-1440.webp'
 import hero1672 from '../../assets/optimized/hero-desktop-1672.webp'
 import { useCopy } from '../../i18n/useCopy'
+import type { CopyKey } from '../../i18n/copy'
+import type { AreaId } from '../../lib/guideContent'
+import { startHero } from '../../motion/heroOpening'
 import { AccentText } from '../ui/AccentText'
 import './CoastHero.css'
 
-const easeOut = 'cubic-bezier(.22, 1, .36, 1)'
-const easeReveal = 'cubic-bezier(.76, 0, .24, 1)'
-let openingPlayed = false
+// The compass is an emblem: four destinations placed around a dial, not bearings.
+// Each opens the existing Discover area detail (view=areas, detail=<entry id>).
+const destinations: { id: AreaId; dir: 'top' | 'right' | 'bottom' | 'left' }[] = [
+  { id: 'elenite', dir: 'top' },
+  { id: 'sveti-vlas', dir: 'right' },
+  { id: 'nessebar', dir: 'bottom' },
+  { id: 'sunny-beach', dir: 'left' },
+]
+// Story order for the static row (reduced motion, setup failure).
+const storyOrder: AreaId[] = ['sunny-beach', 'nessebar', 'sveti-vlas', 'elenite']
+const detailUrl = (id: AreaId) => `/discover?view=areas&detail=area-${id}`
+
+// Decorative dial: restrained rings, the CoastMark compass rose and a needle with a
+// gold north half. No letters or bearings.
+function CompassDial() {
+  return (
+    <svg className="coast-compass__dial" viewBox="0 0 272 272" aria-hidden="true" focusable="false">
+      <circle className="coast-compass__orbit" cx="136" cy="136" r="134" />
+      <circle className="coast-compass__orbit coast-compass__orbit--dash" cx="136" cy="136" r="123" />
+      <g className="coast-compass__rose" transform="translate(16 16) scale(2)">
+        <circle cx="60" cy="60" r="53" opacity=".6" />
+        <circle cx="60" cy="60" r="40" strokeDasharray="1 8" />
+        <path d="M60 15 68 52 105 60 68 68 60 105 52 68 15 60 52 52Z" />
+        <path d="m31 31 22 22m14 14 22 22M89 31 67 53M53 67 31 89" opacity=".55" />
+      </g>
+      <g className="coast-compass__needle">
+        <path className="coast-compass__needle-south" d="M136 52L161 136L136 220L111 136Z" />
+        <path className="coast-compass__needle-north" d="M136 52L161 136H111Z" />
+        <circle className="coast-compass__hub" cx="136" cy="136" r="7" />
+      </g>
+    </svg>
+  )
+}
 
 export function CoastHero() {
   const text = useCopy()
   const heroRef = useRef<HTMLElement>(null)
 
   useLayoutEffect(() => {
-    const hero = heroRef.current
-    if (!hero) return
-    const media = hero.querySelector<HTMLElement>('.coast-hero__media')
-    const zoom = hero.querySelector<HTMLElement>('.coast-hero__zoom')
-    const parallax = hero.querySelector<HTMLElement>('.coast-hero__parallax')
-    const lines = [...hero.querySelectorAll<HTMLElement>('.coast-hero__line-content')]
-    const body = hero.querySelector<HTMLElement>('.coast-hero__body')
-    const actions = hero.querySelector<HTMLElement>('.coast-hero__actions')
-    if (!media || !zoom || !parallax || !body || !actions || lines.length !== 2) return
-
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const desktop = window.matchMedia('(min-width: 1024px)')
-    const animations: Animation[] = []
-    let observer: IntersectionObserver | undefined
-    let visible = false
-    let frame = 0
-    let parallaxActive = false
-
-    const cancelOpening = () => {
-      animations.forEach(animation => animation.cancel())
-      animations.length = 0
-    }
-    const updateParallax = () => {
-      frame = 0
-      if (!visible || !parallaxActive) return
-      const rect = hero.getBoundingClientRect()
-      const progress = Math.min(1, Math.max(0, -rect.top / rect.height))
-      parallax.style.transform = `translate3d(0, ${Math.round(progress * rect.height * .05)}px, 0)`
-    }
-    const onScroll = () => {
-      if (!frame && visible && parallaxActive) frame = requestAnimationFrame(updateParallax)
-    }
-    const updateMode = () => {
-      parallaxActive = desktop.matches && !reduce.matches
-      if (reduce.matches) cancelOpening()
-      if (!parallaxActive) parallax.style.transform = ''
-      else onScroll()
-    }
-
-    // Default markup is fully visible. WAAPI installs the opening before paint;
-    // if setup fails, cancelling leaves the same complete static presentation.
-    if (!openingPlayed && !reduce.matches && window.scrollY < 24 && typeof media.animate === 'function') {
-      try {
-        const mobile = !desktop.matches
-        const play = (element: HTMLElement, keyframes: Keyframe[], duration: number, delay = 0, easing = easeOut) => {
-          const animation = element.animate(keyframes, { duration, delay, easing, fill: 'both' })
-          animations.push(animation)
-          animation.onfinish = () => {
-            animation.cancel()
-            const index = animations.indexOf(animation)
-            if (index >= 0) animations.splice(index, 1)
-          }
-        }
-        play(media, [
-          { clipPath: 'inset(30% 0 68% 0)' },
-          { clipPath: 'inset(0 0 0 0)' },
-        ], mobile ? 850 : 1200, 0, easeReveal)
-        play(zoom, [{ transform: 'scale(1.10)' }, { transform: 'scale(1)' }], mobile ? 1150 : 1700)
-        lines.forEach((line, index) => play(line, [
-          { transform: 'translateY(110%)' },
-          { transform: 'translateY(0)' },
-        ], mobile ? 720 : 900, (mobile ? 100 : 150) + index * (mobile ? 90 : 120)))
-        play(body, [
-          { opacity: 0, transform: 'translateY(14px)' },
-          { opacity: 1, transform: 'translateY(0)' },
-        ], mobile ? 500 : 620, mobile ? 410 : 620)
-        play(actions, [
-          { opacity: 0, transform: 'translateY(14px)' },
-          { opacity: 1, transform: 'translateY(0)' },
-        ], mobile ? 500 : 600, mobile ? 470 : 670)
-        openingPlayed = true
-      } catch {
-        cancelOpening()
-      }
-    }
-
-    if ('IntersectionObserver' in window) {
-      observer = new IntersectionObserver(entries => {
-        visible = entries[0]?.isIntersecting ?? false
-        if (visible) onScroll()
-      })
-      observer.observe(hero)
-    } else {
-      visible = true
-    }
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
-    reduce.addEventListener('change', updateMode)
-    desktop.addEventListener('change', updateMode)
-    updateMode()
-
-    return () => {
-      observer?.disconnect()
-      cancelAnimationFrame(frame)
-      cancelOpening()
-      parallax.style.transform = ''
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-      reduce.removeEventListener('change', updateMode)
-      desktop.removeEventListener('change', updateMode)
-    }
+    if (!heroRef.current) return
+    return startHero(heroRef.current)
   }, [])
 
   return (
@@ -161,6 +95,25 @@ export function CoastHero() {
               {text('hero.plan')} <ArrowRight size={19} aria-hidden="true" />
             </Link>
           </div>
+          {/* Static form of the four destinations: reduced motion, unsupported setup or failure. */}
+          <nav className="coast-hero__destinations" aria-label={text('hero.compassLabel')}>
+            <span className="coast-hero__destinations-mark" aria-hidden="true"><Compass size={18} /></span>
+            {storyOrder.map(id => <Link key={id} className="coast-focus coast-hero__chip" to={detailUrl(id)}>{text(`area.${id}` as CopyKey)}</Link>)}
+          </nav>
+        </div>
+      </div>
+      {/* Live compass over the sea. The dial is decorative; the four links are the interaction. */}
+      <div className="coast-compass">
+        <div className="coast-compass__group">
+          <div className="coast-compass__enter">
+            <div className="coast-compass__halo" aria-hidden="true" />
+            <CompassDial />
+          </div>
+          <nav className="coast-compass__destinations" aria-label={text('hero.compassLabel')}>
+            {destinations.map(({ id, dir }) => (
+              <Link key={id} className="coast-compass__label" data-dir={dir} to={detailUrl(id)}>{text(`area.${id}` as CopyKey)}</Link>
+            ))}
+          </nav>
         </div>
       </div>
     </section>

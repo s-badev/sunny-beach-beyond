@@ -1,4 +1,17 @@
+/* Needle inputs, each with one writer: the idle swing (keyframes), pointing (hover/focus
+   transition) and the handoff (scroll, via --h). One declaration combines them below. */
+@property --compass-point { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
+@property --compass-idle { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
+@property --compass-use-idle { syntax: '<number>'; inherits: true; initial-value: 1; }
+
 .coast-hero {
+  /* Handoff phases, derived from --h (0 at the top, 1 after 35 vh / 30 vh of scrolling). */
+  --h: 0;
+  --h-labels: clamp(0, var(--h) / .3, 1);
+  --h-dock: clamp(0, var(--h) / .1, 1);
+  --h-turn: clamp(0, (var(--h) - .05) / .4, 1);
+  --h-shrink: clamp(0, var(--h) / .72, 1);
+  --h-fade: clamp(0, (var(--h) - .55) / .17, 1);
   position: relative;
   isolation: isolate;
   display: flex;
@@ -8,6 +21,7 @@
   background: var(--navy-950);
   color: var(--cream-50);
 }
+.coast-hero[data-ready="true"] { --compass-ready: 1; }
 .coast-hero__media,
 .coast-hero__parallax,
 .coast-hero__zoom,
@@ -129,34 +143,210 @@
   letter-spacing: .16em;
   text-transform: uppercase;
 }
+
+/* ---------- Static destinations (default; hidden while the live compass runs) ---------- */
+.coast-hero__destinations {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+}
+.coast-hero__destinations-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border: 1px solid color-mix(in srgb, var(--cream-50) 40%, transparent);
+  border-radius: 50%;
+  color: var(--gold-500);
+}
+.coast-hero__chip {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  border: 1px solid color-mix(in srgb, var(--gold-500) 55%, transparent);
+  border-radius: 22px;
+  padding: 0 14px;
+  background: color-mix(in srgb, var(--navy-950) 70%, transparent);
+  color: var(--cream-50);
+  font-size: .875rem;
+  font-weight: 600;
+}
+.coast-hero__chip:hover {
+  border-color: var(--gold-500);
+}
+.coast-hero[data-compass="live"] .coast-hero__destinations {
+  display: none;
+}
+
+/* ---------- Live compass group over the sea ---------- */
+.coast-compass {
+  --S0: 248px;
+  --Rtb: calc(var(--S0) / 2 + 8px);
+  --Rlr: calc(var(--S0) * .39 + 10px);
+  /* Right side over the calm sea; the right label keeps its focus ring inside the viewport. */
+  --cx: min(80%, calc(100% - var(--Rlr) - 160px));
+  --cy: 64%;
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  display: none;
+  pointer-events: none;
+}
+.coast-hero[data-compass="live"] .coast-compass {
+  display: block;
+}
+.coast-compass__group {
+  position: absolute;
+  left: var(--cx);
+  top: var(--cy);
+  width: 0;
+  height: 0;
+  /* Local only: rises a little and scales down with the page; it never travels to the header. */
+  transform: translateY(calc(-24px * var(--h-shrink))) scale(calc(1 - .15 * var(--h-shrink)));
+  opacity: calc(1 - var(--h-fade));
+}
+.coast-compass__enter {
+  position: absolute;
+  left: calc(var(--S0) / -2);
+  top: calc(var(--S0) / -2);
+  width: var(--S0);
+  height: var(--S0);
+  color: var(--cream-50);
+}
+/* Restrained local contrast: a radial navy halo that dissolves into the sea; no panel. */
+.coast-compass__halo {
+  position: absolute;
+  inset: -32%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--navy-950) 58%, transparent) 0, color-mix(in srgb, var(--navy-950) 46%, transparent) 46%, color-mix(in srgb, var(--navy-950) 18%, transparent) 76%, transparent 100%);
+}
+.coast-compass__dial {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.coast-compass__orbit { fill: none; stroke: color-mix(in srgb, var(--cream-50) 50%, transparent); stroke-width: 1.6; }
+.coast-compass__orbit--dash { stroke: color-mix(in srgb, var(--cream-50) 70%, transparent); stroke-dasharray: 1 7; stroke-linecap: round; }
+.coast-compass__rose { fill: none; stroke: var(--cream-50); stroke-width: 1; }
+.coast-compass__rose > path:first-of-type { fill: color-mix(in srgb, var(--navy-950) 40%, transparent); }
+.coast-compass__needle {
+  transform-box: view-box;
+  transform-origin: 136px 136px;
+  /* Hover/focus and the idle swing act only in the stable state (opening finished, page at
+     the top); scroll then owns the needle and turns it to the header glyph's angle. */
+  rotate: calc((var(--compass-idle) * var(--compass-use-idle) + var(--compass-point)) * var(--compass-ready, 0) * (1 - var(--h-dock)) + 45deg * var(--h-turn));
+}
+.coast-hero[data-compass="live"][data-ready="true"] .coast-compass__needle {
+  animation: coast-compass-idle 2.4s var(--ease-out) .2s 1 both;
+}
+@keyframes coast-compass-idle {
+  0% { --compass-idle: 0deg; }
+  30% { --compass-idle: -14deg; }
+  62% { --compass-idle: 8deg; }
+  84% { --compass-idle: -3deg; }
+  100% { --compass-idle: 0deg; }
+}
+.coast-compass__needle-north { fill: var(--gold-500); }
+.coast-compass__needle-south { fill: color-mix(in srgb, var(--cream-50) 78%, transparent); }
+.coast-compass__hub { fill: var(--navy-950); stroke: var(--gold-500); stroke-width: 2.5; }
+
+.coast-compass__destinations {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+}
+.coast-compass__label {
+  --off: calc(6px * var(--h-labels));
+  position: absolute;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  border: 1px solid color-mix(in srgb, var(--gold-500) 45%, transparent);
+  border-radius: 22px;
+  padding: 0 18px;
+  background: color-mix(in srgb, var(--navy-950) 86%, transparent);
+  color: var(--cream-50);
+  font-size: .9375rem;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: auto;
+  opacity: calc(1 - var(--h-labels));
+  transition: background-color var(--motion-fast) var(--ease-out), border-color var(--motion-fast) var(--ease-out);
+}
+.coast-compass__label[data-dir="top"] { left: 0; top: calc(-1 * (var(--Rtb) + var(--off))); translate: -50% -100%; }
+.coast-compass__label[data-dir="right"] { left: calc(var(--Rlr) + var(--off)); top: 0; translate: 0 -50%; }
+.coast-compass__label[data-dir="bottom"] { left: 0; top: calc(var(--Rtb) + var(--off)); translate: -50% 0; }
+.coast-compass__label[data-dir="left"] { left: calc(-1 * (var(--Rlr) + var(--off))); top: 0; translate: -100% -50%; }
+.coast-compass__label:is(:hover, :focus-visible) { border-color: var(--gold-500); background: var(--navy-950); }
+.coast-compass__label:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+.coast-compass { transition: --compass-point 420ms var(--ease-out), --compass-use-idle 180ms linear; }
+.coast-compass:has(.coast-compass__label:is(:hover, :focus-visible)) { --compass-use-idle: 0; }
+.coast-compass:has(.coast-compass__label[data-dir="right"]:is(:hover, :focus-visible)) { --compass-point: 90deg; }
+.coast-compass:has(.coast-compass__label[data-dir="bottom"]:is(:hover, :focus-visible)) { --compass-point: 180deg; }
+.coast-compass:has(.coast-compass__label[data-dir="left"]:is(:hover, :focus-visible)) { --compass-point: -90deg; }
+
 @media (max-width: 1023px) {
   .coast-hero__parallax { inset: 0; height: 100%; }
-}
-@media (min-width: 640px) and (max-width: 1023px) {
-  .coast-hero__shade { background: var(--scrim-side-tablet), var(--scrim); }
-}
-@media (max-width: 639px) {
-  .coast-hero__photo-fade { height: 36px; }
-  .coast-hero__shade { background: var(--scrim-mobile-text), var(--scrim-side), var(--scrim); }
-  .coast-hero p {
-    margin-top: 24px;
-  }
+  /* Tablet and mobile: the copy sits in the lower part, the compass above it. */
   .coast-hero {
     align-items: flex-end;
-    min-height: 730px;
+    min-height: max(640px, calc(100svh - var(--site-header-height)));
   }
+  .coast-compass {
+    --S0: 140px;
+    --Rtb: calc(var(--S0) / 2 + 6px);
+    --Rlr: calc(var(--S0) * .39 + 6px);
+    --cx: min(62%, calc(100% - var(--Rlr) - 124px));
+    --cy: 26%;
+  }
+  .coast-compass__label { padding: 0 12px; font-size: .8125rem; }
+  .coast-compass__rose { stroke-width: 2; }
+  .coast-compass__orbit { stroke-width: 2.4; }
+  .coast-compass__halo { background: radial-gradient(closest-side, color-mix(in srgb, var(--navy-950) 66%, transparent) 0, color-mix(in srgb, var(--navy-950) 52%, transparent) 46%, color-mix(in srgb, var(--navy-950) 20%, transparent) 76%, transparent 100%); }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .coast-hero__shade { background: var(--scrim-mobile-text), var(--scrim); }
+  .coast-compass { --S0: 180px; --cx: min(70%, calc(100% - var(--Rlr) - 150px)); --cy: 30%; }
+}
+@media (max-width: 639px) {
+  /* Sea-facing crop of the same portrait image: the sea fills the right half behind the compass,
+     the hotel row and umbrella beach stay on the left and top. Presentation only. */
   .coast-hero__media img {
-    object-position: 58% center;
+    object-position: 100% 100%;
+    scale: 1.6;
+    transform-origin: 100% 100%;
   }
+  /* A crisp edge with a gold horizon line into the cream rhythm pause. */
+  .coast-hero__photo-fade { height: 1px; background: var(--gold-500); }
+  .coast-hero__shade { background: var(--scrim-mobile-text), var(--scrim); }
   .coast-hero__content {
-    padding-block: 76px 48px;
+    padding-block: 0 28px;
   }
   .coast-hero h1 {
-    font-size: clamp(3.4rem, 15vw, 5.5rem);
+    font-size: clamp(3rem, 14vw, 4.2rem);
+  }
+  .coast-hero p {
+    margin-top: 16px;
+    font-size: .9375rem;
+    line-height: 1.5;
   }
   .coast-hero p.coast-hero__eyebrow {
-    margin-bottom: 24px;
+    margin-bottom: 16px;
   }
+  .coast-hero__actions {
+    margin-top: 20px;
+    gap: 10px;
+  }
+  .coast-hero__action {
+    min-height: 48px;
+  }
+  .coast-compass { --cy: 30%; }
 }
 @media (max-width: 419px) {
   .coast-hero__actions {

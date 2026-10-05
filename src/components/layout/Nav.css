@@ -38,6 +38,9 @@
   border: 1px solid color-mix(in srgb, var(--cream-50) 40%, transparent);
   border-radius: 50%;
   color: var(--cream-50);
+  /* The homepage compass hands over to this mark while scrolling (--home-mark, set only on
+     the homepage); everywhere else, and in every fallback, it is fully visible. */
+  opacity: var(--home-mark, 1);
 }
 .coast-nav__desktop,
 .coast-nav__languages {
@@ -123,7 +126,8 @@
 }
 @media (max-width: 639px) {
   .coast-nav__brand { width: 44px; min-width: 44px; }
-  .coast-nav__brand > span:last-child { display: none; }
+  /* Visually hidden, still the home link's accessible name. */
+  .coast-nav__brand > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 @media (max-width: 389px) {
   .coast-nav__bar { gap: 8px; }
