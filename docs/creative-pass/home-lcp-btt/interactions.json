@@ -1,0 +1,841 @@
+{
+  "date": "2026-10-05T19:18:53.750Z",
+  "browser": "Chrome/154.0.8037.93",
+  "base": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "settled mobile hero keeps image, compass and no overflow",
+      "pass": true,
+      "actual": {
+        "src": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+        "complete": true,
+        "naturalWidth": 640,
+        "compass": "live",
+        "ready": "true",
+        "overflow": 0,
+        "openingMs": [
+          2400
+        ]
+      }
+    },
+    {
+      "name": "home preload and responsive picture share one mobile image request",
+      "pass": true,
+      "actual": 1
+    },
+    {
+      "name": "reduced motion has complete static hero and four destinations",
+      "pass": true,
+      "actual": {
+        "compass": "static",
+        "staticLinks": 4,
+        "imageLoaded": true,
+        "title": "Слънчев бряг. И отвъд."
+      }
+    },
+    {
+      "name": "failed motion setup leaves the complete static hero",
+      "pass": true,
+      "actual": {
+        "compass": "static",
+        "staticLinks": 4,
+        "title": "Sunny Beach. And beyond."
+      }
+    },
+    {
+      "name": "home bg/360: hero, compass/fallback and no horizontal overflow",
+      "pass": true,
+      "actual": {
+        "compass": "live",
+        "naturalWidth": 640,
+        "currentSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "overflow": 0,
+        "photoVisible": true
+      }
+    },
+    {
+      "name": "home en/360: hero, compass/fallback and no horizontal overflow",
+      "pass": true,
+      "actual": {
+        "compass": "live",
+        "naturalWidth": 640,
+        "currentSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "overflow": 0,
+        "photoVisible": true
+      }
+    },
+    {
+      "name": "home bg/768: hero, compass/fallback and no horizontal overflow",
+      "pass": true,
+      "actual": {
+        "compass": "live",
+        "naturalWidth": 768,
+        "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+        "overflow": 0,
+        "photoVisible": true
+      }
+    },
+    {
+      "name": "home en/768: hero, compass/fallback and no horizontal overflow",
+      "pass": true,
+      "actual": {
+        "compass": "live",
+        "naturalWidth": 768,
+        "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+        "overflow": 0,
+        "photoVisible": true
+      }
+    },
+    {
+      "name": "home bg/1440: hero, compass/fallback and no horizontal overflow",
+      "pass": true,
+      "actual": {
+        "compass": "live",
+        "naturalWidth": 1440,
+        "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1440-1j99niVV.webp",
+        "overflow": 0,
+        "photoVisible": true
+      }
+    },
+    {
+      "name": "home en/1440: hero, compass/fallback and no horizontal overflow",
+      "pass": true,
+      "actual": {
+        "compass": "live",
+        "naturalWidth": 1440,
+        "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1440-1j99niVV.webp",
+        "overflow": 0,
+        "photoVisible": true
+      }
+    },
+    {
+      "name": "/discover bg: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/discover bg normal: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 622.078125,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 844.25
+        },
+        "label": "Към началото",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/discover bg: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/discover bg normal: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "smooth",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/discover bg: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/discover bg reduced: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 622.078125,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 844.25
+        },
+        "label": "Към началото",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/discover bg: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/discover bg reduced: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "instant",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/discover en: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/discover en normal: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 621.828125,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 844
+        },
+        "label": "Back to top",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/discover en: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/discover en normal: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "smooth",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/discover en: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/discover en reduced: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 621.828125,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 844
+        },
+        "label": "Back to top",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/discover en: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/discover en reduced: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "instant",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/plan bg: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/plan bg normal: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 621.609375,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 843.78125
+        },
+        "label": "Към началото",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/plan bg: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/plan bg normal: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "smooth",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/plan bg: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/plan bg reduced: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 621.609375,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 843.78125
+        },
+        "label": "Към началото",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/plan bg: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/plan bg reduced: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "instant",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/plan en: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/plan en normal: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 622.234375,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 844.40625
+        },
+        "label": "Back to top",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/plan en: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/plan en normal: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "smooth",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "/plan en: home preload does not download on this route",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "/plan en reduced: available, named, 48px target, clear of footer, no overflow",
+      "pass": true,
+      "actual": {
+        "button": {
+          "x": 326,
+          "y": 558,
+          "w": 48,
+          "h": 48,
+          "right": 374,
+          "bottom": 606
+        },
+        "footer": {
+          "x": 0,
+          "y": 622.234375,
+          "w": 390,
+          "h": 222.171875,
+          "right": 390,
+          "bottom": 844.40625
+        },
+        "label": "Back to top",
+        "focusStyle": "none",
+        "overflow": 0
+      }
+    },
+    {
+      "name": "/plan en: back-to-top keyboard focus visible",
+      "pass": true,
+      "actual": {
+        "focused": true,
+        "visible": true,
+        "outline": "solid",
+        "width": "3px"
+      }
+    },
+    {
+      "name": "/plan en reduced: scrolls to top, then hides",
+      "pass": true,
+      "actual": {
+        "behavior": "instant",
+        "scrollY": 0,
+        "button": false,
+        "focus": "coast-nav__brand"
+      }
+    },
+    {
+      "name": "home bg: CTA clickable with back-to-top absent at former collision",
+      "pass": true,
+      "actual": {
+        "cta": {
+          "x": 20,
+          "y": 784.296875,
+          "w": 350,
+          "h": 50,
+          "right": 370,
+          "bottom": 834.296875
+        },
+        "button": null,
+        "hit": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "home bg: evening CTA navigates to Plan",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "home bg: back-to-top remains available before CTA enters",
+      "pass": true,
+      "actual": {
+        "button": true,
+        "ctaTop": 860.296875
+      }
+    },
+    {
+      "name": "home bg: focused back-to-top hands visible focus to CTA before leaving",
+      "pass": true,
+      "actual": {
+        "button": false,
+        "focusCta": true,
+        "focusVisible": true,
+        "focusMarker": "true",
+        "outline": "solid",
+        "ctaTop": 784.296875
+      }
+    },
+    {
+      "name": "home bg: back-to-top returns when CTA leaves on reverse scroll",
+      "pass": true,
+      "actual": {
+        "button": true,
+        "ctaTop": 900.296875
+      }
+    },
+    {
+      "name": "home bg: available back-to-top scrolls smoothly and hides at top",
+      "pass": true,
+      "actual": {
+        "behavior": "smooth",
+        "scrollY": 0,
+        "button": false
+      }
+    },
+    {
+      "name": "home bg: reduced-motion back-to-top is instant and hides at top",
+      "pass": true,
+      "actual": {
+        "behavior": "instant",
+        "scrollY": 0,
+        "button": false
+      }
+    },
+    {
+      "name": "home en: CTA clickable with back-to-top absent at former collision",
+      "pass": true,
+      "actual": {
+        "cta": {
+          "x": 20,
+          "y": 783.828125,
+          "w": 350,
+          "h": 50,
+          "right": 370,
+          "bottom": 833.828125
+        },
+        "button": null,
+        "hit": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "home en: evening CTA navigates to Plan",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "home en: back-to-top remains available before CTA enters",
+      "pass": true,
+      "actual": {
+        "button": true,
+        "ctaTop": 859.828125
+      }
+    },
+    {
+      "name": "home en: focused back-to-top hands visible focus to CTA before leaving",
+      "pass": true,
+      "actual": {
+        "button": false,
+        "focusCta": true,
+        "focusVisible": true,
+        "focusMarker": "true",
+        "outline": "solid",
+        "ctaTop": 783.828125
+      }
+    },
+    {
+      "name": "home en: back-to-top returns when CTA leaves on reverse scroll",
+      "pass": true,
+      "actual": {
+        "button": true,
+        "ctaTop": 899.828125
+      }
+    },
+    {
+      "name": "home en: available back-to-top scrolls smoothly and hides at top",
+      "pass": true,
+      "actual": {
+        "behavior": "smooth",
+        "scrollY": 0,
+        "button": false
+      }
+    },
+    {
+      "name": "home en: reduced-motion back-to-top is instant and hides at top",
+      "pass": true,
+      "actual": {
+        "behavior": "instant",
+        "scrollY": 0,
+        "button": false
+      }
+    }
+  ],
+  "captures": [
+    "hero-opening-after-bg-390.jpg",
+    "hero-opening-after-en-1440.jpg",
+    "collision-after-bg-390.jpg",
+    "collision-after-en-390.jpg"
+  ],
+  "samples": {
+    "hero": {
+      "src": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "complete": true,
+      "naturalWidth": 640,
+      "compass": "live",
+      "ready": "true",
+      "overflow": 0,
+      "openingMs": [
+        2400
+      ]
+    },
+    "/discover-bg-false": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 622.078125,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 844.25
+      },
+      "label": "Към началото",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/discover-bg-true": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 622.078125,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 844.25
+      },
+      "label": "Към началото",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/discover-en-false": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 621.828125,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 844
+      },
+      "label": "Back to top",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/discover-en-true": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 621.828125,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 844
+      },
+      "label": "Back to top",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/plan-bg-false": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 621.609375,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 843.78125
+      },
+      "label": "Към началото",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/plan-bg-true": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 621.609375,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 843.78125
+      },
+      "label": "Към началото",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/plan-en-false": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 622.234375,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 844.40625
+      },
+      "label": "Back to top",
+      "focusStyle": "none",
+      "overflow": 0
+    },
+    "/plan-en-true": {
+      "button": {
+        "x": 326,
+        "y": 558,
+        "w": 48,
+        "h": 48,
+        "right": 374,
+        "bottom": 606
+      },
+      "footer": {
+        "x": 0,
+        "y": 622.234375,
+        "w": 390,
+        "h": 222.171875,
+        "right": 390,
+        "bottom": 844.40625
+      },
+      "label": "Back to top",
+      "focusStyle": "none",
+      "overflow": 0
+    }
+  },
+  "summary": {
+    "passed": 56,
+    "total": 56
+  }
+}

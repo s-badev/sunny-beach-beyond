@@ -1,5 +1,12 @@
 # Handoff — redesign-phase3 (updated 2026-10-05)
 
+## Latest task: homepage mobile LCP and evening CTA clearance — 2026-10-05
+
+- Started clean at `a159298` on `redesign-phase3`. The 390 px production-preview LCP was the 71,658-byte transferred mobile hero WebP; three cold runs all measured **3564 ms**. The request began 1.60–1.66 s after local TTFB. Finishing the hero opening immediately in two diagnostic runs yielded 3540/3536 ms, so its visual sequence was retained.
+- A home-only, mobile-only preload in `index.html` matches the responsive image URL. Three cold runs under the same 4× CPU/1.6 Mbit/s/150 ms lab profile measured **2324/2316/2264 ms**, median **2316 ms**; CLS median **.02384** versus **.02501** before. It is a lab result, not a field p75. The same image was requested once; Discover and Plan did not download it.
+- On the mobile homepage, BackToTop yields while the evening CTA is onscreen and returns afterward. Focus moves to the CTA before a focused button disappears. Measured overlap fell from 1922.9 px² BG / 1943.6 px² EN at 390 px to 0 across BG/EN 360/390/768/1440 spots. The focused production-preview suite passed **56/56** checks. Build, lint, working and staged diff checks exited 0. See [full measurements, methods, images and limits](baseline.md#homepage-mobile-lcp-and-evening-cta-clearance---2026-10-05).
+- The existing hero photograph, approximately 850 ms opening, compass, copy, media provenance and publication-rights blockers are unchanged. Physical devices, other browsers, screen readers, deployed performance and field metrics remain unmeasured. One local commit; no push or deployment.
+
 ## Latest task: coast title and evening-boundary continuity - 2026-10-05
 
 - **Start and reference.** Started clean at `5aa788e`. The reference was the owner's 28.67 s Bandicam desktop recording, read with headless Chrome and not copied; its frames are in `creative-pass/coast-continuity/owner-recording-*.jpg`.

@@ -22,3 +22,9 @@
   outline: 3px solid var(--gold-700);
   outline-offset: 4px;
 }
+
+/* Programmatic focus handoff keeps the evening action visibly focused. */
+.plan-teaser__all[data-back-to-top-focus='true']:focus {
+  outline: 3px solid var(--gold-700);
+  outline-offset: 4px;
+}

@@ -1,6 +1,26 @@
 # Phase 0 baseline — Sunny Beach & Beyond
 
-Latest checkpoint: [Funny Pub media replacement](#funny-pub-media-replacement---2026-10-04).
+Latest checkpoint: [Homepage mobile LCP and evening CTA clearance](#homepage-mobile-lcp-and-evening-cta-clearance---2026-10-05).
+
+## Homepage mobile LCP and evening CTA clearance — 2026-10-05
+
+- Started from clean `redesign-phase3` at `a159298e37e6b6188cfdeccaaf47ac822c656de8`. Scope: `index.html`, `BackToTop.tsx`, its scoped CSS, this baseline, `HANDOFF.md`, and the focused lab/interaction evidence below. Homepage composition, motion, original photograph, image variants, alt/copy, routes, data, tokens, Discover and Plan content are unchanged.
+- **Lab method:** production Vite preview, Chrome 154.0.8037.93, 390×844 CSS px, DPR 2, mobile emulation, 4× CPU throttle, 150 ms network latency, 1.6 Mbit/s download and 675 kbit/s upload, browser cache disabled and cleared before each cold navigation, 7 s observation. The [repeatable harness](creative-pass/verify-home-lcp-btt.mjs) records individual [before](creative-pass/home-lcp-btt/before.json) and [after](creative-pass/home-lcp-btt/after-verified.json) runs. These are lab measurements, not field Core Web Vitals or Lighthouse scores.
+
+  | Metric | Before, three cold runs | After, three cold runs |
+  | --- | --- | --- |
+  | Hero image LCP | 3564 / 3564 / 3564 ms; median **3564 ms** | 2324 / 2316 / 2264 ms; median **2316 ms** (below 2500 ms lab target) |
+  | CLS | .02501 / .02537 / .02496; median **.02501** | .02384 / .02384 / .02404; median **.02384** |
+  | Local navigation TTFB | 3.3 / 3.5 / 3.0 ms | 3.2 / 2.9 / 3.2 ms |
+  | Delay from TTFB to hero request | 1658 / 1604 / 1657 ms | 185 / 187 / 188 ms |
+  | Hero resource duration | 1874 / 1920 / 1880 ms | 915 / 885 / 882 ms |
+  | Resource ready to LCP paint | 30 / 37 / 24 ms | 1221 / 1241 / 1191 ms |
+
+- The LCP element in every run was the same eager, high-priority mobile `<picture>` candidate, `hero-mobile-640-BmxmSQ5s.webp` (640×900 intrinsic, 624×1241.6 rendered under the existing intentional crop), 71,358 encoded bytes / 71,658 transferred bytes. The image starts late without a hint because the Home route is loaded through JavaScript and its stylesheet. The trace also records the concurrent shared/Home JS, CSS and Google Fonts stylesheet requests and 479–702 ms of main-thread long tasks after the fix; the exact contribution of individual script/font/paint work to the remaining 1.19–1.24 s render delay was **not measured**. The local TTFB does not represent a deployed server. Two diagnostic cold runs with only the hero opening animation finished immediately yielded LCP 3540 and 3536 ms before the fix, versus 3564 ms normally; the approximately 850 ms horizon opening was retained. No new derivative was justified: the selected file is already 71 KB and unchanged.
+- `index.html` now preloads that exact mobile candidate at high priority only on the home route and at widths below 640 px. The production build rewrites the hint to the same hashed URL as the responsive image; the browser trace shows **one** request on Home and none for this mobile file on Discover or Plan. The image, opening, compass, crop and shade remain as before.
+- At 390 px before the fix, BackToTop overlapped the evening CTA by **1922.9 px²** (BG, scrollY 5395; button 326,780–374,828; CTA 20,784.3–370,834.3) and **1943.6 px²** (EN, scrollY 5331; CTA 20,783.8–370,833.8). The button now yields while the full-width CTA is visible on mobile and returns when it leaves; it remains available near the footer and on Discover/Plan. If keyboard focus was on the button, it moves to the visible CTA before the button unmounts, with a 3 px focus outline. The measured maximum overlap is **0 px²** in BG/EN spot checks at 360, 390, 768 and 1440 px. No horizontal overflow was measured.
+- [Focused interaction report](creative-pass/home-lcp-btt/interactions.json) and [harness](creative-pass/verify-home-btt-interactions.mjs): **56/56** checks on production preview. BG/EN 390 and 1440, with 360/768 hero and collision spots, covered first-frame photograph/compass, reduced-motion and forced motion-setup fallback, one image download, CTA hit-testing and navigation, BackToTop focus/44 px target/name/footer clearance, smooth/instant scroll and hiding at top, plus zero horizontal overflow. The headless browser needed an actual Tab event before evaluating `:focus-visible`; programmatic focus in an unfocused headless page was an earlier harness defect. Four small inspected captures: [BG 390 hero](creative-pass/home-lcp-btt/hero-opening-after-bg-390.jpg), [EN 1440 hero](creative-pass/home-lcp-btt/hero-opening-after-en-1440.jpg), [BG 390 cleared CTA](creative-pass/home-lcp-btt/collision-after-bg-390.jpg), [EN 390 cleared CTA](creative-pass/home-lcp-btt/collision-after-en-390.jpg). Prior genuine frames are [BG evening before](creative-pass/home-redesign/end-bg.jpg) and [BG hero opening before](creative-pass/home-redesign/entrance-bg-390.jpg); they precede this checkpoint's later CSS refinements, so they are visual context rather than exact pixel-matched pairs. Screenshots do not prove LCP or animation smoothness.
+- Final `npm.cmd run build`, `npm.cmd run lint`, `git diff --check` and staged diff check: **exit 0**. Unmeasured: physical phones, Safari/Firefox, screen-reader speech, 200% zoom, deployed cache/network and real-traffic p75. Existing media provenance and publication-rights blockers remain unresolved. No push or deployment.
 
 ## Funny Pub media replacement — 2026-10-04
 

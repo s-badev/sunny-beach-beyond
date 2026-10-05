@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link id="home-hero-preload" rel="preload" as="image" type="image/webp" media="not all" href="/src/assets/optimized/hero-mobile-640.webp" fetchpriority="high" />
+    <script>if (location.pathname === '/') document.getElementById('home-hero-preload').media = '(max-width: 639px)'</script>
     <meta
       name="description"
       content="A bilingual guide to Sunny Beach, Nessebar, Sveti Vlas and Elenite. Explore coastal areas, choose an example day and follow four area guides."
