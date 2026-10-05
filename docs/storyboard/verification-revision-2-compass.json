@@ -1,0 +1,3863 @@
+{
+ "date": "2026-10-05T09:23:03.776Z",
+ "checks": [
+  {
+   "name": "destinations reuse the existing Discover area-detail state (view=areas, detail=<entry id>)",
+   "pass": true
+  },
+  {
+   "name": "every destination link in home-r2.html points at its area (2 layers × 4: compass labels, static row ×2)",
+   "pass": true
+  },
+  {
+   "name": "dial placement is emblematic: Elenite top, Sveti Vlas right, Nessebar bottom, Sunny Beach left",
+   "pass": true
+  },
+  {
+   "name": "header mark geometry matches the application: Lucide Compass glyph (verbatim), size 18, 40 px ring",
+   "pass": true
+  },
+  {
+   "name": "the compass has no text, letters or bearings (no N/E/S/W, no indices)",
+   "pass": true
+  },
+  {
+   "name": "home-r2.html: no script element or inline event handler",
+   "pass": true
+  },
+  {
+   "name": "revision-1 rhythm, coast scene, Nessebar pause, evening and footer are copied verbatim",
+   "pass": true
+  },
+  {
+   "name": "revision-1 and first-proposal evidence is unchanged in the working tree",
+   "pass": true
+  },
+  {
+   "name": "motion diagram phases match the CSS",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: first frame shows the panorama (eager, high priority) under the scrim, p = 0",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: first frame is photographic, not a blank navy frame (luminance sd 0.106, mean 0.097)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: four destination targets ≥ 44 × 44 px, fully inside the viewport and below the header",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: destination targets do not overlap each other",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: no frame shows two separate compass marks (both visible only at identical bounds: max offset 0.00 px)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: no frame without a compass (max of travelling and header mark ≥ 0.95 in 75 samples)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: neither the compass nor a label crosses visible hero copy or actions in any sample",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: panorama visible in every sample; no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: progress is monotonic 0 → 1 with the hero pinned under the header",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: the compass arrives on the header mark bounds before the mark appears (no final jump)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: completed state: header mark only, hero copy and actions fully visible, labels hidden",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: the heading starts entering before docking completes (p 0.32 < 0.86)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: destination labels ≥ 4.5:1 over the initial panorama (min 10.86)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: every fully visible hero text ≥ 4.5:1 throughout the transition (lowest 4.72:1)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: keyboard order brand → top, right, bottom, left → actions",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: focus on right shows a 3 px ring and points the needle (90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: focus on bottom shows a 3 px ring and points the needle (180deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: focus on left shows a 3 px ring and points the needle (-90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: on blur the needle returns to the progress state",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: hover on a destination points the needle toward it",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: scroll takes over the needle once docking begins (p 0.20: 84.0° = 180° × (1 − dock); p 0.36: 0°)",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: reduced motion shows the completed hero, the header mark and the four destinations as static links in the hero",
+   "pass": true
+  },
+  {
+   "name": "1440 EN: initialization failure shows the completed hero, the header mark and the four destinations as static links in the hero",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: first frame shows the panorama (eager, high priority) under the scrim, p = 0",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: first frame is photographic, not a blank navy frame (luminance sd 0.106, mean 0.097)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: four destination targets ≥ 44 × 44 px, fully inside the viewport and below the header",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: destination targets do not overlap each other",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: no frame shows two separate compass marks (both visible only at identical bounds: max offset 0.00 px)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: no frame without a compass (max of travelling and header mark ≥ 0.95 in 75 samples)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: neither the compass nor a label crosses visible hero copy or actions in any sample",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: panorama visible in every sample; no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: progress is monotonic 0 → 1 with the hero pinned under the header",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: the compass arrives on the header mark bounds before the mark appears (no final jump)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: completed state: header mark only, hero copy and actions fully visible, labels hidden",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: the heading starts entering before docking completes (p 0.32 < 0.86)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: destination labels ≥ 4.5:1 over the initial panorama (min 10.86)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: every fully visible hero text ≥ 4.5:1 throughout the transition (lowest 4.8:1)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: keyboard order brand → top, right, bottom, left → actions",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: focus on right shows a 3 px ring and points the needle (90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: focus on bottom shows a 3 px ring and points the needle (180deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: focus on left shows a 3 px ring and points the needle (-90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: on blur the needle returns to the progress state",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: hover on a destination points the needle toward it",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: scroll takes over the needle once docking begins (p 0.20: 84.0° = 180° × (1 − dock); p 0.36: 0°)",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: reduced motion shows the completed hero, the header mark and the four destinations as static links in the hero",
+   "pass": true
+  },
+  {
+   "name": "1440 BG: initialization failure shows the completed hero, the header mark and the four destinations as static links in the hero",
+   "pass": true
+  },
+  {
+   "name": "390 EN: first frame shows the panorama (eager, high priority) under the scrim, p = 0",
+   "pass": true
+  },
+  {
+   "name": "390 EN: first frame is photographic, not a blank navy frame (luminance sd 0.072, mean 0.090)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: four destination targets ≥ 44 × 44 px, fully inside the viewport and below the header",
+   "pass": true
+  },
+  {
+   "name": "390 EN: destination targets do not overlap each other",
+   "pass": true
+  },
+  {
+   "name": "390 EN: no frame shows two separate compass marks (both visible only at identical bounds: max offset 0.00 px)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: no frame without a compass (max of travelling and header mark ≥ 0.95 in 75 samples)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: neither the compass nor a label crosses visible hero copy or actions in any sample",
+   "pass": true
+  },
+  {
+   "name": "390 EN: panorama visible in every sample; no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "390 EN: progress is monotonic 0 → 1 with the hero pinned under the header",
+   "pass": true
+  },
+  {
+   "name": "390 EN: the compass arrives on the header mark bounds before the mark appears (no final jump)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: completed state: header mark only, hero copy and actions fully visible, labels hidden",
+   "pass": true
+  },
+  {
+   "name": "390 EN: the heading starts entering before docking completes (p 0.32 < 0.86)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: destination labels ≥ 4.5:1 over the initial panorama (min 11.32)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: every fully visible hero text ≥ 4.5:1 throughout the transition (lowest 5.46:1)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: keyboard order brand → top, right, bottom, left → actions",
+   "pass": true
+  },
+  {
+   "name": "390 EN: focus on right shows a 3 px ring and points the needle (90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "390 EN: focus on bottom shows a 3 px ring and points the needle (180deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "390 EN: focus on left shows a 3 px ring and points the needle (-90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "390 EN: on blur the needle returns to the progress state",
+   "pass": true
+  },
+  {
+   "name": "390 EN: hover on a destination points the needle toward it",
+   "pass": true
+  },
+  {
+   "name": "390 EN: scroll takes over the needle once docking begins (p 0.20: 84.3° = 180° × (1 − dock); p 0.36: 0°)",
+   "pass": true
+  },
+  {
+   "name": "390 EN: reduced motion shows the completed hero, the header mark and the four destinations as static links directly below the hero",
+   "pass": true
+  },
+  {
+   "name": "390 EN: initialization failure shows the completed hero, the header mark and the four destinations as static links directly below the hero",
+   "pass": true
+  },
+  {
+   "name": "390 BG: first frame shows the panorama (eager, high priority) under the scrim, p = 0",
+   "pass": true
+  },
+  {
+   "name": "390 BG: first frame is photographic, not a blank navy frame (luminance sd 0.073, mean 0.089)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: four destination targets ≥ 44 × 44 px, fully inside the viewport and below the header",
+   "pass": true
+  },
+  {
+   "name": "390 BG: destination targets do not overlap each other",
+   "pass": true
+  },
+  {
+   "name": "390 BG: no frame shows two separate compass marks (both visible only at identical bounds: max offset 0.00 px)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: no frame without a compass (max of travelling and header mark ≥ 0.95 in 75 samples)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: neither the compass nor a label crosses visible hero copy or actions in any sample",
+   "pass": true
+  },
+  {
+   "name": "390 BG: panorama visible in every sample; no horizontal overflow",
+   "pass": true
+  },
+  {
+   "name": "390 BG: progress is monotonic 0 → 1 with the hero pinned under the header",
+   "pass": true
+  },
+  {
+   "name": "390 BG: the compass arrives on the header mark bounds before the mark appears (no final jump)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: completed state: header mark only, hero copy and actions fully visible, labels hidden",
+   "pass": true
+  },
+  {
+   "name": "390 BG: the heading starts entering before docking completes (p 0.32 < 0.86)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: destination labels ≥ 4.5:1 over the initial panorama (min 11.19)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: every fully visible hero text ≥ 4.5:1 throughout the transition (lowest 5.24:1)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: keyboard order brand → top, right, bottom, left → actions",
+   "pass": true
+  },
+  {
+   "name": "390 BG: focus on right shows a 3 px ring and points the needle (90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "390 BG: focus on bottom shows a 3 px ring and points the needle (180deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "390 BG: focus on left shows a 3 px ring and points the needle (-90deg) without navigating or scrolling",
+   "pass": true
+  },
+  {
+   "name": "390 BG: on blur the needle returns to the progress state",
+   "pass": true
+  },
+  {
+   "name": "390 BG: hover on a destination points the needle toward it",
+   "pass": true
+  },
+  {
+   "name": "390 BG: scroll takes over the needle once docking begins (p 0.20: 84.3° = 180° × (1 − dock); p 0.36: 0°)",
+   "pass": true
+  },
+  {
+   "name": "390 BG: reduced motion shows the completed hero, the header mark and the four destinations as static links directly below the hero",
+   "pass": true
+  },
+  {
+   "name": "390 BG: initialization failure shows the completed hero, the header mark and the four destinations as static links directly below the hero",
+   "pass": true
+  }
+ ],
+ "measurements": {
+  "1440 EN first-frame hero luminance": {
+   "mean": 0.0969,
+   "sd": 0.106
+  },
+  "1440 EN added scroll": "765 px = 85 vh",
+  "1440 EN page length": "9.45 screens (8503 px)",
+  "1440 EN destination labels at p = 0": {
+   "min": 10.86,
+   "all": [
+    "Elenite 13.04",
+    "Sveti Vlas 11.34",
+    "Nessebar 12.54",
+    "Sunny Beach 10.86"
+   ]
+  },
+  "1440 EN compass lines vs panorama at p = 0": {
+   "wholeCompass": {
+    "linePixels": 9763,
+    "p10": 1.45,
+    "median": 3.16,
+    "p90": 5.8
+   },
+   "dialOnly": {
+    "linePixels": 7211,
+    "p10": 1.8,
+    "median": 3.6,
+    "p90": 6.22
+   },
+   "note": "every pixel the compass makes lighter (its cream and gold lines; the navy rose fill is excluded), against the same pixel without the compass; anti-aliased edge pixels lower every distribution"
+  },
+  "1440 EN lowest text contrast during the scrim transition (fully opaque text, p 0.3–1)": {
+   "p": 0.6,
+   "text": "beyond",
+   "opacity": 1,
+   "contrast": 4.72
+  },
+  "1440 EN settled hero contrast": {
+   "eyebrow": 10.75,
+   "heading": 4.72,
+   "subtitle": 10.39,
+   "actions": 6.15
+  },
+  "1440 BG first-frame hero luminance": {
+   "mean": 0.0969,
+   "sd": 0.1061
+  },
+  "1440 BG added scroll": "765 px = 85 vh",
+  "1440 BG page length": "9.45 screens (8503 px)",
+  "1440 BG destination labels at p = 0": {
+   "min": 10.86,
+   "all": [
+    "Елените 13.02",
+    "Свети Влас 11.34",
+    "Несебър 12.54",
+    "Слънчев бряг 10.86"
+   ]
+  },
+  "1440 BG compass lines vs panorama at p = 0": {
+   "wholeCompass": {
+    "linePixels": 9763,
+    "p10": 1.45,
+    "median": 3.16,
+    "p90": 5.8
+   },
+   "dialOnly": {
+    "linePixels": 7211,
+    "p10": 1.8,
+    "median": 3.6,
+    "p90": 6.22
+   },
+   "note": "every pixel the compass makes lighter (its cream and gold lines; the navy rose fill is excluded), against the same pixel without the compass; anti-aliased edge pixels lower every distribution"
+  },
+  "1440 BG lowest text contrast during the scrim transition (fully opaque text, p 0.3–1)": {
+   "p": 0.7,
+   "text": "отвъд",
+   "opacity": 1,
+   "contrast": 4.8
+  },
+  "1440 BG settled hero contrast": {
+   "eyebrow": 10.7,
+   "heading": 4.81,
+   "subtitle": 10.43,
+   "actions": 6.15
+  },
+  "390 EN first-frame hero luminance": {
+   "mean": 0.08960000000000001,
+   "sd": 0.0721
+  },
+  "390 EN all four targets fit": {
+   "fit": true,
+   "minGap": "16.8 px from the screen edge",
+   "widest": "110 px"
+  },
+  "390 EN added scroll": "506 px = 60 vh",
+  "390 EN page length": "8.00 screens (7133 px)",
+  "390 EN destination labels at p = 0": {
+   "min": 11.32,
+   "all": [
+    "Elenite 12.54",
+    "Sveti Vlas 11.34",
+    "Nessebar 11.68",
+    "Sunny Beach 11.32"
+   ]
+  },
+  "390 EN compass lines vs panorama at p = 0": {
+   "wholeCompass": {
+    "linePixels": 5271,
+    "p10": 1.27,
+    "median": 2.47,
+    "p90": 4.67
+   },
+   "dialOnly": {
+    "linePixels": 3754,
+    "p10": 1.37,
+    "median": 2.78,
+    "p90": 5.11
+   },
+   "note": "every pixel the compass makes lighter (its cream and gold lines; the navy rose fill is excluded), against the same pixel without the compass; anti-aliased edge pixels lower every distribution"
+  },
+  "390 EN lowest text contrast during the scrim transition (fully opaque text, p 0.3–1)": {
+   "p": 0.6,
+   "text": "beyond",
+   "opacity": 1,
+   "contrast": 5.46
+  },
+  "390 EN settled hero contrast": {
+   "eyebrow": 8.44,
+   "heading": 5.46,
+   "subtitle": 12.73,
+   "actions": 6.15
+  },
+  "390 BG first-frame hero luminance": {
+   "mean": 0.08929999999999999,
+   "sd": 0.0726
+  },
+  "390 BG all four targets fit": {
+   "fit": true,
+   "minGap": "9.8 px from the screen edge",
+   "widest": "117 px"
+  },
+  "390 BG added scroll": "506 px = 60 vh",
+  "390 BG page length": "8.05 screens (7177 px)",
+  "390 BG destination labels at p = 0": {
+   "min": 11.19,
+   "all": [
+    "Елените 12.54",
+    "Свети Влас 11.34",
+    "Несебър 11.68",
+    "Слънчев бряг 11.19"
+   ]
+  },
+  "390 BG compass lines vs panorama at p = 0": {
+   "wholeCompass": {
+    "linePixels": 5269,
+    "p10": 1.27,
+    "median": 2.47,
+    "p90": 4.67
+   },
+   "dialOnly": {
+    "linePixels": 3754,
+    "p10": 1.37,
+    "median": 2.78,
+    "p90": 5.11
+   },
+   "note": "every pixel the compass makes lighter (its cream and gold lines; the navy rose fill is excluded), against the same pixel without the compass; anti-aliased edge pixels lower every distribution"
+  },
+  "390 BG lowest text contrast during the scrim transition (fully opaque text, p 0.3–1)": {
+   "p": 0.7,
+   "text": "отвъд",
+   "opacity": 1,
+   "contrast": 5.24
+  },
+  "390 BG settled hero contrast": {
+   "eyebrow": 8.44,
+   "heading": 5.24,
+   "subtitle": 12.73,
+   "actions": 6.15
+  },
+  "390 mobile hero resolution": {
+   "natural": "640×900",
+   "renderedWidthAtStart": 521,
+   "cssPxPerSourcePx": "0.81",
+   "sourcePxPerDevicePx": {
+    "dpr1": "1.23",
+    "dpr2": "0.62",
+    "dpr3": "0.41"
+   },
+   "note": "below 1.0 the image is upscaled on that screen and looks soft; the 1.06 opening scale adds 6% at p = 0"
+  }
+ },
+ "samples": {
+  "1440 EN": [
+   {
+    "p": 0,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     366,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.02,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     353,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.03,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     340,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.05,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     328,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.07,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     315,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.08,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     298,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.1,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     278,
+     271
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.12,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     578,
+     263,
+     269
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.13,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     580,
+     249,
+     265
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.15,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     582,
+     235,
+     260
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.17,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     585,
+     222,
+     254
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.18,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     583,
+     211,
+     248
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.2,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     578,
+     200,
+     241
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.22,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     568,
+     190,
+     233
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.23,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     556,
+     180,
+     224
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.25,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     541,
+     171,
+     216
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.27,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     523,
+     162,
+     206
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.28,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     501,
+     154,
+     197
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.3,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     478,
+     146,
+     187
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.32,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     454,
+     139,
+     178
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.33,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     427,
+     132,
+     169
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.35,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     399,
+     125,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.37,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     369,
+     118,
+     151
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.38,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     342,
+     112,
+     143
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.4,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     311,
+     106,
+     135
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.42,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     281,
+     100,
+     127
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.43,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     251,
+     94,
+     119
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.45,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     223,
+     89,
+     112
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.47,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     195,
+     83,
+     106
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.48,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     168,
+     78,
+     99
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.5,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     143,
+     72,
+     93
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.52,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     120,
+     66,
+     91
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.53,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     98,
+     60,
+     89
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.55,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     78,
+     54,
+     86
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.57,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     63,
+     49,
+     83
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.58,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     52,
+     44,
+     81
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.6,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     43,
+     39,
+     78
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.62,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     40,
+     35,
+     76
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.63,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     40,
+     31,
+     74
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.65,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     41,
+     27,
+     71
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.67,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     42,
+     24,
+     69
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.68,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     43,
+     21,
+     67
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.7,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     44,
+     18,
+     65
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.72,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     45,
+     16,
+     64
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.73,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     46,
+     13,
+     62
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.75,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     47,
+     11,
+     61
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.77,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     47,
+     10,
+     60
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.78,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     48,
+     9,
+     59
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.8,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     48,
+     7,
+     58
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.82,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     48,
+     7,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.83,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.84,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.86,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.11",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.18",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.33",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.39",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.89,
+    "trav": "1.00",
+    "mark": "0.50",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.68",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.68",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.91,
+    "trav": "1.00",
+    "mark": "0.83",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "1.00",
+    "mark": "0.94",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "0.99",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.81",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.73",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.94,
+    "trav": "0.60",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.39",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.39",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.96,
+    "trav": "0.21",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.05",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 0.98,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 1,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   }
+  ],
+  "1440 BG": [
+   {
+    "p": 0,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     366,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.02,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     353,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.03,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     340,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.05,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     328,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.07,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     315,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.08,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     298,
+     272
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.1,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     577,
+     278,
+     271
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.12,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     578,
+     263,
+     269
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.13,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     580,
+     249,
+     265
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.15,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     582,
+     235,
+     260
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.17,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     585,
+     222,
+     254
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.18,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     583,
+     211,
+     248
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.2,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     578,
+     200,
+     241
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.22,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     568,
+     190,
+     233
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.23,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     556,
+     180,
+     224
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.25,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     541,
+     171,
+     216
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.27,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     523,
+     162,
+     206
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.28,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     501,
+     154,
+     197
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.3,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     478,
+     146,
+     187
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.32,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     454,
+     139,
+     178
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.33,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     427,
+     132,
+     169
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.35,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     399,
+     125,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.37,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     369,
+     118,
+     151
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.38,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     342,
+     112,
+     143
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.4,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     311,
+     106,
+     135
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.42,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     281,
+     100,
+     127
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.43,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     251,
+     94,
+     119
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.45,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     223,
+     89,
+     112
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.47,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     195,
+     83,
+     106
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.48,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     168,
+     78,
+     99
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.5,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     143,
+     72,
+     93
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.52,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     120,
+     66,
+     91
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.53,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     98,
+     60,
+     89
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.55,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     78,
+     54,
+     86
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.57,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     63,
+     49,
+     83
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.58,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     52,
+     44,
+     81
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.6,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     43,
+     39,
+     78
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.62,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     40,
+     35,
+     76
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.63,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     40,
+     31,
+     74
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.65,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     41,
+     27,
+     71
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.67,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     42,
+     24,
+     69
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.68,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     43,
+     21,
+     67
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.7,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     44,
+     18,
+     65
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.72,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     45,
+     16,
+     64
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.73,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     46,
+     13,
+     62
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.75,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     47,
+     11,
+     61
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.77,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     47,
+     10,
+     60
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.78,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     48,
+     9,
+     59
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.8,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     48,
+     7,
+     58
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.82,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     48,
+     7,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.83,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.84,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.86,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.11",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.18",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.33",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.39",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.89,
+    "trav": "1.00",
+    "mark": "0.50",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.68",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.68",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.91,
+    "trav": "1.00",
+    "mark": "0.83",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "1.00",
+    "mark": "0.94",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "0.99",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.81",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.73",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.94,
+    "trav": "0.60",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.39",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.39",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.96,
+    "trav": "0.21",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.05",
+    "mark": "1.00",
+    "travBox": [
+     49,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 0.98,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 1,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   }
+  ],
+  "390 EN": [
+   {
+    "p": 0,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     335,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.02,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     327,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.03,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     318,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.05,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     310,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.07,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     301,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.08,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     291,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.1,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     268,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.12,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     116,
+     248,
+     159
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.13,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     116,
+     229,
+     157
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.15,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     117,
+     216,
+     155
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.17,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     119,
+     206,
+     153
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.18,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     119,
+     195,
+     150
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.2,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     118,
+     185,
+     147
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.22,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     117,
+     175,
+     143
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.23,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     167,
+     139
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.25,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     112,
+     158,
+     135
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.27,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     108,
+     150,
+     131
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.28,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     105,
+     142,
+     127
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.3,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     100,
+     134,
+     122
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.32,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     95,
+     127,
+     118
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.33,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     89,
+     120,
+     113
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.35,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     84,
+     114,
+     109
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.37,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     77,
+     107,
+     105
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.38,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     72,
+     101,
+     100
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.4,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     66,
+     95,
+     96
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.42,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     59,
+     89,
+     92
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.43,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     53,
+     84,
+     88
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.45,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     47,
+     78,
+     84
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.47,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     42,
+     74,
+     81
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.48,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     36,
+     68,
+     77
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.5,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     31,
+     64,
+     74
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.52,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     25,
+     59,
+     73
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.53,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     20,
+     53,
+     72
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.55,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     15,
+     48,
+     72
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.57,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     43,
+     70
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.58,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     9,
+     39,
+     69
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.6,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     7,
+     35,
+     68
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.62,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     7,
+     31,
+     67
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.63,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     7,
+     28,
+     66
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.65,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     8,
+     24,
+     65
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.67,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     8,
+     22,
+     64
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.68,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     9,
+     19,
+     63
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.7,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     9,
+     16,
+     62
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.72,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     10,
+     14,
+     61
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.73,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     10,
+     12,
+     60
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.75,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     10,
+     11,
+     59
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.77,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     9,
+     59
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.78,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     8,
+     58
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.8,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     7,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.82,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.83,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.84,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.86,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.12",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.15",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.31",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.38",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.89,
+    "trav": "1.00",
+    "mark": "0.48",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.64",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.64",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.91,
+    "trav": "1.00",
+    "mark": "0.81",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "1.00",
+    "mark": "0.94",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "1.00",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.80",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.76",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.94,
+    "trav": "0.60",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.40",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.40",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.96,
+    "trav": "0.21",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.09",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.01",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 0.98,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 1,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   }
+  ],
+  "390 BG": [
+   {
+    "p": 0,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     335,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.02,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     327,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.03,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     318,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.05,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     310,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.07,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     301,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.08,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     291,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.1,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     268,
+     160
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.12,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     116,
+     248,
+     159
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.13,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     116,
+     229,
+     157
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.15,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     117,
+     216,
+     155
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.17,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     119,
+     206,
+     153
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.18,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     119,
+     195,
+     150
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.2,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     118,
+     185,
+     147
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.22,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     117,
+     175,
+     143
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.23,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     115,
+     167,
+     139
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.25,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     112,
+     158,
+     135
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.27,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     108,
+     150,
+     131
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.28,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     105,
+     142,
+     127
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.3,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     100,
+     134,
+     122
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.32,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     95,
+     127,
+     118
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.33,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     89,
+     120,
+     113
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.35,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     84,
+     114,
+     109
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.37,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     77,
+     107,
+     105
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.38,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     72,
+     101,
+     100
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.4,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     66,
+     95,
+     96
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.42,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     59,
+     89,
+     92
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.43,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     53,
+     84,
+     88
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.45,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     47,
+     78,
+     84
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.47,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     42,
+     74,
+     81
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.48,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     36,
+     68,
+     77
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.5,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     31,
+     64,
+     74
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.52,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     25,
+     59,
+     73
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.53,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     20,
+     53,
+     72
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.55,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     15,
+     48,
+     72
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.57,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     43,
+     70
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.58,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     9,
+     39,
+     69
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.6,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     7,
+     35,
+     68
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.62,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     7,
+     31,
+     67
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.63,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     7,
+     28,
+     66
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.65,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     8,
+     24,
+     65
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.67,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     8,
+     22,
+     64
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.68,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     9,
+     19,
+     63
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.7,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     9,
+     16,
+     62
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.72,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     10,
+     14,
+     61
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.73,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     10,
+     12,
+     60
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.75,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     10,
+     11,
+     59
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.77,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     9,
+     59
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.78,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     8,
+     58
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.8,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     7,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.82,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     11,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.83,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.84,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.85,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.86,
+    "trav": "1.00",
+    "mark": "0.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.12",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.87,
+    "trav": "1.00",
+    "mark": "0.15",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.31",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.88,
+    "trav": "1.00",
+    "mark": "0.38",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.89,
+    "trav": "1.00",
+    "mark": "0.48",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.64",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.9,
+    "trav": "1.00",
+    "mark": "0.64",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.91,
+    "trav": "1.00",
+    "mark": "0.81",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "1.00",
+    "mark": "0.94",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.92,
+    "trav": "1.00",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.80",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.93,
+    "trav": "0.76",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.94,
+    "trav": "0.60",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.40",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.95,
+    "trav": "0.40",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.96,
+    "trav": "0.21",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.09",
+    "mark": "1.00",
+    "travBox": [
+     12,
+     6,
+     57
+    ],
+    "heroTop": 68
+   },
+   {
+    "p": 0.97,
+    "trav": "0.01",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 0.98,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   },
+   {
+    "p": 1,
+    "trav": "0.00",
+    "mark": "1.00",
+    "travBox": null,
+    "heroTop": 68
+   }
+  ]
+ },
+ "browser": "Chrome/154.0.8037.93"
+}

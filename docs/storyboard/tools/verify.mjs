@@ -5,6 +5,8 @@
 // 3. WCAG contrast of every visible text element in every artboard (EN and BG),
 //    measured against the rendered background pixels, photographs included.
 // 4. home.html: no horizontal overflow, the coast scene's single progress, reduced motion.
+// Revision 2 runs the same checks on its own pages and report without touching revision 1's:
+//   SB_INDEX=index-r2.html SB_HOME=home-r2.html SB_REPORT=verification-revision-2.json node docs/storyboard/tools/verify.mjs
 import fs from 'node:fs'
 import path from 'node:path'
 import { pathToFileURL } from 'node:url'
@@ -14,6 +16,7 @@ import { copy, areas, geo } from './build.mjs'
 
 const repo = process.cwd()
 const dir = path.join(repo, 'docs/storyboard')
+const INDEX = process.env.SB_INDEX || 'index.html', HOME = process.env.SB_HOME || 'home.html', REPORT = process.env.SB_REPORT || 'verification-revision.json'
 const report = { date: new Date().toISOString(), checks: [], perFrame: {}, nameSurfaces: [], handOver: [], continuity: [], contrast: { threshold: 4.5, method: 'text colour vs 5th (dark text) or 95th (light text) percentile background luminance under the element box, text hidden', measured: 0, failures: [], lowest: [] }, scene: [] }
 const check = (name, pass, actual) => { report.checks.push({ name, pass: Boolean(pass), actual }); if (!pass) console.error('FAIL', name, JSON.stringify(actual).slice(0, 600)) }
 
@@ -39,23 +42,24 @@ if (!mapSrc.includes('const frame = { x: 60, y: 0, width: 792, height: 640 }')) 
 check('BayMap coastline, relief, route segments, frame and the four anchors are unchanged', missingGeo.length === 0, missingGeo)
 
 // ---- 2. static only, assets exist ----
-for (const page of ['index.html', 'home.html']) {
+for (const page of [INDEX, HOME]) {
   const html = fs.readFileSync(path.join(dir, page), 'utf8')
   check(`${page}: no script element or inline event handler`, !/<script\b/i.test(html) && !/\son[a-z]+\s*=/i.test(html), null)
   const refs = [...new Set([...html.matchAll(/(?:src|href)="([^"#:]+?)"/g)].map(m => m[1]))]
-  const missing = refs.filter(r => !fs.existsSync(path.join(dir, r)))
+  // Root-relative hrefs are application routes (unwired in the prototype), not files.
+  const missing = refs.filter(r => !r.startsWith('/') && !fs.existsSync(path.join(dir, r)))
   check(`${page}: every local file reference exists (${refs.length})`, missing.length === 0, missing)
 }
 
-for (const page of ['index.html', 'home.html']) {
+for (const page of [INDEX, HOME]) {
   const html = fs.readFileSync(path.join(dir, page), 'utf8')
   const indices = [...html.matchAll(/>\s*0\d\s*\/\s*0\d\s*</g)].length
   check(`${page}: no decorative indices ("0X / 04") in any composition`, indices === 0 && !html.includes('class="sb-mono"'), indices)
 }
 {
-  const html = fs.readFileSync(path.join(dir, 'home.html'), 'utf8')
+  const html = fs.readFileSync(path.join(dir, HOME), 'utf8')
   const marks = (html.match(/class="sb-choice__mark"><svg class="coast-mark"/g) || []).length
-  check('home.html: the four rhythm choices carry the existing CoastMark icons (no numerals)', marks === 4, marks)
+  check(`${HOME}: the four rhythm choices carry the existing CoastMark icons (no numerals)`, marks === 4, marks)
   const story = fs.readFileSync(path.join(repo, 'src/components/sections/BayMap.tsx'), 'utf8')
   const pieces = ['C205 450 214 470 230 486C242 498 256 504 270 506', 'L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516', 'C258 520 246 530 236 542C222 560 204 578 182 592']
   check('Nessebar pause drawing uses verbatim BayMap coastline pieces', pieces.every(x => geo.coast.includes(x) && html.includes(x)), pieces.filter(x => !html.includes(x)))
@@ -69,7 +73,7 @@ try {
   report.browser = (await b.send('Browser.getVersion')).product
   for (const lang of ['en', 'bg']) {
     await b.viewport(1900, 1000)
-    await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, 'index.html')).href })
+    await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, INDEX)).href })
     await b.wait("document.readyState === 'complete'")
     await b.evaluate(`(() => { const s = document.createElement('style'); s.textContent = '.ab{--z:1 !important}.no-text *{color:transparent !important;-webkit-text-fill-color:transparent !important}.no-text .ab-note{display:none !important}'; document.head.append(s); ${lang === 'bg' ? "document.querySelector('#lang-bg').checked = true;" : ''} })()`)
     await b.evaluate('document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r }))))')
@@ -138,7 +142,10 @@ try {
     }
   }
   const surf = name => Math.min(...report.nameSurfaces.filter(r => r.surface === name).map(r => r.contrast))
-  check(`area names measured separately over the photograph (min ${surf('photograph')}) and the field (min ${surf('field')})`, surf('photograph') >= 4.5 && surf('field') >= 4.5 && report.nameSurfaces.some(r => r.surface === 'photograph'), { photograph: surf('photograph'), field: surf('field') })
+  // An index without area-name artboards (revision 2 shows only the opening) has nothing to measure here;
+  // the live page's names are still checked through the hand-overs below.
+  if (!report.nameSurfaces.length && INDEX !== 'index.html') check(`area names over both surfaces: not applicable (no area-name artboards in ${INDEX})`, true, null)
+  else check(`area names measured separately over the photograph (min ${surf('photograph')}) and the field (min ${surf('field')})`, surf('photograph') >= 4.5 && surf('field') >= 4.5 && report.nameSurfaces.some(r => r.surface === 'photograph'), { photograph: surf('photograph'), field: surf('field') })
   report.minTextSize = Math.min(...Object.values(report.perFrame).map(f => f.minSize))
   check(`minimum rendered text size ≥ 12 px (${report.minTextSize})`, report.minTextSize >= 12, report.minTextSize)
   report.contrast.lowest = report.contrast.lowest.sort((p, q) => p.contrast - q.contrast).slice(0, 15)
@@ -148,11 +155,11 @@ try {
   for (const [w, h] of [[1440, 900], [390, 844]]) {
     await b.viewport(w, h)
     await b.send('Emulation.setEmulatedMedia', { features: [] })
-    await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, 'home.html')).href })
+    await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, HOME)).href })
     await b.wait("document.readyState === 'complete'"); await sleep(600)
     const o = await b.evaluate('document.documentElement.scrollWidth - innerWidth')
     const height = await b.evaluate('document.documentElement.scrollHeight')
-    check(`home.html ${w}×${h}: no horizontal overflow (page ${height}px = ${(height / h).toFixed(1)} screens)`, o <= 0, { overflow: o, height })
+    check(`${HOME} ${w}×${h}: no horizontal overflow (page ${height}px = ${(height / h).toFixed(1)} screens)`, o <= 0, { overflow: o, height })
     // The Nessebar pause hands over to the night section without a light band.
     {
       const edge = await b.evaluate("(() => { const s = document.querySelector('.sb-story'); const y = s.getBoundingClientRect().bottom + scrollY; scrollTo({ top: y - innerHeight / 2, behavior: 'instant' }); return y })()")
@@ -163,7 +170,7 @@ try {
       let worst = 0
       for (let y = Math.max(0, Math.round(mid - 40)); y < Math.min(info.height, Math.round(mid + 40)); y++) { let sum = 0; for (let x = 0; x < info.width; x += 4) { const i = (y * info.width + x) * 3; sum += lum([px[i], px[i + 1], px[i + 2]]) } worst = Math.max(worst, sum / Math.ceil(info.width / 4)) }
       report.continuity.push({ width: w, boundaryY: Math.round(edge), brightestRowLuminance: Number(worst.toFixed(3)) })
-      check(`home.html ${w}: Nessebar pause → night with no light band (brightest row luminance ${worst.toFixed(3)} within ±40 px)`, worst < .08, worst)
+      check(`${HOME} ${w}: Nessebar pause → night with no light band (brightest row luminance ${worst.toFixed(3)} within ±40 px)`, worst < .08, worst)
     }
     if (w === 1440) {
       const top = await b.evaluate("document.querySelector('.sb-scene__track').getBoundingClientRect().top + scrollY")
@@ -209,7 +216,7 @@ try {
   }
 } finally {
   b.close()
-  fs.writeFileSync(path.join(dir, 'verification-revision.json'), JSON.stringify(report, null, 2) + '\n')
+  fs.writeFileSync(path.resolve(dir, REPORT), JSON.stringify(report, null, 2) + '\n')
 }
 console.log(JSON.stringify({ checks: report.checks.length, failed: report.checks.filter(c => !c.pass).map(c => c.name), measured: report.contrast.measured, lowest: report.contrast.lowest.slice(0, 8) }, null, 1))
 if (report.checks.some(c => !c.pass)) process.exitCode = 1

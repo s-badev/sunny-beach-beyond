@@ -1,8 +1,10 @@
 # Homepage storyboard: one coastal day
 
-Status: **design proposal, revision 1, awaiting owner approval** (2026-10-05, branch `redesign-phase3`). The first proposal is commit `81782e9`. Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
+Status: **design proposal, revision 2 (compass opening), awaiting owner approval** (2026-10-05, branch `redesign-phase3`). Revision 1 is commit `e19f2c6`; the first proposal is commit `81782e9`. Revision 2 adds one opening scene before the unchanged revision-1 page (§0a). Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
 
-**Open the prototype:** double-click `docs/storyboard/index.html` (Chrome or Edge recommended). The viewer contains:
+**Open revision 2:** double-click `docs/storyboard/index-r2.html` (Chrome or Edge). It contains the revision-1 → 2 comparison, the desktop and mobile opening frames (EN/BG switch), the live handoff frames, the motion and ownership diagram, and scrollable windows of `home-r2.html`, the complete revision-2 page (`home-r2.html#bg` for Bulgarian).
+
+**Open revision 1:** double-click `docs/storyboard/index.html` (Chrome or Edge recommended). The viewer contains:
 - the before/after comparison;
 - the current-state contact sheets;
 - desktop and mobile composition states, with an EN/BG switch;
@@ -15,11 +17,172 @@ Image sheets, for reading without a browser:
 
 | | Desktop 1440 | Mobile 390 |
 |---|---|---|
+| **Revision 2**, compass opening, EN | [revision-2-1440-en.jpg](storyboard/frames/revision-2-1440-en.jpg) | [revision-2-390-en.jpg](storyboard/frames/revision-2-390-en.jpg) |
+| **Revision 2**, BG | [revision-2-1440-bg.jpg](storyboard/frames/revision-2-1440-bg.jpg) | [revision-2-390-bg.jpg](storyboard/frames/revision-2-390-bg.jpg) |
+| **Revision 1 → 2** (opening) | [EN](storyboard/frames/r1-vs-r2-1440-en.jpg) · [BG](storyboard/frames/r1-vs-r2-1440-bg.jpg) | [BG](storyboard/frames/r1-vs-r2-390-bg.jpg) · [EN](storyboard/frames/r1-vs-r2-390-en.jpg) |
+| **Revision 2** handoff, live page p 0.5 → 0.97 | [revision-2-handoff-1440.jpg](storyboard/frames/revision-2-handoff-1440.jpg) | [revision-2-handoff-390.jpg](storyboard/frames/revision-2-handoff-390.jpg) |
+| **Revision 2** motion diagram | [revision-2-motion.png](storyboard/frames/revision-2-motion.png) | (same) |
 | Current homepage | [current-home-1440-en.jpg](storyboard/current/current-home-1440-en.jpg) | [current-home-390-bg.jpg](storyboard/current/current-home-390-bg.jpg) |
 | **Revision 1**, EN | [revision-1440-en.jpg](storyboard/frames/revision-1440-en.jpg) | [revision-390-en.jpg](storyboard/frames/revision-390-en.jpg) |
 | **Revision 1**, BG | [revision-1440-bg.jpg](storyboard/frames/revision-1440-bg.jpg) | [revision-390-bg.jpg](storyboard/frames/revision-390-bg.jpg) |
 | **Before/after** (81782e9 → revision 1) | [D5–D9, EN](storyboard/frames/before-after-1440-en.jpg) · [BG](storyboard/frames/before-after-1440-bg.jpg) | [M4–M8, BG](storyboard/frames/before-after-390-bg.jpg) · [EN](storyboard/frames/before-after-390-en.jpg) |
 | First proposal (81782e9, kept unchanged) | [proposal-1440-en.jpg](storyboard/frames/proposal-1440-en.jpg) · [BG](storyboard/frames/proposal-1440-bg.jpg) | [proposal-390-en.jpg](storyboard/frames/proposal-390-en.jpg) · [BG](storyboard/frames/proposal-390-bg.jpg) |
+
+---
+
+## 0a. Revision 2: the compass opening
+
+### Purpose in the homepage story
+
+The day now begins with a choice of direction. A large compass appears over the Sunny Beach panorama, with the four destinations placed around it. As the visitor scrolls, the compass becomes the site's own logo and the familiar hero takes over. The page says "follow your own compass" before the hero subtitle does, and the four destinations are one click away from the first frame.
+
+The compass is an **emblem**: four destinations around a dial, not bearings. The corrected **BayMap** later on the page remains the only geographic representation. No N/E/S/W letters appear. The needle keeps a real north half in gold. The Cyrillic "С" was not used, because none of the existing compasses (Lucide header mark, BayMap, CoastMark) supports it.
+
+Everything after the hero is revision 1, verbatim: rhythm, coast scene, Nessebar pause, evening and footer.
+
+### Composition
+
+| | Desktop 1440 | Mobile 390 |
+|---|---|---|
+| Compass | 272 px, centred, at 44% of the hero height | 160 px, centred, at 36% of the hero height (over the city and beach curve) |
+| Drawing | Restrained orbital rings (one dashed); a faint fragment of the existing northern coastline (verbatim BayMap pieces, Elenite → Sveti Vlas); the CoastMark rose; the BayMap needle with a gold north half. Navy, cream and gold only; no metal, glass, neon, particles, flares or 3D. | The same, with slightly heavier lines so they survive at 160 px |
+| Labels | Top **Elenite / Елените**, right **Sveti Vlas / Свети Влас**, bottom **Nessebar / Несебър**, left **Sunny Beach / Слънчев бряг**. Real links on navy chips (84%), 15 px / 600, 44 px high | 13 px on 44 px chips; all four fit at 390 px (widest 117 px, at least 9.8 px from the edge) |
+| Panorama | Already painted beneath a navy scrim. A lighter horizon band and a halo sit around the compass. Revision 1's crop is unchanged. | Revision 1's portrait crop (beach and city present, little sky). Shade only as a halo behind the compass and labels, and later behind the hero copy. |
+| Header | Solid navy band, unchanged. The brand shows without its mark until the handoff, because the compass *is* that mark. | Same; brand mark at the far left, language controls and menu at the right |
+| Added scroll | **85 vh** (765 px at 1440 × 900); the hero is pinned with native `position: sticky` | **60 vh** (506 px at 390 × 844) |
+
+**Destination links** reuse the existing Discover area-detail state:
+- `/discover?view=areas&detail=area-elenite`
+- `/discover?view=areas&detail=area-sveti-vlas`
+- `/discover?view=areas&detail=area-nessebar`
+- `/discover?view=areas&detail=area-sunny-beach`
+
+The entry ids are those of `src/lib/guideContent.ts`. DiscoverPage opens them as direct details with the local reveal, and closing replaces the entry (existing history rule). No new route, parameter or history rule is introduced.
+
+### Scroll sequence (one progress `p`, 0 → 1)
+
+| p | What happens |
+|---|---|
+| 0 | First frame: panorama under the scrim, compass and four labels, heading in the document but below its mask, header without its mark. One restrained idle swing of the needle (once, after load). |
+| 0 → 0.24 | Labels move outward 6 px and fade; then they are hidden and leave the tab order. |
+| 0.04 → 0.34 | Scroll takes over the needle and settles it to north on the dial. |
+| 0 → 0.70 | The scrim lifts from the horizon band outward; the panorama settles from 1.06 to 1. |
+| 0.08 → 0.86 | The compass rises first and glides left (x between m = 0.1 and 0.7), then rises straight into the header mark, shrinking from 272/160 px to 40 px. |
+| 0.14 → 0.34 | The text shade (revision 1's) comes in ahead of the copy. |
+| 0.30 → 0.64 | Eyebrow and heading lines rise from their masks: **before docking completes**. |
+| 0.50 → 0.72 | Subtitle. |
+| 0.62 → 0.84 | The two actions, last. |
+| 0.50 → 0.86 | The whole compass turns 45°, so the docked glyph has the header glyph's orientation (Lucide's needle points north-east). |
+| 0.66 → 0.82 | The detail (rings, rose, gold needle) dissolves into the docked form: the header mark drawn at its final scale. |
+| 0.86 → 0.92 | **Header mark fades in beneath the compass**, at identical bounds. |
+| 0.92 → 0.97 | **Travelling compass fades out**, only after the mark is established. |
+| 1 | Completed revision-1 hero. The header mark is the only compass. The page continues into the rhythm section. |
+
+### Compass and header handoff
+
+This is honestly a **coordinated crossfade at identical bounds, not a morph**. Two things make it read as one mark:
+- By p = 0.82 the travelling compass has simplified into a drawing of the header mark at its final scale: the 40 px ring, 1 px line, Lucide glyph at 18 px / 1.5 px, and the same orientation.
+- By p = 0.86 it sits exactly on the mark (centre offset ≤ 1 px, size 40 ± 0.6 px, verified).
+
+The sequence:
+1. The compass approaches the mark position from directly below, never passing under the brand name.
+2. The header mark becomes visible during the final part of the movement (0.86 → 0.92).
+3. The travelling compass disappears only after that (0.92 → 0.97).
+4. Whenever both are visible they occupy the same pixels, so there are never two competing logos.
+5. At every sample at least one of them is at opacity ≥ 0.95, so there is no frame without a mark.
+
+See the [live handoff frames](storyboard/frames/revision-2-handoff-1440.jpg).
+
+The header link keeps its home destination, accessible name, focus ring and 52 px target. Only the mark's **opacity** takes part in the handoff. The header's own hover/focus rotation of the glyph (`transform`, `Nav.css`) is untouched, so no property has two owners.
+
+**Mobile handoff.** The compass was tested against the language controls, the menu button, the hero heading and both actions. The brand mark is at the far left and the controls at the right. The compass rises along the centre line in the upper half while the hero copy enters in the lower half, then turns to the brand corner. No sampled frame crosses a control or visible hero copy. The full docking is therefore kept on mobile, with its own shorter path and 60 vh, rather than the fade-out fallback. If the owner prefers the fallback (compass fades while the mark fades in at the same time), it is a change of two phase values.
+
+### Motion ownership
+
+The needle is the only element with three possible inputs. One rule decides which one owns it:
+
+1. **Before meaningful scroll (p < 0.04):** hover or keyboard focus on a destination owns the needle. It turns toward that label (420 ms) and the idle swing is suspended. Focus never moves, and nothing navigates until activation.
+2. **On blur / pointer leave:** the needle returns to the angle for the current progress.
+3. **Docking begun (p ≥ 0.04):** scroll owns it. Any pointing angle is scaled out to north by p = 0.34 (verified: 180° × (1 − dock) at p = 0.2, 0° at p = 0.36 with focus still on a label).
+4. **Docking complete:** the needle stays north on the dial; interactive rotation has no effect.
+5. **Reduced motion:** no idle swing, no pointing, no docking.
+
+Each other property has one writer:
+- **Compass:** `translate`, `scale`, `rotate` and `opacity`, all from scroll.
+- **Labels:** opacity and offset, from scroll.
+- **Scrim and photograph:** `scale`, from scroll.
+- **Text:** `translate` and `opacity`, from scroll.
+- **Header mark:** opacity, from scroll.
+
+In the prototype this is CSS (one scroll timeline writes `--p`; everything is a function of it). In the application it becomes one writer per property in `src/motion/`, fed by the existing native-scroll reader:
+- **No React state update on any scroll frame.**
+- No GSAP or Framer Motion on the same transforms.
+- The labels' hidden state flips once, at the threshold.
+
+### Reduced motion and failure states
+
+With `prefers-reduced-motion: reduce`, in browsers without scroll-driven animation, and if motion initialization fails, the page shows the **complete static state**:
+- the completed hero (panorama, eyebrow, heading, subtitle, actions) and the normal header mark;
+- no travelling compass, no pin and no added scroll;
+- the four destinations as a visible static row of links: in the hero under the actions on desktop, and in a navy strip directly below the hero on mobile.
+
+In the prototype, `--p` simply keeps its initial value 1. In the application the static state is the server-rendered markup and motion is opted into only after successful initialization.
+
+### Accessibility
+
+- **Compass description.** The four links sit in a `nav` labelled for assistive technology as **"Compass illustration: choose one of four coastal destinations" / "Илюстрация с компас: избери една от четирите крайбрежни дестинации"**. This is **proposed new copy, not in `src/i18n/copy.ts`; it needs owner approval and translation review.** The compass drawing itself is `aria-hidden`.
+- **Destinations.**
+  - The link text is the existing `area.*` copy.
+  - Targets are 44 px and keyboard reachable (order: brand → top, right, bottom, left → hero actions).
+  - Focus is visible: a 3 px gold-500 ring.
+  - Nothing depends on hover.
+- **Contrast.**
+  - Labels over the real panorama: ≥ 10.86:1.
+  - Hero text: ≥ 4.72:1 throughout (see Measurements).
+- **Layers and content.**
+  - Temporary visual layers (the travelling compass) are `aria-hidden` and non-interactive. In the application they are removed after the handoff.
+  - The hero heading and copy stay in the document throughout.
+- **LCP and layout.**
+  - The panorama keeps `fetchpriority="high"` and eager loading.
+  - The compass is inline SVG and does not delay it.
+  - The header mark keeps its box, so its fade causes no layout shift.
+- **Edge case.** A label that keeps keyboard focus when scrolling starts stays visible until blur; focus is never removed.
+- **Observation for implementation (not changed).** In the application, the header brand text is `display: none` below 640 px, which leaves the mobile home link without an accessible name. It is unrelated to this proposal but worth fixing in the same stage.
+
+### Measurements (Chrome 154, `verification-revision-2-compass.json`)
+
+| | 1440 | 390 |
+|---|---|---|
+| Destination labels over the initial panorama | min **10.86:1** (EN/BG) | min **11.19:1** |
+| Compass lines over the panorama: pixels the compass makes lighter, vs the same pixel without it | dial median **3.6:1** (p90 6.2); whole compass incl. the deliberately faint rings median 3.16:1 | dial median **2.78:1** (p90 5.1); whole 2.47:1 |
+| Lowest fully visible hero text during the scrim transition (p 0.3–1) | **4.72:1** EN / 4.80:1 BG: the gold accent *beyond / отвъд* | **5.46:1** EN / 5.24:1 BG |
+| Settled hero: eyebrow / heading / subtitle / actions | 10.75 / 4.72 / 10.39 / 6.15 | 8.44 / 5.24 (BG) / 12.73 / 6.15 |
+| Added hero scroll | 765 px (85 vh) | 506 px (60 vh) |
+| Estimated homepage length | **9.4 screens** (8,503 px; revision 1: 8.6) | **8.5 screens** (7,133 px at 844; revision 1: 7.9) |
+
+The compass is decorative (`aria-hidden`), so WCAG 1.4.11's 3:1 does not formally apply. On mobile the median line pixel is still below 3:1 over the bright sand; the strokes read clearly in the frames, but a deeper halo is available if the owner wants more margin. Settled hero contrast equals revision 1's (the gold accent is the thin margin, as before).
+
+**Mobile image softness.** At p = 0 the 640 px portrait source is drawn 521 px wide (1.26 crop × 1.06 opening scale). That is 1.23 source px per CSS px, but only 0.62 per device pixel at 2× and 0.41 at 3×, so the opening is visibly soft on phones. This is revision 1's known risk plus 6% at the start. A taller, higher-resolution mobile crop is a media task.
+
+**Limitation:** motion smoothness cannot be proven from static frames or scroll samples. No video was recorded; nothing was tested on a physical device or in Safari/Firefox, which see the static complete state.
+
+### Visual acceptance criteria (new)
+
+| # | Criterion | Prototype |
+|---|---|---|
+| A18 | **The panorama is visible from the first frame**; no navy-only or loading-screen frame. | Yes: luminance spread 0.106 (1440), 0.072 (390); photograph at full opacity in every sample |
+| A19 | **Exactly one compass is perceived during the handoff**: both visible only at identical bounds, never none. | Yes: 75 samples per width/language, offset ≤ 1 px, max opacity ≥ 0.95 |
+| A20 | **All four destinations readable and operable**: ≥ 4.5:1, ≥ 44 px, keyboard, visible focus, no hover dependency, existing Discover URLs. | Yes |
+| A21 | **The hero content appears before the handoff feels complete**: heading from p = 0.30, actions done by 0.84, mark from 0.86. | Yes |
+| A22 | **The transition reads as one scene in a scroll recording.** | Not provable here: sampled frames only; needs a recording or a person |
+| A23 | **The completed hero works without animation** (reduced motion, unsupported browsers, initialization failure), with the destinations as static links. | Yes |
+
+### Decisions for the owner
+
+1. **Approve the compass opening** (D01–D06, M01–M06), or name frames to change.
+2. **Orientation at docking:** the compass turns 45° with its needle so the docked glyph matches the header's north-east Lucide glyph (proposed). The alternative keeps the needle pointing up and accepts a 45° change inside the crossfade.
+3. **Mobile handoff:** full docking on its own path (proposed), or the simpler fade-out while the header mark fades in.
+4. **Proposed copy:** the assistive description above (BG/EN), new text that needs approval.
 
 ---
 
@@ -160,7 +323,7 @@ Lengths are measured from `home.html` in viewport heights (vh); the 68 px header
 | 390 | Portrait source anchored to its lower edge and enlarged 1.26×: city, beach curve and sea fill the frame and the sky is reduced. The shade sits only behind the compact text block (96% → 90% to 42% height, gone by 58%). Two full-width 48 px buttons. |
 | Scale | H1 136 px desktop, 55 px mobile; smallest 12 px. |
 | Light | Morning. Lowest text contrast on the photograph: the gold accent *beyond* 4.73:1 (EN) and *отвъд* 4.85:1 (BG) on desktop; 5.24:1 on mobile. |
-| Enters | **850 ms on every width**: the photograph opens from a wide horizon band (about 26% of the height, reveal curve) while settling from 1.06 to 1; the title lines rise, then the body and buttons. |
+| Enters | **850 ms on every width**: the photograph opens from a wide horizon band (about 26% of the height, reveal curve) while settling from 1.06 to 1; the title lines rise, then the body and buttons. *Revision 2 proposes replacing this timed opening with the scroll-linked compass opening (§0a); the settled hero is unchanged.* |
 | Hands over | Desktop: the title leaves before the photograph; the sand edge becomes the cream field. Mobile: a crisp edge with a 1 px gold horizon line. |
 
 ### 02 Rhythm: the first pause
@@ -273,7 +436,7 @@ GSAP, ScrollTrigger and Lenis are not needed; the existing native-scroll reader 
 
 ## 7. Visual acceptance criteria
 
-Updated for revision 1. Changed criteria: **A3**, **A5** and **A9**. New criteria: **A13–A17**.
+Updated for revision 1. Changed criteria: **A3**, **A5** and **A9**. New criteria: **A13–A17**. Revision 2 adds **A18–A23** for the compass opening (§0a).
 
 | # | Criterion | Prototype (revision 1) |
 |---|---|---|
@@ -364,3 +527,65 @@ The map as ground, the single silhouette, the name crossing its edge, one shared
 **How the before/after sheets were made:** every artboard of the unchanged 81782e9 viewer was rendered to PNG before any edit. The revised artboards were rendered after the edits, and the pairs were composed with `before-after.mjs`.
 
 **Not checked:** real motion and smoothness, physical devices, Safari and Firefox, screen-reader output, 200% zoom, reading pace with a person, touch-target sizes in the prototype, performance. The prototype's links are not wired.
+
+### Revision 2 files and checks
+
+All earlier files are unchanged except `tools/verify.mjs`. Revision 2 adds:
+
+| File | Purpose |
+|---|---|
+| `storyboard/index-r2.html`, `storyboard/viewer-r2.css` | Revision-2 viewer: comparison, D01–D06 / M01–M06 (EN/BG), live handoff frames, motion and ownership diagram, scroll windows. |
+| `storyboard/home-r2.html` | The complete revision-2 page: the compass scene, then revision 1 verbatim from the rhythm section on. |
+| `storyboard/storyboard-r2.css` | The compass scene, loaded after the unchanged `storyboard.css`. |
+| `storyboard/tools/build-r2.mjs` | Generates both pages. It imports revision 1's copy and map data and copies revision 1's generated page after the hero. It never writes revision-1 files. |
+| `storyboard/tools/render-r2.mjs` | Contact sheets, revision 1 → 2 comparison, live handoff frames and the motion diagram (new filenames only). |
+| `storyboard/tools/verify-r2.mjs` → `storyboard/verification-revision-2-compass.json` | Compass checks and the measurements above. |
+| `storyboard/verification-revision-2.json` | The existing verifier run on the revision-2 pages. |
+
+`tools/verify.mjs` changed only where necessary for this revision:
+- The pages and the report path can be set with `SB_INDEX`, `SB_HOME` and `SB_REPORT`; the defaults are unchanged.
+- Root-relative hrefs count as application routes, not missing files.
+- The area-name surface check reports *not applicable* for an index without area-name artboards.
+
+Revision 1 still verifies with the defaults: 22/22, 733 text lines, minimum 4.63:1 (report written outside the repository so `verification-revision.json` stays as committed).
+
+**Results (Chrome 154, 2026-10-05).**
+
+**Existing verifier on revision 2: 22/22.**
+- Verbatim copy: 52 keys.
+- Chapters and facts.
+- BayMap geography unchanged.
+- No scripts.
+- No indices.
+- 256 text lines, minimum 4.73:1.
+- Smallest text 12 px.
+- No overflow at either width.
+- Coast scene progress −1 → 3.6 pinned at 68 px.
+- Names through the hand-overs ≥ 6.84:1.
+- Pause → night without a band.
+- Reduced-motion stages and mobile chapters.
+
+**Compass verifier: 101/101.**
+- Destinations reuse the Discover detail state.
+- Dial placement is correct.
+- The header-mark geometry is verbatim Lucide.
+- No letters or bearings in the compass.
+- Revision 1 is copied verbatim and the earlier evidence is unchanged.
+- Diagram phases match the CSS.
+- For BG/EN at 1440 and 390:
+  - first frame photographic;
+  - targets ≥ 44 px, inside the screen and non-overlapping;
+  - 75 scroll samples with one compass, never none, no crossing of visible hero copy, panorama always visible, no overflow;
+  - monotonic progress, pinned;
+  - arrival at the mark's bounds before it appears;
+  - completed state;
+  - heading before docking;
+  - labels ≥ 4.5:1;
+  - hero text ≥ 4.5:1 through the transition;
+  - keyboard order;
+  - focus ring and pointing without navigation;
+  - blur and hover;
+  - the scroll-over-pointing priority;
+  - the reduced-motion and initialization-failure static states.
+
+The failure state is simulated by loading a temporary copy of the page whose motion block requires an unsupported feature.

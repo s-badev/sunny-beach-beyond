@@ -1,0 +1,213 @@
+/* Revision 2: the compass-led opening. Loaded after storyboard.css (revision 1, unchanged).
+   Only existing colour values (navy, cream, gold) and mixes of them; no new token.
+
+   One progress --p (0 = initial compass, 1 = completed hero) drives every value below.
+   home-r2.html: a scroll timeline writes --p (native scroll, no snapping, no JavaScript).
+   Artboards: --p is fixed inline. Unregistered/unsupported/reduced motion: --p keeps its
+   initial value 1, which is the complete static state. */
+@property --p { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --idle { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
+@property --point { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
+@property --use-idle { syntax: '<number>'; inherits: true; initial-value: 1; }
+
+/* Phases (mirrored by tools/build-r2.mjs `phases` and checked by tools/verify-r2.mjs). */
+.sb-root {
+  --t-labels: clamp(0, var(--p) / .24, 1);
+  --t-needle: clamp(0, (var(--p) - .04) / .30, 1);
+  --t-move: clamp(0, (var(--p) - .08) / .78, 1);
+  --t-turn: clamp(0, (var(--p) - .5) / .36, 1);
+  --t-form: clamp(0, (var(--p) - .66) / .16, 1);
+  --t-mark: clamp(0, (var(--p) - .86) / .06, 1);
+  --t-fade: clamp(0, (var(--p) - .92) / .05, 1);
+  --t-open: clamp(0, var(--p) / .7, 1);
+  --t-shade: clamp(0, (var(--p) - .14) / .2, 1);
+  --t-h1: clamp(0, (var(--p) - .30) / .28, 1);
+  --t-h2: clamp(0, (var(--p) - .36) / .28, 1);
+  --t-body: clamp(0, (var(--p) - .50) / .22, 1);
+  --t-act: clamp(0, (var(--p) - .62) / .22, 1);
+}
+
+/* ---------- Header mark: the existing 40 px ringed Lucide compass ---------- */
+.cp-brand { gap: 8px; min-height: 52px; color: var(--cream-50); }
+.cp-mark { display: grid; width: 40px; height: 40px; flex: 0 0 auto; place-items: center; border: 1px solid color-mix(in srgb, var(--cream-50) 40%, transparent); border-radius: 50%; color: var(--cream-50); opacity: var(--t-mark); }
+.cp-mark svg { width: 18px; height: 18px; }
+.cp-brand:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+.cp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- The compass layer: the travelling compass and the four destination links ----------
+   Coordinates are viewport coordinates (y = 0 at the top of the header). */
+.cp-layer {
+  --H: max(560px, calc(var(--vh) * 100 - var(--hdr)));
+  --S0: 272px;                                   /* initial compass size */
+  --cx: 50cqw;                                   /* initial centre */
+  --cy: calc(var(--hdr) + var(--H) * .44);
+  --ex: calc(var(--gutter) + 20px);              /* header mark centre */
+  --ey: calc(var(--hdr) / 2);
+  --R: calc(var(--S0) / 2 + 10px);               /* label distance from the centre */
+  --f: .147059;                                  /* final scale 40/272: the 40 px header mark */
+  display: none;
+  inset: 0 0 auto;
+  height: 0;
+  z-index: 60;
+}
+@container sb (max-width: 1023px) {
+  .cp-layer { --S0: 160px; --f: .25; --cy: calc(var(--hdr) + var(--H) * .36); --R: calc(var(--S0) * .39 + 6px); }
+}
+.cp-compass {
+  /* Movement: m is linear in p. y leads (quadratic ease-out); x glides between m = 0.1 and 0.7 (smoothstep), so the
+     last part is a short rise straight into the mark and never passes under the brand name. Both arrive at rest. */
+  --m: var(--t-move);
+  --s: calc(var(--m) * var(--m) * (3 - 2 * var(--m)));
+  --my: calc(1 - (1 - var(--m)) * (1 - var(--m)));
+  --mxl: clamp(0, (var(--m) - .1) / .6, 1);
+  --mx: calc(var(--mxl) * var(--mxl) * (3 - 2 * var(--mxl)));
+  position: absolute;
+  left: calc(var(--cx) - var(--S0) / 2);
+  top: calc(var(--cy) - var(--S0) / 2);
+  width: var(--S0);
+  height: var(--S0);
+  color: var(--cream-50);
+  pointer-events: none;
+  translate: calc((var(--ex) - var(--cx)) * var(--mx)) calc((var(--ey) - var(--cy)) * var(--my));
+  scale: pow(var(--f), var(--s));
+  rotate: calc(45deg * var(--t-turn));
+  opacity: calc(1 - var(--t-fade));
+}
+.cp-svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.cp-detail { opacity: calc(1 - var(--t-form)); }
+.cp-orbit { fill: none; stroke: color-mix(in srgb, var(--cream-50) 42%, transparent); stroke-width: 1.4; }
+.cp-orbit--dash { stroke: color-mix(in srgb, var(--cream-50) 60%, transparent); stroke-dasharray: 1 7; stroke-linecap: round; }
+.cp-coast { fill: none; stroke: color-mix(in srgb, var(--cream-50) 38%, transparent); stroke-width: 3; stroke-linecap: round; }
+.cp-rose { fill: none; stroke: var(--cream-50); stroke-width: .8; }
+@container sb (max-width: 1023px) { .cp-rose { stroke-width: 1.8; } .cp-orbit { stroke-width: 2.2; } }
+.cp-rose > path:first-of-type { fill: color-mix(in srgb, var(--navy-950) 35%, transparent); }
+.cp-needle {
+  transform-origin: 136px 136px;
+  /* One declaration owns the needle. Inputs, each with one writer: the idle swing (keyframes),
+     pointing (hover/focus transition) and docking (scroll). Docking scales the others out. */
+  rotate: calc((var(--idle) * var(--use-idle) + var(--point)) * (1 - var(--t-needle)));
+}
+.cp-needle__north { fill: var(--gold-500); }
+.cp-needle__south { fill: color-mix(in srgb, var(--cream-50) 70%, transparent); }
+.cp-needle__hub { fill: var(--navy-950); stroke: var(--gold-500); stroke-width: 2.5; }
+.cp-docked { opacity: var(--t-form); fill: none; stroke: currentColor; }
+.cp-docked > circle { stroke: color-mix(in srgb, var(--cream-50) 40%, transparent); }
+
+/* Destination labels: real links, emblematic placement (not bearings). */
+.cp-dest { position: absolute; left: var(--cx); top: var(--cy); width: 0; height: 0; }
+.cp-label {
+  --o: calc(6px * var(--t-labels));
+  position: absolute;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  border: 1px solid color-mix(in srgb, var(--gold-500) 45%, transparent);
+  border-radius: 22px;
+  padding: 0 18px;
+  background: color-mix(in srgb, var(--navy-950) 84%, transparent);
+  color: var(--cream-50);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  white-space: nowrap;
+  opacity: calc(1 - var(--t-labels));
+  transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+}
+.cp-label[data-dir="top"] { left: 0; top: calc(-1 * (var(--R) + var(--o))); translate: -50% -100%; }
+.cp-label[data-dir="right"] { left: calc(var(--R) + var(--o)); top: 0; translate: 0 -50%; }
+.cp-label[data-dir="bottom"] { left: 0; top: calc(var(--R) + var(--o)); translate: -50% 0; }
+.cp-label[data-dir="left"] { left: calc(-1 * (var(--R) + var(--o))); top: 0; translate: -100% -50%; }
+.cp-label:is(:hover, :focus-visible, .is-demo-focus) { border-color: var(--gold-500); background: var(--navy-950); }
+.cp-label:is(:focus-visible, .is-demo-focus) { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+@container sb (max-width: 1023px) {
+  .cp-label { padding: 0 12px; font-size: 13px; }
+}
+/* Pointing: hover or focus on a destination turns the needle toward it (before docking). */
+.cp-layer { transition: --point 420ms var(--ease-out), --use-idle 180ms linear; }
+.cp-layer:has(.cp-label:is(:hover, :focus-visible, .is-demo-focus)) { --use-idle: 0; }
+.cp-layer:has(.cp-label[data-dir="right"]:is(:hover, :focus-visible, .is-demo-focus)) { --point: 90deg; }
+.cp-layer:has(.cp-label[data-dir="bottom"]:is(:hover, :focus-visible, .is-demo-focus)) { --point: 180deg; }
+.cp-layer:has(.cp-label[data-dir="left"]:is(:hover, :focus-visible, .is-demo-focus)) { --point: -90deg; }
+
+/* ---------- Hero inside the scene: scrim, panorama opening, staged copy ---------- */
+.cp-hero { --hz: 44%; --halo: 190px; }
+/* Mobile: the compass sits over bright sand, so its halo is deeper (still only behind the compass). */
+@container sb (max-width: 1023px) { .cp-hero { --hz: 36%; --halo: 128px; } .cp-scrim { --c: calc(.66 * (1 - var(--o))); } }
+.cp-scrim {
+  /* The panorama is always painted; the scrim only dims it. A lighter horizon band sits around the
+     compass and opens outward; a halo keeps the compass lines legible; both lift with --t-open. */
+  --o: calc(1 - (1 - var(--t-open)) * (1 - var(--t-open)));
+  --band: calc(16% + 52% * var(--o));
+  --a: calc(.66 * (1 - var(--o)));
+  --b: calc(.40 * (1 - var(--o)));
+  --c: calc(.5 * (1 - var(--o)));
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% var(--hz), color-mix(in srgb, var(--navy-950) calc(var(--c) * 100%), transparent) 0, color-mix(in srgb, var(--navy-950) calc(var(--c) * 70%), transparent) calc(var(--halo) * .7), transparent var(--halo)),
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--navy-950) calc(var(--a) * 100%), transparent) calc(var(--hz) - var(--band) - 12%),
+      color-mix(in srgb, var(--navy-950) calc(var(--b) * 100%), transparent) calc(var(--hz) - var(--band)),
+      color-mix(in srgb, var(--navy-950) calc(var(--b) * 100%), transparent) calc(var(--hz) + var(--band)),
+      color-mix(in srgb, var(--navy-950) calc(var(--a) * 100%), transparent) calc(var(--hz) + var(--band) + 12%));
+}
+/* The photograph settles from 1.06 to 1 as it opens (separate `scale` property; revision 1's mobile
+   crop keeps its own transform). Revision 1's hero drift is not used in this scene. */
+.sb-root .cp-hero .sb-hero__img { scale: calc(1.06 - .06 * var(--t-open)); animation: none; }
+.cp-hero .sb-hero__shade { opacity: var(--t-shade); }
+.cp-hero .sb-hero__eyebrow { opacity: var(--t-h1); translate: 0 calc(12px * (1 - var(--t-h1))); }
+.cp-hero .sb-hero__line:first-child > span { translate: 0 calc(120% * (1 - var(--t-h1)) * (1 - var(--t-h1)) * (1 - var(--t-h1))); }
+.cp-hero .sb-hero__line:last-child > span { translate: 0 calc(120% * (1 - var(--t-h2)) * (1 - var(--t-h2)) * (1 - var(--t-h2))); }
+.cp-hero .sb-hero__body { opacity: var(--t-body); translate: 0 calc(12px * (1 - var(--t-body))); }
+.cp-hero .sb-hero__actions { opacity: var(--t-act); translate: 0 calc(12px * (1 - var(--t-act))); }
+
+/* ---------- Static destination row (reduced motion, unsupported browsers, failure) ---------- */
+.cp-dest-static { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cp-dest-static__mark { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid color-mix(in srgb, var(--cream-50) 40%, transparent); border-radius: 50%; color: var(--gold-500); }
+.cp-dest-static__mark svg { width: 18px; height: 18px; }
+.cp-chip { display: inline-flex; min-height: 44px; align-items: center; border: 1px solid color-mix(in srgb, var(--gold-500) 55%, transparent); border-radius: 22px; padding: 0 14px; background: color-mix(in srgb, var(--navy-950) 70%, transparent); color: var(--cream-50); font-size: 14px; font-weight: 600; }
+.cp-chip:is(:hover, :focus-visible) { border-color: var(--gold-500); }
+.cp-chip:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+.cp-dest-static--hero { margin-top: 24px; }
+.cp-dest-static--strip { display: none; }
+@container sb (max-width: 1023px) {
+  .cp-dest-static--hero { display: none; }
+  .cp-dest-static--strip { display: grid; grid-template-columns: 1fr 1fr; padding: 16px var(--gutter) 22px; background: var(--navy-950); }
+  .cp-dest-static--strip .cp-dest-static__mark { display: none; }
+  .cp-dest-static--strip .cp-chip { justify-content: center; }
+}
+
+/* ---------- Motion-enabled composition ---------- */
+.cp-live .cp-layer { display: block; position: absolute; }
+.cp-live .cp-dest-static { display: none; }
+/* Artboards place the layer above the absolutely positioned header. */
+.ab .cp-layer { top: 0; }
+
+/* home-r2.html: only where scroll-driven animation exists and motion is allowed. Otherwise none
+   of this applies and the page shows the static complete state (--p = 1). */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sb-root[data-page] { animation: cp-progress linear both; animation-timeline: scroll(root); animation-range: 0 85svh; }
+    .sb-root[data-page] .cp-scene { height: calc(max(560px, 100svh - var(--hdr)) + 85svh); }
+    .sb-root[data-page] .cp-hero { position: sticky; top: var(--hdr); }
+    /* Height 0, sticky at the viewport top from the first frame: the negative margin places it at
+       y = 0 and the matching bottom margin gives the hero its normal position. */
+    .sb-root[data-page] .cp-layer { display: block; position: sticky; top: 0; margin: calc(-1 * var(--hdr)) 0 var(--hdr); }
+    .sb-root[data-page] .cp-dest-static { display: none; }
+    /* The labels leave the tab order once faded (a focused label stays visible until blur). */
+    .sb-root[data-page] .cp-label { animation: cp-label-visibility linear both; animation-timeline: scroll(root); animation-range: 0 calc(85svh * .24); }
+    .sb-root[data-page] .cp-label:focus-visible { animation: none; opacity: 1; }
+    .sb-root[data-page] .cp-needle { animation: cp-idle 2.4s var(--ease-out) .6s 1 both; }
+  }
+  @media (prefers-reduced-motion: no-preference) and (max-width: 1023px) {
+    .sb-root[data-page] { animation-range: 0 60svh; }
+    .sb-root[data-page] .cp-scene { height: calc(max(560px, 100svh - var(--hdr)) + 60svh); }
+    .sb-root[data-page] .cp-label { animation-range: 0 calc(60svh * .24); }
+  }
+}
+@keyframes cp-progress { from { --p: 0; } to { --p: 1; } }
+@keyframes cp-label-visibility { 0%, 99% { visibility: visible; } 100% { visibility: hidden; } }
+/* One restrained swing after load, then rest. */
+@keyframes cp-idle { 0% { --idle: 0deg; } 30% { --idle: -14deg; } 62% { --idle: 8deg; } 84% { --idle: -3deg; } 100% { --idle: 0deg; } }
