@@ -1,0 +1,225 @@
+/* Revision 3: compass over the sea with a crossfade handoff; Nessebar interlude. Loaded after the
+   unchanged storyboard.css (revision 1). Existing colour values only (navy, cream, gold and their mixes).
+
+   Two progress values:
+   --o  the approved 850 ms opening, time-driven (0 → 1) on the page;
+   --h  the header handoff, scroll-driven (0 → 1) over the first 35 vh (desktop) / 30 vh (mobile) of
+        ordinary scrolling. No pin, no snapping, no wheel control.
+   Artboards fix both inline. Without motion support, with reduced motion or if motion fails, both keep
+   their initial value 1: the complete static state. */
+@property --o { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --h { syntax: '<number>'; inherits: true; initial-value: 1; }
+@property --idle { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
+@property --point { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
+@property --use-idle { syntax: '<number>'; inherits: true; initial-value: 1; }
+
+.sb-root {
+  /* Opening (o) */
+  --o-band: clamp(0, var(--o) / .82, 1);
+  --o-l1: clamp(0, var(--o) / .82, 1);
+  --o-l2: clamp(0, (var(--o) - .1) / .82, 1);
+  --o-eyebrow: clamp(0, (var(--o) - .1) / .5, 1);
+  --o-body: clamp(0, (var(--o) - .4) / .5, 1);
+  --o-act: clamp(0, (var(--o) - .5) / .5, 1);
+  --o-compass: clamp(0, (var(--o) - .4) / .55, 1);
+  --o-labels: clamp(0, (var(--o) - .55) / .45, 1);
+  --ready: clamp(0, (var(--o) - .999) * 1000, 1);
+  /* Handoff (h) */
+  --h-labels: clamp(0, var(--h) / .3, 1);
+  --h-dock: clamp(0, var(--h) / .1, 1);
+  --h-turn: clamp(0, (var(--h) - .05) / .4, 1);
+  --h-shrink: clamp(0, var(--h) / .72, 1);
+  --h-mark: clamp(0, (var(--h) - .45) / .15, 1);
+  --h-fade: clamp(0, (var(--h) - .55) / .17, 1);
+}
+
+/* ---------- Header mark: the existing 40 px ringed Lucide compass; only its opacity changes ---------- */
+.cp-brand { gap: 8px; min-height: 52px; color: var(--cream-50); }
+.cp-mark { display: grid; width: 40px; height: 40px; flex: 0 0 auto; place-items: center; border: 1px solid color-mix(in srgb, var(--cream-50) 40%, transparent); border-radius: 50%; color: var(--cream-50); opacity: var(--h-mark); }
+.cp-mark svg { width: 18px; height: 18px; }
+.cp-brand:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+.cp-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ---------- The 850 ms opening: panorama from a wide horizon band, heading, subtitle, actions ---------- */
+.cp-hero {
+  --band: calc(var(--o-band) * var(--o-band) * (3 - 2 * var(--o-band)));
+  --e1: calc(1 - (1 - var(--o-l1)) * (1 - var(--o-l1)) * (1 - var(--o-l1)));
+  --e2: calc(1 - (1 - var(--o-l2)) * (1 - var(--o-l2)) * (1 - var(--o-l2)));
+}
+.cp-hero .sb-hero__media { clip-path: inset(calc(23% * (1 - var(--band))) 0 calc(51% * (1 - var(--band))) 0); }
+@container sb (max-width: 1023px) { .cp-hero .sb-hero__media { clip-path: inset(calc(3% * (1 - var(--band))) 0 calc(71% * (1 - var(--band))) 0); } }
+.sb-root .cp-hero .sb-hero__img { scale: calc(1.06 - .06 * var(--band)); animation: none; }
+/* The shade leads the copy: full by o = 0.35 (≈ 300 ms), before the second line is legible. */
+.cp-hero .sb-hero__shade { opacity: calc(.35 + .65 * clamp(0, var(--o) / .35, 1)); }
+.cp-hero .sb-hero__eyebrow { opacity: var(--o-eyebrow); }
+.cp-hero .sb-hero__line:first-child > span { translate: 0 calc(120% * (1 - var(--e1))); }
+.cp-hero .sb-hero__line:last-child > span { translate: 0 calc(120% * (1 - var(--e2))); }
+.cp-hero .sb-hero__body { opacity: var(--o-body); translate: 0 calc(12px * (1 - var(--o-body))); }
+.cp-hero .sb-hero__actions { opacity: var(--o-act); translate: 0 calc(12px * (1 - var(--o-act))); }
+
+/* ---------- Compass group over the sea ----------
+   Desktop: right side, over the calm sea, clear of the tower, the hotel block and the umbrella field.
+   Left/right labels sit on the outer rings so the group stays narrow; the right label keeps ≥ 50 px
+   (focus ring included) from the viewport edge at 1440 and is clamped on narrower desktops. */
+.cp-layer {
+  --S0: 248px;
+  --Rtb: calc(var(--S0) / 2 + 8px);
+  --Rlr: calc(var(--S0) * .39 + 10px);
+  --cx: min(80cqw, calc(100cqw - var(--Rlr) - 160px));
+  --cy: 64%;
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  display: none;
+  pointer-events: none;
+}
+@container sb (max-width: 1023px) {
+  /* Mobile: biased right and down toward the sea wedge of the portrait crop, above the hero copy,
+     never against the edge; a modestly smaller dial keeps all four 44 px targets inside 390 px. */
+  .cp-layer { --S0: 140px; --Rtb: calc(var(--S0) / 2 + 6px); --Rlr: calc(var(--S0) * .39 + 6px); --cx: min(62cqw, calc(100cqw - var(--Rlr) - 124px)); --cy: 36%; }
+}
+.cp-group {
+  --g: calc(1 - (1 - var(--o-compass)) * (1 - var(--o-compass)));
+  position: absolute;
+  left: var(--cx);
+  top: var(--cy);
+  width: 0;
+  height: 0;
+  /* The whole group (halo, dial, labels) rises a little and scales down locally during the handoff;
+     it never travels toward the header. */
+  translate: 0 calc(-24px * var(--h-shrink));
+  scale: calc((.94 + .06 * var(--g)) * (1 - .15 * var(--h-shrink)));
+  opacity: calc(var(--o-compass) * (1 - var(--h-fade)));
+}
+.cp-compass { position: absolute; left: calc(var(--S0) / -2); top: calc(var(--S0) / -2); width: var(--S0); height: var(--S0); color: var(--cream-50); }
+/* Local contrast: a restrained radial navy halo that dissolves into the sea; no panel or card. */
+.cp-compass::before { content: ''; position: absolute; inset: -32%; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--navy-950) 58%, transparent) 0, color-mix(in srgb, var(--navy-950) 46%, transparent) 46%, color-mix(in srgb, var(--navy-950) 18%, transparent) 76%, transparent 100%); }
+.cp-svg { position: relative; display: block; width: 100%; height: 100%; overflow: visible; }
+.cp-orbit { fill: none; stroke: color-mix(in srgb, var(--cream-50) 50%, transparent); stroke-width: 1.6; }
+.cp-orbit--dash { stroke: color-mix(in srgb, var(--cream-50) 70%, transparent); stroke-dasharray: 1 7; stroke-linecap: round; }
+.cp-rose { fill: none; stroke: var(--cream-50); stroke-width: 1; }
+.cp-rose > path:first-of-type { fill: color-mix(in srgb, var(--navy-950) 40%, transparent); }
+/* Mobile sits partly over bright sand: slightly heavier lines and a deeper halo (still local). */
+@container sb (max-width: 1023px) { .cp-rose { stroke-width: 2; } .cp-orbit { stroke-width: 2.4; } .cp-compass::before { background: radial-gradient(closest-side, color-mix(in srgb, var(--navy-950) 66%, transparent) 0, color-mix(in srgb, var(--navy-950) 52%, transparent) 46%, color-mix(in srgb, var(--navy-950) 20%, transparent) 76%, transparent 100%); } }
+.cp-needle {
+  transform-origin: 136px 136px;
+  /* One declaration owns the needle. Hover/focus and the idle swing act only in the stable state
+     (opening finished: --ready; page at the top: 1 − dock). Scroll then owns it and turns it to the
+     header glyph's north-east angle, so the orientation matches during the crossfade. */
+  rotate: calc((var(--idle) * var(--use-idle) + var(--point)) * var(--ready) * (1 - var(--h-dock)) + 45deg * var(--h-turn));
+}
+.cp-needle__north { fill: var(--gold-500); }
+.cp-needle__south { fill: color-mix(in srgb, var(--cream-50) 78%, transparent); }
+.cp-needle__hub { fill: var(--navy-950); stroke: var(--gold-500); stroke-width: 2.5; }
+
+/* Destination labels: the real links, emblematic placement (not bearings). */
+.cp-dest { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.cp-label {
+  --off: calc(6px * var(--h-labels));
+  position: absolute;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  border: 1px solid color-mix(in srgb, var(--gold-500) 45%, transparent);
+  border-radius: 22px;
+  padding: 0 18px;
+  background: color-mix(in srgb, var(--navy-950) 86%, transparent);
+  color: var(--cream-50);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: auto;
+  opacity: calc(var(--o-labels) * (1 - var(--h-labels)));
+  transition: background-color 180ms var(--ease-out), border-color 180ms var(--ease-out);
+}
+.cp-label[data-dir="top"] { left: 0; top: calc(-1 * (var(--Rtb) + var(--off))); translate: -50% -100%; }
+.cp-label[data-dir="right"] { left: calc(var(--Rlr) + var(--off)); top: 0; translate: 0 -50%; }
+.cp-label[data-dir="bottom"] { left: 0; top: calc(var(--Rtb) + var(--off)); translate: -50% 0; }
+.cp-label[data-dir="left"] { left: calc(-1 * (var(--Rlr) + var(--off))); top: 0; translate: -100% -50%; }
+.cp-label:is(:hover, :focus-visible, .is-demo-focus) { border-color: var(--gold-500); background: var(--navy-950); }
+.cp-label:is(:focus-visible, .is-demo-focus) { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+@container sb (max-width: 1023px) { .cp-label { padding: 0 12px; font-size: 13px; } }
+.cp-layer { transition: --point 420ms var(--ease-out), --use-idle 180ms linear; }
+.cp-layer:has(.cp-label:is(:hover, :focus-visible, .is-demo-focus)) { --use-idle: 0; }
+.cp-layer:has(.cp-label[data-dir="right"]:is(:hover, :focus-visible, .is-demo-focus)) { --point: 90deg; }
+.cp-layer:has(.cp-label[data-dir="bottom"]:is(:hover, :focus-visible, .is-demo-focus)) { --point: 180deg; }
+.cp-layer:has(.cp-label[data-dir="left"]:is(:hover, :focus-visible, .is-demo-focus)) { --point: -90deg; }
+
+/* ---------- Static destination row (reduced motion, unsupported browsers, failure) ---------- */
+.cp-dest-static { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cp-dest-static__mark { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid color-mix(in srgb, var(--cream-50) 40%, transparent); border-radius: 50%; color: var(--gold-500); }
+.cp-dest-static__mark svg { width: 18px; height: 18px; }
+.cp-chip { display: inline-flex; min-height: 44px; align-items: center; border: 1px solid color-mix(in srgb, var(--gold-500) 55%, transparent); border-radius: 22px; padding: 0 14px; background: color-mix(in srgb, var(--navy-950) 70%, transparent); color: var(--cream-50); font-size: 14px; font-weight: 600; }
+.cp-chip:is(:hover, :focus-visible) { border-color: var(--gold-500); }
+.cp-chip:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
+.cp-dest-static--hero { margin-top: 24px; }
+.cp-dest-static--strip { display: none; }
+@container sb (max-width: 1023px) {
+  .cp-dest-static--hero { display: none; }
+  .cp-dest-static--strip { display: grid; grid-template-columns: 1fr 1fr; padding: 16px var(--gutter) 22px; background: var(--navy-950); }
+  .cp-dest-static--strip .cp-dest-static__mark { display: none; }
+  .cp-dest-static--strip .cp-chip { justify-content: center; }
+}
+
+/* ---------- Motion-enabled composition ---------- */
+.cp-live .cp-layer { display: block; }
+.cp-live .cp-dest-static { display: none; }
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .sb-root[data-page] { animation: cp-open 850ms linear both, cp-handoff linear both; animation-timeline: auto, scroll(root); animation-range: normal, 0 35svh; }
+    .sb-root[data-page] .cp-layer { display: block; }
+    .sb-root[data-page] .cp-dest-static { display: none; }
+    /* Labels leave the tab order once faded; a focused label stays visible until blur. */
+    .sb-root[data-page] .cp-label { animation: cp-label-visibility linear both; animation-timeline: scroll(root); animation-range: 0 calc(35svh * .3); }
+    .sb-root[data-page] .cp-label:focus-visible { animation: none; }
+    .sb-root[data-page] .cp-needle { animation: cp-idle 2.4s var(--ease-out) .9s 1 both; }
+  }
+  @media (prefers-reduced-motion: no-preference) and (max-width: 1023px) {
+    .sb-root[data-page] { animation-range: normal, 0 30svh; }
+    .sb-root[data-page] .cp-label { animation-range: 0 calc(30svh * .3); }
+  }
+}
+@keyframes cp-open { from { --o: 0; } to { --o: 1; } }
+@keyframes cp-handoff { from { --h: 0; } to { --h: 1; } }
+@keyframes cp-label-visibility { 0%, 99% { visibility: visible; } 100% { visibility: hidden; } }
+@keyframes cp-idle { 0% { --idle: 0deg; } 30% { --idle: -14deg; } 62% { --idle: 8deg; } 84% { --idle: -3deg; } 100% { --idle: 0deg; } }
+
+/* ---------- 04 Nessebar interlude: geography first, typography adapts ----------
+   One uniform scale (the SVG keeps its own aspect ratio). The mainland shore and causeway enter from
+   the left edge; the eastern tip stays inside the frame. The headline crosses only the western part
+   (shore and causeway); a twilight halo behind its glyphs keeps the line from cutting through letters.
+   The paragraph and action sit outside the drawing. */
+.ns-story { display: block; padding-block: 120px 150px; }
+.ns-stage { position: relative; }
+.ns-story .sb-eyebrow { margin-bottom: 22px; }
+.ns-figure { position: relative; }
+/* Clipped to its own frame: the shore lines end at the frame edges and never reach the paragraph. */
+.ns-map { display: block; width: 100%; height: auto; overflow: hidden; }
+.ns-map path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+.ns-map .ns-coast { stroke: var(--gold-500); stroke-width: 2.4; }
+.ns-map .ns-ground { stroke: color-mix(in srgb, var(--cream-50) 42%, transparent); stroke-width: 1.6; }
+/* Revision 1's `.sb-story h2` centring (left 55%, transform) is overridden: the type no longer sits in the drawing. */
+.sb-story .ns-title { position: relative; left: auto; top: auto; transform: none; white-space: normal; margin: 0 0 18px; padding-inline: var(--gutter); font-family: var(--serif); font-size: clamp(2.3rem, 11cqw, 2.7rem); font-weight: 600; line-height: .95; color: var(--cream-50);
+  text-shadow: 0 0 .08em var(--light-twilight), 0 0 .16em var(--light-twilight), 0 0 .24em var(--light-twilight); }
+.ns-title > span > span { display: block; }
+.ns-story .sb-story__body p { max-width: 36ch; margin: 26px 0 0; font-size: 1.05rem; line-height: 1.6; }
+.ns-no-title .ns-title { visibility: hidden; }
+@container sb (max-width: 1023px) {
+  /* Mobile: the full outline across the width, headline above its western part. */
+  .ns-figure { display: flex; flex-direction: column-reverse; }
+  .ns-map { margin-top: -18px; }
+}
+@container sb (min-width: 1024px) {
+  .ns-story { display: grid; grid-template-columns: 64% 36%; align-items: center; min-height: calc(var(--vh) * 90); padding-block: 130px 170px; }
+  .ns-story .sb-eyebrow { position: absolute; top: 0; left: 0; }
+  .ns-figure { padding-top: 40px; }
+  /* The drawing occupies the left and centre; its own proportions set its height. */
+  .ns-map { width: 100%; }
+  /* The headline is placed on the drawing's western part (mainland shore and causeway), measured in the
+     drawing's own coordinates: x 222–296 is the western 51% of the frame. */
+  /* Vertically centred on the causeway (55% of the frame height); the lines end before the body starts
+     (x = 296 of 222–368, i.e. 51% of the drawing's width). */
+  .sb-story .ns-title { position: absolute; left: 0; top: calc(40px + (100% - 40px) * .55); translate: 0 -50%; margin: 0; font-size: clamp(4rem, 5.6cqw, 5.4rem); white-space: nowrap; }
+  .ns-story .sb-story__body { padding-right: var(--gutter); }
+  .ns-story .sb-story__body p { margin-top: 0; font-size: 1.2rem; }
+}

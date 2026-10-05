@@ -1,6 +1,8 @@
 # Homepage storyboard: one coastal day
 
-Status: **design proposal, revision 2 (compass opening), awaiting owner approval** (2026-10-05, branch `redesign-phase3`). Revision 1 is commit `e19f2c6`; the first proposal is commit `81782e9`. Revision 2 adds one opening scene before the unchanged revision-1 page (§0a). Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
+Status: **design proposal, revision 3 (two corrections), awaiting owner visual approval** (2026-10-05, branch `redesign-phase3`). Revision 2 is commit `d74ec89`, revision 1 is `e19f2c6`, the first proposal is `81782e9`. Revision 3 corrects the compass placement and the Nessebar interlude (§0b); everything else is revision 2. The homepage storyboard as a whole is **not** owner-approved yet. Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
+
+**Open revision 3:** double-click `docs/storyboard/index-r3.html` (Chrome or Edge) for the desktop and mobile frames (EN/BG switch), the evidence and scrollable windows. The complete page is `docs/storyboard/home-r3.html` (`#bg` for Bulgarian). Reload it to replay the 850 ms opening; scroll to see the handoff.
 
 **Open revision 2:** double-click `docs/storyboard/index-r2.html` (Chrome or Edge). It contains the revision-1 → 2 comparison, the desktop and mobile opening frames (EN/BG switch), the live handoff frames, the motion and ownership diagram, and scrollable windows of `home-r2.html`, the complete revision-2 page (`home-r2.html#bg` for Bulgarian).
 
@@ -17,6 +19,9 @@ Image sheets, for reading without a browser:
 
 | | Desktop 1440 | Mobile 390 |
 |---|---|---|
+| **Revision 3**, compass over the sea, BG | [revision-3-compass-1440-bg.jpg](storyboard/frames/revision-3-compass-1440-bg.jpg) | [revision-3-compass-390-bg.jpg](storyboard/frames/revision-3-compass-390-bg.jpg) |
+| **Revision 3**, header handoff (live page, scrolling), EN | [revision-3-compass-handoff-1440-en.jpg](storyboard/frames/revision-3-compass-handoff-1440-en.jpg) | [revision-3-compass-handoff-390-en.jpg](storyboard/frames/revision-3-compass-handoff-390-en.jpg) |
+| **Revision 3**, Nessebar: revision 2 → 3 → 3 without headline | [revision-3-nessebar-before-after-1440.jpg](storyboard/frames/revision-3-nessebar-before-after-1440.jpg) | [revision-3-nessebar-before-after-390.jpg](storyboard/frames/revision-3-nessebar-before-after-390.jpg) |
 | **Revision 2**, compass opening, EN | [revision-2-1440-en.jpg](storyboard/frames/revision-2-1440-en.jpg) | [revision-2-390-en.jpg](storyboard/frames/revision-2-390-en.jpg) |
 | **Revision 2**, BG | [revision-2-1440-bg.jpg](storyboard/frames/revision-2-1440-bg.jpg) | [revision-2-390-bg.jpg](storyboard/frames/revision-2-390-bg.jpg) |
 | **Revision 1 → 2** (opening) | [EN](storyboard/frames/r1-vs-r2-1440-en.jpg) · [BG](storyboard/frames/r1-vs-r2-1440-bg.jpg) | [BG](storyboard/frames/r1-vs-r2-390-bg.jpg) · [EN](storyboard/frames/r1-vs-r2-390-en.jpg) |
@@ -30,7 +35,142 @@ Image sheets, for reading without a browser:
 
 ---
 
+## 0b. Revision 3: compass over the sea, and the Nessebar interlude
+
+Two focused corrections after the owner's review of the revision-2 motion video. Everything else is revision 2 (and, from the rhythm section on, revision 1) unchanged. **Both corrected elements still need the owner's visual approval.**
+
+**Inputs.** The owner's panorama screenshot, motion video and aerial Nessebar reference were **not available in this working session**. The compass correction follows the written review. For Nessebar, the prescribed fallback, the corrected BayMap geometry, was used; no geography was invented and no external image was used. See the Nessebar limitation below.
+
+### Rejected directions
+
+- **Rejected: the centre-positioned compass (revision 2, §0a).** It sat over the hotels, greenery and umbrellas, its fine lines were lost in the photograph, and it covered the destination detail.
+- **Rejected: the long flight from the compass position into the header logo (revision 2).** Superseded by the crossfade below.
+- **Rejected: the oval Nessebar outline enclosing the headline (revisions 1–2, §4 04).** It reads as a speech bubble or capsule around the text, not as the peninsula seen from above.
+
+### 1. Compass position: over the sea
+
+**Desktop (1440 × 900).**
+- **Position.** The whole group moves together: halo, dial, needle, rings, the four labels and their focus targets. Its centre is at 80% of the width (clamped on narrower desktops) and 64% of the hero height, over the calm sea. The pixels under the dial are 100% sea at 1440 and 1920.
+- **Clear of** the hotel tower, the dense hotel block and the umbrella field.
+- **Division.**
+  - The hero copy enters on the left.
+  - The compass occupies the right.
+  - The centre of the photograph stays open.
+- **Size.** The dial is 248 px. The left and right labels sit on the outer rings so the group stays narrow.
+- **Edge clearance.** The right label is 83 px (EN) / 70 px (BG) from the viewport edge, and the 3 px focus ring stays inside. The heading, subtitle and actions never overlap the group, checked in every sample of the opening and handoff.
+
+**Destinations and arrangement unchanged.**
+- Placement: Elenite top, Sveti Vlas right, Nessebar bottom, Sunny Beach left. This is an emblem, not bearings; the BayMap remains the geography.
+- Each label links to its existing Discover detail: `/discover?view=areas&detail=area-elenite`, `…-sveti-vlas`, `…-nessebar`, `…-sunny-beach`.
+
+**Contrast strategy over the sea.**
+- No card or panel. A restrained radial navy halo sits behind the dial only: 58% at the centre, 46% at mid-radius, 18% near the edge, then nothing. It dissolves into the sea and leaves the water texture visible.
+- The dial lines are slightly heavier than in revision 2.
+- Measured against the actual sea pixels, not a flat colour: compare each pixel the rose and needle make lighter with the same pixel (sea plus halo) without the dial.
+  - **1440: median 3.75:1** (p90 6.45).
+  - **390: median 3.37:1** (p90 6.52).
+  - Anti-aliased edge pixels pull every distribution down.
+- Destination labels on their navy chips: **≥ 11.75:1** (1440) and **≥ 10.03:1** (390).
+
+**Group label.** "Choose one of four coastal destinations" / „Избери една от четири крайбрежни дестинации" (owner-supplied, replaces revision 2's proposal). It is new copy for `src/i18n/copy.ts` at implementation. The compass SVG stays `aria-hidden`; the four links are the accessible interaction.
+
+### 2. Header handoff: a coordinated crossfade
+
+This is **a coordinated crossfade, not shared-element travel or FLIP.** The opening returns to the **approved 850 ms** time-based sequence. Revision 2's 85 vh pinned track is removed, so the page scrolls normally from the first pixel, with no pin, no snapping and no wheel control.
+
+**The 850 ms opening (time-driven).**
+- The panorama is visible from the first frame as a wide horizon band and opens to the full crop. The text shade leads, reaching full by about 300 ms.
+- The heading lines rise, then the subtitle and actions.
+- The compass group fades in over the sea, from about 340 ms to 810 ms.
+- Result: a stable interactive state, with heading left and compass right.
+
+**The handoff (scroll-linked, the first 35 vh of ordinary scrolling on desktop, 30 vh on mobile).**
+
+| h | What happens |
+|---|---|
+| 0 → 0.3 | Labels fade (6 px outward) and then leave the tab order. |
+| 0 → 0.1 | Scroll takes the needle from hover/focus. |
+| 0.05 → 0.45 | The needle turns to the header glyph's north-east angle, so the orientation matches during the overlap. |
+| 0 → 0.72 | The group rises 24 px and scales to 85%, **locally**: it moves with the photograph and never travels toward the header (≤ 30 px relative to the photograph, verified). |
+| 0.45 → 0.60 | The header mark fades in. |
+| 0.55 → 0.72 | The compass fades out, after the mark is established. |
+
+Verified at 1440 and 390, BG and EN, over 51 scroll samples:
+- The larger of the two opacities never drops below 0.8, so there's no frame without a compass.
+- Both are at ≥ 50% opacity for only **31 px** (desktop) / **25 px** (mobile) of scrolling.
+- The brand name, Discover, Plan, BG/EN and the mobile menu never move; only the mark's opacity changes.
+
+**Interaction priority.** Hover and focus act only in the stable state: the opening has finished and the page is at the top. Once scrolling starts, scroll owns the needle. There is one idle swing after the opening, and minimum 44 px targets with a visible 3 px gold focus ring.
+
+### 3. Mobile placement (390 × 844, designed separately)
+
+- **Composition.**
+  - The dial is reduced modestly to 140 px, with 13 px labels on 44 px chips.
+  - The group is biased right (as far as the right label allows without touching the edge: 24–36 px clearance) and placed at 36% of the hero height.
+  - It sits above the hero copy, with no overlap in any sample.
+- **Shade** stays local: the compass halo and revision 1's text shade only.
+- **Handoff:** the same crossfade; no journey across the screen.
+- **Limitation, honestly stated.** The approved portrait crop shows only a thin wedge of sea at the right edge, beside the hero copy. A four-label group needs about 300 px of width, so at 390 px it sits over the shoreline and beach rather than the sea: 1% sea under the dial. Getting it over water would need either a different mobile crop (a media/crop decision) or moving the hero copy; neither is authorized here. **Owner decision** (see below).
+- **768 px.** The same mobile composition; spot-checked with no new overflow. The 7 px overflow at 768 already exists in revisions 1 and 2, from the coast scene's overview map, unchanged here. At 1920 the group is fully over the sea, with the right label 166 px from the edge.
+
+### 4. Nessebar interlude: geographic illustration, not a frame
+
+**The distinction.** A geographic illustration has its own outline and proportions, and the typography adapts to it. A decorative frame is shaped around the text. Revisions 1–2 were effectively the second, so revision 3 reverses the relationship:
+- The outline is drawn at **one uniform scale** in its own SVG frame (`preserveAspectRatio` default, never `none`), so the type cannot reshape it.
+- The mainland shore and causeway enter from the left edge, and the eastern tip stays inside the frame.
+- The headline crosses only the **western part** (shore and causeway). A twilight halo behind its glyphs keeps the line from cutting through letters.
+- The paragraph and action stay **outside** the drawing.
+- On mobile the same outline spans the width with the headline above its western part.
+- The twilight field and the transition to night are unchanged: no light band (0.039 / 0.032 luminance at the boundary), no cream band, no grey-sage.
+
+**What the fallback geometry is, measured.** The only authorized geometry here is the corrected BayMap's own Nessebar pieces, verbatim. `HANDOFF.md` records that peninsula as "still schematic". Measured, the body is 64 × 32 units (**1.98 : 1**, longer east–west). The sourced proportion is about 850 × 350 m (≈ 2.43 : 1, `CONTENT.md`). The causeway is narrower than the body (10 vs 32 units).
+
+**Limitation: the identity checks are blocked, not passed.** The same frame with the headline hidden shows that this outline still reads as a rounded body on a stick:
+- its north and south shores differ by only 1% of the body height, so they're effectively mirror images;
+- it deviates only 0.04 from a fitted ellipse;
+- it has no harbour projection.
+
+These three checks are reported as **blocked** in `verification-revision-3.json`. Reaching a recognisable Old Nessebar silhouette needs the owner's aerial reference, to take the proportions, the asymmetric shores and the south-western harbour from. That information was not available here and was not reconstructed from memory. The project's old-town photograph (`coast-nessebar-1500.webp`) is an oblique sunset view with unverified provenance, so it was not used as geographic evidence. Once the reference is attached, only the three path strings in `tools/build-r3.mjs` (`nessebar`) need to change; the composition already gives the outline its own proportions.
+
+### Revision 3 verification (Chrome 154, 2026-10-05)
+
+- **Focused, `verification-revision-3.json`: 97 pass, 0 fail, 3 blocked.**
+  - BG/EN at 1440 and 390, plus spot checks at 768 (BG) and 1920 (BG).
+  - Placement over the sea (desktop).
+  - Labels and focus rings inside the viewport, ≥ 44 px, not overlapping.
+  - No overlap with the hero copy through the opening and handoff.
+  - The handoff: never invisible, brief overlap, no flight, needle matched.
+  - Label and line contrast.
+  - Hover/focus versus scroll priority.
+  - Reduced-motion and initialization-failure static states.
+  - The Nessebar drawing: verbatim and undistorted, eastern tip inside, headline not enclosing, paragraph outside, text contrast.
+  - The 3 blocked items are the Nessebar identity checks above.
+- **Existing verifier on the revision-3 pages, `verification-revision-3-general.json`: 22/22.**
+  - Verbatim copy and facts.
+  - BayMap geography unchanged.
+  - No scripts or indices.
+  - 420 text lines, minimum 4.72:1 (the gold accent, as in revisions 1–2).
+  - Coast scene progress and pin.
+  - Area names through the hand-overs.
+  - The dusk → night boundary.
+  - Reduced-motion stages and mobile chapters.
+- **Evidence.** All six images were inspected visually. Revision 1 and 2 frames, sheets and reports are unchanged.
+- **Not verifiable here.**
+  - Smoothness of the motion: there are still frames and scroll samples only, no video.
+  - Physical devices, Safari/Firefox, screen-reader speech, zoom.
+
+### Decisions for the owner
+
+1. **Approve the desktop compass over the sea and the crossfade handoff**, or name frames to change.
+2. **Mobile:** accept the four-label group over the shoreline (proposed; the sea wedge is too narrow), or authorise a mobile crop change so the group can sit over water.
+3. **Nessebar:** attach the aerial reference (or name another authorised geographic source) so the silhouette can be redrawn. Until then, revision 3 corrects only the composition, not the shape.
+4. **The 850 ms opening with a scroll-linked crossfade** replaces revision 2's pinned scroll (proposed, per the review).
+
+---
+
 ## 0a. Revision 2: the compass opening
+
+> **Rejected direction (revision 3):** the centre-positioned compass and its flight into the header logo below are superseded by §0b. The rest of this section is kept as the record of revision 2.
 
 ### Purpose in the homepage story
 
@@ -359,7 +499,7 @@ Lengths are measured from `home.html` in viewport heights (vh); the 68 px header
 |---|---|
 | Job | Slow down: what the place feels like on foot. |
 | Length | 0.90 vh desktop, 0.91 vh mobile. |
-| 1440 | Dusk → twilight within 150 px. Eyebrow at the left. The Nessebar peninsula outline (576 px wide, verbatim BayMap pieces, gold-500) **encloses the headline** set in two lines at 92 px; the causeway and mainland shore run out to the left edge in cream at 40%. Body (20 px) and link in the right column. Twilight → navy over the last 150 px. |
+| 1440 | Dusk → twilight within 150 px. Eyebrow at the left. The Nessebar peninsula outline (576 px wide, verbatim BayMap pieces, gold-500) **encloses the headline** set in two lines at 92 px; the causeway and mainland shore run out to the left edge in cream at 40%. Body (20 px) and link in the right column. Twilight → navy over the last 150 px. **Rejected in revision 3 (§0b):** the enclosing oval reads as a speech bubble; the outline must not frame the type. |
 | 390 | Eyebrow, the peninsula enclosing the 43 px two-line headline, the causeway to the left edge, then body and link. |
 | Scale | A type-and-line moment with no photograph, after the most image-heavy scene. |
 | Light | Twilight; cream text, lowest 7.22:1 (M8). |
@@ -589,3 +729,17 @@ Revision 1 still verifies with the defaults: 22/22, 733 text lines, minimum 4.63
   - the reduced-motion and initialization-failure static states.
 
 The failure state is simulated by loading a temporary copy of the page whose motion block requires an unsupported feature.
+
+### Revision 3 files
+
+Revision 3 adds only new files. No earlier file changed.
+
+| File | Purpose |
+|---|---|
+| `storyboard/index-r3.html` | Viewer: desktop D-C1–C6 and D-N1–N2, mobile M-C1–C6 and M-N1–N2 (EN/BG), evidence, scroll windows. It reuses `viewer.css` and `viewer-r2.css`. |
+| `storyboard/home-r3.html` | The complete page: revision 3 hero and compass, revision 1 from the rhythm section on, the Nessebar pause rebuilt. |
+| `storyboard/storyboard-r3.css` | The opening, compass group, handoff and Nessebar interlude, loaded after the unchanged `storyboard.css`. |
+| `storyboard/tools/build-r3.mjs` | Generates both pages; reads revision 1 and imports revision-2 data, never writes them. |
+| `storyboard/tools/render-r3.mjs` | The six evidence images (`frames/revision-3-*`). |
+| `storyboard/tools/verify-r3.mjs` → `verification-revision-3.json` | Focused checks with pass/fail/blocked status. |
+| `storyboard/verification-revision-3-general.json` | `tools/verify.mjs` run with `SB_INDEX=index-r3.html SB_HOME=home-r3.html SB_REPORT=verification-revision-3-general.json`. |

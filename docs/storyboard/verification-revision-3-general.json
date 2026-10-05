@@ -1,0 +1,502 @@
+{
+  "date": "2026-10-05T10:18:44.122Z",
+  "checks": [
+    {
+      "name": "every BG/EN string (52 keys) is verbatim in src/i18n/copy.ts",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "area chapters and facts are verbatim in src/data/areaStories.ts",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "BayMap coastline, relief, route segments, frame and the four anchors are unchanged",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "index-r3.html: no script element or inline event handler",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "index-r3.html: every local file reference exists (21)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "home-r3.html: no script element or inline event handler",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "home-r3.html: every local file reference exists (18)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "index-r3.html: no decorative indices (\"0X / 04\") in any composition",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "home-r3.html: no decorative indices (\"0X / 04\") in any composition",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "home-r3.html: the four rhythm choices carry the existing CoastMark icons (no numerals)",
+      "pass": true,
+      "actual": 4
+    },
+    {
+      "name": "Nessebar pause drawing uses verbatim BayMap coastline pieces",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "area names over both surfaces: not applicable (no area-name artboards in index-r3.html)",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "minimum rendered text size ≥ 12 px (12)",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "text contrast ≥ 4.5:1 for every measured text element (420)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "home-r3.html 1440×900: no horizontal overflow (page 7738px = 8.6 screens)",
+      "pass": true,
+      "actual": {
+        "overflow": -15,
+        "height": 7738
+      }
+    },
+    {
+      "name": "home-r3.html 1440: Nessebar pause → night with no light band (brightest row luminance 0.039 within ±40 px)",
+      "pass": true,
+      "actual": 0.03948733356860573
+    },
+    {
+      "name": "names readable through all three hand-overs (18 visible name samples, min 6.84)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "scene: one progress runs −1 → 3.6 while the stage stays pinned under the header",
+      "pass": true,
+      "actual": [
+        {
+          "fraction": 0,
+          "k": -1,
+          "top": 68
+        },
+        {
+          "fraction": 0.25,
+          "k": 0.150691,
+          "top": 68
+        },
+        {
+          "fraction": 0.5,
+          "k": 1.3,
+          "top": 68
+        },
+        {
+          "fraction": 0.75,
+          "k": 2.45069,
+          "top": 68
+        },
+        {
+          "fraction": 1,
+          "k": 3.6,
+          "top": 68
+        }
+      ]
+    },
+    {
+      "name": "reduced motion: no pin, five static stages",
+      "pass": true,
+      "actual": {
+        "pinned": "none",
+        "staticStages": 5
+      }
+    },
+    {
+      "name": "home-r3.html 390×844: no horizontal overflow (page 6671px = 7.9 screens)",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "height": 6671
+      }
+    },
+    {
+      "name": "home-r3.html 390: Nessebar pause → night with no light band (brightest row luminance 0.032 within ±40 px)",
+      "pass": true,
+      "actual": 0.031623810672682204
+    },
+    {
+      "name": "mobile: no pinned scene, four chapters in flow, portrait hero source",
+      "pass": true,
+      "actual": {
+        "desktopScene": "none",
+        "chapters": 4,
+        "heroImg": [
+          "hero-mobile-640.webp"
+        ]
+      }
+    }
+  ],
+  "perFrame": {
+    "d-c1": {
+      "minContrast": 4.72,
+      "minSize": 12
+    },
+    "d-c2": {
+      "minContrast": 4.73,
+      "minSize": 12
+    },
+    "d-c3": {
+      "minContrast": 4.78,
+      "minSize": 12
+    },
+    "d-c4": {
+      "minContrast": 4.78,
+      "minSize": 12
+    },
+    "d-c5": {
+      "minContrast": 4.73,
+      "minSize": 12
+    },
+    "d-c6": {
+      "minContrast": 4.74,
+      "minSize": 12
+    },
+    "d-n1": {
+      "minContrast": 6.17,
+      "minSize": 12
+    },
+    "d-n2": {
+      "minContrast": 6.1,
+      "minSize": 12
+    },
+    "m-c1": {
+      "minContrast": 5.24,
+      "minSize": 12
+    },
+    "m-c2": {
+      "minContrast": 5.38,
+      "minSize": 12
+    },
+    "m-c3": {
+      "minContrast": 5.23,
+      "minSize": 12
+    },
+    "m-c4": {
+      "minContrast": 5.24,
+      "minSize": 12
+    },
+    "m-c5": {
+      "minContrast": 5.24,
+      "minSize": 12
+    },
+    "m-c6": {
+      "minContrast": 5.24,
+      "minSize": 12
+    },
+    "m-n1": {
+      "minContrast": 5.62,
+      "minSize": 12
+    },
+    "m-n2": {
+      "minContrast": 5.54,
+      "minSize": 12
+    }
+  },
+  "nameSurfaces": [],
+  "handOver": [
+    {
+      "k": 0.62,
+      "text": "Sunny Beach",
+      "visibleHeight": 84,
+      "contrast": 11.26
+    },
+    {
+      "k": 0.66,
+      "text": "Sunny Beach",
+      "visibleHeight": 54,
+      "contrast": 10.87
+    },
+    {
+      "k": 0.7,
+      "text": "Sunny Beach",
+      "visibleHeight": 25,
+      "contrast": 10.56
+    },
+    {
+      "k": 0.8,
+      "text": "Nessebar",
+      "visibleHeight": 33,
+      "contrast": 11.37
+    },
+    {
+      "k": 0.86,
+      "text": "Nessebar",
+      "visibleHeight": 67,
+      "contrast": 10.5
+    },
+    {
+      "k": 0.92,
+      "text": "Nessebar",
+      "visibleHeight": 87,
+      "contrast": 9.99
+    },
+    {
+      "k": 1.62,
+      "text": "Nessebar",
+      "visibleHeight": 84,
+      "contrast": 9.69
+    },
+    {
+      "k": 1.66,
+      "text": "Nessebar",
+      "visibleHeight": 54,
+      "contrast": 9.5
+    },
+    {
+      "k": 1.7,
+      "text": "Nessebar",
+      "visibleHeight": 25,
+      "contrast": 8.92
+    },
+    {
+      "k": 1.8,
+      "text": "Sveti Vlas",
+      "visibleHeight": 33,
+      "contrast": 9.66
+    },
+    {
+      "k": 1.86,
+      "text": "Sveti Vlas",
+      "visibleHeight": 67,
+      "contrast": 8.67
+    },
+    {
+      "k": 1.92,
+      "text": "Sveti Vlas",
+      "visibleHeight": 87,
+      "contrast": 8.14
+    },
+    {
+      "k": 2.62,
+      "text": "Sveti Vlas",
+      "visibleHeight": 84,
+      "contrast": 7.69
+    },
+    {
+      "k": 2.66,
+      "text": "Sveti Vlas",
+      "visibleHeight": 54,
+      "contrast": 7.43
+    },
+    {
+      "k": 2.7,
+      "text": "Sveti Vlas",
+      "visibleHeight": 26,
+      "contrast": 7.15
+    },
+    {
+      "k": 2.8,
+      "text": "Elenite",
+      "visibleHeight": 33,
+      "contrast": 7.75
+    },
+    {
+      "k": 2.86,
+      "text": "Elenite",
+      "visibleHeight": 68,
+      "contrast": 7.24
+    },
+    {
+      "k": 2.92,
+      "text": "Elenite",
+      "visibleHeight": 87,
+      "contrast": 6.84
+    }
+  ],
+  "continuity": [
+    {
+      "width": 1440,
+      "boundaryY": 6704,
+      "brightestRowLuminance": 0.039
+    },
+    {
+      "width": 390,
+      "boundaryY": 5728,
+      "brightestRowLuminance": 0.032
+    }
+  ],
+  "contrast": {
+    "threshold": 4.5,
+    "method": "text colour vs 5th (dark text) or 95th (light text) percentile background luminance under the element box, text hidden",
+    "measured": 420,
+    "failures": [],
+    "lowest": [
+      {
+        "lang": "en",
+        "frame": "d-c1",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.72
+      },
+      {
+        "lang": "en",
+        "frame": "d-c2",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.73
+      },
+      {
+        "lang": "en",
+        "frame": "d-c5",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.73
+      },
+      {
+        "lang": "bg",
+        "frame": "d-c6",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.74
+      },
+      {
+        "lang": "en",
+        "frame": "d-c3",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.78
+      },
+      {
+        "lang": "en",
+        "frame": "d-c4",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.78
+      },
+      {
+        "lang": "en",
+        "frame": "d-c6",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.79
+      },
+      {
+        "lang": "bg",
+        "frame": "d-c3",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.8
+      },
+      {
+        "lang": "bg",
+        "frame": "d-c4",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.8
+      },
+      {
+        "lang": "bg",
+        "frame": "d-c5",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.85
+      },
+      {
+        "lang": "bg",
+        "frame": "d-c1",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.86
+      },
+      {
+        "lang": "bg",
+        "frame": "d-c2",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.86
+      },
+      {
+        "lang": "bg",
+        "frame": "m-c3",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 54.6,
+        "contrast": 5.23
+      },
+      {
+        "lang": "bg",
+        "frame": "m-c1",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 54.6,
+        "contrast": 5.24
+      },
+      {
+        "lang": "bg",
+        "frame": "m-c4",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 54.6,
+        "contrast": 5.24
+      }
+    ]
+  },
+  "scene": [
+    {
+      "fraction": 0,
+      "k": -1,
+      "top": 68
+    },
+    {
+      "fraction": 0.25,
+      "k": 0.150691,
+      "top": 68
+    },
+    {
+      "fraction": 0.5,
+      "k": 1.3,
+      "top": 68
+    },
+    {
+      "fraction": 0.75,
+      "k": 2.45069,
+      "top": 68
+    },
+    {
+      "fraction": 1,
+      "k": 3.6,
+      "top": 68
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "minTextSize": 12
+}
