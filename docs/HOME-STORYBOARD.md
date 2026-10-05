@@ -51,6 +51,8 @@ Revision 3b completes revision 3 (§0b) on top of commit `34720ad`. **Still requ
 
 ### The geographic Nessebar silhouette
 
+> **Rejected composition (revision 3c review):** the 3b outline below was enlarged beyond the viewport, clipped at the top and left, its southern harbour projection dominated the scene, and the coastline passed through the headline. It is superseded by the revision-3c subsection that follows. The record below is kept as written.
+
 **Source.** The owner supplied a local aerial reference outside the repository. On disk it is named `nessebar-aerial-reference.jpg.jpg`. It was used only to understand:
 - the proportions;
 - the narrow western causeway;
@@ -85,6 +87,78 @@ The reference is not copied, embedded or committed. No pixels, map styling, road
 - With all text hidden, the outline still reads as the peninsula ([shape only](storyboard/frames/revision-3b-nessebar-shape-only-1440.jpg)).
 - Mobile uses the same path at full width, with the eastern tip and harbour lobe intact and no stretching.
 - Twilight background, copy, action and the continuous transition into night are unchanged: boundary luminance 0.039 / 0.032, with no cream strip.
+
+### Nessebar interlude, revision 3c: illustration attempts and the type-only fallback candidate
+
+**Status: the geographic-illustration requirement is NOT fulfilled.** The page shows a **type-only pause as a fallback candidate** for the owner's review. It is **not approved**.
+
+**The thin lines near the 3b headline were real, not a capture artefact.** In the scrollable page they were the interlude's own mainland-shore strokes (`.ns-ground`), drawn behind the headline's left side. Nothing from the preceding coast scene enters the interlude: no element of an earlier section paints inside it, at rest or while scrolling across the boundary, at 1440 or 390. In revision 3c the interlude contains no line at all, and the verifier confirms nothing paints over the headline.
+
+**Two drawing attempts (the limit), both rejected on visual inspection.**
+
+The composition brief:
+- **Desktop:** text on the left (eyebrow, headline, paragraph, action); on the right, a self-contained illustration of the whole peninsula.
+  - A restrained land fill and a thin cream coastline on the dusk field.
+  - No border, card or panel.
+  - No overlap with the text.
+- **Mobile:** headline, illustration, paragraph, action.
+
+The drawing:
+- **Source.** The illustration was an original drawing: 27 hand-placed anchors for the peninsula and causeway plus a short mainland edge (33 or fewer in all), smoothed with a Catmull-Rom spline.
+- **Reference.** It was drawn from the owner's local aerial reference, which was used only as a visual guide and is kept outside the repository.
+- **Nothing third-party.** No third-party pixels or paths are used, and no roads, labels, POIs or map styling.
+
+| | Measured | Visual verdict |
+|---|---|---|
+| Attempt 1: cool grey land, short mainland edge | 44% of the viewport width, 6% right margin, fully visible; land 3.36:1 and coastline 7.33:1 against the sea field; no text overlap | Rejected. The mainland edge reads as a flared funnel, and the peninsula as a lump on a stick. |
+| Attempt 2: warm stone land, wider mainland headland | 44% width, 6% right margin; land 3.23:1, coastline 7.34:1; mobile shows the whole tip and causeway with no overflow | Rejected. With a land fill the shape reads as a fish or drumstick. The south-western lobe dominates the lower half, and the faded mainland reads as a fan. |
+
+Both attempts passed every shape metric (elongation, causeway, asymmetry, ellipse, harbour lobe, indentation) and the size, margin and contrast targets. They still did not read as Old Nessebar at first glance, which is why the metrics alone are not sufficient. Evidence:
+- [comparison 1440](storyboard/frames/revision-3c-nessebar-comparison-1440.jpg): 3b → attempt 1 → attempt 2 → fallback;
+- [comparison 390](storyboard/frames/revision-3c-nessebar-comparison-390.jpg).
+
+**Why the silhouette did not work.**
+- A hand-simplified outline either keeps the real harbour lobe and western mass, which then read as a hanging "leg", or loses the features that make it Nessebar.
+- With so few points, the balance between the bulbous eastern body, the long causeway and the lobe tips into animal or object readings.
+- The judgement is about the exact coastline proportions, which a by-eye drawing from a screenshot cannot settle reliably.
+
+**Recommended route to a reliable outline.**
+- **Source:** the OpenStreetMap coastline for Nessebar (natural=coastline ways, or the processed land polygons from osmdata.openstreetmap.de). It is openly licensed under the ODbL.
+- **Attribution:** a rendered illustration is a Produced Work and needs the visible attribution "© OpenStreetMap contributors".
+- **Processing:** simplify it once (for example Douglas–Peucker / Visvalingam in mapshaper) to about 30–60 points, at a scale fixed by the measured coastline rather than by eye, and document the source, date and simplification tolerance.
+- **Avoid:** Natural Earth is too coarse at this scale, and Google or other proprietary map imagery must not be traced.
+
+**The fallback candidate (type only).**
+
+| | |
+|---|---|
+| Desktop | The eyebrow and a large headline (5–6.8 rem) on the left; the paragraph and action on the right, sharing a baseline area. The content row is centred in the 90 vh section. |
+| Mobile | Eyebrow, headline, paragraph, action. |
+| Copy and behaviour | Copy, link, the twilight field and the continuous transition into night are unchanged (boundary luminance 0.039 / 0.032; no cream strip). |
+| Text contrast | ≥ 7.22:1. |
+| Width | The interlude stays within the device width at 1440 and 390. |
+
+Captures: [1440 EN](storyboard/frames/revision-3c-nessebar-fallback-1440-en.jpg), [1440 BG](storyboard/frames/revision-3c-nessebar-fallback-1440-bg.jpg), [390 EN](storyboard/frames/revision-3c-nessebar-fallback-390-en.jpg), [390 BG](storyboard/frames/revision-3c-nessebar-fallback-390-bg.jpg).
+
+**Verification (Chrome 154).**
+- **Focused, [`verification-revision-3c.json`](storyboard/verification-revision-3c.json): 101 pass, 0 fail, 1 blocked.** The blocked item is the geographic-illustration requirement, honestly unmet. The checks cover:
+  - the type-only interlude contains no illustration and no outline of any revision;
+  - no reference pixels;
+  - the reference is not in the repository;
+  - no overflow from the interlude;
+  - no line or foreign element over the headline;
+  - reading order;
+  - text contrast in BG and EN at 1440 and 390;
+  - the compass and motion checks, which are unchanged.
+- **Existing verifier on the revision-3 pages, [`verification-revision-3c-general.json`](storyboard/verification-revision-3c-general.json): 22/22.** 492 text lines, minimum 4.72:1, and the dusk → night boundary is continuous.
+- **The "pause uses the BayMap path" assertion is now scoped to the pause itself.**
+  - Previously it searched the whole page and passed through the coast-scene map, which was a false positive.
+  - For revision 3c it reports *not applicable*, because the pause has no drawing.
+  - Revision 1 still passes it inside its own pause (22/22, report written outside the repository).
+
+**Limitations.**
+- **Page width at 390 px.** The page as a whole is about 23 px wider than 390 px because of the coast-scene overview map. Mobile Chrome hides this by zooming out to a 413 px layout, so `scrollWidth − innerWidth` reports 0. It's the same pre-existing source as the 768 px blocker. The interlude itself is within 390 px.
+- **Not tested here:** physical devices, other browsers and screen readers.
 
 ### Mobile compass crop (390 px)
 

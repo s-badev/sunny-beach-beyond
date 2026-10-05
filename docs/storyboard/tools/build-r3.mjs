@@ -78,33 +78,55 @@ const hero = demoFocus => `<section class="sb-hero cp-hero" aria-labelledby="sb-
 </section>`
 
 // ---------- 04 Nessebar interlude ----------
-// Revision 3b: an original, simplified top-down outline of Old Nessebar, north up, drawn from the owner's
-// local aerial reference (kept outside the repository; no pixels, styling, roads, labels or POIs copied,
-// piers and small coastal detail omitted). It keeps the recognisable structure: the narrow western
-// causeway, a body about twice as long east–west as north–south, a north shore climbing to a high
-// north-east arc, a rounded but squared eastern tip, a straighter south-east shore, the principal southern
-// bay and the south-western harbour lobe. Drawn at ONE uniform scale (preserveAspectRatio meet, never
-// `none`): the outline is independent of the headline, which crosses only the western part.
-// The rejected revision-1–3 outline (the BayMap's schematic peninsula) is kept for the before/after only.
-export const nessebar = {
-  peninsula: 'M140 206L300 205C350 204 390 206 412 203C470 198 535 199 575 191C603 185 624 162 650 141C684 113 722 88 770 80C822 72 872 92 902 124C925 150 932 182 923 206C915 228 890 236 862 247C830 262 802 290 776 318C755 340 718 347 678 349C636 351 596 350 570 365C548 380 538 412 526 442C514 470 494 492 468 499C448 504 434 490 437 466C440 440 449 414 444 393C439 371 422 352 418 330C414 302 415 272 412 256C408 246 398 242 380 242C352 242 330 242 300 242L140 243',
-  north: 'M95 40C140 110 170 170 200 206',
-  south: 'M200 243C150 255 100 270 40 300',
-  viewBox: [140, 60, 810, 460],
+// Revision 3c. The live page shows a TYPE-ONLY pause as a fallback candidate (not approved): two attempts at
+// a self-contained top-down illustration did not meet the owner's visual criteria (see HOME-STORYBOARD.md
+// §0c). The attempts are kept below only to render the rejected evidence frames.
+//
+// The attempts were original drawings from the owner's local aerial reference (kept outside the
+// repository; no third-party pixels, paths, roads, labels, POIs or map styling used; piers, breakwaters
+// and small coastal detail omitted): 27 hand-placed anchors for the peninsula and causeway plus a short
+// mainland edge, smoothed with a Catmull-Rom spline, drawn at one uniform scale.
+const peninsulaAnchors = [[205, 207], [412, 202], [500, 199], [575, 190], [640, 145], [700, 99], [770, 81], [845, 88], [900, 122], [928, 175], [915, 222], [865, 246], [800, 292], [760, 332], [690, 347], [610, 352], [566, 369], [541, 410], [518, 452], [492, 484], [466, 486], [456, 452], [450, 404], [428, 346], [416, 286], [405, 246], [205, 242]]
+export const attempts = {
+  a1: { mainlandNorth: [[150, 128], [205, 207]], mainlandSouth: [[205, 242], [150, 296]], viewBox: [140, 66, 806, 434], fade: [140, 200], note: 'cool grey land; short mainland edge' },
+  a2: { mainlandNorth: [[110, 40], [160, 126], [205, 207]], mainlandSouth: [[205, 242], [140, 262], [60, 292]], viewBox: [40, 30, 906, 476], fade: [40, 175], note: 'warm stone land; wider mainland headland' },
 }
+// Catmull-Rom (uniform, end points repeated) → cubic Bézier path through the anchors.
+const spline = pts => {
+  const p = i => pts[Math.max(0, Math.min(pts.length - 1, i))], f = n => Math.round(n * 10) / 10
+  let d = `M${pts[0].join(' ')}`
+  for (let i = 0; i < pts.length - 1; i++) {
+    const [p0, p1, p2, p3] = [p(i - 1), p(i), p(i + 1), p(i + 2)]
+    d += `C${f(p1[0] + (p2[0] - p0[0]) / 6)} ${f(p1[1] + (p2[1] - p0[1]) / 6)} ${f(p2[0] - (p3[0] - p1[0]) / 6)} ${f(p2[1] - (p3[1] - p1[1]) / 6)} ${p2.join(' ')}`
+  }
+  return d
+}
+// The attempts' shared peninsula path (recorded for the evidence; not on the live page).
+export const nessebar = { peninsula: spline(peninsulaAnchors), anchorCount: peninsulaAnchors.length }
 export const rejectedNessebar = 'M270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516'
 const twoLines = (key, wordKey) => ['en', 'bg'].map(lang => {
   const s = copy[key][lang], w = copy[wordKey][lang], cut = s.indexOf(' ')
   const line = part => { const i = part.indexOf(w); return i < 0 ? esc(part) : `${esc(part.slice(0, i))}<em class="sb-acc">${esc(w)}</em>${esc(part.slice(i + w.length))}` }
   return `<span data-l="${lang}"><span>${line(s.slice(0, cut))}</span><span>${line(s.slice(cut + 1))}</span></span>`
 }).join('')
-const nessebarSvg = () => `<svg class="ns-map" viewBox="${nessebar.viewBox.join(' ')}" aria-hidden="true" focusable="false"><path class="ns-ground" d="${nessebar.north}"/><path class="ns-coast" d="${nessebar.peninsula}"/><path class="ns-ground" d="${nessebar.south}"/></svg>`
-const story = () => `<section class="sb-story ns-story" aria-labelledby="sb-story-title">
-  <div class="ns-stage">
-    <p class="sb-eyebrow sb-wrap">${t('story.label')}</p>
-    <div class="ns-figure">${nessebarSvg()}<h2 id="sb-story-title" class="ns-title">${twoLines('story.title', 'story.accentWord')}</h2></div>
-  </div>
-  <div class="sb-wrap sb-story__body"><p>${t('story.body')}</p><a class="sb-link" href="#">${t('story.action')} ${arrow}</a></div>
+const attemptSvg = id => {
+  const a = attempts[id], north = spline(a.mainlandNorth), south = spline(a.mainlandSouth), [x0] = a.viewBox
+  const mainland = `M${x0 - 40} ${a.mainlandNorth[0][1]}L${a.mainlandNorth[0].join(' ')}${north.slice(north.indexOf('C'))}L205 242${south.slice(south.indexOf('C'))}L${x0 - 40} ${a.mainlandSouth.at(-1)[1]}Z`
+  return `<svg class="ns-map ns-map--${id}" viewBox="${a.viewBox.join(' ')}" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="ns-fade-${id}" x1="${a.fade[0]}" x2="${a.fade[1]}" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-opacity="0" class="ns-fade-stop"/><stop offset="1" stop-opacity="1" class="ns-fade-stop"/></linearGradient>
+  <mask id="ns-mask-${id}" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="560"><rect x="0" y="0" width="240" height="560" fill="url(#ns-fade-${id})"/></mask></defs>
+  <g mask="url(#ns-mask-${id})"><path class="ns-land" d="${mainland}"/><path class="ns-coast" d="${north}"/><path class="ns-coast" d="${south}"/></g>
+  <path class="ns-land" d="${nessebar.peninsula}Z"/><path class="ns-coast" d="${nessebar.peninsula}"/>
+</svg>`
+}
+// variant: 'type' (live page: fallback candidate) or 'a1' / 'a2' (rejected attempts, evidence only).
+const story = (variant = 'type') => `<section class="sb-story ns-story ns-story--${variant === 'type' ? 'type' : 'figure'}" aria-labelledby="sb-story-title">
+  <div class="ns-text sb-wrap">
+    <p class="sb-eyebrow">${t('story.label')}</p>
+    <h2 id="sb-story-title" class="ns-title">${twoLines('story.title', 'story.accentWord')}</h2>
+  </div>${variant === 'type' ? '' : `
+  <figure class="ns-figure" aria-hidden="true">${attemptSvg(variant)}</figure>`}
+  <div class="ns-body sb-wrap sb-story__body"><p>${t('story.body')}</p><a class="sb-link" href="#">${t('story.action')} ${arrow}</a></div>
 </section>`
 
 // ---------- Full page ----------
@@ -139,8 +161,9 @@ const frames = {
     { id: 'c4', title: 'Completed: header mark only (h = 1)', h: 1, text: 'The compass group is gone; the header mark is the only compass. The brand name, Discover, Plan and BG/EN never move.' },
     { id: 'c5', title: 'Keyboard focus on a destination', focus: 'sveti-vlas', text: 'Focus on Sveti Vlas: a 3 px gold ring that stays inside the viewport, an emphasised chip and the needle turned toward it. Hover and focus act only in the stable state (opening finished, page at the top).' },
     { id: 'c6', title: 'Reduced motion / initialization failure', live: false, text: 'The completed hero at once with the header mark and the four destinations as a static row of links; no compass group.' },
-    { id: 'n1', title: 'Nessebar interlude', body: 'story', text: 'The geographic outline (revision 3b, original and simplified from the aerial reference, one uniform scale): the causeway enters from the left edge; the body occupies the left and centre with its high north-east shore, squared eastern tip, southern bay and south-western harbour lobe. The headline crosses only the causeway and the western end of the body; paragraph and action stay outside.' },
-    { id: 'n2', title: 'Nessebar interlude, all text suppressed (shape review)', body: 'story', cls: 'ns-shape-only', text: 'The same frame with every text element hidden, to judge the outline on its own. It reads as the peninsula, not as a frame: asymmetric shores, a projection to the south-west, a bay to the south, a squared tip.' },
+    { id: 'n1', title: 'FALLBACK CANDIDATE (not approved): type-only Nessebar pause', body: 'type', text: 'Two attempts at a self-contained illustration did not meet the visual criteria, so the live page shows the pause as type only for the owner’s review: the headline large on the left, the paragraph and action on the right, on the twilight field. It does not fulfil the geographic-illustration requirement.' },
+    { id: 'n2', title: 'Rejected attempt 2: illustration (warm land, wider mainland)', body: 'a2', text: 'Fully visible, 44% of the width, nothing clipped, no overlap with the text, land and coastline ≥ 3:1. Rejected visually: with the land fill the peninsula reads as a fish or drumstick with the south-western lobe hanging below, and the faded mainland reads as a fan.' },
+    { id: 'n3', title: 'Rejected attempt 1: illustration (grey land, short mainland edge)', body: 'a1', text: 'The same peninsula with a short mainland edge: the edge reads as a flared funnel, and the shape as a lump on a stick. Rejected.' },
   ],
   m: [
     { id: 'c1', title: 'Initial interactive state (selected crop A)', text: 'Crop A (selected): the existing portrait photograph presented at 1.6×, anchored to its lower-right corner, so the sea fills the right half behind the compass while the hotel row and the umbrella beach stay on the left and top. The 140 px dial and its four 44 px labels sit over water; the hero copy keeps the lower part.' },
@@ -150,12 +173,12 @@ const frames = {
     { id: 'c4', title: 'Completed (h = 1)', h: 1, text: 'Header mark only; the hero copy and actions are complete.' },
     { id: 'c5', title: 'Keyboard focus', focus: 'sunny-beach', text: 'Focus on Sunny Beach; all four targets stay inside 390 px without overlapping.' },
     { id: 'c6', title: 'Reduced motion / initialization failure (view shifted to the hero’s lower edge)', live: false, view: 330, text: 'Completed hero with the header mark and, directly below it, the four destinations as a static strip. The rhythm section follows on the page (the cream below is the end of this artboard).' },
-    { id: 'n1', title: 'Nessebar interlude', body: 'story', text: 'The same outline and orientation at full width, eastern tip and harbour lobe intact, no stretching; headline above the western part, paragraph below.' },
-    { id: 'n2', title: 'Nessebar interlude, all text suppressed (shape review)', body: 'story', cls: 'ns-shape-only', text: 'The outline alone.' },
+    { id: 'n1', title: 'FALLBACK CANDIDATE (not approved): type-only pause', body: 'type', text: 'Headline, paragraph and action stacked on the twilight field. Not approved; it does not fulfil the illustration requirement.' },
+    { id: 'n2', title: 'Rejected attempt 2 (stacked: headline, illustration, paragraph, action)', body: 'a2', text: 'The mobile stack worked (whole tip and causeway, no overflow); the shape did not.' },
   ],
 }
 const frameHtml = (f, kind) => `<figure class="fr fr--${kind}" id="${kind}-${f.id}">
-  ${board(kind, `${kind}-${f.id}`, f.title, { ...f, body: f.body === 'story' ? story() : null })}
+  ${board(kind, `${kind}-${f.id}`, f.title, { ...f, body: f.body ? story(f.body) : null })}
   <figcaption><span class="fr__n">${(kind === 'd' ? 'D' : 'M') + '-' + f.id.toUpperCase()}</span><h3>${f.title}</h3><p>${f.text}</p></figcaption></figure>`
 
 const indexHtml = () => `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -163,9 +186,9 @@ const indexHtml = () => `<!doctype html><html lang="en"><head><meta charset="utf
 <body>
 <input type="radio" name="lang" id="lang-en" checked><input type="radio" name="lang" id="lang-bg">
 <header class="vw-head"><div>
-  <p class="vw-kicker">Sunny Beach &amp; Beyond · design proposal, revision 3 (with 3b corrections), for visual approval · 2026-10-05</p>
+  <p class="vw-kicker">Sunny Beach &amp; Beyond · design proposal, revision 3 (with 3b and 3c corrections), for visual approval · 2026-10-05</p>
   <h1>Compass over the sea · Nessebar interlude</h1>
-  <p class="vw-lede">Revision 3 corrects two parts of revision 2 and leaves the rest of the page unchanged. Static HTML/CSS/SVG; nothing is implemented in the application. Read with <a href="../HOME-STORYBOARD.md">HOME-STORYBOARD.md</a> §0b and §0c. Earlier viewers: <a href="index-r2.html">revision 2</a>, <a href="index.html">revision 1</a>.</p>
+  <p class="vw-lede">Revision 3 corrects two parts of revision 2 and leaves the rest of the page unchanged. Static HTML/CSS/SVG; nothing is implemented in the application. Read with <a href="../HOME-STORYBOARD.md">HOME-STORYBOARD.md</a> §0b and §0c (Nessebar: type-only fallback candidate, not approved). Earlier viewers: <a href="index-r2.html">revision 2</a>, <a href="index.html">revision 1</a>.</p>
   <nav class="vw-toc"><a href="#desktop">Desktop 1440</a><a href="#mobile">Mobile 390</a><a href="#evidence">Evidence</a><a href="#scroll">Scroll it</a></nav>
   <div class="vw-lang" role="group" aria-label="Copy language"><label for="lang-en">EN</label><label for="lang-bg">BG</label></div>
 </div></header>
@@ -174,8 +197,10 @@ const indexHtml = () => `<!doctype html><html lang="en"><head><meta charset="utf
 <section id="mobile"><h2>Mobile 390 × 844</h2><div class="vw-frames vw-frames--m">${frames.m.map(f => frameHtml(f, 'm')).join('')}</div></section>
 <section id="evidence"><h2>Evidence (rendered from the live pages)</h2>
   <div class="vw-sheets"><figure><img src="frames/revision-3-compass-handoff-1440-en.jpg" alt="Desktop handoff sequence while scrolling, English"><figcaption>Desktop handoff, EN</figcaption></figure><figure><img src="frames/revision-3-compass-handoff-390-en.jpg" alt="Mobile handoff sequence while scrolling, English"><figcaption>Mobile handoff, EN (rendered at 34720ad, before the 3b crop; the crossfade is unchanged)</figcaption></figure></div>
-  <div class="vw-sheets"><figure><img src="frames/revision-3b-nessebar-before-after.jpg" alt="Rejected rounded Nessebar outline beside the new geographic outline"><figcaption>Nessebar: rejected rounded outline → geographic outline (text hidden)</figcaption></figure><figure><img src="frames/revision-3b-compass-390-crop-options.jpg" alt="Mobile crop options A and B"><figcaption>Mobile crop A (selected) and B</figcaption></figure></div>
-  <div class="vw-sheets"><figure><img src="frames/revision-3b-nessebar-1440-bg.jpg" alt="Nessebar interlude at 1440 px, Bulgarian"><figcaption>Nessebar 1440, BG (also <a href="frames/revision-3b-nessebar-shape-only-1440.jpg">shape only</a>)</figcaption></figure><figure><img src="frames/revision-3b-nessebar-390-bg.jpg" alt="Nessebar interlude at 390 px, Bulgarian"><figcaption>Nessebar 390, BG · <a href="frames/revision-3b-compass-390-bg.jpg">mobile compass, crop A</a></figcaption></figure></div>
+  <div class="vw-sheets"><figure><img src="frames/revision-3c-nessebar-comparison-1440.jpg" alt="Revision 3b, attempt 1, attempt 2 and the type-only fallback at 1440 px"><figcaption>Nessebar 1440: 3b (rejected) → attempt 1 → attempt 2 (both rejected) → type-only fallback candidate (also <a href="frames/revision-3c-nessebar-comparison-390.jpg">390</a>)</figcaption></figure><figure><img src="frames/revision-3b-nessebar-before-after.jpg" alt="Rejected rounded Nessebar outline beside the revision-3b outline"><figcaption>Earlier: rounded outline → revision 3b outline (both rejected)</figcaption></figure></div>
+  <div class="vw-sheets"><figure><img src="frames/revision-3b-compass-390-crop-options.jpg" alt="Mobile crop options A and B"><figcaption>Mobile crop A (selected) and B</figcaption></figure></div>
+  <div class="vw-sheets"><figure><img src="frames/revision-3c-nessebar-fallback-1440-en.jpg" alt="Type-only Nessebar pause at 1440 px, English"><figcaption>Fallback candidate (not approved), 1440 EN · <a href="frames/revision-3c-nessebar-fallback-1440-bg.jpg">BG</a></figcaption></figure><figure><img src="frames/revision-3c-nessebar-fallback-390-bg.jpg" alt="Type-only Nessebar pause at 390 px, Bulgarian"><figcaption>Fallback candidate (not approved), 390 BG · <a href="frames/revision-3c-nessebar-fallback-390-en.jpg">EN</a> · <a href="frames/revision-3b-compass-390-bg.jpg">mobile compass, crop A</a></figcaption></figure></div>
+  <p>Revision 3b Nessebar frames (rejected composition): <a href="frames/revision-3b-nessebar-1440-bg.jpg">1440 BG</a>, <a href="frames/revision-3b-nessebar-shape-only-1440.jpg">shape only</a>, <a href="frames/revision-3b-nessebar-390-bg.jpg">390 BG</a>.</p>
 </section>
 <section id="scroll"><h2>Scroll the prototype</h2>
   <p><a href="home-r3.html">home-r3.html</a> (Chrome or Edge; <a href="home-r3.html#bg">#bg</a> for Bulgarian). Reload to replay the 850 ms opening; scroll to see the handoff. Destination links point at application routes and are not wired in the prototype.</p>

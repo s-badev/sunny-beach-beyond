@@ -62,7 +62,12 @@ for (const page of [INDEX, HOME]) {
   check(`${HOME}: the four rhythm choices carry the existing CoastMark icons (no numerals)`, marks === 4, marks)
   const story = fs.readFileSync(path.join(repo, 'src/components/sections/BayMap.tsx'), 'utf8')
   const pieces = ['C205 450 214 470 230 486C242 498 256 504 270 506', 'L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516', 'C258 520 246 530 236 542C222 560 204 578 182 592']
-  check('Nessebar pause drawing uses verbatim BayMap coastline pieces', pieces.every(x => geo.coast.includes(x) && html.includes(x)), pieces.filter(x => !html.includes(x)))
+  // Scoped to the Nessebar pause itself: the coast-scene map on the same page also contains these pieces,
+  // so searching the whole page would be a false positive. A pause without a drawing is not applicable.
+  const storyStart = html.indexOf('<section class="sb-story'), storyHtml = html.slice(storyStart, html.indexOf('</section>', storyStart))
+  const storyDrawing = storyHtml.replace(/<svg class="sb-arrow"[\s\S]*?<\/svg>/g, '')
+  if (!/<path\b/.test(storyDrawing)) check('Nessebar pause drawing: not applicable (the pause has no drawing; it does not use the BayMap path)', true, null)
+  else check('Nessebar pause drawing uses verbatim BayMap coastline pieces (inside the pause)', pieces.every(x => geo.coast.includes(x) && storyHtml.includes(x)), pieces.filter(x => !storyHtml.includes(x)))
 }
 
 // ---- 3. contrast ----

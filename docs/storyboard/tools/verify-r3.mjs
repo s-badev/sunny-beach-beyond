@@ -1,6 +1,6 @@
-// Focused verification of revision 3 (with the 3b corrections). Run from the repository root after build-r3.mjs:
-//   node docs/storyboard/tools/verify-r3.mjs   → docs/storyboard/verification-revision-3b.json
-// (verification-revision-3.json is the unchanged report of commit 34720ad.)
+// Focused verification of revision 3 (with the 3b and 3c corrections). Run from the repository root after build-r3.mjs:
+//   node docs/storyboard/tools/verify-r3.mjs   → docs/storyboard/verification-revision-3c.json
+// (verification-revision-3.json and verification-revision-3b.json are the unchanged reports of 34720ad and 8f007a6.)
 // General checks (verbatim copy, BayMap geometry, artboard contrast, coast scene, pause → night) run through
 //   SB_INDEX=index-r3.html SB_HOME=home-r3.html SB_REPORT=verification-revision-3-general.json node docs/storyboard/tools/verify.mjs
 // Each check has a status: pass, fail, or blocked (cannot be decided without the owner's aerial reference).
@@ -10,25 +10,25 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import sharp from 'sharp'
 import { browser, sleep } from '../../creative-pass/browser.mjs'
-import { destinations, groupLabel, nessebar, rejectedNessebar, handoffSpan } from './build-r3.mjs'
+import { destinations, groupLabel, nessebar, rejectedNessebar, attempts, handoffSpan } from './build-r3.mjs'
 
 const repo = process.cwd(), dir = path.join(repo, 'docs/storyboard')
-const report = { date: new Date().toISOString(), inputs: { nessebarReference: 'owner-supplied local aerial reference outside the repository (C:/Users/Administrator/SunnyBeachProjects/nessebar-aerial-reference.jpg.jpg); used only for proportions and coastline structure; never copied, embedded or read by this script', nessebarGeometry: 'original simplified SVG outline (tools/build-r3.mjs, nessebar.peninsula)' }, checks: [], measurements: {}, samples: {} }
+const report = { date: new Date().toISOString(), inputs: { nessebarReference: 'owner-supplied local aerial reference outside the repository (C:/Users/Administrator/SunnyBeachProjects/nessebar-aerial-reference.jpg.jpg); used only for proportions and coastline structure; never copied, embedded or read by this script', nessebarGeometry: 'revision 3c: the live interlude is a type-only fallback candidate; two illustration attempts (tools/build-r3.mjs, attempts) were rejected visually and appear only in evidence frames' }, checks: [], measurements: {}, samples: {} }
 const check = (group, name, status, actual) => { const s = status === true ? 'pass' : status === false ? 'fail' : status; report.checks.push({ group, name, status: s, ...(s === 'pass' ? {} : { actual }) }); if (s !== 'pass') console.error(s.toUpperCase(), name, JSON.stringify(actual)?.slice(0, 500)) }
 const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4 }).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0)
 const ratio = (a, b) => (Math.max(a, b) + .05) / (Math.min(a, b) + .05)
 const round = n => Number(Number(n).toFixed(2))
 const inter = (a, b) => a && b ? Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y)) : 0
 
-// ---- Nessebar: static facts ----
+// ---- Nessebar: static facts (revision 3c: type-only fallback candidate on the live page) ----
 {
   const home = fs.readFileSync(path.join(dir, 'home-r3.html'), 'utf8')
-  const svgTag = home.match(/<svg class="ns-map"[^>]*>/)?.[0] ?? ''
   const storyHtml = home.slice(home.indexOf('<section class="sb-story'), home.indexOf('</section>', home.indexOf('<section class="sb-story')))
-  check('nessebar', 'the drawn outline is the revision-3b geographic path (the rejected rounded outline is gone)', storyHtml.includes(nessebar.peninsula) && !storyHtml.includes(rejectedNessebar), null)
-  check('nessebar', 'one uniform scale: no preserveAspectRatio="none" (the headline cannot reshape the coastline)', !/preserveAspectRatio="none"/.test(svgTag) && svgTag.includes(`viewBox="${nessebar.viewBox.join(' ')}"`), svgTag)
+  const drawing = storyHtml.replace(/<svg class="sb-arrow"[\s\S]*?<\/svg>/g, '')
+  check('nessebar', 'the live interlude is the type-only fallback candidate: no illustration and no outline of any revision (not the BayMap path, not 3b, not the attempts)', storyHtml.includes('ns-story--type') && !/<svg|<path/i.test(drawing) && !storyHtml.includes(rejectedNessebar) && !storyHtml.includes(nessebar.peninsula), null)
   check('nessebar', 'no reference pixels, raster images, map labels, roads or POIs in the interlude', !/<image|<img|google|maps\.|<text|data:image/i.test(storyHtml), null)
   check('nessebar', 'the aerial reference is not in the repository', !fs.readdirSync(dir, { recursive: true }).some(n => /nessebar-aerial/i.test(String(n))), null)
+  check('nessebar', 'geographic illustration requirement', 'blocked', 'not fulfilled: two drawing attempts were rejected on visual inspection (fish/drumstick reading, dominant south-western lobe, fan-like mainland edge); see HOME-STORYBOARD.md §0c and the recommendation to use an openly licensed coastline')
 }
 // Shape analysis of a path sampled in the browser. Same thresholds as revision 3 for elongation, causeway,
 // asymmetry and ellipse; new explicit tests for the harbour lobe and the southern indentation. The rejected
@@ -131,12 +131,24 @@ try {
   {
     await b.send('Page.navigate', { url: 'about:blank' }); await sleep(100)
     const sample = d => b.evaluate(`(() => { const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path'); p.setAttribute('d', ${JSON.stringify(d)}); svg.append(p); document.body.append(svg); const L = p.getTotalLength(), out = []; for (let i = 0; i <= 2400; i++) { const q = p.getPointAtLength(L * i / 2400); out.push([q.x, q.y]) } svg.remove(); return out })()`)
+    // Recorded for transparency only: the attempts' shape metrics passed, but the owner's visual criteria
+    // did not, which is why metrics alone are not sufficient. No check claims the illustration is fulfilled.
     const g = analyse(await sample(nessebar.peninsula)), old = analyse(await sample(rejectedNessebar))
-    report.measurements['nessebar outline (revision 3b)'] = { ...g, units: 'SVG user units of the outline', sourcedProportion: 'about 850 × 350 m = 2.43 : 1 (docs/CONTENT.md)' }
-    report.measurements['rejected rounded outline (control)'] = old
-    identity(g, true)
-    const control = identity(old, false)
-    check('nessebar', `control: the rejected rounded outline fails the identity tests (${control.filter(x => !x).length} of 6 fail), so the tests discriminate`, !control[2] && !control[3] && !control[4] && !control[5], { old, control })
+    report.measurements['attempts: shared peninsula path (rejected visually)'] = { ...g, metricTests: identity(g, false), anchors: nessebar.anchorCount }
+    report.measurements['rounded outline of revisions 1–3 (rejected; control)'] = { ...old, metricTests: identity(old, false) }
+    // The attempts' size, margins and contrast at 1440, from their artboards (1440 × 900).
+    await b.viewport(1900, 1000)
+    await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, 'index-r3.html')).href }); await b.wait("document.readyState === 'complete'")
+    await b.evaluate("document.head.append(Object.assign(document.createElement('style'), { textContent: '.ab{--z:1 !important}' }))"); await b.evaluate(ready); await sleep(400)
+    for (const [frame, id] of [['d-n3', 'a1'], ['d-n2', 'a2']]) {
+      const m = await b.evaluate(`(() => { const ab = document.querySelector('.ab[data-frame="${frame}"]'), A = ab.getBoundingClientRect(), svg = ab.querySelector('.ns-map'), r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal, k = r.width / vb.width;
+        const land = getComputedStyle(svg.querySelector('.ns-land')).fill, coast = getComputedStyle(svg.querySelector('.ns-coast')).stroke;
+        const P = (x, y) => [A.left + scrollX + (r.left - A.left) + (x - vb.x) * k, A.top + scrollY + (r.top - A.top) + (y - vb.y) * k];
+        return { box: { x: r.left - A.left, y: r.top - A.top - 68, w: r.width, h: r.height }, land, coast, landPt: P(760, 230), seaPt: P(700, 440), abTop: A.top + scrollY, abLeft: A.left + scrollX } })()`)
+      const px = async ([x, y]) => { const shot = await b.send('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true, clip: { x: Math.round(x), y: Math.round(y), width: 1, height: 1, scale: 1 } }); const { data } = await sharp(Buffer.from(shot.data, 'base64')).removeAlpha().raw().toBuffer({ resolveWithObject: true }); return [data[0], data[1], data[2]] }
+      const landRgb = await px(m.landPt), seaRgb = await px(m.seaPt), coastRgb = m.coast.match(/[0-9.]+/g).slice(0, 3).map(Number)
+      report.measurements[`attempt ${id} at 1440`] = { note: attempts[id].note, widthOfViewport: round(m.box.w / 1440), marginLeft: round(m.box.x / 1440), marginRight: round((1440 - m.box.x - m.box.w) / 1440), heightPx: Math.round(m.box.h), landVsSea: round(ratio(lum(landRgb), lum(seaRgb))), coastlineVsSea: round(ratio(lum(coastRgb), lum(seaRgb))), verdict: 'rejected on visual inspection' }
+    }
   }
   // Load entrance, timed: the real CSS animation sampled through the Animation API.
   {
@@ -254,15 +266,21 @@ try {
       if (kindName === 'reduced motion') await b.send('Emulation.setEmulatedMedia', { features: [] })
     }
 
-    // Nessebar interlude, live.
+    // Nessebar interlude, live (type-only fallback candidate).
     await open(path.join(dir, 'home-r3.html'), w, h, lang)
-    const ns = await b.evaluate(`(() => { const s = document.querySelector('.sb-story'); s.scrollIntoView({ block: 'start', behavior: 'instant' }); const svg = s.querySelector('.ns-map'), r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal, title = (() => { const rg = document.createRange(); rg.selectNodeContents(s.querySelector('.ns-title')); return rg.getBoundingClientRect() })(), body = s.querySelector('.sb-story__body').getBoundingClientRect();
-      const k = r.width / vb.width, X = x => r.left + (x - vb.x) * k, Y = y => r.top + (y - vb.y) * k, coast = svg.querySelector('.ns-coast').getBBox(); // body starts at the causeway junction, x = 412
-      return { aspect: r.width / r.height, vbAspect: vb.width / vb.height, tipX: X(coast.x + coast.width), bodyLeft: X(412), bodyBox: { x: X(412), y: Y(coast.y), w: (coast.x + coast.width - 412) * k, h: coast.height * k }, causewayLenPx: (412 - Math.max(vb.x, 200)) * k, title: { x: title.left, y: title.top, w: title.width, h: title.height }, body: { x: body.left, y: body.top, w: body.width, h: body.height }, vw: innerWidth, overflow: document.documentElement.scrollWidth - innerWidth } })()`)
-    report.measurements[`${tag} nessebar drawing`] = { bodyWidthPx: Math.round(ns.bodyBox.w), bodyHeightPx: Math.round(ns.bodyBox.h), causewayLengthPx: Math.round(ns.causewayLenPx), eastTipFromEdge: Math.round(ns.vw - ns.tipX) }
-    check('nessebar', `${tag}: drawn at the viewBox's own proportions (no distortion)`, Math.abs(ns.aspect - ns.vbAspect) / ns.vbAspect < .01, ns)
-    check('nessebar', `${tag}: eastern tip inside the viewport (${Math.round(ns.vw - ns.tipX)} px from the edge); no horizontal overflow`, ns.tipX < ns.vw - 4 && ns.overflow <= 0, ns)
-    check('nessebar', `${tag}: headline does not enclose or sit inside the peninsula body; paragraph and action outside the drawing`, inter(ns.title, ns.bodyBox) / (ns.bodyBox.w * ns.bodyBox.h) < .05 && inter(ns.body, ns.bodyBox) === 0, { title: ns.title, bodyBox: ns.bodyBox })
+    const ns = await b.evaluate(`(() => { const s = document.querySelector('.sb-story'); s.scrollIntoView({ block: 'start', behavior: 'instant' });
+      const device = ${w} >= 1024 ? document.documentElement.clientWidth : ${w};
+      const beyond = [...s.querySelectorAll('*')].filter(e => { const r = e.getBoundingClientRect(); return r.width > 0 && r.right > device + .5 }).map(e => String(e.className.baseVal ?? e.className));
+      const top = q => Math.round(s.querySelector(q).getBoundingClientRect().top);
+      const order = { eyebrow: top('.sb-eyebrow'), title: top('.ns-title'), paragraph: top('.sb-story__body p'), action: top('.sb-link') };
+      const t = s.querySelector('.ns-title').getBoundingClientRect(), foreign = [];
+      for (let x = t.left + 2; x < t.right; x += 12) for (let y = t.top + 2; y < t.bottom; y += 8) { const e = document.elementFromPoint(x, y); if (e && !s.contains(e)) foreign.push(String(e.className.baseVal ?? e.className) || e.tagName) }
+      const lines = [...s.querySelectorAll('svg')].filter(v => !v.classList.contains('sb-arrow')).length;
+      return { device, beyond, order, foreign: [...new Set(foreign)], lines, pageLayoutWidth: innerWidth } })()`)
+    if (w === 390) report.measurements[`${tag} page layout width`] = { innerWidth: ns.pageLayoutWidth, note: ns.pageLayoutWidth > 390 ? 'the page as a whole is wider than 390 px because of the coast-scene overview map (pre-existing in revisions 1–3, same source as the 768 px blocker); the interlude itself stays within 390 px' : '' }
+    check('nessebar', `${tag}: interlude stays within the device width (${ns.device} px); no horizontal overflow from the interlude`, ns.beyond.length === 0, ns.beyond)
+    check('nessebar', `${tag}: no line or drawing in the interlude, and nothing from an earlier section paints over the headline`, ns.lines === 0 && ns.foreign.length === 0, ns)
+    check('nessebar', `${tag}: reading order eyebrow → headline → paragraph → action`, ns.order.eyebrow < ns.order.title && (w >= 1024 || ns.order.title < ns.order.paragraph) && ns.order.paragraph < ns.order.action, ns.order)
     const nc = await textContrast('.sb-story :is(.sb-eyebrow, .ns-title, p, .sb-link)')
     check('nessebar', `${tag}: interlude text ≥ 4.5:1 (min ${Math.min(...nc.map(x => x.contrast))})`, nc.length > 3 && nc.every(x => x.contrast >= 4.5), nc.filter(x => x.contrast < 4.5))
   }
@@ -270,7 +288,7 @@ try {
   b.close()
   const by = s => report.checks.filter(c => c.status === s).length
   report.summary = { pass: by('pass'), fail: by('fail'), blocked: by('blocked'), total: report.checks.length }
-  fs.writeFileSync(path.join(dir, 'verification-revision-3b.json'), JSON.stringify(report, null, 1) + '\n')
+  fs.writeFileSync(path.join(dir, 'verification-revision-3c.json'), JSON.stringify(report, null, 1) + '\n')
   console.log(JSON.stringify(report.summary))
 }
 if (report.checks.some(c => c.status === 'fail')) process.exitCode = 1
