@@ -1,4 +1,27 @@
-# Handoff — redesign-phase3 (updated 2026-10-05)
+# Handoff — redesign-phase3 (updated 2026-10-06)
+
+## Latest task: Discover page-level composition - 2026-10-06
+
+- **Start and model.** Started clean at `5d20bcd`. The real views match the expectation: `areas`, `beaches`, `places`, `night` (Evening); there is no saved view (removed in `e02556e`).
+  - Records: 4; 6 (3/1/1/1); 7 (3/2/1/1); 4 (2/0/1/0, Live music has no area).
+  - Full table in the [baseline](baseline.md#discover-page-level-composition---2026-10-06).
+- **The page.** Only `DiscoverPage.tsx` and `.css` changed.
+  - A navy introduction with large type, search and the existing photograph framed at a size it can bear.
+  - View controls on a band in the chosen view's light; the active one is marked by fill, weight, a gold bar and a notch.
+  - Each view has its own field and composition:
+    - Areas: four alternating chapters at each photograph's proportions, with the lead the largest.
+    - Beaches: a lead plus a compact comparison grid.
+    - Places (and search): a ruled index.
+    - Evening: a dark field with a lead beside a programme.
+  - Mobile is its own composition.
+  - Photograph sizes follow per-photograph limits (1/1.8 of pixel width; four photographs limited).
+  - Copy, data, photographs, labels, links, URL rules and detail motion are unchanged.
+- **Evidence.**
+  - [169/169 checks](creative-pass/discover-composition/verification.json): integrity against the pre-change build, all seven acceptance criteria, count fixtures 0–7, overflow, keyboard, history and reduced motion.
+  - Detail harnesses rerun: area opening 97/97, compact continuity 112/112, compact motion 109/110. The one failure is pre-existing; it fails identically on the unchanged build.
+  - Before/after and checkpoint sheets are in `creative-pass/discover-composition/`.
+  - Build, lint and `git diff --check` exit 0.
+- **Not verified.** No video; devices, other browsers, screen readers and zoom are untested. Deviations from VISION §6 (no ChartCard or coordinates, no drag gallery, no sticky controls) are recorded in the baseline. One local commit; no push or deployment.
 
 ## Latest task: homepage mobile LCP and evening CTA clearance — 2026-10-05
 

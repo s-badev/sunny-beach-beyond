@@ -1743,3 +1743,85 @@ Contrast: the lowest evening text is the eyebrow at p05 4.94 (lowest single pixe
 - [Short windows](creative-pass/coast-continuity/short-windows-after.jpg) at 1440×640 and 1280×600.
 
 **Limitations.** These are scroll-sampled frames: real-time smoothness was not verified by a new recording (no capture tool here). The owner's recording is desktop with the hero settled; it measures neither hero loading nor mobile performance. Physical devices, Safari/Firefox and screen readers remain unmeasured.
+
+## Discover page-level composition - 2026-10-06
+
+**Starting state.** Clean `redesign-phase3` at `5d20bcd`. The authorization covered DiscoverPage and its presentation for Discover only. Changed source: [DiscoverPage.tsx](../src/pages/DiscoverPage.tsx) and [DiscoverPage.css](../src/pages/DiscoverPage.css). Copy, translations, data, facts, photos, media slots, manifest, alt text, credits, tokens, dependencies, the homepage, Plan, header, footer, back-to-top and routing are unchanged. The detail dialog and its motion helpers are untouched.
+
+**Step 0: the real view model (verified in code).** It matches the expectation. There is no saved view and no saved-stop feature (removed in `e02556e`, decision D1). Search (`?q=`) is a cross-view mode, not a view.
+
+| View id | `?view=` | EN / BG name | Data source (`discoverEntries` in `guideContent.ts`) | Records: all / Sunny Beach / Nessebar / Sveti Vlas / Elenite | Rendered by |
+| --- | --- | --- | --- | --- | --- |
+| `areas` (default) | `areas` | Areas / Райони | `areas.ts` + `areaStories.ts` | 4 (one per area; no area filter) | `DiscoverPage` → `MediaSlot`; detail `DiscoverDetailDialog` + `AreaStoryDetails`, `areaDetailOpening.ts` |
+| `beaches` | `beaches` | Beaches / Плажове | `beaches.ts` | 6 / 3 / 1 / 1 / 1 | `DiscoverPage` → `MediaSlot`; compact detail, `compactDetailMotion.ts` |
+| `places` | `places` | Places / Места | `places.ts`, guide places | 7 / 3 / 2 / 1 / 1 | same, compact detail |
+| `night` | `night` | Night / Вечер (the "Evening" view) | `nightlife.ts` | 4 / 2 / 0 / 1 / 0 (Live music has no area) | same, compact detail |
+
+**Composition.**
+- **Introduction:** a navy band continues the homepage header. It holds the eyebrow, a large serif title (gold accent), the intro, the search and its examples. The existing Discover photograph is framed at 3:2 and at most 520 px (gold hairline frame); on mobile it is a 132 px band under the header.
+- **View controls:** a band in the chosen view's light. The four controls keep their wording, counts and photos. The active one is filled, bold, has a 4 px gold bar (settling in 180 ms) and a notch pointing into its results.
+- **Fields:** each view has its own field. Areas cream-50, Beaches sand (a cream/gold mix), Places cream-100, Evening navy-950 to the footer.
+- **Areas:** four chapters in reading order, alternating sides. Each photograph keeps its natural proportions. The lead chapter is the largest, with a 5.4rem name; on mobile the photographs are full-bleed.
+- **Beaches:** a lead beach at the scale its photograph allows, then a two-column comparison of compact cards. An odd last card takes the whole row; mobile shows compact rows.
+- **Places (and search):** a ruled index of rows (small 4:3 photograph, area, name, note, action) for comparison.
+- **Evening:** a tall lead beside a programme of the rest. Two records form an equal pair and one record spans the width. Labels are gold, text cream, placeholders and icons gold on navy.
+- **Shared rules:** the illustrative-photo label stays on every photograph; on small photographs it becomes a slim band at the foot. The repeated area label (identical to each area's own name) is not shown in Areas.
+
+**Photograph rule (per photograph).** Each card carries its photograph's proportions (`--ratio`) and a cap of 1/1.8 of its largest variant's pixel width (`--cap`). `sizes` follows the composition. The numbers below are measured file pixels per device pixel (the smaller of width and height for cover crops) for the variant actually loaded (`currentSrc`), at 1440 and 390.
+
+| Photograph | Where | Shown (CSS px) | DPR 1: file → density | DPR 2: file → density | Decision |
+| --- | --- | --- | --- | --- | --- |
+| hero-desktop (1672×941) | Intro, all views | 512×341 | 960×540 → 1.58 | 1672×941 → 1.38 | Framed at 520 px max, not full-bleed as before (the old full-bleed hero at 1440 was below 1 at DPR 2) |
+| coast-day (1200×900) | Areas lead, Sunny Beach | 667×500 | 700×525 → 1.05 | 1200×900 → **0.90** | **Limited** from 768 px; slight softness in fine detail at DPR 2. Lead hierarchy also comes from type and space |
+| coast-nessebar (1500×643) | Areas chapter | 563×241 | 700×300 → 1.24 | 1500×643 → 1.33 | Natural panorama proportions; the source has tilt-shift softness |
+| coast-marina (1300×732) | Areas chapter | 563×317 | 700×394 → 1.24 | 1300×732 → 1.15 | **Limited** from 666 px |
+| coast-elenite (1200×607 / 640×480) | Areas chapter | 563×285 | 640×480 → 1.14 | 1200×607 → 1.07 | **Limited** from 666 px |
+| hero-desktop (1672×941) | Beaches lead, Central | 819×461 | 960×540 → 1.17 | 1672×941 → 1.02 | The largest photograph on the page, because it can bear it |
+| Beach comparison photos (≥1200 wide) | Beaches rest | 276×207 | ≥ 2.5 | ≥ 1.5 | Small |
+| night-clubs (1600×1067) | Evening lead | 517×448 | 960×640 → 1.43 | 1600×1067 → 1.19 | `sizes` set by the tall crop. The source has bokeh softness |
+| Evening and Places thumbnails | rows | 220–240 wide | ≥ 1.8 | ≥ 1.19 | Panorama thumbnail (Old Nessebar) now loads the 1500 variant (1.95) |
+| Mobile 390 (all) | full-bleed / lead | ≤ 390 | ≥ 1.64 | ≥ 1.22 | — |
+
+Data: [DPR 1](creative-pass/discover-composition/capture-after.json), [DPR 2](creative-pass/discover-composition/capture-after-dpr2.json). Inspected 1:1 device-pixel crops: [crops](creative-pass/discover-composition/photo-crops-dpr1-dpr2.jpg). In that sheet the DPR 1 column is shown magnified about 2×; judge it by its numbers.
+
+**Checkpoint critique (intro, controls, Areas).** First pass: [before the fix](creative-pass/discover-composition/checkpoint-1-areas-before-fix.jpg). It failed criterion b because all four Areas photographs were equal (the cap variables sat on the media span, while the grid read them on the card). It was also weak: sparse chapter text and a 4:3 intro photograph that pushed results down. Fixed: variables moved to the card, a lead chapter with a larger photo and name, larger chapter text, and a 3:2 intro. [After](creative-pass/discover-composition/checkpoint-2-areas-after-fix.jpg). The later pass found two more problems. Beaches' scale change was weak (the rest cards were nearly as large as the lead), so the rest became compact side-by-side cards. Mobile illustrative labels covered the 112 px thumbnails, so thumbnails became 136 px with the label as a foot band.
+
+**Visual acceptance criteria.**
+
+| | Criterion | Result | Evidence |
+| --- | --- | --- | --- |
+| a | Four recognisably different compositions, shared type, colour and spacing | **Pass** | [1440 before/after](creative-pass/discover-composition/compare-1440-en.jpg), [BG 390 whole page](creative-pass/discover-composition/after-390-bg-whole-page.jpg); four distinct field backgrounds (checked) |
+| b | At most one equal-size grid per view; deliberate change of scale in Areas and Beaches | **Pass** | Areas: lead photo area ≥ 1.15× each chapter, sides alternate. Beaches: lead area ≥ 2× each comparison card (checked). Places: one ruled index. Evening: lead + programme. Constraint: the Sunny Beach lead is capped by resolution, so its type and space carry the rest of its emphasis |
+| c | Dark Evening field, text ≥ 4.5:1, 0/1/2/3/more records | **Pass** | Navy-950 field. Fixtures 1–7: no empty column or broken row ([1440](creative-pass/discover-composition/count-fixtures-1440.jpg), [390](creative-pass/discover-composition/count-fixtures-390.jpg)). Real 0 (Evening + Nessebar): empty state on the dark field, links work, contrast passes |
+| d | Active view identifiable without colour alone | **Pass** | Fill, weight 700 vs 600, 4 px bar and notch on the active control only (checked BG/EN 390/1440) |
+| e | First screen shows controls, character and direction to results | **Pass** | The field starts at 678/900 px (1440) and 735/844 px (390) in every view, with controls fully visible. [390 first screens](creative-pass/discover-composition/compare-390-en-first-screen.jpg), [BG 1440](creative-pass/discover-composition/compare-1440-bg-first-screen.jpg) |
+| f | Photograph scale decided per photograph | **Pass** | Table above; four photographs limited |
+| g | No horizontal overflow at 360/390/768/1440 | **Pass** | BG/EN × 4 views × 4 widths: `scrollWidth = clientWidth` (worst 0 px); mobile `innerWidth` = requested width |
+
+**Verification.** [Harness](creative-pass/verify-discover-composition.mjs), [169/169 report](creative-pass/discover-composition/verification.json), Chrome 154 production preview. Covered:
+- **Integrity:** compared with the pre-change build, records, titles, summaries, accessible names, slots, illustrative labels, alt text and `src`/`srcset` are identical. The only difference is the intended removal of the 10 repeated Areas labels.
+- **Text:** ≥ 12 px everywhere; lowest normal-text contrast on solid fields 4.82:1 (Beaches sand).
+- **Targets:** all ≥ 44 px.
+- **View change:** a push to history, with 270 ms result entrances where results are in view.
+- **Area filter:** replaces the history entry.
+- **Rapid changes:** they settle on the last view, fully visible.
+- **Back/Forward:** restore the view and its controls.
+- **Keyboard:** reaches the view controls with a visible 3 px focus ring; Enter selects.
+- **Search:** works with and without results.
+- **Detail URL:** opening one directly works.
+- **Reduced motion:** complete content immediately, no entrance animation and no bar transition.
+- No console errors.
+
+Existing detail harnesses were rerun from a scratch copy, so the committed reports were not overwritten:
+
+| Harness | Result | Notes |
+| --- | --- | --- |
+| Area opening | 97/97 | |
+| Compact continuity | 112/112 | |
+| Compact motion | 109/110 | The failing check, "direct URL uses local reveal", fails identically against the unchanged pre-change build. It reads the opening mode after its 400 ms load wait, when the 420 ms reveal can already be over. Pre-existing, not caused by this change |
+
+Detail-opening intermediate frames from the new cards: [transitions](creative-pass/discover-composition/detail-transitions.jpg). [768/360 spot check](creative-pass/discover-composition/spot-768-360-page-bottom.jpg) (page bottoms). [Capture script](creative-pass/capture-discover-composition.mjs).
+
+**Deliberate deviations from VISION §6.** No ChartCard or coordinates (fabricated map locations are not allowed). No drag gallery for Evening; a static lead + programme keeps the records comparable and adds no animation. The controls are not sticky, and search is not collapsed to an icon. The existing area chips are not disabled at zero; the existing empty state with its links is kept.
+
+**Not verified.** No video: perceived smoothness was judged from sampled frames. Physical devices, Safari/Firefox, screen-reader speech and 200 % zoom were not tested. Media provenance and publication-rights limitations are unchanged.
