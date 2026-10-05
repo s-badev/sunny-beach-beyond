@@ -157,14 +157,17 @@ try {
   check(`text contrast ≥ 4.5:1 for every measured text element (${report.contrast.measured})`, report.contrast.failures.length === 0, report.contrast.failures.slice(0, 25))
 
   // ---- 4. home.html ----
+  // Overlay-style scrollbars keep the requested CSS viewport exact; scrollWidth still exposes overflow.
+  await b.send('Emulation.setScrollbarsHidden', { hidden: true })
   for (const [w, h] of [[1440, 900], [390, 844]]) {
     await b.viewport(w, h)
     await b.send('Emulation.setEmulatedMedia', { features: [] })
     await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, HOME)).href })
     await b.wait("document.readyState === 'complete'"); await sleep(600)
-    const o = await b.evaluate('document.documentElement.scrollWidth - innerWidth')
+    const viewport = await b.evaluate('({ scrollWidth: document.documentElement.scrollWidth, clientWidth: document.documentElement.clientWidth, innerWidth, scale: visualViewport.scale })')
+    const o = viewport.scrollWidth - viewport.clientWidth
     const height = await b.evaluate('document.documentElement.scrollHeight')
-    check(`${HOME} ${w}×${h}: no horizontal overflow (page ${height}px = ${(height / h).toFixed(1)} screens)`, o <= 0, { overflow: o, height })
+    check(`${HOME} ${w}×${h}: no horizontal overflow or viewport shrink-to-fit (page ${height}px = ${(height / h).toFixed(1)} screens)`, o <= 1 && viewport.clientWidth === w && viewport.innerWidth === w && Math.abs(viewport.scale - 1) < .001, { ...viewport, overflow: o, height })
     // The Nessebar pause hands over to the night section without a light band.
     {
       const edge = await b.evaluate("(() => { const s = document.querySelector('.sb-story'); const y = s.getBoundingClientRect().bottom + scrollY; scrollTo({ top: y - innerHeight / 2, behavior: 'instant' }); return y })()")

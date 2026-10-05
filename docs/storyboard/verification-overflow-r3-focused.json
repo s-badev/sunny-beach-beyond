@@ -1,0 +1,2012 @@
+{
+ "date": "2026-10-05T13:22:31.938Z",
+ "inputs": {
+  "nessebarReference": "owner-supplied local aerial reference outside the repository (C:/Users/Administrator/SunnyBeachProjects/nessebar-aerial-reference.jpg.jpg); used only for proportions and coastline structure; never copied, embedded or read by this script",
+  "nessebarGeometry": "revision 3c: the live interlude is a type-only fallback candidate; two illustration attempts (tools/build-r3.mjs, attempts) were rejected visually and appear only in evidence frames"
+ },
+ "checks": [
+  {
+   "group": "nessebar",
+   "name": "the live interlude is the type-only fallback candidate: no illustration and no outline of any revision (not the BayMap path, not 3b, not the attempts)",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "no reference pixels, raster images, map labels, roads or POIs in the interlude",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "the aerial reference is not in the repository",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "geographic illustration requirement",
+   "status": "blocked",
+   "actual": "not fulfilled: two drawing attempts were rejected on visual inspection (fish/drumstick reading, dominant south-western lobe, fan-like mainland edge); see HOME-STORYBOARD.md §0c and the recommendation to use an openly licensed coastline"
+  },
+  {
+   "group": "motion",
+   "name": "load entrance is a 850 ms time-based animation that settles at 850 ms",
+   "status": "pass"
+  },
+  {
+   "group": "motion",
+   "name": "panorama exists from the first frame (t = 0: 216 px of photograph visible, image loaded)",
+   "status": "pass"
+  },
+  {
+   "group": "motion",
+   "name": "hero text appears during the entrance and is complete at 850 ms",
+   "status": "pass"
+  },
+  {
+   "group": "motion",
+   "name": "scrolling is available immediately (scrolled to 150 px while the opening was at 17 ms); the hero moves with the page (no pin)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: dial predominantly over the sea (100% sea pixels under the dial)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: group on the right (centre at 79% of the width), heading on the left",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: four labels and their 3 px + 3 px focus outlines inside the viewport and below the header; right label 83 px from the edge",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: destination targets ≥ 44 px and not overlapping",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: first frame of the opening shows the panorama (horizon band), not a navy frame",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: heading, copy and actions never overlap the compass or a label (opening and handoff)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: no frame without a visible compass (max of compass and header mark ≥ 0.8 in 51 samples, lowest 0.87)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: two compasses at ≥ 50% opacity only briefly (31 px of scrolling ≤ 45 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: no flight across the screen (group moves 23 px relative to the photograph; ≤ 30 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: needle matches the header glyph's north-east angle during the overlap",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: completed state keeps only the header mark; brand, links and language controls unchanged",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: no horizontal overflow in any sample",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: destination labels ≥ 4.5:1 (min 11.75)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: meaningful compass lines ≥ 3:1 against the actual sea (median 3.75:1)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: focus points the needle in the stable state (90deg); once scrolling, scroll owns it (45deg)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: group label \"Choose one of four coastal destinations\" on the destination links; compass SVG aria-hidden",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: reduced motion shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 EN: initialization failure shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 EN: interlude stays within the device width (1425 px); no horizontal overflow from the interlude",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 EN: no line or drawing in the interlude, and nothing from an earlier section paints over the headline",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 EN: reading order eyebrow → headline → paragraph → action",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 EN: interlude text ≥ 4.5:1 (min 7.22)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: dial predominantly over the sea (100% sea pixels under the dial)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: group on the right (centre at 79% of the width), heading on the left",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: four labels and their 3 px + 3 px focus outlines inside the viewport and below the header; right label 70 px from the edge",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: destination targets ≥ 44 px and not overlapping",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: first frame of the opening shows the panorama (horizon band), not a navy frame",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: heading, copy and actions never overlap the compass or a label (opening and handoff)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: no frame without a visible compass (max of compass and header mark ≥ 0.8 in 51 samples, lowest 0.87)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: two compasses at ≥ 50% opacity only briefly (31 px of scrolling ≤ 45 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: no flight across the screen (group moves 23 px relative to the photograph; ≤ 30 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: needle matches the header glyph's north-east angle during the overlap",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: completed state keeps only the header mark; brand, links and language controls unchanged",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: no horizontal overflow in any sample",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: destination labels ≥ 4.5:1 (min 11.75)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: meaningful compass lines ≥ 3:1 against the actual sea (median 3.75:1)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: focus points the needle in the stable state (90deg); once scrolling, scroll owns it (45deg)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: group label \"Избери една от четири крайбрежни дестинации\" on the destination links; compass SVG aria-hidden",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: reduced motion shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1440 BG: initialization failure shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 BG: interlude stays within the device width (1425 px); no horizontal overflow from the interlude",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 BG: no line or drawing in the interlude, and nothing from an earlier section paints over the headline",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 BG: reading order eyebrow → headline → paragraph → action",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "1440 BG: interlude text ≥ 4.5:1 (min 7.22)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: with crop A the dial sits predominantly over water (66% sea pixels under the dial; needs ≥ 50%)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: four labels and their 3 px + 3 px focus outlines inside the viewport and below the header; right label 36 px from the edge",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: destination targets ≥ 44 px and not overlapping",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: first frame of the opening shows the panorama (horizon band), not a navy frame",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: heading, copy and actions never overlap the compass or a label (opening and handoff)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: no frame without a visible compass (max of compass and header mark ≥ 0.8 in 51 samples, lowest 0.87)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: two compasses at ≥ 50% opacity only briefly (25 px of scrolling ≤ 45 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: no flight across the screen (group moves 23 px relative to the photograph; ≤ 30 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: needle matches the header glyph's north-east angle during the overlap",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: completed state keeps only the header mark; brand, links and language controls unchanged",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: no horizontal overflow in any sample",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: destination labels ≥ 4.5:1 (min 10.06)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: meaningful compass lines ≥ 3:1 against the actual sea (median 3.46:1)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: focus points the needle in the stable state (90deg); once scrolling, scroll owns it (45deg)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: group label \"Choose one of four coastal destinations\" on the destination links; compass SVG aria-hidden",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: reduced motion shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 EN: initialization failure shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 EN: interlude stays within the device width (390 px); no horizontal overflow from the interlude",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 EN: no line or drawing in the interlude, and nothing from an earlier section paints over the headline",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 EN: reading order eyebrow → headline → paragraph → action",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 EN: interlude text ≥ 4.5:1 (min 5.62)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: with crop A the dial sits predominantly over water (66% sea pixels under the dial; needs ≥ 50%)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: four labels and their 3 px + 3 px focus outlines inside the viewport and below the header; right label 24 px from the edge",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: destination targets ≥ 44 px and not overlapping",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: first frame of the opening shows the panorama (horizon band), not a navy frame",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: heading, copy and actions never overlap the compass or a label (opening and handoff)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: no frame without a visible compass (max of compass and header mark ≥ 0.8 in 51 samples, lowest 0.87)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: two compasses at ≥ 50% opacity only briefly (25 px of scrolling ≤ 45 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: no flight across the screen (group moves 23 px relative to the photograph; ≤ 30 px)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: needle matches the header glyph's north-east angle during the overlap",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: completed state keeps only the header mark; brand, links and language controls unchanged",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: no horizontal overflow in any sample",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: destination labels ≥ 4.5:1 (min 10.07)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: meaningful compass lines ≥ 3:1 against the actual sea (median 3.46:1)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: focus points the needle in the stable state (90deg); once scrolling, scroll owns it (45deg)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: group label \"Избери една от четири крайбрежни дестинации\" on the destination links; compass SVG aria-hidden",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: reduced motion shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "390 BG: initialization failure shows the completed hero, the header mark and four static destination links",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 BG: interlude stays within the device width (390 px); no horizontal overflow from the interlude",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 BG: no line or drawing in the interlude, and nothing from an earlier section paints over the headline",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 BG: reading order eyebrow → headline → paragraph → action",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "390 BG: interlude text ≥ 4.5:1 (min 5.62)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "768 BG: four labels and their 3 px + 3 px focus outlines inside the viewport and below the header; right label 141 px from the edge",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "768 BG: destination targets ≥ 44 px and not overlapping",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "768 BG (spot check): no new horizontal overflow (revision 3 0 px, revision 1 7 px); compass elements inside the viewport; nothing crosses the heading",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1920 BG: dial predominantly over the sea (100% sea pixels under the dial)",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1920 BG: group on the right (centre at 79% of the width), heading on the left",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1920 BG: four labels and their 3 px + 3 px focus outlines inside the viewport and below the header; right label 166 px from the edge",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1920 BG: destination targets ≥ 44 px and not overlapping",
+   "status": "pass"
+  },
+  {
+   "group": "compass",
+   "name": "1920 BG (spot check): no new horizontal overflow (revision 3 0 px, revision 1 -15 px); compass elements inside the viewport; nothing crosses the heading",
+   "status": "pass"
+  }
+ ],
+ "measurements": {
+  "attempts: shared peninsula path (rejected visually)": {
+   "W": 507.64,
+   "H": 408.86,
+   "bboxRatio": 1.24,
+   "medianWidth": 207.49,
+   "ratio": 2.45,
+   "causeway": 37.21,
+   "causewayRatio": 0.09,
+   "asym": 0.3,
+   "ellipseDeviation": 0.69,
+   "lobe": {
+    "x": 476.05,
+    "inWesternHalf": true,
+    "depthBelowSouthShore": 0.39
+   },
+   "solidity": 0.85,
+   "eastTip": 928.63,
+   "metricTests": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "anchors": 27
+  },
+  "rounded outline of revisions 1–3 (rejected; control)": {
+   "W": 63.32,
+   "H": 32.44,
+   "bboxRatio": 1.95,
+   "medianWidth": 28.69,
+   "ratio": 2.21,
+   "causeway": 9.5,
+   "causewayRatio": 0.29,
+   "asym": 0.01,
+   "ellipseDeviation": 0.06,
+   "lobe": {
+    "x": 326.27,
+    "inWesternHalf": true,
+    "depthBelowSouthShore": 0.04
+   },
+   "solidity": 1,
+   "eastTip": 360.25,
+   "metricTests": [
+    true,
+    true,
+    false,
+    false,
+    false,
+    false
+   ]
+  },
+  "attempt a1 at 1440": {
+   "note": "cool grey land; short mainland edge",
+   "widthOfViewport": 0.44,
+   "marginLeft": 0.5,
+   "marginRight": 0.06,
+   "heightPx": 341,
+   "landVsSea": 3.36,
+   "coastlineVsSea": 7.33,
+   "verdict": "rejected on visual inspection"
+  },
+  "attempt a2 at 1440": {
+   "note": "warm stone land; wider mainland headland",
+   "widthOfViewport": 0.44,
+   "marginLeft": 0.5,
+   "marginRight": 0.06,
+   "heightPx": 333,
+   "landVsSea": 3.23,
+   "coastlineVsSea": 7.34,
+   "verdict": "rejected on visual inspection"
+  },
+  "1440 EN sea under the dial": 1,
+  "1440 EN label clearance": {
+   "rightEdgeGap": 83,
+   "leftEdgeGap": 900,
+   "widest": 133
+  },
+  "1440 EN both compasses ≥ 50% opacity": "31 px of scrolling",
+  "1440 EN label contrast": 11.75,
+  "1440 EN compass lines vs sea (rose + needle)": {
+   "pixels": 6576,
+   "p10": 1.81,
+   "median": 3.75,
+   "p90": 6.45,
+   "method": "pixels the dial makes lighter, against the same pixel (sea + halo) without the dial"
+  },
+  "1440 BG sea under the dial": 1,
+  "1440 BG label clearance": {
+   "rightEdgeGap": 70,
+   "leftEdgeGap": 892,
+   "widest": 141
+  },
+  "1440 BG both compasses ≥ 50% opacity": "31 px of scrolling",
+  "1440 BG label contrast": 11.75,
+  "1440 BG compass lines vs sea (rose + needle)": {
+   "pixels": 6576,
+   "p10": 1.81,
+   "median": 3.75,
+   "p90": 6.45,
+   "method": "pixels the dial makes lighter, against the same pixel (sea + halo) without the dial"
+  },
+  "390 EN sea under the dial": 0.66,
+  "390 EN label clearance": {
+   "rightEdgeGap": 36,
+   "leftEdgeGap": 36,
+   "widest": 108
+  },
+  "390 EN both compasses ≥ 50% opacity": "25 px of scrolling",
+  "390 EN label contrast": 10.06,
+  "390 EN compass lines vs sea (rose + needle)": {
+   "pixels": 3034,
+   "p10": 1.63,
+   "median": 3.46,
+   "p90": 6.83,
+   "method": "pixels the dial makes lighter, against the same pixel (sea + halo) without the dial"
+  },
+  "390 EN page layout width": {
+   "innerWidth": 390,
+   "note": ""
+  },
+  "390 BG sea under the dial": 0.66,
+  "390 BG label clearance": {
+   "rightEdgeGap": 24,
+   "leftEdgeGap": 30,
+   "widest": 115
+  },
+  "390 BG both compasses ≥ 50% opacity": "25 px of scrolling",
+  "390 BG label contrast": 10.07,
+  "390 BG compass lines vs sea (rose + needle)": {
+   "pixels": 3034,
+   "p10": 1.63,
+   "median": 3.46,
+   "p90": 6.83,
+   "method": "pixels the dial makes lighter, against the same pixel (sea + halo) without the dial"
+  },
+  "390 BG page layout width": {
+   "innerWidth": 390,
+   "note": ""
+  },
+  "768 BG sea under the dial": 0.5,
+  "768 BG placement note": "tablet uses the mobile composition; spot check only",
+  "768 BG label clearance": {
+   "rightEdgeGap": 141,
+   "leftEdgeGap": 291,
+   "widest": 115
+  },
+  "768 BG overflow": {
+   "revision3": 0,
+   "revision1": 7,
+   "note": "pre-existing in revision 1 (coast scene overview map), unchanged by revision 3"
+  },
+  "1920 BG sea under the dial": 1,
+  "1920 BG label clearance": {
+   "rightEdgeGap": 166,
+   "leftEdgeGap": 1276,
+   "widest": 141
+  },
+  "1920 BG overflow": {
+   "revision3": 0,
+   "revision1": -15,
+   "note": ""
+  }
+ },
+ "samples": {
+  "load entrance (timed)": [
+   {
+    "t": 0,
+    "o": 0,
+    "visiblePanorama": 216,
+    "imageLoaded": true,
+    "shade": "0.35",
+    "heading": "138.2",
+    "body": "0",
+    "actions": "0",
+    "compass": "0.00"
+   },
+   {
+    "t": 100,
+    "o": 0.117647,
+    "visiblePanorama": 251,
+    "imageLoaded": true,
+    "shade": "0.57",
+    "heading": "86.9",
+    "body": "0",
+    "actions": "0",
+    "compass": "0.00"
+   },
+   {
+    "t": 212,
+    "o": 0.249412,
+    "visiblePanorama": 353,
+    "imageLoaded": true,
+    "shade": "0.81",
+    "heading": "46.6",
+    "body": "0",
+    "actions": "0",
+    "compass": "0.00"
+   },
+   {
+    "t": 300,
+    "o": 0.352941,
+    "visiblePanorama": 460,
+    "imageLoaded": true,
+    "shade": "1.00",
+    "heading": "25.5",
+    "body": "0",
+    "actions": "0",
+    "compass": "0.00"
+   },
+   {
+    "t": 425,
+    "o": 0.5,
+    "visiblePanorama": 624,
+    "imageLoaded": true,
+    "shade": "1.00",
+    "heading": "8.2",
+    "body": "0.2",
+    "actions": "0",
+    "compass": "0.18"
+   },
+   {
+    "t": 637,
+    "o": 0.749412,
+    "visiblePanorama": 819,
+    "imageLoaded": true,
+    "shade": "1.00",
+    "heading": "0.1",
+    "body": "0.698824",
+    "actions": "0.498824",
+    "compass": "0.64"
+   },
+   {
+    "t": 850,
+    "o": 1,
+    "visiblePanorama": null,
+    "imageLoaded": true,
+    "shade": "1.00",
+    "heading": "0.0",
+    "body": "1",
+    "actions": "1",
+    "compass": "1.00"
+   }
+  ],
+  "scroll during the opening": {
+   "openingTime": 16.66999996714294,
+   "scrollY": 150,
+   "h": 0.47619,
+   "heroTop": -82
+  },
+  "1440 EN": [
+   {
+    "h": 0,
+    "y": 0,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.02,
+    "y": 6,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.04,
+    "y": 13,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.06,
+    "y": 19,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.08,
+    "y": 25,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.1,
+    "y": 32,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.12,
+    "y": 38,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.14,
+    "y": 44,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.16,
+    "y": 50,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.18,
+    "y": 57,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.2,
+    "y": 63,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.22,
+    "y": 69,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.24,
+    "y": 76,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.26,
+    "y": 82,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.28,
+    "y": 88,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.3,
+    "y": 95,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.32,
+    "y": 101,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.34,
+    "y": 107,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.36,
+    "y": 113,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.38,
+    "y": 120,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.4,
+    "y": 126,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.42,
+    "y": 132,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.44,
+    "y": 139,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.46,
+    "y": 145,
+    "compass": 1,
+    "mark": 0.07
+   },
+   {
+    "h": 0.48,
+    "y": 151,
+    "compass": 1,
+    "mark": 0.2
+   },
+   {
+    "h": 0.5,
+    "y": 158,
+    "compass": 1,
+    "mark": 0.34
+   },
+   {
+    "h": 0.52,
+    "y": 164,
+    "compass": 1,
+    "mark": 0.47
+   },
+   {
+    "h": 0.54,
+    "y": 170,
+    "compass": 1,
+    "mark": 0.6
+   },
+   {
+    "h": 0.56,
+    "y": 176,
+    "compass": 0.95,
+    "mark": 0.72
+   },
+   {
+    "h": 0.58,
+    "y": 183,
+    "compass": 0.82,
+    "mark": 0.87
+   },
+   {
+    "h": 0.6,
+    "y": 189,
+    "compass": 0.71,
+    "mark": 1
+   },
+   {
+    "h": 0.62,
+    "y": 195,
+    "compass": 0.59,
+    "mark": 1
+   },
+   {
+    "h": 0.64,
+    "y": 202,
+    "compass": 0.46,
+    "mark": 1
+   },
+   {
+    "h": 0.66,
+    "y": 208,
+    "compass": 0.35,
+    "mark": 1
+   },
+   {
+    "h": 0.68,
+    "y": 214,
+    "compass": 0.24,
+    "mark": 1
+   },
+   {
+    "h": 0.7,
+    "y": 221,
+    "compass": 0.11,
+    "mark": 1
+   },
+   {
+    "h": 0.72,
+    "y": 227,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.74,
+    "y": 233,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.76,
+    "y": 239,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.78,
+    "y": 246,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.8,
+    "y": 252,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.82,
+    "y": 258,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.84,
+    "y": 265,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.86,
+    "y": 271,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.88,
+    "y": 277,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.9,
+    "y": 284,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.92,
+    "y": 290,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.94,
+    "y": 296,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.96,
+    "y": 302,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.98,
+    "y": 309,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 1,
+    "y": 315,
+    "compass": 0,
+    "mark": 1
+   }
+  ],
+  "1440 BG": [
+   {
+    "h": 0,
+    "y": 0,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.02,
+    "y": 6,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.04,
+    "y": 13,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.06,
+    "y": 19,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.08,
+    "y": 25,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.1,
+    "y": 32,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.12,
+    "y": 38,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.14,
+    "y": 44,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.16,
+    "y": 50,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.18,
+    "y": 57,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.2,
+    "y": 63,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.22,
+    "y": 69,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.24,
+    "y": 76,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.26,
+    "y": 82,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.28,
+    "y": 88,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.3,
+    "y": 95,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.32,
+    "y": 101,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.34,
+    "y": 107,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.36,
+    "y": 113,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.38,
+    "y": 120,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.4,
+    "y": 126,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.42,
+    "y": 132,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.44,
+    "y": 139,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.46,
+    "y": 145,
+    "compass": 1,
+    "mark": 0.07
+   },
+   {
+    "h": 0.48,
+    "y": 151,
+    "compass": 1,
+    "mark": 0.2
+   },
+   {
+    "h": 0.5,
+    "y": 158,
+    "compass": 1,
+    "mark": 0.34
+   },
+   {
+    "h": 0.52,
+    "y": 164,
+    "compass": 1,
+    "mark": 0.47
+   },
+   {
+    "h": 0.54,
+    "y": 170,
+    "compass": 1,
+    "mark": 0.6
+   },
+   {
+    "h": 0.56,
+    "y": 176,
+    "compass": 0.95,
+    "mark": 0.72
+   },
+   {
+    "h": 0.58,
+    "y": 183,
+    "compass": 0.82,
+    "mark": 0.87
+   },
+   {
+    "h": 0.6,
+    "y": 189,
+    "compass": 0.71,
+    "mark": 1
+   },
+   {
+    "h": 0.62,
+    "y": 195,
+    "compass": 0.59,
+    "mark": 1
+   },
+   {
+    "h": 0.64,
+    "y": 202,
+    "compass": 0.46,
+    "mark": 1
+   },
+   {
+    "h": 0.66,
+    "y": 208,
+    "compass": 0.35,
+    "mark": 1
+   },
+   {
+    "h": 0.68,
+    "y": 214,
+    "compass": 0.24,
+    "mark": 1
+   },
+   {
+    "h": 0.7,
+    "y": 221,
+    "compass": 0.11,
+    "mark": 1
+   },
+   {
+    "h": 0.72,
+    "y": 227,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.74,
+    "y": 233,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.76,
+    "y": 239,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.78,
+    "y": 246,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.8,
+    "y": 252,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.82,
+    "y": 258,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.84,
+    "y": 265,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.86,
+    "y": 271,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.88,
+    "y": 277,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.9,
+    "y": 284,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.92,
+    "y": 290,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.94,
+    "y": 296,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.96,
+    "y": 302,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.98,
+    "y": 309,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 1,
+    "y": 315,
+    "compass": 0,
+    "mark": 1
+   }
+  ],
+  "390 EN": [
+   {
+    "h": 0,
+    "y": 0,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.02,
+    "y": 5,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.04,
+    "y": 10,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.06,
+    "y": 15,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.08,
+    "y": 20,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.1,
+    "y": 25,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.12,
+    "y": 30,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.14,
+    "y": 35,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.16,
+    "y": 40,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.18,
+    "y": 46,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.2,
+    "y": 51,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.22,
+    "y": 56,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.24,
+    "y": 61,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.26,
+    "y": 66,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.28,
+    "y": 71,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.3,
+    "y": 76,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.32,
+    "y": 81,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.34,
+    "y": 86,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.36,
+    "y": 91,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.38,
+    "y": 96,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.4,
+    "y": 101,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.42,
+    "y": 106,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.44,
+    "y": 111,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.46,
+    "y": 116,
+    "compass": 1,
+    "mark": 0.05
+   },
+   {
+    "h": 0.48,
+    "y": 121,
+    "compass": 1,
+    "mark": 0.19
+   },
+   {
+    "h": 0.5,
+    "y": 127,
+    "compass": 1,
+    "mark": 0.34
+   },
+   {
+    "h": 0.52,
+    "y": 132,
+    "compass": 1,
+    "mark": 0.48
+   },
+   {
+    "h": 0.54,
+    "y": 137,
+    "compass": 1,
+    "mark": 0.61
+   },
+   {
+    "h": 0.56,
+    "y": 142,
+    "compass": 0.94,
+    "mark": 0.74
+   },
+   {
+    "h": 0.58,
+    "y": 147,
+    "compass": 0.82,
+    "mark": 0.87
+   },
+   {
+    "h": 0.6,
+    "y": 152,
+    "compass": 0.7,
+    "mark": 1
+   },
+   {
+    "h": 0.62,
+    "y": 157,
+    "compass": 0.59,
+    "mark": 1
+   },
+   {
+    "h": 0.64,
+    "y": 162,
+    "compass": 0.47,
+    "mark": 1
+   },
+   {
+    "h": 0.66,
+    "y": 167,
+    "compass": 0.36,
+    "mark": 1
+   },
+   {
+    "h": 0.68,
+    "y": 172,
+    "compass": 0.24,
+    "mark": 1
+   },
+   {
+    "h": 0.7,
+    "y": 177,
+    "compass": 0.12,
+    "mark": 1
+   },
+   {
+    "h": 0.72,
+    "y": 182,
+    "compass": 0.01,
+    "mark": 1
+   },
+   {
+    "h": 0.74,
+    "y": 187,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.76,
+    "y": 192,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.78,
+    "y": 197,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.8,
+    "y": 202,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.82,
+    "y": 207,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.84,
+    "y": 213,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.86,
+    "y": 218,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.88,
+    "y": 223,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.9,
+    "y": 228,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.92,
+    "y": 233,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.94,
+    "y": 238,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.96,
+    "y": 243,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.98,
+    "y": 248,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 1,
+    "y": 253,
+    "compass": 0,
+    "mark": 1
+   }
+  ],
+  "390 BG": [
+   {
+    "h": 0,
+    "y": 0,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.02,
+    "y": 5,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.04,
+    "y": 10,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.06,
+    "y": 15,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.08,
+    "y": 20,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.1,
+    "y": 25,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.12,
+    "y": 30,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.14,
+    "y": 35,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.16,
+    "y": 40,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.18,
+    "y": 46,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.2,
+    "y": 51,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.22,
+    "y": 56,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.24,
+    "y": 61,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.26,
+    "y": 66,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.28,
+    "y": 71,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.3,
+    "y": 76,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.32,
+    "y": 81,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.34,
+    "y": 86,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.36,
+    "y": 91,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.38,
+    "y": 96,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.4,
+    "y": 101,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.42,
+    "y": 106,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.44,
+    "y": 111,
+    "compass": 1,
+    "mark": 0
+   },
+   {
+    "h": 0.46,
+    "y": 116,
+    "compass": 1,
+    "mark": 0.05
+   },
+   {
+    "h": 0.48,
+    "y": 121,
+    "compass": 1,
+    "mark": 0.19
+   },
+   {
+    "h": 0.5,
+    "y": 127,
+    "compass": 1,
+    "mark": 0.34
+   },
+   {
+    "h": 0.52,
+    "y": 132,
+    "compass": 1,
+    "mark": 0.48
+   },
+   {
+    "h": 0.54,
+    "y": 137,
+    "compass": 1,
+    "mark": 0.61
+   },
+   {
+    "h": 0.56,
+    "y": 142,
+    "compass": 0.94,
+    "mark": 0.74
+   },
+   {
+    "h": 0.58,
+    "y": 147,
+    "compass": 0.82,
+    "mark": 0.87
+   },
+   {
+    "h": 0.6,
+    "y": 152,
+    "compass": 0.7,
+    "mark": 1
+   },
+   {
+    "h": 0.62,
+    "y": 157,
+    "compass": 0.59,
+    "mark": 1
+   },
+   {
+    "h": 0.64,
+    "y": 162,
+    "compass": 0.47,
+    "mark": 1
+   },
+   {
+    "h": 0.66,
+    "y": 167,
+    "compass": 0.36,
+    "mark": 1
+   },
+   {
+    "h": 0.68,
+    "y": 172,
+    "compass": 0.24,
+    "mark": 1
+   },
+   {
+    "h": 0.7,
+    "y": 177,
+    "compass": 0.12,
+    "mark": 1
+   },
+   {
+    "h": 0.72,
+    "y": 182,
+    "compass": 0.01,
+    "mark": 1
+   },
+   {
+    "h": 0.74,
+    "y": 187,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.76,
+    "y": 192,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.78,
+    "y": 197,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.8,
+    "y": 202,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.82,
+    "y": 207,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.84,
+    "y": 213,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.86,
+    "y": 218,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.88,
+    "y": 223,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.9,
+    "y": 228,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.92,
+    "y": 233,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.94,
+    "y": 238,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.96,
+    "y": 243,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 0.98,
+    "y": 248,
+    "compass": 0,
+    "mark": 1
+   },
+   {
+    "h": 1,
+    "y": 253,
+    "compass": 0,
+    "mark": 1
+   }
+  ]
+ },
+ "browser": "Chrome/154.0.8037.93",
+ "summary": {
+  "pass": 101,
+  "fail": 0,
+  "blocked": 1,
+  "total": 102
+ }
+}

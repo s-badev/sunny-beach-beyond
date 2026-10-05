@@ -1,0 +1,4321 @@
+{
+  "checkedDate": "2026-10-05",
+  "phase": "before",
+  "page": "docs/storyboard/home-r3.html",
+  "settings": {
+    "dpr": 1,
+    "throttling": "none",
+    "desktop": "CDP desktop-mode viewport, mobile:false; overlay-style scrollbars hidden via Emulation.setScrollbarsHidden; document scroll dimensions remain measurable",
+    "mobile": "mobile:true with width=device-width, initial-scale=1 meta",
+    "browserWindow": "Exact CSS viewport override in headless Chrome; native physical browser window not tested"
+  },
+  "rows": [
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "coast-overview",
+      "requestedScrollY": 1763.734375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 1764,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2324.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 2325,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2444.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 2445,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "nessebar-start",
+      "requestedScrollY": 3033.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3034,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3153.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3154,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3724.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3725,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 3844.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3845,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "elenite-start",
+      "requestedScrollY": 4397.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 4398,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "elenite-settled",
+      "requestedScrollY": 4517.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 4518,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 4957.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 4957,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "evening",
+      "requestedScrollY": 5592.359375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 5592,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "bottom",
+      "requestedScrollY": 5667,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 5667,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "coast-overview",
+      "requestedScrollY": 1744.234375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 1744,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2305.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 2305,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2425.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 2425,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "nessebar-start",
+      "requestedScrollY": 2954.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 2954,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3074.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3074,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3621.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3621,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 3741.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 3741,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "elenite-start",
+      "requestedScrollY": 4294.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 4294,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "elenite-settled",
+      "requestedScrollY": 4414.09375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 4414,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 4829.59375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 4830,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "evening",
+      "requestedScrollY": 5437.984375,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 5438,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 360,
+      "mode": "mobile",
+      "position": "bottom",
+      "requestedScrollY": 5487,
+      "scrollWidth": 382,
+      "clientWidth": 360,
+      "innerWidth": 382,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 360,
+      "scrollX": 0,
+      "scrollY": 5487,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "coast-overview",
+      "requestedScrollY": 1750.421875,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 1750,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false,
+      "horizontalMovement": 22
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2335.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2336,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2455.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2456,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 3025.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3025,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3145.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3145,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3696.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3697,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 3816.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3817,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 4368.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4368,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 4488.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4488,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 4926.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4926,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 5540.6875,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5541,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 5677,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5677,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "coast-overview",
+      "requestedScrollY": 1750.421875,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 1750,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false,
+      "horizontalMovement": 22
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2335.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2336,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2455.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2456,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 3007.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3007,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3127.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3127,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3678.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3679,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 3798.515625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3799,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 4350.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4350,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 4470.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4470,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 4908.015625,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4908,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 5522.6875,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5523,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 5633,
+      "scrollWidth": 412,
+      "clientWidth": 390,
+      "innerWidth": 390,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5633,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "coast-overview",
+      "requestedScrollY": 1750.421875,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 1750,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false,
+      "horizontalMovement": 0
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2335.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2336,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2455.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2456,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "nessebar-start",
+      "requestedScrollY": 3025.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3025,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3145.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3145,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3696.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3697,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 3816.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3817,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "elenite-start",
+      "requestedScrollY": 4368.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4368,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "elenite-settled",
+      "requestedScrollY": 4488.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4488,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 4926.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4926,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "evening",
+      "requestedScrollY": 5540.6875,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5541,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "bottom",
+      "requestedScrollY": 5626,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5626,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "coast-overview",
+      "requestedScrollY": 1750.421875,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 1750,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false,
+      "horizontalMovement": 0
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2335.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2336,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2455.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 2456,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "nessebar-start",
+      "requestedScrollY": 3007.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3007,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3127.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3127,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3678.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3679,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 3798.515625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 3799,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "elenite-start",
+      "requestedScrollY": 4350.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4350,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "elenite-settled",
+      "requestedScrollY": 4470.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4470,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 4908.015625,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 4908,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "evening",
+      "requestedScrollY": 5522.6875,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5523,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "position": "bottom",
+      "requestedScrollY": 5582,
+      "scrollWidth": 413,
+      "clientWidth": 390,
+      "innerWidth": 413,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 390,
+      "scrollX": 0,
+      "scrollY": 5582,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 956,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 956,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "coast-overview",
+      "requestedScrollY": 1836.34375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 1836,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false,
+      "horizontalMovement": 22
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2685.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 2686,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2805.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 2806,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 3592.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 3593,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3712.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 3713,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 4499.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 4500,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 4619.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 4620,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 5406.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 5407,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 5526.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 5527,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 6200.359375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 6200,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 6815.59375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 6734,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 6734,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 6734,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 956,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 956,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "coast-overview",
+      "requestedScrollY": 1836.34375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 1836,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false,
+      "horizontalMovement": 22
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2685.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 2686,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2805.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 2806,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 3592.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 3593,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3712.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 3713,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 4499.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 4500,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 4619.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 4620,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 5406.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 5407,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 5526.859375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 5527,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 6200.359375,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 6200,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 6788.71875,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 6707,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 6707,
+      "scrollWidth": 790,
+      "clientWidth": 768,
+      "innerWidth": 768,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 768,
+      "scrollX": 0,
+      "scrollY": 6707,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2199.695652173913,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 2200,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2605.086956521739,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 2605,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 2822.2608695652175,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 2822,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3329,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 3329,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3546.1739130434785,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 3546,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 4052.913043478261,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 4053,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 4270.08695652174,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 4270,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 4776.826086956522,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 4777,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 5826,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 5826,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 6636,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 6636,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 6838,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 6838,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2199.695652173913,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 2200,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2605.086956521739,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 2605,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 2822.2608695652175,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 2822,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3329,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 3329,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3546.1739130434785,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 3546,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 4052.913043478261,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 4053,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 4270.08695652174,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 4270,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 4776.826086956522,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 4777,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 5826,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 5826,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 6636,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 6636,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1024,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 6838,
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "innerWidth": 1024,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1024,
+      "scrollX": 0,
+      "scrollY": 6838,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2199.695652173913,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 2200,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2605.086956521739,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 2605,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 2822.2608695652175,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 2822,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3329,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 3329,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3546.1739130434785,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 3546,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 4052.913043478261,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 4053,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 4270.08695652174,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 4270,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 4776.826086956522,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 4777,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 5826,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 5826,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 6636,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 6636,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 6838,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 6838,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "top",
+      "requestedScrollY": 0,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "rhythm-start",
+      "requestedScrollY": 832,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 832,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sunny-beach-start",
+      "requestedScrollY": 2199.695652173913,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 2200,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sunny-beach-settled",
+      "requestedScrollY": 2605.086956521739,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 2605,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "nessebar-start",
+      "requestedScrollY": 2822.2608695652175,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 2822,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "nessebar-settled",
+      "requestedScrollY": 3329,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 3329,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sveti-vlas-start",
+      "requestedScrollY": 3546.1739130434785,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 3546,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "sveti-vlas-settled",
+      "requestedScrollY": 4052.913043478261,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 4053,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "elenite-start",
+      "requestedScrollY": 4270.08695652174,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 4270,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "elenite-settled",
+      "requestedScrollY": 4776.826086956522,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 4777,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "nessebar-type-fallback",
+      "requestedScrollY": 5826,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 5826,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "evening",
+      "requestedScrollY": 6636,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 6636,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 1440,
+      "mode": "desktop",
+      "position": "bottom",
+      "requestedScrollY": 6838,
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "innerWidth": 1440,
+      "visualViewportScale": 1,
+      "visualViewportWidth": 1440,
+      "scrollX": 0,
+      "scrollY": 6838,
+      "viewportMeta": "width=device-width, initial-scale=1",
+      "pass": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "offenders": [
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1) > img.sb-hero__img.sb-only-m:nth-of-type(2)",
+          "left": -234,
+          "right": 390,
+          "width": 624,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "inset(0% 0px)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label > span:nth-of-type(2)",
+          "left": 205.390625,
+          "right": 527.8726806640625,
+          "width": 322.4820556640625,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label",
+              "overflowX": "hidden",
+              "clipPath": "inset(50%)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1)",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(1)",
+          "left": 82.03733825683594,
+          "right": 411.9950408935547,
+          "width": 329.95770263671875,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(2)",
+          "left": 168.87948608398438,
+          "right": 411.9950256347656,
+          "width": 243.11553955078125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__land:nth-of-type(3)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(4)",
+          "left": 115.09286499023438,
+          "right": 411.9950256347656,
+          "width": 296.90216064453125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(5)",
+          "left": 131.22885131835938,
+          "right": 411.9950256347656,
+          "width": 280.76617431640625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(6)",
+          "left": 152.74349975585938,
+          "right": 411.9950256347656,
+          "width": 259.25152587890625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(7)",
+          "left": 185.01547241210938,
+          "right": 411.9950256347656,
+          "width": 226.97955322265625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__coast:nth-of-type(8)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "offenders": [
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1) > img.sb-hero__img.sb-only-m:nth-of-type(2)",
+          "left": -234,
+          "right": 390,
+          "width": 624,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "inset(0% 0px)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label > span:nth-of-type(1)",
+          "left": 205.390625,
+          "right": 461.453125,
+          "width": 256.0625,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label",
+              "overflowX": "hidden",
+              "clipPath": "inset(50%)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1)",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(1)",
+          "left": 82.03733825683594,
+          "right": 411.9950408935547,
+          "width": 329.95770263671875,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(2)",
+          "left": 168.87948608398438,
+          "right": 411.9950256347656,
+          "width": 243.11553955078125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__land:nth-of-type(3)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(4)",
+          "left": 115.09286499023438,
+          "right": 411.9950256347656,
+          "width": 296.90216064453125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(5)",
+          "left": 131.22885131835938,
+          "right": 411.9950256347656,
+          "width": 280.76617431640625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(6)",
+          "left": 152.74349975585938,
+          "right": 411.9950256347656,
+          "width": 259.25152587890625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(7)",
+          "left": 185.01547241210938,
+          "right": 411.9950256347656,
+          "width": 226.97955322265625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__coast:nth-of-type(8)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "offenders": [
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1) > img.sb-hero__img.sb-only-m:nth-of-type(2)",
+          "left": -234,
+          "right": 390,
+          "width": 624,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "inset(0% 0px)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label > span:nth-of-type(2)",
+          "left": 205.390625,
+          "right": 527.8726806640625,
+          "width": 322.4820556640625,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label",
+              "overflowX": "hidden",
+              "clipPath": "inset(50%)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1)",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(1)",
+          "left": 82.03733825683594,
+          "right": 411.9950408935547,
+          "width": 329.95770263671875,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(2)",
+          "left": 168.87948608398438,
+          "right": 411.9950256347656,
+          "width": 243.11553955078125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__land:nth-of-type(3)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(4)",
+          "left": 115.09286499023438,
+          "right": 411.9950256347656,
+          "width": 296.90216064453125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(5)",
+          "left": 131.22885131835938,
+          "right": 411.9950256347656,
+          "width": 280.76617431640625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(6)",
+          "left": 152.74349975585938,
+          "right": 411.9950256347656,
+          "width": 259.25152587890625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(7)",
+          "left": 185.01547241210938,
+          "right": 411.9950256347656,
+          "width": 226.97955322265625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__coast:nth-of-type(8)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "offenders": [
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1) > img.sb-hero__img.sb-only-m:nth-of-type(2)",
+          "left": -234,
+          "right": 390,
+          "width": 624,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "inset(0% 0px)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label > span:nth-of-type(1)",
+          "left": 205.390625,
+          "right": 461.453125,
+          "width": 256.0625,
+          "documentClientWidth": 390,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label",
+              "overflowX": "hidden",
+              "clipPath": "inset(50%)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1)",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg",
+          "left": -14,
+          "right": 412,
+          "width": 426,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(1)",
+          "left": 82.03733825683594,
+          "right": 411.9950408935547,
+          "width": 329.95770263671875,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(2)",
+          "left": 168.87948608398438,
+          "right": 411.9950256347656,
+          "width": 243.11553955078125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__land:nth-of-type(3)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(4)",
+          "left": 115.09286499023438,
+          "right": 411.9950256347656,
+          "width": 296.90216064453125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(5)",
+          "left": 131.22885131835938,
+          "right": 411.9950256347656,
+          "width": 280.76617431640625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(6)",
+          "left": 152.74349975585938,
+          "right": 411.9950256347656,
+          "width": 259.25152587890625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(7)",
+          "left": 185.01547241210938,
+          "right": 411.9950256347656,
+          "width": 226.97955322265625,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__coast:nth-of-type(8)",
+          "left": -13.995019912719727,
+          "right": 411.9950313568115,
+          "width": 425.99005126953125,
+          "documentClientWidth": 390,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "offenders": [
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1) > img.sb-hero__img.sb-only-m:nth-of-type(2)",
+          "left": -460.800048828125,
+          "right": 768,
+          "width": 1228.800048828125,
+          "documentClientWidth": 768,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "inset(0% 0px)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label > span:nth-of-type(2)",
+          "left": 476.15625,
+          "right": 798.6383056640625,
+          "width": 322.4820556640625,
+          "documentClientWidth": 768,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.cp-layer:nth-of-type(4) > div.cp-group > nav.cp-dest > span#cp-dest-label",
+              "overflowX": "hidden",
+              "clipPath": "inset(50%)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1)",
+          "left": -14,
+          "right": 790,
+          "width": 804,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg",
+          "left": -14,
+          "right": 790,
+          "width": 804,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(1)",
+          "left": 167.2516326904297,
+          "right": 789.9941253662109,
+          "width": 622.7424926757812,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(2)",
+          "left": 331.15234375,
+          "right": 789.994140625,
+          "width": 458.841796875,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__land:nth-of-type(3)",
+          "left": -13.994140625,
+          "right": 789.994140625,
+          "width": 803.98828125,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(4)",
+          "left": 229.638671875,
+          "right": 789.994140625,
+          "width": 560.35546875,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(5)",
+          "left": 260.0927734375,
+          "right": 789.994140625,
+          "width": 529.9013671875,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(6)",
+          "left": 300.6982421875,
+          "right": 789.994140625,
+          "width": 489.2958984375,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(7)",
+          "left": 361.6064453125,
+          "right": 789.994140625,
+          "width": 428.3876953125,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__coast:nth-of-type(8)",
+          "left": -13.994140625,
+          "right": 789.994140625,
+          "width": 803.98828125,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "offenders": [
+        {
+          "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1) > img.sb-hero__img.sb-only-m:nth-of-type(2)",
+          "left": -460.800048828125,
+          "right": 768,
+          "width": 1228.800048828125,
+          "documentClientWidth": 768,
+          "clippedBy": [
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1) > div.sb-hero__media:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "inset(0% 0px)"
+            },
+            {
+              "selector": "body > div.sb-root > main > section.sb-hero.cp-hero:nth-of-type(1)",
+              "overflowX": "hidden",
+              "clipPath": "none"
+            }
+          ],
+          "extendsPageAfterAncestorClipping": false,
+          "description": "already clipped local decoration or hidden accessible text"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1)",
+          "left": -14,
+          "right": 790,
+          "width": 804,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg",
+          "left": -14,
+          "right": 790,
+          "width": 804,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(1)",
+          "left": 167.2516326904297,
+          "right": 789.9941253662109,
+          "width": 622.7424926757812,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__depth:nth-of-type(2)",
+          "left": 331.15234375,
+          "right": 789.994140625,
+          "width": 458.841796875,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__land:nth-of-type(3)",
+          "left": -13.994140625,
+          "right": 789.994140625,
+          "width": 803.98828125,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(4)",
+          "left": 229.638671875,
+          "right": 789.994140625,
+          "width": 560.35546875,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(5)",
+          "left": 260.0927734375,
+          "right": 789.994140625,
+          "width": 529.9013671875,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(6)",
+          "left": 300.6982421875,
+          "right": 789.994140625,
+          "width": 489.2958984375,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__ridge:nth-of-type(7)",
+          "left": 361.6064453125,
+          "right": 789.994140625,
+          "width": 428.3876953125,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        },
+        {
+          "selector": "body > div.sb-root > main > section.sb-coastm.sb-only-m:nth-of-type(4) > div.sb-coastm__overview.sb-wrap > div.sb-map:nth-of-type(1) > svg > path.sb-map__coast:nth-of-type(8)",
+          "left": -13.994140625,
+          "right": 789.994140625,
+          "width": 803.98828125,
+          "documentClientWidth": 768,
+          "clippedBy": [],
+          "extendsPageAfterAncestorClipping": true,
+          "description": "overview map negative-margin bleed / visible SVG drawing"
+        }
+      ]
+    }
+  ],
+  "focus": [
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "selector": "sb-nav__brand cp-brand",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "left": 20,
+      "right": 60,
+      "withinViewport": true,
+      "overviewControls": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "selector": "sb-nav__brand cp-brand",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "left": 20,
+      "right": 60,
+      "withinViewport": true,
+      "overviewControls": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "selector": "sb-nav__brand cp-brand",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "left": 20,
+      "right": 60,
+      "withinViewport": true,
+      "overviewControls": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "selector": "sb-nav__brand cp-brand",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "left": 20,
+      "right": 60,
+      "withinViewport": true,
+      "overviewControls": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "selector": "sb-nav__brand cp-brand",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "left": 30.71875,
+      "right": 70.71875,
+      "withinViewport": true,
+      "overviewControls": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "selector": "sb-nav__brand cp-brand",
+      "outline": "solid",
+      "outlineWidth": "3px",
+      "left": 30.71875,
+      "right": 70.71875,
+      "withinViewport": true,
+      "overviewControls": 0,
+      "pass": true
+    }
+  ],
+  "captures": [
+    "frames/overflow-r3-before-bg-390.jpg",
+    "frames/overflow-r3-before-bg-768.jpg"
+  ],
+  "geometry": [
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "mapRect": {
+        "left": -14,
+        "right": 412,
+        "width": 426
+      },
+      "svgViewBox": "60 0 792 640",
+      "paths": [
+        {
+          "class": "sb-map__mask",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 232C700 238 580 202 480 198C380 194 300 202 262 252C232 292 234 400 250 452"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 332C740 332 640 302 560 302C460 302 400 362 400 442C400 502 440 562 470 640"
+        },
+        {
+          "class": "sb-map__land",
+          "d": "M60 0H852V166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638Z"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M300 78C380 64 460 70 540 84S700 112 852 120"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M330 52C410 38 500 44 580 58S730 84 852 92"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M370 28C450 16 540 20 620 32S760 56 852 62"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M430 8C510 -2 600 2 680 12S800 28 852 32"
+        },
+        {
+          "class": "sb-map__coast",
+          "d": "M852 166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638"
+        },
+        {
+          "class": "sb-map__sand",
+          "d": "M276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486"
+        },
+        {
+          "class": "sb-map__marina",
+          "d": "M510 133L518 147L536 145"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M455 124C520 175 640 195 742 168"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Слънчев бряг",
+          "left": 78.921875,
+          "right": 175.015625,
+          "width": 96.09375
+        },
+        {
+          "text": "Несебър",
+          "left": 98.15625,
+          "right": 159.84375,
+          "width": 61.6875
+        },
+        {
+          "text": "Свети Влас",
+          "left": 164.4375,
+          "right": 243.96875,
+          "width": 79.53125
+        },
+        {
+          "text": "Елените",
+          "left": 318.828125,
+          "right": 375.9375,
+          "width": 57.109375
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "desktop",
+      "mapRect": {
+        "left": -14,
+        "right": 412,
+        "width": 426
+      },
+      "svgViewBox": "60 0 792 640",
+      "paths": [
+        {
+          "class": "sb-map__mask",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 232C700 238 580 202 480 198C380 194 300 202 262 252C232 292 234 400 250 452"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 332C740 332 640 302 560 302C460 302 400 362 400 442C400 502 440 562 470 640"
+        },
+        {
+          "class": "sb-map__land",
+          "d": "M60 0H852V166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638Z"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M300 78C380 64 460 70 540 84S700 112 852 120"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M330 52C410 38 500 44 580 58S730 84 852 92"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M370 28C450 16 540 20 620 32S760 56 852 62"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M430 8C510 -2 600 2 680 12S800 28 852 32"
+        },
+        {
+          "class": "sb-map__coast",
+          "d": "M852 166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638"
+        },
+        {
+          "class": "sb-map__sand",
+          "d": "M276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486"
+        },
+        {
+          "class": "sb-map__marina",
+          "d": "M510 133L518 147L536 145"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M455 124C520 175 640 195 742 168"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Sunny Beach",
+          "left": 78.921875,
+          "right": 167.6875,
+          "width": 88.765625
+        },
+        {
+          "text": "Nessebar",
+          "left": 98.15625,
+          "right": 163.203125,
+          "width": 65.046875
+        },
+        {
+          "text": "Sveti Vlas",
+          "left": 164.4375,
+          "right": 231.5,
+          "width": 67.0625
+        },
+        {
+          "text": "Elenite",
+          "left": 318.828125,
+          "right": 364.5625,
+          "width": 45.734375
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "mapRect": {
+        "left": -14,
+        "right": 412,
+        "width": 426
+      },
+      "svgViewBox": "60 0 792 640",
+      "paths": [
+        {
+          "class": "sb-map__mask",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 232C700 238 580 202 480 198C380 194 300 202 262 252C232 292 234 400 250 452"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 332C740 332 640 302 560 302C460 302 400 362 400 442C400 502 440 562 470 640"
+        },
+        {
+          "class": "sb-map__land",
+          "d": "M60 0H852V166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638Z"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M300 78C380 64 460 70 540 84S700 112 852 120"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M330 52C410 38 500 44 580 58S730 84 852 92"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M370 28C450 16 540 20 620 32S760 56 852 62"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M430 8C510 -2 600 2 680 12S800 28 852 32"
+        },
+        {
+          "class": "sb-map__coast",
+          "d": "M852 166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638"
+        },
+        {
+          "class": "sb-map__sand",
+          "d": "M276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486"
+        },
+        {
+          "class": "sb-map__marina",
+          "d": "M510 133L518 147L536 145"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M455 124C520 175 640 195 742 168"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Слънчев бряг",
+          "left": 78.921875,
+          "right": 175.015625,
+          "width": 96.09375
+        },
+        {
+          "text": "Несебър",
+          "left": 98.15625,
+          "right": 159.84375,
+          "width": 61.6875
+        },
+        {
+          "text": "Свети Влас",
+          "left": 164.4375,
+          "right": 243.96875,
+          "width": 79.53125
+        },
+        {
+          "text": "Елените",
+          "left": 318.828125,
+          "right": 375.9375,
+          "width": 57.109375
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "requestedWidth": 390,
+      "mode": "mobile",
+      "mapRect": {
+        "left": -14,
+        "right": 412,
+        "width": 426
+      },
+      "svgViewBox": "60 0 792 640",
+      "paths": [
+        {
+          "class": "sb-map__mask",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 232C700 238 580 202 480 198C380 194 300 202 262 252C232 292 234 400 250 452"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 332C740 332 640 302 560 302C460 302 400 362 400 442C400 502 440 562 470 640"
+        },
+        {
+          "class": "sb-map__land",
+          "d": "M60 0H852V166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638Z"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M300 78C380 64 460 70 540 84S700 112 852 120"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M330 52C410 38 500 44 580 58S730 84 852 92"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M370 28C450 16 540 20 620 32S760 56 852 62"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M430 8C510 -2 600 2 680 12S800 28 852 32"
+        },
+        {
+          "class": "sb-map__coast",
+          "d": "M852 166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638"
+        },
+        {
+          "class": "sb-map__sand",
+          "d": "M276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486"
+        },
+        {
+          "class": "sb-map__marina",
+          "d": "M510 133L518 147L536 145"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M455 124C520 175 640 195 742 168"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Sunny Beach",
+          "left": 78.921875,
+          "right": 167.6875,
+          "width": 88.765625
+        },
+        {
+          "text": "Nessebar",
+          "left": 98.15625,
+          "right": 163.203125,
+          "width": 65.046875
+        },
+        {
+          "text": "Sveti Vlas",
+          "left": 164.4375,
+          "right": 231.5,
+          "width": 67.0625
+        },
+        {
+          "text": "Elenite",
+          "left": 318.828125,
+          "right": 364.5625,
+          "width": 45.734375
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "mapRect": {
+        "left": -14,
+        "right": 790,
+        "width": 804
+      },
+      "svgViewBox": "60 0 792 640",
+      "paths": [
+        {
+          "class": "sb-map__mask",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 232C700 238 580 202 480 198C380 194 300 202 262 252C232 292 234 400 250 452"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 332C740 332 640 302 560 302C460 302 400 362 400 442C400 502 440 562 470 640"
+        },
+        {
+          "class": "sb-map__land",
+          "d": "M60 0H852V166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638Z"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M300 78C380 64 460 70 540 84S700 112 852 120"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M330 52C410 38 500 44 580 58S730 84 852 92"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M370 28C450 16 540 20 620 32S760 56 852 62"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M430 8C510 -2 600 2 680 12S800 28 852 32"
+        },
+        {
+          "class": "sb-map__coast",
+          "d": "M852 166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638"
+        },
+        {
+          "class": "sb-map__sand",
+          "d": "M276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486"
+        },
+        {
+          "class": "sb-map__marina",
+          "d": "M510 133L518 147L536 145"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M455 124C520 175 640 195 742 168"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Слънчев бряг",
+          "left": 147.1875,
+          "right": 243.28125,
+          "width": 96.09375
+        },
+        {
+          "text": "Несебър",
+          "left": 226.0625,
+          "right": 287.75,
+          "width": 61.6875
+        },
+        {
+          "text": "Свети Влас",
+          "left": 352.953125,
+          "right": 432.484375,
+          "width": 79.53125
+        },
+        {
+          "text": "Елените",
+          "left": 644.3125,
+          "right": 701.421875,
+          "width": 57.109375
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "requestedWidth": 768,
+      "mode": "desktop",
+      "mapRect": {
+        "left": -14,
+        "right": 790,
+        "width": 804
+      },
+      "svgViewBox": "60 0 792 640",
+      "paths": [
+        {
+          "class": "sb-map__mask",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__mask",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 232C700 238 580 202 480 198C380 194 300 202 262 252C232 292 234 400 250 452"
+        },
+        {
+          "class": "sb-map__depth",
+          "d": "M852 332C740 332 640 302 560 302C460 302 400 362 400 442C400 502 440 562 470 640"
+        },
+        {
+          "class": "sb-map__land",
+          "d": "M60 0H852V166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638Z"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M300 78C380 64 460 70 540 84S700 112 852 120"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M330 52C410 38 500 44 580 58S730 84 852 92"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M370 28C450 16 540 20 620 32S760 56 852 62"
+        },
+        {
+          "class": "sb-map__ridge",
+          "d": "M430 8C510 -2 600 2 680 12S800 28 852 32"
+        },
+        {
+          "class": "sb-map__coast",
+          "d": "M852 166C820 172 790 180 765 176C745 173 725 166 700 162C670 157 640 146 610 136C585 128 560 126 535 132C510 135 485 126 455 122C420 118 380 108 345 102C318 98 296 104 276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486C242 498 256 504 270 506L296 506C300 498 312 494 328 494C344 494 357 499 360 507C362 516 352 524 334 526C316 528 302 523 296 515L272 516C258 520 246 530 236 542C222 560 204 578 182 592C162 604 140 612 120 618C100 624 80 632 60 638"
+        },
+        {
+          "class": "sb-map__sand",
+          "d": "M276 118C250 136 228 168 216 205C206 238 202 270 201 300C200 340 199 380 202 420C205 450 214 470 230 486"
+        },
+        {
+          "class": "sb-map__marina",
+          "d": "M510 133L518 147L536 145"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__ghost",
+          "d": "M455 124C520 175 640 195 742 168"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M203 285C225 345 262 440 328 512"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M328 512C470 470 520 260 455 124"
+        },
+        {
+          "class": "sb-map__route",
+          "d": "M455 124C520 175 640 195 742 168"
+        }
+      ],
+      "labels": [
+        {
+          "text": "Sunny Beach",
+          "left": 147.1875,
+          "right": 235.953125,
+          "width": 88.765625
+        },
+        {
+          "text": "Nessebar",
+          "left": 226.0625,
+          "right": 291.109375,
+          "width": 65.046875
+        },
+        {
+          "text": "Sveti Vlas",
+          "left": 352.953125,
+          "right": 420.015625,
+          "width": 67.0625
+        },
+        {
+          "text": "Elenite",
+          "left": 644.3125,
+          "right": 690.046875,
+          "width": 45.734375
+        }
+      ]
+    }
+  ],
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/154.0.8037.93",
+    "revision": "@f89f3a4363808e117c592adedcf9947882ac3b79",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+    "jsVersion": "15.4.80.19"
+  },
+  "classicScrollbarDiagnostic": {
+    "scrollWidth": 775,
+    "clientWidth": 753,
+    "innerWidth": 768,
+    "visualViewportScale": 1,
+    "visualViewportWidth": 753,
+    "scrollX": 0,
+    "scrollY": 0,
+    "viewportMeta": "width=device-width, initial-scale=1",
+    "oldDiagnosticScrollWidthMinusInnerWidth": 7,
+    "strictOverflow": 22
+  },
+  "summary": {
+    "rows": 164,
+    "pass": 52,
+    "fail": 112,
+    "focusPass": 6,
+    "focusTotal": 6
+  }
+}

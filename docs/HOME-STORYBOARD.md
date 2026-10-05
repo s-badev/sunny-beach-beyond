@@ -1,6 +1,6 @@
 # Homepage storyboard: one coastal day
 
-Status: **design proposal, revision 3 with the 3b completion, awaiting owner visual approval** (2026-10-05, branch `redesign-phase3`). Revision 3 is commit `34720ad`, revision 2 `d74ec89`, revision 1 `e19f2c6`, the first proposal `81782e9`. Revision 3b (§0c) completes the Nessebar geometry, the mobile crop and the motion specification. The compass correction is provisionally accepted; the Nessebar silhouette and the mobile crop still need the owner's visual approval. The homepage storyboard as a whole is **not** owner-approved and **not production-ready**: see the [768 px overflow blocker](#implementation-blocker-768-px-horizontal-overflow). Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
+Status: **design proposal, revision 3 with the 3b completion, awaiting owner visual approval** (2026-10-05, branch `redesign-phase3`). Revision 3 is commit `34720ad`, revision 2 `d74ec89`, revision 1 `e19f2c6`, the first proposal `81782e9`. Revision 3b (§0c) completes the Nessebar geometry, the mobile crop and the motion specification. The compass correction is provisionally accepted; the Nessebar silhouette and the mobile crop still need the owner's visual approval. The homepage storyboard as a whole is **not** owner-approved and **not production-ready**. The [390/768 px overflow blockers](#implementation-blocker-768-px-horizontal-overflow) are now resolved by strict live-page checks; the outstanding illustration requirement and owner approval remain. Nothing in `src/` has changed. Implementation starts only after approval, one stage at a time.
 
 **Open revision 3 (3b):** double-click `docs/storyboard/index-r3.html` (Chrome or Edge) for the desktop and mobile frames (EN/BG switch), the evidence and scrollable windows. The complete page is `docs/storyboard/home-r3.html` (`#bg` for Bulgarian). Reload it to replay the 850 ms load entrance; scroll to see the header handoff.
 
@@ -157,7 +157,7 @@ Captures: [1440 EN](storyboard/frames/revision-3c-nessebar-fallback-1440-en.jpg)
   - Revision 1 still passes it inside its own pause (22/22, report written outside the repository).
 
 **Limitations.**
-- **Page width at 390 px.** The page as a whole is about 23 px wider than 390 px because of the coast-scene overview map. Mobile Chrome hides this by zooming out to a 413 px layout, so `scrollWidth − innerWidth` reports 0. It's the same pre-existing source as the 768 px blocker. The interlude itself is within 390 px.
+- **Historical page-width finding at 390 px.** The page was about 23 px wider than 390 px because of the coast-scene overview map. Mobile Chrome expanded `innerWidth` to 413 px, so `scrollWidth − innerWidth` reported 0. The 2026-10-05 correction below resolves it using `scrollWidth − clientWidth` and an explicit check of the requested CSS viewport; the interlude itself was already within 390 px.
 - **Not tested here:** physical devices, other browsers and screen readers.
 
 ### Mobile compass crop (390 px)
@@ -209,15 +209,44 @@ Hover and focus act only in the stable state (entrance finished, page at the top
 
 ### Implementation blocker: 768 px horizontal overflow
 
-**Mandatory blocker for the homepage implementation.** This storyboard must not be described as production-ready while it remains.
+**Zero horizontal overflow is required before the homepage design is implemented in the application.** Both reported blockers below are now **resolved for the tested Chrome profiles**. This does not approve the storyboard or fulfil the outstanding Nessebar geographic-illustration requirement.
 
 | | |
 |---|---|
-| Viewport | 768 px wide (tested at 768 × 1024) |
-| Overflow | About 7 px horizontal (`scrollWidth − innerWidth`) |
-| Reported source | The coast scene's overview map (`.sb-map` and its depth lines) in the tablet/mobile composition |
-| Scope | Present in revisions 1, 2 and 3 alike. It is not caused by the compass or Nessebar corrections, and is deliberately not fixed in this focused task (no CoastRoute redesign). |
-| Acceptance condition | **Zero horizontal overflow** at every supported width, including 768 px, before the homepage ships. |
+| Reported 390 px defect | Approximately 23 px; reproduced in mobile emulation as `scrollWidth 413`, `clientWidth 390`, `innerWidth 413`, `visualViewport.scale 1`. The old innerWidth subtraction falsely returned zero. |
+| Reported 768 px defect | Approximately 7 px using `scrollWidth − innerWidth`; reproduced with the standard 15 px scrollbar as `775 − 768 = 7`. The actual strict overflow was `775 − clientWidth 753 = 22`. |
+| Confirmed shared cause | `.sb-coastm__overview .sb-map` has margins `14px calc(-1 * var(--gutter) - 22px) 0 calc(-1 * var(--gutter) - 14px)`. Its auto-sized box extends 14 px left and 22 px right; its `overflow: visible` SVG land/coast/depth/ridge paths also paint there. No clipping ancestor contained this decorative bleed. |
+| Correction | Only `storyboard-r3.css`: `.sb-coastm__overview { overflow-x: clip; }`. This bounds the intentionally off-canvas drawing at its own overview section, which has **no interactive controls**. It does not clip the page, text, chapter links or their focus outlines. The map size, paths, coastline, anchor/label positions, desktop scene and interactions are unchanged. Earlier revision CSS and evidence remain unchanged. |
+| 390 px before → after, desktop mode | `scrollWidth/clientWidth 412/390 → 390/390`; `innerWidth 390`, scale 1 throughout. |
+| 390 px before → after, mobile emulation | `413/390 → 390/390`; `innerWidth 413 → 390`, scale 1. The page must also match the requested CSS width; a fitted/scaled appearance alone cannot pass. |
+| 768 px before → after, exact CSS viewport | `790/768 → 768/768`; `innerWidth 768`, scale 1 throughout. With the classic scrollbar: `775/753 → 753/753`. |
+| Blocker status | **390 resolved; 768 resolved.** The strict matrix also found and resolved 22 px at 360 (`382/360 → 360/360`); 1024 and 1440 remain exact and overflow-free. BG and EN agree at every position. |
+| Acceptance condition | **Zero horizontal overflow** at every supported width before homepage implementation. The strict predicate is `document.documentElement.scrollWidth <= document.documentElement.clientWidth + 1`; the 1 px allowance is rounding only. All final rows have exactly zero. |
+
+**Offending elements, before the correction.** Coordinates below come from an exact CSS-width desktop profile with overlay-style scrollbars, and are the same in BG/EN. All selectors are inside `.sb-coastm__overview .sb-map`; `nth-of-type` distinguishes paths within its direct SVG. Every listed box extended document overflow by up to 22 px on the right. Full precise DOM selectors, both left/right edges, widths, clientWidth and clipping-ancestor records are retained in [before diagnostics](storyboard/overflow-r3-before.json).
+
+| Selector within the overview | 390 px: left / right / width | 768 px: left / right / width |
+|---|---|---|
+| `.sb-map` and its direct `svg` | −14 / 412 / 426 | −14 / 790 / 804 |
+| `svg > .sb-map__depth:nth-of-type(1)` | 82.04 / 412.00 / 329.96 | 167.25 / 789.99 / 622.74 |
+| `svg > .sb-map__depth:nth-of-type(2)` | 168.88 / 412.00 / 243.12 | 331.15 / 789.99 / 458.84 |
+| `svg > .sb-map__land:nth-of-type(3)` | −14.00 / 412.00 / 425.99 | −13.99 / 789.99 / 803.99 |
+| `svg > .sb-map__ridge:nth-of-type(4)` | 115.09 / 412.00 / 296.90 | 229.64 / 789.99 / 560.36 |
+| `svg > .sb-map__ridge:nth-of-type(5)` | 131.23 / 412.00 / 280.77 | 260.09 / 789.99 / 529.90 |
+| `svg > .sb-map__ridge:nth-of-type(6)` | 152.74 / 412.00 / 259.25 | 300.70 / 789.99 / 489.30 |
+| `svg > .sb-map__ridge:nth-of-type(7)` | 185.02 / 412.00 / 226.98 | 361.61 / 789.99 / 428.39 |
+| `svg > .sb-map__coast:nth-of-type(8)` | −14.00 / 412.00 / 425.99 | −13.99 / 789.99 / 803.99 |
+
+The enumeration also finds the intentionally enlarged `.sb-hero__img.sb-only-m` and the text inside `#cp-dest-label.cp-sr` outside the viewport. Their existing local media/hero and visually-hidden-text clipping already contains them; they do **not** cause document-level overflow. The SVG definition/mask nodes are excluded from painted-box enumeration. After correction the overview drawing is similarly contained locally; all four visible destination names stay inside the viewport.
+
+**Verification, 2026-10-05.** Clean starting state: root `C:/Users/Administrator/SunnyBeachProjects/sunny-beach-beyond`, branch `redesign-phase3`, HEAD `b6c628c670f33eb24b0c3d5fd6cf36275a8bcd74`. No pending ROADMAP edit or conflicting work was present. Checks use the live `home-r3.html`, Chrome 154, DPR 1, no throttling, heights 900 px (1024 at width 768); they do not infer CSS widths from screenshot pixels.
+
+- [Strict harness](storyboard/tools/verify-overflow-r3.mjs): `node docs/storyboard/tools/verify-overflow-r3.mjs before`, then `after`, then `compare`. It refuses to overwrite this task's evidence; future runs can set a new `SB_OVERFLOW_PREFIX` (for example `overflow-r3-recheck`) to write separate files. [Before](storyboard/overflow-r3-before.json): **52 pass / 112 fail**, exit 1 as expected. [After](storyboard/overflow-r3-after.json): **164/164 pass**, exit 0. The complete rows record language, requested width, scroll position, scrollWidth, clientWidth, innerWidth, visualViewport width/scale and pass/fail. Both languages cover 360, 390 (desktop mode and mobile emulation), 768, 1024 and 1440 at top, rhythm start, each area's start and settled position, Nessebar type-only fallback, evening and bottom; mobile/tablet also checks the overview.
+- Exact desktop CSS widths use CDP `mobile:false` and overlay-style scrollbars (`Emulation.setScrollbarsHidden`); hiding scrollbar chrome leaves scrollWidth and horizontal scrolling measurable. Mobile mode uses `mobile:true` with the unchanged `width=device-width, initial-scale=1` meta tag. At all final positions `scrollWidth = clientWidth = innerWidth = requested width`, scale 1. A separate classic-scrollbar 768 diagnostic preserves the original 7 px finding. Native physical browser windows at 390 px are **unmeasured**; the headless window manager enforces a 500 px minimum outer window, so the exact desktop-mode CSS viewport was supplied through CDP.
+- [Geometry/focus comparison](storyboard/overflow-r3-integrity.json): **17/17 pass**. Before/after SVG paths, viewBox, map bounds and label rectangles match exactly at 390/768 in both languages; all four labels remain visible. The six measured keyboard focus outlines remain solid and inside the viewport. Attempts to scroll horizontally now leave `scrollX = 0`. The type-only fallback is retained. The overview is decorative and contains no interactive controls; application-style map selection is not implemented in this static prototype.
+- Existing `verify.mjs`, with `SB_INDEX=index-r3.html`, `SB_HOME=home-r3.html`, `SB_REPORT=verification-overflow-r3-general.json`: [**22/22 pass**](storyboard/verification-overflow-r3-general.json), exit 0; 492 text lines, minimum contrast 4.72:1, BayMap/copy/chapters unchanged, desktop progress/pin and reduced-motion stages retained. Its live-page overflow assertion now compares clientWidth and rejects viewport expansion. Existing `verify-r3.mjs`, with `SB_R3_REPORT=verification-overflow-r3-focused.json`: [**101 pass, 0 fail, 1 blocked**](storyboard/verification-overflow-r3-focused.json), exit 0. The blocked geographic illustration requirement remains explicitly unmet. Its overflow measurement also uses clientWidth; the added output option preserves prior reports. `git diff --check` passes.
+- Four new matching frames, all visually inspected: [390 before](storyboard/frames/overflow-r3-before-bg-390.jpg) / [after](storyboard/frames/overflow-r3-after-bg-390.jpg), [768 before](storyboard/frames/overflow-r3-before-bg-768.jpg) / [after](storyboard/frames/overflow-r3-after-bg-768.jpg). The coastline and relative location positions remain unchanged; labels/readable text/focus remain visible and no content is newly clipped. Captures show composition, while the live scrollWidth and scrollX checks establish the overflow result.
+- Unmeasured: physical devices/native narrow browser windows, Safari/Firefox, screen-reader output, 200% zoom and motion smoothness. No source, application, data, media, translation, token, dependency, ROADMAP, baseline or HANDOFF change; no downloads, push or deployment. Earlier evidence remains intact. The storyboard is **not approved**.
 
 ### Revision 3b verification (Chrome 154, 2026-10-05)
 
@@ -833,7 +862,7 @@ Updated for revision 1. Changed criteria: **A3**, **A5** and **A9**. New criteri
 - **Performance:** LCP ≤ 2.5 s on mobile (hero `fetchpriority="high"`; the opening never delays it), CLS ≤ 0.1, ≤ 600 KB of images on first load, no new dependency.
 - **BayMap geography:** coastline, relative positions, frame and route fixed.
 - **Process:** one stage at a time; build, lint and diff checks before every report.
-- **Mandatory blocker:** zero horizontal overflow at every supported width. The storyboard currently overflows by about 7 px at 768 px (coast-scene overview map; see §0c), and the homepage may not ship until this is zero.
+- **Mandatory implementation gate:** zero horizontal overflow at every supported width. The reported 390/768 px blockers are resolved by the 2026-10-05 strict live-page matrix (see §0c); retain this gate in the future application implementation. This does not approve the storyboard.
 
 ### Risks
 

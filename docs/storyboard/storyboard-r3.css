@@ -13,6 +13,11 @@
 @property --point { syntax: '<angle>'; inherits: true; initial-value: 0deg; }
 @property --use-idle { syntax: '<number>'; inherits: true; initial-value: 1; }
 
+/* Keep the overview map's intentional -14px/+22px drawing bleed local.
+   Its viewport, paths and destination labels retain their existing geometry.
+   There are no interactive controls in this decorative overview; chapter links stay outside it. */
+.sb-coastm__overview { overflow-x: clip; }
+
 .sb-root {
   /* Opening (o) */
   --o-band: clamp(0, var(--o) / .82, 1);

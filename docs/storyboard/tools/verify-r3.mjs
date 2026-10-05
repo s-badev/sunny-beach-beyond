@@ -98,7 +98,7 @@ const state = `(() => { const R = ${R}, q = s => document.querySelector(s), op =
     return { el: el.className || 'heading line', r: R(r), o: op(el) } }).filter(t => t.r.w * t.r.h > 0);
   return { h: Number(getComputedStyle(q('.sb-root')).getPropertyValue('--h')), scroll: scrollY, compass: vis(comp) ? { r: R(comp.getBoundingClientRect()), o: op(comp) } : { r: null, o: 0 }, group: vis(group) ? R(group.getBoundingClientRect()) : null,
     hero: R(q('.cp-hero').getBoundingClientRect()), mark: { r: R(mark.getBoundingClientRect()), o: op(mark) }, needle: getComputedStyle(q('.cp-needle')).rotate,
-    labels: [...document.querySelectorAll('.cp-label')].map(el => ({ dir: el.dataset.dir, r: R(el.getBoundingClientRect()), o: vis(el) ? op(el) : 0 })), texts, overflow: document.documentElement.scrollWidth - innerWidth } })()`
+    labels: [...document.querySelectorAll('.cp-label')].map(el => ({ dir: el.dataset.dir, r: R(el.getBoundingClientRect()), o: vis(el) ? op(el) : 0 })), texts, overflow: document.documentElement.scrollWidth - document.documentElement.clientWidth } })()`
 // Text contrast against the rendered background with the text hidden (as verify.mjs).
 async function textContrast(selector) {
   const items = await b.evaluate(`[...document.querySelectorAll(${JSON.stringify(selector)})].filter(e => e.getClientRects().length).flatMap(el => { const out = [];
@@ -288,7 +288,7 @@ try {
   b.close()
   const by = s => report.checks.filter(c => c.status === s).length
   report.summary = { pass: by('pass'), fail: by('fail'), blocked: by('blocked'), total: report.checks.length }
-  fs.writeFileSync(path.join(dir, 'verification-revision-3c.json'), JSON.stringify(report, null, 1) + '\n')
+  fs.writeFileSync(path.resolve(dir, process.env.SB_R3_REPORT || 'verification-revision-3c.json'), JSON.stringify(report, null, 1) + '\n')
   console.log(JSON.stringify(report.summary))
 }
 if (report.checks.some(c => c.status === 'fail')) process.exitCode = 1
