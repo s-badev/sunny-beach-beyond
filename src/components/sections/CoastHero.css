@@ -47,7 +47,10 @@
 }
 .coast-hero__shade {
   z-index: 1;
-  background: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 88%, transparent) 0%, color-mix(in srgb, var(--navy-950) 86%, transparent) 27%, color-mix(in srgb, var(--navy-950) 72%, transparent) 46%, color-mix(in srgb, var(--navy-950) 18%, transparent) 65%, transparent 78%), var(--scrim);
+  /* The stops follow the 1280 px copy column on wide screens, so the headline never runs past
+     the shade (--copy-left is the column's left edge); narrower screens keep the % stops. */
+  --copy-left: max(0px, (100% - 1280px) / 2);
+  background: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 88%, transparent) 0%, color-mix(in srgb, var(--navy-950) 86%, transparent) max(27%, calc(var(--copy-left) + 520px)), color-mix(in srgb, var(--navy-950) 72%, transparent) max(46%, calc(var(--copy-left) + 760px)), color-mix(in srgb, var(--navy-950) 18%, transparent) max(65%, calc(var(--copy-left) + 1000px)), transparent max(78%, calc(var(--copy-left) + 1160px))), var(--scrim);
 }
 .coast-hero__photo-fade {
   position: absolute;
@@ -197,6 +200,9 @@
 .coast-hero[data-compass="live"] .coast-compass {
   display: block;
 }
+/* No room for even the reduced compass: the static destination row, as in every fallback. */
+.coast-hero[data-compass="live"][data-compass-fit="none"] .coast-compass { display: none; }
+.coast-hero[data-compass="live"][data-compass-fit="none"] .coast-hero__destinations { display: flex; }
 .coast-compass__group {
   position: absolute;
   left: var(--cx);

@@ -1,5 +1,25 @@
 # Handoff — redesign-phase3 (updated 2026-10-05)
 
+## Latest task: homepage redesign implementation - 2026-10-05
+
+- **Start and status.** Started clean at `4702bd2` on `redesign-phase3`. Implemented the owner-instructed homepage from `HOME-STORYBOARD.md` and the newest prototype `home-r3.html`. That instruction supersedes the storyboard's historical "not approved / no implementation" status; the reconciliation is in baseline, and the storyboard file was not edited. Three local commits:
+  - `324f29a` hero compass and rhythm pause;
+  - `84f428c` unified coast scene;
+  - the final commit: dusk, type-only Nessebar pause, full-bleed evening, integration fixes and evidence.
+- **The page, top to bottom.**
+  - The hero photograph opens in about 850 ms. Its compass of four destination links (to the Discover area details) sits on the sea on desktop and above the copy on mobile, and crossfades into the header mark while scrolling.
+  - The cream rhythm pause follows.
+  - The coast is one sticky stage: the large field BayMap, the photograph silhouette, the rising area name, facts, action, legend compass and noon → dusk light, all driven by one `--k`. Mobile, tablet and windows under 720 px tall use normal-flow chapters.
+  - The dusk falls through the twilight Nessebar pause into the night evening photograph and the unchanged footer.
+  - Reduced motion, setup failure and missing photographs keep the content complete and static.
+- **Scope.** The only new copy key is `hero.compassLabel` (BG/EN). Discover, Plan, data, media, routes, tokens and dependencies are untouched.
+- **Evidence.** [494/494 checks](creative-pass/home-redesign/verification.json) via the [harness](creative-pass/verify-home-redesign.mjs), plus 22 inspected contact sheets, including approved-vs-app comparisons. Highlights; full detail in the [baseline](baseline.md#homepage-redesign-implementation---2026-10-05):
+  - Overflow: `scrollWidth = clientWidth` at every width; mobile `innerWidth` equals the requested width.
+  - Lowest rendered photo contrast: gold hero word p05 4.52, evening eyebrow p05 4.94; single pixels 3.81 / 4.36.
+  - Lab mobile (not Lighthouse): LCP 3,352 → 3,560 ms, CLS 0.054 → 0.025.
+  - Build, lint and `git diff --check` exit 0.
+- **Not verified / known issues.** Smoothness was not verified by video. Physical devices, Safari/Firefox, screen readers, zoom, field metrics and deployment remain unmeasured. The old `verify-coast-route.mjs` targets the replaced markup. The global back-to-top button can overlap the mobile evening button. No push or deployment.
+
 ## Latest task: compact detail transition continuity - 2026-10-05
 
 - Started clean at `e19f2c6` on `redesign-phase3`. Measured cause (production Chrome, rAF frame sampling): the helper hid the card photo for the whole travel (≈550 ms open, ≈315 ms close), exposing its placeholder behind the backdrop. The destination was held at opacity 0 while effect-level ease-out pulled the 86–88 % handoff keyframes forward to ≈200 ms, so the flight faded mid-travel over the ring placeholder (≈485 ms exposed). The heading waited 130 ms at opacity 0 and reached ≥0.95 only at ≈300 ms.

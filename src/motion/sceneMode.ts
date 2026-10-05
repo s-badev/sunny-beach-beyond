@@ -6,8 +6,9 @@ export type SceneMode = 'pinned' | 'flow' | 'static'
 
 export const sceneQueries = {
   reduce: '(prefers-reduced-motion: reduce)',
-  // Short desktop windows cannot hold the pinned stage without clipping.
-  pinned: '(min-width: 1024px) and (min-height: 600px)',
+  // Short desktop windows cannot hold the pinned stage (map, photograph, name and text group)
+  // without clipping or crowding; below 720 px they use the complete normal-flow chapters.
+  pinned: '(min-width: 1024px) and (min-height: 720px)',
   // Tablet keeps a compact sticky map only when enough height remains below it.
   tabletSticky: '(min-width: 768px) and (max-width: 1023px) and (min-height: 720px)',
 } as const

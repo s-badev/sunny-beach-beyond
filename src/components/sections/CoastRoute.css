@@ -86,10 +86,14 @@
   --v2: clamp(0, min(var(--r2) - .5, .5 - var(--r3)) * 5, 1);
   --v3: clamp(0, (var(--r3) - .5) * 5, 1);
   --light: color-mix(in srgb, color-mix(in srgb, color-mix(in srgb, var(--light-noon), var(--light-afternoon) calc(var(--r1) * 100%)), var(--light-sunset) calc(var(--r2) * 100%)), var(--light-dusk) calc(var(--r3) * 100%));
-  /* Geometry: map width M (height = M × 640 / 792), photograph from px with height ph. */
-  --M: min(59.4cqw, calc((100cqh - 40px) * 1.2375));
+  /* Geometry: map width M (height = M × 640 / 792), photograph from px with height ph.
+     On shorter stages the map moves down just enough for the Sveti Vlas label (map y 124/640)
+     to clear the title (bottom ≈ 92 px), and shrinks so it still ends 40 px above the stage foot.
+     The photograph leaves room for the name and the longest text group (≈ 290 px). */
+  --M: min(59.4cqw, calc((100cqh - 40px) * 1.2375), calc((100cqh - 172px) * 1.534));
+  --map-top: max(0px, calc(132px - var(--M) * .1566));
   --px: calc(var(--M) * .82);
-  --ph: min(560px, 60cqh);
+  --ph: min(560px, 60cqh, calc(100cqh - 290px - var(--name) * .26));
   --name: clamp(4.4rem, 6.6cqw, 6.4rem);
   position: sticky;
   top: calc(var(--site-header-height) + 1px);
@@ -103,8 +107,18 @@
 .coast-route__stage .coast-route__map {
   position: absolute;
   left: 0;
-  top: 0;
+  top: var(--map-top);
   width: var(--M);
+}
+/* When the map moves down, its land (the field drawing's 8 % navy) continues to the stage top. */
+.coast-route__stage .coast-route__map::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: var(--map-top);
+  background: color-mix(in srgb, var(--navy-950) 8%, transparent);
 }
 .coast-route__title {
   position: absolute;

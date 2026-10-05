@@ -7,28 +7,13 @@
   --light-sunset: color-mix(in srgb, var(--cream-100) 74%, var(--terracotta));
   --light-dusk: color-mix(in srgb, color-mix(in srgb, var(--white) 45%, var(--sea-mist)) 88%, color-mix(in srgb, var(--navy-800) 55%, var(--terracotta)));
   --light-twilight: color-mix(in srgb, var(--navy-800) 62%, color-mix(in srgb, var(--sea-mist) 60%, var(--terracotta)));
-  --home-dusk: color-mix(in srgb, var(--cream-100) 58%, var(--sea-mist));
-  --home-scene-edge: var(--cream-50);
   background: var(--cream-50);
   color: var(--ink);
   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
 }
 
-/* Read CoastRoute's existing discrete light state; no second phase clock. */
-.coast-home:has(.coast-route[data-mode="pinned"][data-light="afternoon"]) { --home-scene-edge: var(--cream-100); }
-.coast-home:has(.coast-route[data-mode="pinned"][data-light="sunset"]) { --home-scene-edge: color-mix(in srgb, var(--cream-100) 74%, var(--terracotta)); }
-.coast-home:has(.coast-route[data-mode="pinned"][data-light="dusk"]) { --home-scene-edge: var(--home-dusk); }
-
+/* The coast scene ends at dusk in every mode, the Nessebar pause starts from that dusk and ends in
+   the night, and the evening and the footer continue in navy: no cream band after the coast. */
 .coast-home .rhythm-picker {
   background: linear-gradient(180deg, var(--cream-50), var(--cream-100) 65%, var(--cream-50));
-}
-.coast-home .place-story {
-  background: linear-gradient(180deg, var(--home-scene-edge), var(--home-dusk));
-}
-.coast-home .place-story .home-eyebrow,
-.coast-home .place-story__body a:hover {
-  color: var(--navy-800);
-}
-.coast-home .plan-teaser {
-  background: linear-gradient(180deg, var(--home-dusk) 0, var(--navy-800) clamp(24px, 5vw, 72px), var(--navy-950) 60%);
 }

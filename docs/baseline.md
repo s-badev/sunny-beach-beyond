@@ -1589,3 +1589,90 @@ The competing whole-panel entrance was removed. Summary/stop heading reveal afte
 **Verification.** Final `npm.cmd run build`, `npm.cmd run lint` and `git diff --check` exited 0. The first sandboxed build failed with `EPERM` writing temporary TypeScript build info; the authorized rerun passed. [Focused production-preview report](creative-pass/plan-rhythm-motion-verification.json) via [reproducible harness](creative-pass/verify-plan-rhythm-motion.mjs): **72/72** checks in Chrome 154.0.8037.93, `127.0.0.1:4173`, DPR 1, height 900 except the 600 px short-window check, no throttling. BG/EN at 390/1440 px covered all four rhythms, immediate selected URL/text, one H2 and stable tabpanel/`#tips`, 2/3/2/2 venue records and unchanged Maps links, measured connector endpoints, decoded images, no overflow, rapid latest selection, Home/Arrow/End focus and replace history, refresh, contextual Discover return, browser Back/Forward and live reduced motion. Controlled delayed decoding did not replace a newer rhythm; forced image failure left the current heading and navy surface. At the 180 ms sample, the first stop was partway through its reveal, later stops remained readable, venues had not yet entered, and old/new photo layers were both present. The desktop underline moved from x=759.7 through x=842.8 to x=900.1 px across the sampled transition. These are local lab and frame observations, not a device frame-rate measurement.
 
 **Four compressed, visually inspected captures:** [BG 390 intermediate](creative-pass/plan-rhythm-bg-390-intermediate.jpg), [BG 1440 settled](creative-pass/plan-rhythm-bg-1440-settled.jpg), [EN 390 settled](creative-pass/plan-rhythm-en-390-settled.jpg), [EN 1440 intermediate](creative-pass/plan-rhythm-en-1440-intermediate.jpg). They show the retained photo-left/navy-right desktop composition and image-first mobile flow; the intermediate desktop frame shows the ordered stop reveal and connector. **Unmeasured:** physical touch devices, Safari/Firefox, screen-reader speech, 200% zoom, real slow-network timing, video/frame-rate smoothness and deployed behavior. Media provenance and publication-rights blockers remain unchanged.
+
+## Homepage redesign implementation - 2026-10-05
+
+**Instruction and status reconciliation.** Started from clean `redesign-phase3` at `4702bd2`. The owner instructed implementation of the approved homepage direction from `docs/HOME-STORYBOARD.md` and the newest prototype `docs/storyboard/home-r3.html`, with explicit decisions on the compass, mobile crop, coast scene, dusk, type-only Nessebar pause and evening. The storyboard's status line still records the whole homepage as "not owner-approved … does not authorize application implementation". That historical status is superseded by this owner instruction of 2026-10-05; the storyboard file itself was not edited (outside this task's documentation scope). Conflicts were resolved toward the newest prototype and the owner decisions:
+- The storyboard's proposed assistive label "Compass illustration: choose one of four coastal destinations" (unapproved copy) is replaced by the instructed description of a choice of four destinations: EN "Choose one of four coastal destinations", BG "Избери една от четири крайбрежни дестинации" (`hero.compassLabel`, the only new copy key).
+- The viewer's mobile handoff sheet was rendered before the 3b crop; the app uses crop A from the newest prototype (the same portrait image at 1.6×, anchored bottom-right; presentation only).
+- The prototype scene uses CSS scroll timelines; the app drives the same `--k` model (0 → 3.6, a 0.4 hand-over per area) from one rAF scroll reader, because scroll timelines are not universally supported. The prototype geometry (map width, photograph silhouette, dissolve, name masks, group visibility, light mixes, legend compass) is reused as formulas.
+- Additions not in the prototype, needed for robustness: the mobile compass is measured and moved or reduced to keep 12 px from the copy and 8 px from the edges, with the static destination row as fallback if it cannot fit; the handoff distance is capped so the dial fades before it reaches the header; on stages shorter than the prototype's, the map moves down to clear the title and the photograph shortens to fit the text; the pinned scene requires a 720 px tall window (was 600) and shorter desktop windows use the normal-flow chapters; the evening photograph also fades to navy at its foot for the unchanged footer; the desktop hero shade follows the 1280 px copy column on wide screens.
+
+**Commits and paths.** `324f29a` hero compass and rhythm pause; `84f428c` unified coast scene; the final commit adds the dusk, Nessebar pause, evening, integration fixes and this evidence. Changed source: `src/components/sections/{CoastHero,RhythmPicker,CoastRoute,BayMap,PlaceStory,PlanTeaser}.{tsx,css}`, `src/components/layout/Nav.css` (mark opacity variable; the mobile brand name is visually hidden instead of `display: none`), `src/motion/{heroOpening,coastRouteMotion,useCoastRoute,sceneMode}.ts`, `src/pages/HomePage.css` and `src/i18n/copy.ts` (one BG/EN key). Discover, Plan, dialogs and transitions, area data, sourced facts, venues, routes, media, manifest, credits, alt text, tokens and dependencies are unchanged.
+
+**What the page does.** The hero photograph is visible from the first frame as a horizon band (desktop `inset(23% 0 51%)`, mobile `inset(3% 0 71%)`) and opens with the zoom, masked headline, copy and compass in about 850 ms (measured 883–918 ms from hero mount to settled, including polling granularity); scrolling works during the opening. The compass rests on the sea (desktop) or above the copy (mobile/tablet), idles slightly, turns its needle to a hovered or focused destination and links to `/discover?view=areas&detail=area-<id>`. Ordinary scrolling crossfades it into the header mark (mark complete at h = 0.60 before the compass is gone at 0.72); labels leave the tab order at h ≥ 0.3. The cream rhythm pause keeps its four choices, arrow keys and both links, with a bleeding photograph and no duplicate label. The coast scene (desktop ≥ 1024 × 720) is one sticky stage: the large field BayMap, one shoreline-curved photograph silhouette that wipes in and dissolves into the light, the area name rising across that edge, the paragraph, up to three existing facts (Elenite none), the Discover action, the legend compass and the light (noon → afternoon → sunset → dusk), all derived from `--k`; React state changes only at hand-over midpoints. Map selection scrolls to the area without moving focus; the latest selection wins. Mobile, tablet and short windows use one overview map and four normal-flow chapters (photograph, glyph and name, text, facts, action) that each enter once. The type-only Nessebar pause starts from that dusk, deepens to twilight and ends in navy; the evening is a full-bleed night photograph with the text over the sea on the right (desktop) or below the photograph (mobile), flowing into the unchanged footer. Reduced motion (including live changes), setup failure and missing photographs give the complete static hero with static links and the normal mark, and the complete static coast chapters.
+
+**Verification.** [Harness](creative-pass/verify-home-redesign.mjs) / [494/494 report](creative-pass/home-redesign/verification.json); Chrome 154.0.8037.93 headless, production preview `127.0.0.1:4173`, DPR 1 unless stated, no throttling except the lab run. Covered:
+- **Entrance:** timed sampling at BG/EN 390/1440, photographic first frame, scrolling during the opening.
+- **Hero:** BG/EN at 360/390/768/1440/1920. Four links and their hrefs, ≥ 44 px targets inside the viewport, the group label, no overlap with headline/copy/actions, solid navy header, no compass links in the header.
+- **Handoff:** 12 scroll positions per profile. max(compass, mark) ≥ 0.45 at every sample, no overlap with the header or its navigation, labels inert after h 0.3.
+- **Hero interaction:** needle turns to all four directions; keyboard order, 3 px focus ring, mobile home link accessible name ("Sunny Beach & Beyond"); compass link → Discover detail → Back; normal mark on `/plan`.
+- **Rhythm:** BG/EN 390/1440.
+- **Pinned coast:** BG/EN 1440×900, 1920×1080, 1024×768, 1366×768 and 1280×720.
+  - Each area settled: name, group, inert state, light, route segments, map point, action and facts; no clipping or overlap; text ≥ 12 px.
+  - Forward and reverse sweeps every 0.1 of k against the model (74 samples per language).
+  - Map selection with focus retained; rapid selections (latest wins, no intermediate area shown); Arrow keys; Tab reaches only the active action.
+  - Discover and Back (scroll restored 2607 → 2607); language switch.
+- **Flow coast:** BG/EN at 390, 360, 768, 1440×640 and 1280×600. One map, one-time route draw, chapter entrance, facts and action, active area, map selection focusing the heading below the header.
+- **End sequence:** BG/EN 390/768/1440/1920. Type-only pause and link, evening composition and link. Luminance down both gutters: dusk 0.43, never brighter than 0.36 afterwards, night 0.021, so no light band.
+- **Fallbacks:** live reduced motion on and off, reduced from load, forced WAAPI failure, forced coast setup failure (desktop and mobile), all photographs blocked, resize 1440 → 768 → 1440.
+
+No console errors in normal runs.
+
+**Overflow.** Maximum `scrollWidth` / `clientWidth` (/ `innerWidth`) over the whole page, scrolled in steps, identical in BG and EN:
+
+| Profile | Values |
+| --- | --- |
+| Mobile emulation 360 / 390 / 768 | 360/360/360 · 390/390/390 · 768/768/768 |
+| Desktop mode 360 / 390 / 768 (scrollbar visible) | 345/345 · 375/375 · 753/753 |
+| Desktop mode 1024 / 1440 / 1920 / 1440×640 | 1009/1009 · 1425/1425 · 1905/1905 · 1425/1425 |
+
+`innerWidth` equals the requested width in every mobile run, so emulation scaling hid nothing. There is no `overflow: hidden` on `html` or `body`; the coast bleed is clipped at `.coast-route__flow`.
+
+**Rendered contrast on photographs.** Text is hidden and the pixels behind each text line box are compared with the text colour, at BG/EN 390/768/1440/1920.
+
+| Text | Lowest 5th-percentile pixel | Lowest single pixel |
+| --- | ---: | ---: |
+| Hero eyebrow | 10.25 | 10.06 |
+| Hero headline | 9.73 | 6.92 |
+| **Gold hero word** | **4.52** (EN 1920) | **3.81** (EN 1920) |
+| Hero body | 10.56 | 9.84 |
+| **Evening eyebrow** | **4.94** | **4.36** (EN 1440) |
+| Evening headline | 12.81 | 10.74 |
+| Evening gold word | 6.12 | 5.83 |
+| Evening paragraph | 13.69 | 12.66 |
+
+The gold word is large text (3:1 AA), and its 5th percentile now also meets 4.5:1. Individual bright photo pixels behind the gold word (3.81) and the evening eyebrow (4.36) are below 4.5:1. Before the fixes, the gold word measured 3.64 at 1920 (before its shade followed the copy column) and the evening eyebrow 3.86 (before its shade was strengthened).
+
+**Bundle.** Bytes, with `gzip -9` in brackets; before = rebuilt `4702bd2`. No dependency was added.
+
+| Chunk | Before | After |
+| --- | ---: | ---: |
+| HomePage JS | 22,237 (7,282) | 29,143 (8,907) |
+| HomePage CSS | 21,517 (4,660) | 33,626 (6,958) |
+| Shared index JS | 459,196 (145,414) | 459,371 (145,454) |
+| Shared index CSS | 28,431 (6,229) | 29,866 (6,535) |
+
+**Lab LCP/CLS (mobile).** These were not measured with Lighthouse, which is not installed and was not added. Method: Chrome DevTools emulation at 390 × 844, DPR 2, CPU 4×, 150 ms latency, 1.6 Mbps down / 675 kbps up, cache disabled, three runs each. The before build was served from a scratch rebuild of `4702bd2` on port 4174. The LCP element is the hero image in both.
+
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Median LCP | 3,352 ms (runs 3,320–3,600) | 3,560 ms (runs 3,528–5,656, one outlier) |
+| Load CLS | 0.054 | 0.025 |
+| CLS after scrolling the whole page | 0.072 | 0.042 |
+
+These are lab values, not field Core Web Vitals. The +0.2 s LCP difference is within the spread seen in earlier labs and was not diagnosed further.
+
+**Visual evidence, inspected.** Contact sheets in [home-redesign/](creative-pass/home-redesign/):
+- Approved-vs-app comparisons: [coast](creative-pass/home-redesign/compare-coast.jpg), [hero desktop](creative-pass/home-redesign/compare-hero-desktop.jpg), [hero mobile](creative-pass/home-redesign/compare-hero-mobile.jpg).
+- Entrance: [EN 1440](creative-pass/home-redesign/entrance-en-1440.jpg), BG and EN 390. Handoff: BG/EN 390/1440.
+- Coast: [forward](creative-pass/home-redesign/coast-handover-fwd.jpg) and [reverse](creative-pass/home-redesign/coast-handover-rev.jpg) intermediate handovers; settled BG/EN 1440 and EN 1280×720; mobile flow BG/EN.
+- [End sequence](creative-pass/home-redesign/end-en.jpg) BG/EN; [fallback states](creative-pass/home-redesign/states.jpg); rhythm; focus; the settled hero at every profile.
+
+Frames are timed or scroll-sampled screenshots; **smoothness was not verified by video** (no capture tool available).
+
+**Known limitations.**
+- The global back-to-top button (unchanged, out of scope) can overlap the full-width evening button at 390 while scrolling.
+- The previous [coast-route harness](creative-pass/verify-coast-route.mjs) targets the replaced panel markup; this task's harness supersedes it.
+- Unmeasured: physical devices, Safari/Firefox, screen-reader speech, 200% zoom, field performance, deployed behaviour and motion smoothness.
+- Media provenance and publication-rights blockers are unchanged.

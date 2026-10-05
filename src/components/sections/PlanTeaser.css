@@ -1,55 +1,111 @@
+/* 05 Evening. Mobile: the photograph first, fading into the navy at both edges, then the text.
+   Desktop: the photograph fills the section; the text sits on the sea at the right over a shade. */
 .plan-teaser {
-  padding-block: clamp(64px, 7vw, 104px);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   background: var(--navy-950);
   color: var(--cream-50);
 }
-.plan-teaser__layout {
-  display: grid;
-  gap: 40px 64px;
-  align-items: center;
+.plan-teaser__photo {
+  position: relative;
+  height: 330px;
+  overflow: hidden;
 }
-.plan-teaser__intro .home-eyebrow {
-  margin: 0 0 20px;
+.plan-teaser__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 60%;
+}
+.plan-teaser__photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, var(--navy-950) 0, transparent 22%, transparent 70%, var(--navy-950) 100%);
+}
+.plan-teaser__copy {
+  padding-block: 8px 56px;
+}
+.plan-teaser .home-eyebrow {
   color: var(--gold-500);
 }
 .plan-teaser h2 {
-  max-width: 10ch;
-  font-size: clamp(3.6rem, 6vw, 7rem);
+  color: var(--cream-50);
+  font-size: clamp(3.2rem, 14vw, 3.8rem);
+  line-height: .92;
 }
-.plan-teaser__intro > p:not(.home-eyebrow) {
-  max-width: 40ch;
-  margin: 22px 0 30px;
-  color: var(--cream-100);
+.plan-teaser__horizon {
+  width: 72px;
+  height: 1px;
+  margin-top: 22px;
+  background: var(--gold-500);
+}
+.plan-teaser__copy > p:not(.home-eyebrow) {
+  max-width: 42ch;
+  margin: 18px 0 0;
+  color: var(--cream-50);
   line-height: 1.6;
 }
 .plan-teaser__all {
   display: inline-flex;
-  min-height: 50px;
+  width: 100%;
+  min-height: 48px;
   align-items: center;
-  gap: 16px;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 26px;
   border: 1px solid var(--gold-500);
   border-radius: 4px;
-  padding: 10px 18px;
-  color: var(--cream-50);
-  font-weight: 700;
-  transition: background-color var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out);
-}
-.plan-teaser__all:hover {
+  padding: 12px 18px;
   background: var(--gold-500);
   color: var(--navy-950);
+  font-weight: 700;
+  transition: background-color var(--motion-fast) var(--ease-out), border-color var(--motion-fast) var(--ease-out);
 }
-.plan-teaser__image {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: 38% center;
-  border-radius: 4px;
+.plan-teaser__all:hover {
+  border-color: var(--cream-50);
+  background: var(--cream-50);
 }
-@media (min-width: 900px) {
-  .plan-teaser__layout {
-    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+@media (min-width: 768px) and (max-width: 1023px) {
+  .plan-teaser__photo { height: 420px; }
+  .plan-teaser__all { width: auto; min-width: 240px; }
+}
+@media (min-width: 1024px) {
+  .plan-teaser {
+    height: max(680px, calc(100svh - var(--site-header-height)));
+  }
+  .plan-teaser__photo {
+    position: absolute;
+    inset: 0;
+    height: auto;
+  }
+  .plan-teaser__photo img {
+    object-position: 50% 55%;
+  }
+  .plan-teaser__photo::after {
+    background:
+      linear-gradient(180deg, var(--navy-950) 0, transparent 16%, transparent 86%, var(--navy-950) 100%),
+      linear-gradient(270deg, color-mix(in srgb, var(--navy-950) 90%, transparent) 0%, color-mix(in srgb, var(--navy-950) 88%, transparent) 50%, color-mix(in srgb, var(--navy-950) 40%, transparent) 64%, transparent 74%);
+  }
+  .plan-teaser__copy {
+    position: absolute;
+    inset: auto 0 0 54%;
+    width: auto;
+    margin: 0;
+    padding: 0 var(--gutter) 96px 0;
+  }
+  .plan-teaser h2 {
+    font-size: clamp(4.8rem, 6.6vw, 6.2rem);
+  }
+  .plan-teaser__copy > p:not(.home-eyebrow) {
+    font-size: 1.15rem;
+  }
+  .plan-teaser__all {
+    width: auto;
+    min-width: 240px;
+    min-height: 54px;
   }
 }
 @media (prefers-reduced-motion: reduce) {

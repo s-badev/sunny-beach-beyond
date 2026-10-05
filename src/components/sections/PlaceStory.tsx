@@ -4,6 +4,7 @@ import { useCopy } from '../../i18n/useCopy'
 import { AccentText } from '../ui/AccentText'
 import './PlaceStory.css'
 
+// The Nessebar pause: type only, set in the deep twilight between the coast scene and the night.
 export function PlaceStory() {
   const text = useCopy()
 
