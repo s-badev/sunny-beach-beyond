@@ -1,5 +1,6 @@
-// Focused verification of revision 3's two corrections. Run from the repository root after build-r3.mjs:
-//   node docs/storyboard/tools/verify-r3.mjs   → docs/storyboard/verification-revision-3.json
+// Focused verification of revision 3 (with the 3b corrections). Run from the repository root after build-r3.mjs:
+//   node docs/storyboard/tools/verify-r3.mjs   → docs/storyboard/verification-revision-3b.json
+// (verification-revision-3.json is the unchanged report of commit 34720ad.)
 // General checks (verbatim copy, BayMap geometry, artboard contrast, coast scene, pause → night) run through
 //   SB_INDEX=index-r3.html SB_HOME=home-r3.html SB_REPORT=verification-revision-3-general.json node docs/storyboard/tools/verify.mjs
 // Each check has a status: pass, fail, or blocked (cannot be decided without the owner's aerial reference).
@@ -9,47 +10,71 @@ import path from 'node:path'
 import { pathToFileURL } from 'node:url'
 import sharp from 'sharp'
 import { browser, sleep } from '../../creative-pass/browser.mjs'
-import { destinations, groupLabel, nessebar, handoffSpan } from './build-r3.mjs'
-import { geo } from './build.mjs'
+import { destinations, groupLabel, nessebar, rejectedNessebar, handoffSpan } from './build-r3.mjs'
 
 const repo = process.cwd(), dir = path.join(repo, 'docs/storyboard')
-const report = { date: new Date().toISOString(), inputs: { ownerAttachments: 'not available in this session: panorama screenshot, motion video and aerial Nessebar reference', nessebarGeometry: 'fallback: corrected BayMap coastline pieces (src/components/sections/BayMap.tsx), verbatim' }, checks: [], measurements: {}, samples: {} }
+const report = { date: new Date().toISOString(), inputs: { nessebarReference: 'owner-supplied local aerial reference outside the repository (C:/Users/Administrator/SunnyBeachProjects/nessebar-aerial-reference.jpg.jpg); used only for proportions and coastline structure; never copied, embedded or read by this script', nessebarGeometry: 'original simplified SVG outline (tools/build-r3.mjs, nessebar.peninsula)' }, checks: [], measurements: {}, samples: {} }
 const check = (group, name, status, actual) => { const s = status === true ? 'pass' : status === false ? 'fail' : status; report.checks.push({ group, name, status: s, ...(s === 'pass' ? {} : { actual }) }); if (s !== 'pass') console.error(s.toUpperCase(), name, JSON.stringify(actual)?.slice(0, 500)) }
 const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4 }).reduce((s, v, i) => s + v * [.2126, .7152, .0722][i], 0)
 const ratio = (a, b) => (Math.max(a, b) + .05) / (Math.min(a, b) + .05)
 const round = n => Number(Number(n).toFixed(2))
 const inter = (a, b) => a && b ? Math.max(0, Math.min(a.x + a.w, b.x + b.w) - Math.max(a.x, b.x)) * Math.max(0, Math.min(a.y + a.h, b.y + b.h) - Math.max(a.y, b.y)) : 0
 
-// ---- Nessebar geometry, from the path data (BayMap user units) ----
+// ---- Nessebar: static facts ----
 {
   const home = fs.readFileSync(path.join(dir, 'home-r3.html'), 'utf8')
   const svgTag = home.match(/<svg class="ns-map"[^>]*>/)?.[0] ?? ''
-  check('nessebar', 'geometry is the BayMap peninsula, causeway and shore pieces, verbatim', [nessebar.peninsula, nessebar.north, nessebar.south].every(p => home.includes(p)) && geo.coast.includes(nessebar.peninsula.slice('M270 506'.length)), null)
-  check('nessebar', 'one uniform scale: no preserveAspectRatio="none" (the headline cannot reshape the coastline)', !/preserveAspectRatio="none"/.test(svgTag) && /viewBox="222 470 146 74"/.test(svgTag), svgTag)
-  check('nessebar', 'no raster, Google pixels, labels, roads or POIs in the interlude', !/<image|<img|google|maps\.|<text/i.test(home.slice(home.indexOf('<section class="sb-story'), home.indexOf('</section>', home.indexOf('<section class="sb-story')))), null)
-  // Sample the closed body (north shore 296,506 → tip → south shore → 296,515) from the cubic segments.
-  const cubic = (p0, p1, p2, p3, n = 24) => Array.from({ length: n + 1 }, (_, i) => { const t = i / n, u = 1 - t; return [0, 1].map(k => u * u * u * p0[k] + 3 * u * u * t * p1[k] + 3 * u * t * t * p2[k] + t * t * t * p3[k]) })
-  const north = [...cubic([296, 506], [300, 498], [312, 494], [328, 494]), ...cubic([328, 494], [344, 494], [357, 499], [360, 507])]
-  const south = [...cubic([360, 507], [362, 516], [352, 524], [334, 526]), ...cubic([334, 526], [316, 528], [302, 523], [296, 515])]
-  const body = [...north, ...south], xs = body.map(p => p[0]), ys = body.map(p => p[1])
-  const W = Math.max(...xs) - Math.min(...xs), H = Math.max(...ys) - Math.min(...ys)
-  const causeway = 516 - 506
-  report.measurements['nessebar body'] = { eastWest: round(W), northSouth: round(H), ratio: round(W / H), causewayWidth: causeway, causewayLength: 296 - 270, units: 'BayMap user units', sourcedProportion: 'about 850 × 350 m = 2.43 : 1 (docs/CONTENT.md, Ministry of Tourism / compassmedia.bg)' }
-  check('nessebar', `peninsula longer east–west than north–south (${round(W)} × ${round(H)} = ${round(W / H)} : 1)`, W / H > 1.4, { W, H })
-  check('nessebar', 'western causeway present and narrower than the eastern body', causeway / H < .4, { causeway, H })
-  // Mirror test: south shore reflected about the body's mid-line vs the north shore, at the same x.
-  const mid = (Math.max(...ys) + Math.min(...ys)) / 2
-  const yAt = (pts, x) => { let best = pts[0]; for (const p of pts) if (Math.abs(p[0] - x) < Math.abs(best[0] - x)) best = p; return best[1] }
-  const xsS = Array.from({ length: 21 }, (_, i) => 300 + i * 2.8)
-  const asym = xsS.reduce((s, x) => s + Math.abs((mid - yAt(north, x)) - (yAt(south, x) - mid)), 0) / xsS.length / H
-  report.measurements['nessebar north/south asymmetry'] = { meanDifferenceOfHalfWidths: round(asym * H), relativeToHeight: round(asym) }
-  check('nessebar', `northern and southern shores are not mirror images (mean half-width difference ${round(asym * 100)}% of the body height; needs ≥ 10%)`, asym >= .1 ? 'pass' : 'blocked', { asym })
-  // Ellipse test: radial deviation of the body from the axis-aligned ellipse through its extremes.
-  const cx = (Math.max(...xs) + Math.min(...xs)) / 2, a = W / 2, bb = H / 2
-  const dev = Math.max(...body.filter(p => p[0] > 300).map(([x, y]) => Math.abs(Math.hypot((x - cx) / a, (y - mid) / bb) - 1)))
-  report.measurements['nessebar ellipse fit'] = { maxRadialDeviation: round(dev), note: 'below about 0.15 the body reads as an ellipse/capsule' }
-  check('nessebar', `body is not an ellipse or capsule (max deviation from the fitted ellipse ${round(dev)}; needs ≥ 0.15)`, dev >= .15 ? 'pass' : 'blocked', { dev })
-  check('nessebar', 'south-western harbour projection present', 'blocked', 'the BayMap fallback has no harbour projection; it cannot be added without the aerial reference (no geography from memory)')
+  const storyHtml = home.slice(home.indexOf('<section class="sb-story'), home.indexOf('</section>', home.indexOf('<section class="sb-story')))
+  check('nessebar', 'the drawn outline is the revision-3b geographic path (the rejected rounded outline is gone)', storyHtml.includes(nessebar.peninsula) && !storyHtml.includes(rejectedNessebar), null)
+  check('nessebar', 'one uniform scale: no preserveAspectRatio="none" (the headline cannot reshape the coastline)', !/preserveAspectRatio="none"/.test(svgTag) && svgTag.includes(`viewBox="${nessebar.viewBox.join(' ')}"`), svgTag)
+  check('nessebar', 'no reference pixels, raster images, map labels, roads or POIs in the interlude', !/<image|<img|google|maps\.|<text|data:image/i.test(storyHtml), null)
+  check('nessebar', 'the aerial reference is not in the repository', !fs.readdirSync(dir, { recursive: true }).some(n => /nessebar-aerial/i.test(String(n))), null)
+}
+// Shape analysis of a path sampled in the browser. Same thresholds as revision 3 for elongation, causeway,
+// asymmetry and ellipse; new explicit tests for the harbour lobe and the southern indentation. The rejected
+// rounded outline is analysed as a control, so the tests are shown to discriminate.
+function analyse(pts) {
+  const xs = pts.map(p => p[0]), minX = Math.min(...xs), maxX = Math.max(...xs)
+  const poly = [...pts, pts[0]]
+  const hits = x => { const ys = []; for (let i = 0; i < poly.length - 1; i++) { const [x1, y1] = poly[i], [x2, y2] = poly[i + 1]; if ((x1 <= x && x2 > x) || (x2 <= x && x1 > x)) ys.push(y1 + (x - x1) / (x2 - x1) * (y2 - y1)) } return ys }
+  const cols = Array.from({ length: 300 }, (_, i) => minX + (i + .5) * (maxX - minX) / 300).map(x => { const ys = hits(x); return { x, top: Math.min(...ys), bottom: Math.max(...ys), ext: ys.length ? Math.max(...ys) - Math.min(...ys) : 0 } })
+  const maxExt = Math.max(...cols.map(c => c.ext))
+  const junction = cols.find(c => c.ext >= .35 * maxExt).x
+  const causewayCols = cols.filter(c => c.x < junction && c.x > minX + (junction - minX) * .05).map(c => c.ext).sort((p, q) => p - q)
+  const causeway = causewayCols.length ? causewayCols[Math.floor(causewayCols.length / 2)] : 0
+  const body = pts.filter(p => p[0] >= junction), bx = body.map(p => p[0]), by = body.map(p => p[1])
+  const W = Math.max(...bx) - Math.min(...bx), H = Math.max(...by) - Math.min(...by), top = Math.min(...by), bottom = Math.max(...by)
+  const mid = (top + bottom) / 2, cx = (Math.max(...bx) + Math.min(...bx)) / 2
+  const inner = cols.filter(c => c.x > junction + W * .05 && c.x < junction + W * .95)
+  const asym = inner.reduce((s, c) => s + Math.abs((mid - c.top) - (c.bottom - mid)), 0) / inner.length / H
+  const dev = Math.max(...body.map(([x, y]) => Math.abs(Math.hypot((x - cx) / (W / 2), (y - mid) / (H / 2)) - 1)))
+  const south = inner.filter(c => c.x > cx - W * .1).map(c => c.bottom).sort((p, q) => p - q)
+  const southMedian = south[Math.floor(south.length / 2)]
+  const lowest = body.reduce((m, p) => p[1] > m[1] ? p : m)
+  const lobeDepth = (lowest[1] - southMedian) / H
+  const area = ps => Math.abs(ps.reduce((s, p, i) => { const q = ps[(i + 1) % ps.length]; return s + p[0] * q[1] - q[0] * p[1] }, 0)) / 2
+  const hull = (() => {
+    const ps = [...body].sort((p, q) => p[0] - q[0] || p[1] - q[1]), cr = (o, a2, b2) => (a2[0] - o[0]) * (b2[1] - o[1]) - (a2[1] - o[1]) * (b2[0] - o[0]), lo = [], up = []
+    for (const p of ps) { while (lo.length > 1 && cr(lo.at(-2), lo.at(-1), p) <= 0) lo.pop(); lo.push(p) }
+    for (const p of ps.reverse()) { while (up.length > 1 && cr(up.at(-2), up.at(-1), p) <= 0) up.pop(); up.push(p) }
+    return [...lo.slice(0, -1), ...up.slice(0, -1)]
+  })()
+  const solidity = area(body) / area(hull)
+  const bodyCols = cols.filter(c => c.x >= junction).map(c => c.ext).sort((p, q) => p - q)
+  const medianWidth = bodyCols[Math.floor(bodyCols.length / 2)]
+  return { W: round(W), H: round(H), bboxRatio: round(W / H), medianWidth: round(medianWidth), ratio: round(W / medianWidth), causeway: round(causeway), causewayRatio: round(causeway / H), asym: round(asym), ellipseDeviation: round(dev), lobe: { x: round(lowest[0]), inWesternHalf: lowest[0] < cx, depthBelowSouthShore: round(lobeDepth) }, solidity: round(solidity), eastTip: round(Math.max(...bx)) }
+}
+const identity = (g, record) => {
+  const tests = [
+    [`main body longer east–west than north–south (length ${g.W} / median cross-section ${g.medianWidth} = ${g.ratio} : 1; needs > 1.4; bounding box incl. the harbour lobe ${g.bboxRatio} : 1)`, g.ratio > 1.4],
+    [`western causeway narrower than the body (${g.causewayRatio} of the body height; needs < 0.4)`, g.causeway > 0 && g.causewayRatio < .4],
+    [`northern and southern shores visibly asymmetric (mean half-width difference ${Math.round(g.asym * 100)}% of the height; needs ≥ 10%)`, g.asym >= .1],
+    [`not an ellipse or capsule (max deviation from the fitted ellipse ${g.ellipseDeviation}; needs ≥ 0.15)`, g.ellipseDeviation >= .15],
+    [`south-western harbour projection (lowest point in the western half, ${Math.round(g.lobe.depthBelowSouthShore * 100)}% of the height below the south shore; needs ≥ 20%)`, g.lobe.inWesternHalf && g.lobe.depthBelowSouthShore >= .2],
+    [`principal southern indentation (solidity ${g.solidity}: area / convex hull; needs ≤ 0.92)`, g.solidity <= .92],
+  ]
+  if (record) for (const [name, pass] of tests) check('nessebar', name, pass, g)
+  return tests.map(([, pass]) => pass)
 }
 
 // ---- Live pages ----
@@ -103,6 +128,39 @@ async function seaFraction(centre, radius) {
 }
 try {
   report.browser = (await b.send('Browser.getVersion')).product
+  {
+    await b.send('Page.navigate', { url: 'about:blank' }); await sleep(100)
+    const sample = d => b.evaluate(`(() => { const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg'), p = document.createElementNS(ns, 'path'); p.setAttribute('d', ${JSON.stringify(d)}); svg.append(p); document.body.append(svg); const L = p.getTotalLength(), out = []; for (let i = 0; i <= 2400; i++) { const q = p.getPointAtLength(L * i / 2400); out.push([q.x, q.y]) } svg.remove(); return out })()`)
+    const g = analyse(await sample(nessebar.peninsula)), old = analyse(await sample(rejectedNessebar))
+    report.measurements['nessebar outline (revision 3b)'] = { ...g, units: 'SVG user units of the outline', sourcedProportion: 'about 850 × 350 m = 2.43 : 1 (docs/CONTENT.md)' }
+    report.measurements['rejected rounded outline (control)'] = old
+    identity(g, true)
+    const control = identity(old, false)
+    check('nessebar', `control: the rejected rounded outline fails the identity tests (${control.filter(x => !x).length} of 6 fail), so the tests discriminate`, !control[2] && !control[3] && !control[4] && !control[5], { old, control })
+  }
+  // Load entrance, timed: the real CSS animation sampled through the Animation API.
+  {
+    await open(path.join(dir, 'home-r3.html'), 1440, 900, 'en')
+    const timing = await b.evaluate("(() => { const a = document.getAnimations().find(x => x.animationName === 'cp-open'); return a ? { end: a.effect.getComputedTiming().endTime, duration: a.effect.getComputedTiming().duration } : null })()")
+    const samples = []
+    for (const t of [0, 100, 212, 300, 425, 637, 850]) {
+      samples.push(await b.evaluate(`(() => { const a = document.getAnimations().find(x => x.animationName === 'cp-open'); a.pause(); a.currentTime = ${t}; const q = s => document.querySelector(s), m = q('.cp-hero .sb-hero__media'), r = m.getBoundingClientRect(), clip = getComputedStyle(m).clipPath.match(/[0-9.]+/g).map(Number), img = [...document.querySelectorAll('.cp-hero .sb-hero__img')].find(i => i.offsetWidth);
+        const band = r.height * (1 - (clip[0] + clip[2]) / 100); return { t: ${t}, o: Number(getComputedStyle(q('.sb-root')).getPropertyValue('--o')), visiblePanorama: Math.round(band), imageLoaded: !!(img && img.complete && img.naturalWidth), shade: Number(getComputedStyle(q('.cp-hero .sb-hero__shade')).opacity).toFixed(2), heading: (q('.sb-hero__line:first-child > span').getBoundingClientRect().top - q('.sb-hero__line:first-child').getBoundingClientRect().top).toFixed(1), body: getComputedStyle(q('.sb-hero__body')).opacity, actions: getComputedStyle(q('.sb-hero__actions')).opacity, compass: Number(getComputedStyle(q('.cp-group')).opacity).toFixed(2) } })()`))
+    }
+    await b.evaluate("document.getAnimations().find(x => x.animationName === 'cp-open').finish()")
+    report.samples['load entrance (timed)'] = samples
+    check('motion', `load entrance is a ${timing?.duration} ms time-based animation that settles at ${timing?.end} ms`, timing && timing.end === 850, timing)
+    check('motion', `panorama exists from the first frame (t = 0: ${samples[0].visiblePanorama} px of photograph visible, image loaded)`, samples[0].imageLoaded && samples[0].visiblePanorama > 150, samples[0])
+    check('motion', 'hero text appears during the entrance and is complete at 850 ms', samples.at(-1).o === 1 && samples.at(-1).body === '1' && samples.at(-1).actions === '1' && Math.abs(Number(samples.at(-1).heading)) < .5 && samples.some(x => x.t < 850 && Number(x.body) > 0), samples)
+    // Scroll is available immediately: scroll during the opening and read the handoff progress.
+    await b.send('Page.navigate', { url: 'about:blank' }); await sleep(50)
+    await b.send('Page.navigate', { url: pathToFileURL(path.join(dir, 'home-r3.html')).href })
+    await b.wait("document.getAnimations().some(x => x.animationName === 'cp-open')", 5000)
+    const early = await b.evaluate("(() => { const a = document.getAnimations().find(x => x.animationName === 'cp-open'); const t = a ? a.currentTime : null; scrollTo({ top: 150, behavior: 'instant' }); return new Promise(r => requestAnimationFrame(() => r({ openingTime: t, scrollY, h: Number(getComputedStyle(document.querySelector('.sb-root')).getPropertyValue('--h')), heroTop: Math.round(document.querySelector('.cp-hero').getBoundingClientRect().top) }))) })()")
+    report.samples['scroll during the opening'] = early
+    check('motion', `scrolling is available immediately (scrolled to ${early.scrollY} px while the opening was at ${Math.round(early.openingTime)} ms); the hero moves with the page (no pin)`, early.scrollY === 150 && early.openingTime !== null && early.openingTime < 850 && early.h > 0 && early.heroTop === 68 - 150, early)
+  }
+
   for (const [w, h, kind, lang] of [[1440, 900, 'd', 'en'], [1440, 900, 'd', 'bg'], [390, 844, 'm', 'en'], [390, 844, 'm', 'bg'], [768, 1024, 'm', 'bg'], [1920, 1080, 'd', 'bg']]) {
     const tag = `${w} ${lang.toUpperCase()}`, spot = w === 768 || w === 1920
     await open(path.join(dir, 'home-r3.html'), w, h, lang)
@@ -112,7 +170,8 @@ try {
     const sea = await seaFraction(centre, c.w * .42)
     report.measurements[`${tag} sea under the dial`] = round(sea)
     if (kind === 'd') check('compass', `${tag}: dial predominantly over the sea (${Math.round(sea * 100)}% sea pixels under the dial)`, sea >= .7, sea)
-    else report.measurements[`${tag} placement note`] = 'portrait crop: only a narrow sea wedge; group biased right and down within the label constraints (see storyboard)'
+    else if (w === 390) check('compass', `${tag}: with crop A the dial sits predominantly over water (${Math.round(sea * 100)}% sea pixels under the dial; needs ≥ 50%)`, sea >= .5, sea)
+    else report.measurements[`${tag} placement note`] = 'tablet uses the mobile composition; spot check only'
     if (kind === 'd') check('compass', `${tag}: group on the right (centre at ${Math.round(centre[0] / w * 100)}% of the width), heading on the left`, centre[0] / w >= .7, centre[0] / w)
     const L = s0.labels, ring = l => ({ x: l.r.x - 6, y: l.r.y - 6, w: l.r.w + 12, h: l.r.h + 12 })
     const rightGap = w - Math.max(...L.map(l => l.r.x + l.r.w))
@@ -197,9 +256,9 @@ try {
 
     // Nessebar interlude, live.
     await open(path.join(dir, 'home-r3.html'), w, h, lang)
-    const ns = await b.evaluate(`(() => { const s = document.querySelector('.sb-story'); s.scrollIntoView({ block: 'start', behavior: 'instant' }); const svg = s.querySelector('.ns-map'), r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal, title = s.querySelector('.ns-title').getBoundingClientRect(), body = s.querySelector('.sb-story__body').getBoundingClientRect();
-      const k = r.width / vb.width, X = x => r.left + (x - vb.x) * k, Y = y => r.top + (y - vb.y) * k;
-      return { aspect: r.width / r.height, vbAspect: vb.width / vb.height, tipX: X(362), bodyLeft: X(296), bodyBox: { x: X(296), y: Y(494), w: 66 * k, h: 34 * k }, causewayLenPx: 26 * k, title: { x: title.left, y: title.top, w: title.width, h: title.height }, body: { x: body.left, y: body.top, w: body.width, h: body.height }, vw: innerWidth, overflow: document.documentElement.scrollWidth - innerWidth } })()`)
+    const ns = await b.evaluate(`(() => { const s = document.querySelector('.sb-story'); s.scrollIntoView({ block: 'start', behavior: 'instant' }); const svg = s.querySelector('.ns-map'), r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal, title = (() => { const rg = document.createRange(); rg.selectNodeContents(s.querySelector('.ns-title')); return rg.getBoundingClientRect() })(), body = s.querySelector('.sb-story__body').getBoundingClientRect();
+      const k = r.width / vb.width, X = x => r.left + (x - vb.x) * k, Y = y => r.top + (y - vb.y) * k, coast = svg.querySelector('.ns-coast').getBBox(); // body starts at the causeway junction, x = 412
+      return { aspect: r.width / r.height, vbAspect: vb.width / vb.height, tipX: X(coast.x + coast.width), bodyLeft: X(412), bodyBox: { x: X(412), y: Y(coast.y), w: (coast.x + coast.width - 412) * k, h: coast.height * k }, causewayLenPx: (412 - Math.max(vb.x, 200)) * k, title: { x: title.left, y: title.top, w: title.width, h: title.height }, body: { x: body.left, y: body.top, w: body.width, h: body.height }, vw: innerWidth, overflow: document.documentElement.scrollWidth - innerWidth } })()`)
     report.measurements[`${tag} nessebar drawing`] = { bodyWidthPx: Math.round(ns.bodyBox.w), bodyHeightPx: Math.round(ns.bodyBox.h), causewayLengthPx: Math.round(ns.causewayLenPx), eastTipFromEdge: Math.round(ns.vw - ns.tipX) }
     check('nessebar', `${tag}: drawn at the viewBox's own proportions (no distortion)`, Math.abs(ns.aspect - ns.vbAspect) / ns.vbAspect < .01, ns)
     check('nessebar', `${tag}: eastern tip inside the viewport (${Math.round(ns.vw - ns.tipX)} px from the edge); no horizontal overflow`, ns.tipX < ns.vw - 4 && ns.overflow <= 0, ns)
@@ -211,7 +270,7 @@ try {
   b.close()
   const by = s => report.checks.filter(c => c.status === s).length
   report.summary = { pass: by('pass'), fail: by('fail'), blocked: by('blocked'), total: report.checks.length }
-  fs.writeFileSync(path.join(dir, 'verification-revision-3.json'), JSON.stringify(report, null, 1) + '\n')
+  fs.writeFileSync(path.join(dir, 'verification-revision-3b.json'), JSON.stringify(report, null, 1) + '\n')
   console.log(JSON.stringify(report.summary))
 }
 if (report.checks.some(c => c.status === 'fail')) process.exitCode = 1

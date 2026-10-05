@@ -49,6 +49,14 @@
 .cp-hero .sb-hero__media { clip-path: inset(calc(23% * (1 - var(--band))) 0 calc(51% * (1 - var(--band))) 0); }
 @container sb (max-width: 1023px) { .cp-hero .sb-hero__media { clip-path: inset(calc(3% * (1 - var(--band))) 0 calc(71% * (1 - var(--band))) 0); } }
 .sb-root .cp-hero .sb-hero__img { scale: calc(1.06 - .06 * var(--band)); animation: none; }
+/* Revision 3b, mobile crop A (selected): the existing portrait photograph, presented at 1.6× and anchored
+   to its lower-right corner, so the sea fills the right half behind the compass while the hotel row and
+   the umbrella beach stay on the left and top. Prototype presentation only: same file, no edit, no new image.
+   Crop B (comparison artboard only): 1.45× — more city, less sea. */
+@container sb (max-width: 1023px) {
+  .sb-root .cp-hero .sb-hero__img.sb-only-m { object-position: 100% 100%; transform: scale(1.6); transform-origin: 100% 100%; }
+  .sb-root.crop-b .cp-hero .sb-hero__img.sb-only-m { transform: scale(1.45); }
+}
 /* The shade leads the copy: full by o = 0.35 (≈ 300 ms), before the second line is legible. */
 .cp-hero .sb-hero__shade { opacity: calc(.35 + .65 * clamp(0, var(--o) / .35, 1)); }
 .cp-hero .sb-hero__eyebrow { opacity: var(--o-eyebrow); }
@@ -204,6 +212,8 @@
 .ns-title > span > span { display: block; }
 .ns-story .sb-story__body p { max-width: 36ch; margin: 26px 0 0; font-size: 1.05rem; line-height: 1.6; }
 .ns-no-title .ns-title { visibility: hidden; }
+/* Shape review: every text element of the interlude hidden. */
+.ns-shape-only .sb-story :is(.sb-eyebrow, .ns-title, .sb-story__body) { visibility: hidden; }
 @container sb (max-width: 1023px) {
   /* Mobile: the full outline across the width, headline above its western part. */
   .ns-figure { display: flex; flex-direction: column-reverse; }
@@ -217,9 +227,9 @@
   .ns-map { width: 100%; }
   /* The headline is placed on the drawing's western part (mainland shore and causeway), measured in the
      drawing's own coordinates: x 222–296 is the western 51% of the frame. */
-  /* Vertically centred on the causeway (55% of the frame height); the lines end before the body starts
-     (x = 296 of 222–368, i.e. 51% of the drawing's width). */
-  .sb-story .ns-title { position: absolute; left: 0; top: calc(40px + (100% - 40px) * .55); translate: 0 -50%; margin: 0; font-size: clamp(4rem, 5.6cqw, 5.4rem); white-space: nowrap; }
+  /* Vertically centred on the causeway (y ≈ 224 of 60–520, i.e. 36% of the drawing's height); the lines
+     cross the causeway and only the western end of the body (which starts at x = 412 of 140–950). */
+  .sb-story .ns-title { position: absolute; left: 0; top: calc(40px + (100% - 40px) * .357); translate: 0 -50%; margin: 0; font-size: clamp(4rem, 5.6cqw, 5.4rem); white-space: nowrap; }
   .ns-story .sb-story__body { padding-right: var(--gutter); }
   .ns-story .sb-story__body p { margin-top: 0; font-size: 1.2rem; }
 }
