@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-06)
 
+## Latest task: Discover desktop photo reach — 2026-10-06
+
+- From clean `822da63`, widened only the desktop Discover intro photo field to a resolution-capped 820 px and moved its navy blend toward the copy. The image still reaches the right edge; header, text, image source/semantics, layout height, view controls, 390/768 composition and all other pages remain unchanged.
+- In DPR 2 production preview, the first measured photo pixels at mid-intro moved from x=870 to 774 (EN 1440) and x=1342 to 1122 (EN 1920); BG moved 882→804 and 1352→1122. The 1672×941 variant yields 1.14–1.21 source pixels per physical pixel at 1440 and 1.02 at 1920. The [focused report and inspected captures](baseline.md#discover-desktop-photo-reach---2026-10-06) document the crop, >=4.93:1 conservative text contrast, 3 px focus outlines, stable first-screen controls and zero overflow in BG/EN at 390/768/1440/1920.
+- Build, lint and working/staged diff checks: exit 0. The source limits further enlargement; physical displays, other browsers, zoom, screen-reader speech, field delivery and image rights remain unverified. One local commit; no push or deployment.
+
 ## Latest task: Discover introductory photo integration — 2026-10-06
 
 - From clean `104925b` on `redesign-phase3`, the existing Discover hero `<img>` moved beneath the intro content. Scoped CSS places it at the right edge with a navy blend on desktop, and fades a 200 px mobile/tablet photo field to solid navy before the text. The old frame/border is removed. Image source, responsive markup, alt, copy, controls and other Discover sections are unchanged.

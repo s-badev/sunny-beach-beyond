@@ -1,0 +1,711 @@
+{
+  "phase": "after",
+  "date": "2026-10-06",
+  "profile": "Chrome headless, DPR 2, 390/768/1440/1920 CSS px, cache disabled, no throttling",
+  "rows": [
+    {
+      "lang": "bg",
+      "width": 390,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 454.15625,
+        "bottom": 523.15625
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 20,
+        "y": 255,
+        "width": 350,
+        "height": 48.15625,
+        "bottom": 303.15625
+      },
+      "search": {
+        "x": 20,
+        "y": 379.15625,
+        "width": 350,
+        "height": 52,
+        "bottom": 431.15625
+      },
+      "views": {
+        "x": 20,
+        "y": 599.15625,
+        "width": 350,
+        "height": 136,
+        "bottom": 735.15625
+      },
+      "results": {
+        "x": 20,
+        "y": 785.15625,
+        "width": 350,
+        "height": 1697.28125,
+        "bottom": 2482.4375
+      },
+      "src": "hero-desktop-960-ClT_T2M6.webp",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 36,
+          "right": 291.484375
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 20,
+          "right": 107.65625
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 20,
+          "right": 191
+        }
+      },
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      },
+      "photoReach": {
+        "0.4": null,
+        "0.55": null,
+        "0.7": null
+      },
+      "sourcePixelsPerPhysicalPixel": 1.23
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 454.15625,
+        "bottom": 523.15625
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 20,
+        "y": 255,
+        "width": 350,
+        "height": 48.15625,
+        "bottom": 303.15625
+      },
+      "search": {
+        "x": 20,
+        "y": 379.15625,
+        "width": 350,
+        "height": 52,
+        "bottom": 431.15625
+      },
+      "views": {
+        "x": 20,
+        "y": 599.15625,
+        "width": 350,
+        "height": 136,
+        "bottom": 735.15625
+      },
+      "results": {
+        "x": 20,
+        "y": 785.15625,
+        "width": 350,
+        "height": 1721.28125,
+        "bottom": 2506.4375
+      },
+      "src": "hero-desktop-960-ClT_T2M6.webp",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 36,
+          "right": 286.859375
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 20,
+          "right": 122.375
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 20,
+          "right": 191
+        }
+      },
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      },
+      "photoReach": {
+        "0.4": null,
+        "0.55": null,
+        "0.7": null
+      },
+      "sourcePixelsPerPhysicalPixel": 1.23
+    },
+    {
+      "lang": "bg",
+      "width": 768,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 472.296875,
+        "bottom": 541.296875
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 30.71875,
+        "y": 255,
+        "width": 691.546875,
+        "height": 47.109375,
+        "bottom": 302.109375
+      },
+      "search": {
+        "x": 30.71875,
+        "y": 393.296875,
+        "width": 620,
+        "height": 56,
+        "bottom": 449.296875
+      },
+      "views": {
+        "x": 30.71875,
+        "y": 625.296875,
+        "width": 691.546875,
+        "height": 76,
+        "bottom": 701.296875
+      },
+      "results": {
+        "x": 30.71875,
+        "y": 757.296875,
+        "width": 691.546875,
+        "height": 2497.609375,
+        "bottom": 3254.90625
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 82.71875,
+          "right": 523.328125
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 30.71875,
+          "right": 118.375
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 30.71875,
+          "right": 196.09375
+        }
+      },
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      },
+      "photoReach": {
+        "0.4": null,
+        "0.55": null,
+        "0.7": null
+      },
+      "sourcePixelsPerPhysicalPixel": 1.11
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 446.703125,
+        "bottom": 515.703125
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 30.71875,
+        "y": 255,
+        "width": 691.546875,
+        "height": 47.109375,
+        "bottom": 302.109375
+      },
+      "search": {
+        "x": 30.71875,
+        "y": 367.703125,
+        "width": 620,
+        "height": 56,
+        "bottom": 423.703125
+      },
+      "views": {
+        "x": 30.71875,
+        "y": 599.703125,
+        "width": 691.546875,
+        "height": 76,
+        "bottom": 675.703125
+      },
+      "results": {
+        "x": 30.71875,
+        "y": 731.703125,
+        "width": 691.546875,
+        "height": 2497.609375,
+        "bottom": 3229.3125
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 82.71875,
+          "right": 517.625
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 30.71875,
+          "right": 133.09375
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 30.71875,
+          "right": 196.09375
+        }
+      },
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      },
+      "photoReach": {
+        "0.4": null,
+        "0.55": null,
+        "0.7": null
+      },
+      "sourcePixelsPerPhysicalPixel": 1.11
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 1425,
+        "height": 413.265625,
+        "bottom": 482.265625
+      },
+      "photo": {
+        "x": 733.8125,
+        "y": 69,
+        "width": 691.1875,
+        "height": 413.265625,
+        "bottom": 482.265625
+      },
+      "heading": {
+        "x": 72.5,
+        "y": 145,
+        "width": 712,
+        "height": 82.078125,
+        "bottom": 227.078125
+      },
+      "search": {
+        "x": 72.5,
+        "y": 318.265625,
+        "width": 620,
+        "height": 56,
+        "bottom": 374.265625
+      },
+      "views": {
+        "x": 72.5,
+        "y": 570.265625,
+        "width": 1280,
+        "height": 84,
+        "bottom": 654.265625
+      },
+      "results": {
+        "x": 72.5,
+        "y": 714.265625,
+        "width": 1280,
+        "height": 1874.640625,
+        "bottom": 2588.90625
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 124.5,
+          "right": 565.109375
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 72.5,
+          "right": 160.15625
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 72.5,
+          "right": 385
+        }
+      },
+      "contrast": {
+        "eyebrow": 4.99,
+        "heading": 11.31,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 11.17
+      },
+      "photoReach": {
+        "0.4": 868,
+        "0.55": 804,
+        "0.7": 764
+      },
+      "sourcePixelsPerPhysicalPixel": 1.14
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 1425,
+        "height": 387.671875,
+        "bottom": 456.671875
+      },
+      "photo": {
+        "x": 733.8125,
+        "y": 69,
+        "width": 691.1875,
+        "height": 387.671875,
+        "bottom": 456.671875
+      },
+      "heading": {
+        "x": 72.5,
+        "y": 145,
+        "width": 712,
+        "height": 82.078125,
+        "bottom": 227.078125
+      },
+      "search": {
+        "x": 72.5,
+        "y": 292.671875,
+        "width": 620,
+        "height": 56,
+        "bottom": 348.671875
+      },
+      "views": {
+        "x": 72.5,
+        "y": 544.671875,
+        "width": 1280,
+        "height": 84,
+        "bottom": 628.671875
+      },
+      "results": {
+        "x": 72.5,
+        "y": 688.671875,
+        "width": 1280,
+        "height": 1874.640625,
+        "bottom": 2563.3125
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 124.5,
+          "right": 559.40625
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 72.5,
+          "right": 174.875
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 72.5,
+          "right": 385
+        }
+      },
+      "contrast": {
+        "eyebrow": 4.93,
+        "heading": 11.39,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 11.19
+      },
+      "photoReach": {
+        "0.4": 842,
+        "0.55": 774,
+        "0.7": 756
+      },
+      "sourcePixelsPerPhysicalPixel": 1.21
+    },
+    {
+      "lang": "bg",
+      "width": 1920,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 1905,
+        "height": 425.421875,
+        "bottom": 494.421875
+      },
+      "photo": {
+        "x": 1085,
+        "y": 69,
+        "width": 820,
+        "height": 425.421875,
+        "bottom": 494.421875
+      },
+      "heading": {
+        "x": 312.5,
+        "y": 145,
+        "width": 712,
+        "height": 94.234375,
+        "bottom": 239.234375
+      },
+      "search": {
+        "x": 312.5,
+        "y": 330.421875,
+        "width": 620,
+        "height": 56,
+        "bottom": 386.421875
+      },
+      "views": {
+        "x": 312.5,
+        "y": 582.421875,
+        "width": 1280,
+        "height": 84,
+        "bottom": 666.421875
+      },
+      "results": {
+        "x": 312.5,
+        "y": 726.421875,
+        "width": 1280,
+        "height": 1874.640625,
+        "bottom": 2601.0625
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 364.5,
+          "right": 805.109375
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 312.5,
+          "right": 400.15625
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 312.5,
+          "right": 625
+        }
+      },
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      },
+      "photoReach": {
+        "0.4": 1150,
+        "0.55": 1122,
+        "0.7": 1124
+      },
+      "sourcePixelsPerPhysicalPixel": 1.02
+    },
+    {
+      "lang": "en",
+      "width": 1920,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 1905,
+        "height": 399.828125,
+        "bottom": 468.828125
+      },
+      "photo": {
+        "x": 1085,
+        "y": 69,
+        "width": 820,
+        "height": 399.828125,
+        "bottom": 468.828125
+      },
+      "heading": {
+        "x": 312.5,
+        "y": 145,
+        "width": 712,
+        "height": 94.234375,
+        "bottom": 239.234375
+      },
+      "search": {
+        "x": 312.5,
+        "y": 304.828125,
+        "width": 620,
+        "height": 56,
+        "bottom": 360.828125
+      },
+      "views": {
+        "x": 312.5,
+        "y": 556.828125,
+        "width": 1280,
+        "height": 84,
+        "bottom": 640.828125
+      },
+      "results": {
+        "x": 312.5,
+        "y": 700.828125,
+        "width": 1280,
+        "height": 1874.640625,
+        "bottom": 2575.46875
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "fit": "cover",
+      "navy": "rgb(8, 42, 60)",
+      "overflow": 0,
+      "text": {},
+      "focus": {
+        "search": {
+          "visible": true,
+          "outline": 3,
+          "left": 364.5,
+          "right": 799.40625
+        },
+        "example": {
+          "visible": true,
+          "outline": 3,
+          "left": 312.5,
+          "right": 414.875
+        },
+        "view": {
+          "visible": true,
+          "outline": 3,
+          "left": 312.5,
+          "right": 625
+        }
+      },
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "accent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      },
+      "photoReach": {
+        "0.4": 1140,
+        "0.55": 1122,
+        "0.7": 1128
+      },
+      "sourcePixelsPerPhysicalPixel": 1.02
+    }
+  ]
+}
