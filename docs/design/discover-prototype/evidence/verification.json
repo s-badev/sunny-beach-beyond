@@ -1,0 +1,5512 @@
+{
+  "date": "2026-10-06T16:38:29.234Z",
+  "browser": "Chrome/154.0.8037.98",
+  "note": "Static prototype checks only; frames are the evidence.",
+  "checks": [
+    {
+      "name": "areas-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "areas-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-1440 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "beaches-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "beaches-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-1440 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "places-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "places-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-1440 all records shown",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "night-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "night-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-1440 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "nav-text-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-text-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-1440 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "nav-photo-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-photo-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-1440 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "detail-area-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-area-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "area-nessebar-bg-1440 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-beach-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-beach-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beach-nessebar-bg-1440 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-night-bg-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-night-bg-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-bg-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-bg-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-bg-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-cocktails-bg-1440 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "areas-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "areas-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "beaches-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "beaches-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "places-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "places-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440 all records shown",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "night-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "night-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "nav-text-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-text-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-1440 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "nav-photo-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-photo-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-1440 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "detail-area-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-area-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "area-nessebar-en-1440 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-beach-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-beach-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beach-nessebar-en-1440 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-night-en-1440 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-night-en-1440 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-en-1440 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-en-1440 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-en-1440 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-cocktails-en-1440 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "areas-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "areas-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-bg-390 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "beaches-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "beaches-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-bg-390 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "places-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "places-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-bg-390 all records shown",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "night-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "night-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-bg-390 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "nav-text-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-text-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-bg-390 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "nav-photo-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-photo-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-bg-390 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "detail-area-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-area-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "area-nessebar-bg-390 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-beach-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-beach-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beach-nessebar-bg-390 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-night-bg-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-night-bg-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-bg-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-bg-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-bg-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-cocktails-bg-390 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "areas-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "areas-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "beaches-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "beaches-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "places-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "places-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390 all records shown",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "night-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "night-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "nav-text-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-text-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-text-en-390 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "nav-photo-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "nav-photo-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "nav-photo-en-390 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "detail-area-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-area-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "area-nessebar-en-390 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-beach-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-beach-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beach-nessebar-en-390 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "detail-night-en-390 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-night-en-390 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-en-390 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-en-390 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-en-390 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-cocktails-en-390 Escape closes",
+      "pass": true
+    },
+    {
+      "name": "areas-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "areas-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-1440-dpr1 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "beaches-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "beaches-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-1440-dpr1 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "places-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "places-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-1440-dpr1 all records shown",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "night-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "night-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-1440-dpr1 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "detail-area-nessebar-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-area-nessebar-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-nessebar-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-nessebar-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-nessebar-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-night-cocktails-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-1440-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-beach-nessebar-en-1440-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-1440-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-1440-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-1440-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "areas-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "areas-en-390-dpr1 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "beaches-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "beaches-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "beaches-en-390-dpr1 all records shown",
+      "pass": true,
+      "detail": 6
+    },
+    {
+      "name": "places-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "places-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "places-en-390-dpr1 all records shown",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "night-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "night-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "night-en-390-dpr1 all records shown",
+      "pass": true,
+      "detail": 4
+    },
+    {
+      "name": "detail-area-nessebar-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-area-nessebar-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-nessebar-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-nessebar-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-area-nessebar-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-night-cocktails-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-night-cocktails-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-390-dpr1 no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "detail-beach-nessebar-en-390-dpr1 images load",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-390-dpr1 text >= 12px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-390-dpr1 controls >= 44px",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "detail-beach-nessebar-en-390-dpr1 no clipped text",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "prototype dialog returns focus to its trigger",
+      "pass": true
+    },
+    {
+      "name": "keyboard focus visible",
+      "pass": true,
+      "detail": {
+        "visible": true,
+        "style": "solid",
+        "width": "3px"
+      }
+    }
+  ],
+  "photos": [
+    {
+      "key": "areas-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-sunny-beach",
+      "role": "area",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        560,
+        420
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.07
+    },
+    {
+      "key": "areas-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "area",
+      "variant": "coast-nessebar-1500.webp",
+      "variantSize": [
+        1500,
+        643
+      ],
+      "displayed": [
+        560,
+        240
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.34
+    },
+    {
+      "key": "areas-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-sveti-vlas",
+      "role": "area",
+      "variant": "coast-marina-1300.webp",
+      "variantSize": [
+        1300,
+        732
+      ],
+      "displayed": [
+        560,
+        315
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "areas-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-elenite",
+      "role": "area",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        560,
+        283
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.07
+    },
+    {
+      "key": "beaches-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-1672.webp",
+      "variantSize": [
+        1672,
+        941
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 0.9
+    },
+    {
+      "key": "beaches-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        0.76,
+        1
+      ],
+      "sourcePerPhysical": 1.24
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-simple-food",
+      "role": "list",
+      "variant": "place-central-budget-food-window-308da5625d3e-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.78
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-north",
+      "role": "list",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 1.94
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-central",
+      "role": "list",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 2.25
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-nessebar",
+      "role": "list",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.64,
+        1
+      ],
+      "sourcePerPhysical": 1.25
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-pier",
+      "role": "list",
+      "variant": "place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.78
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-marina",
+      "role": "list",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 1.64
+    },
+    {
+      "key": "places-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-elenite",
+      "role": "list",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 1.78
+    },
+    {
+      "key": "night-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-clubs",
+      "role": "night",
+      "variant": "evening-night-clubs-f648955f9ed8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "night-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-late-food",
+      "role": "night",
+      "variant": "evening-late-night-food-c4cc0bd44067-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "night-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "night",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "night-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-live-music",
+      "role": "night",
+      "variant": "evening-live-music-f67f0a122ae9-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "nav-text-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-1672.webp",
+      "variantSize": [
+        1672,
+        941
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 0.9
+    },
+    {
+      "key": "nav-text-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        0.76,
+        1
+      ],
+      "sourcePerPhysical": 1.24
+    },
+    {
+      "key": "nav-photo-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-1672.webp",
+      "variantSize": [
+        1672,
+        941
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 0.9
+    },
+    {
+      "key": "nav-photo-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        0.76,
+        1
+      ],
+      "sourcePerPhysical": 1.24
+    },
+    {
+      "key": "detail-area-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "areadetail",
+      "variant": "coast-nessebar-1500.webp",
+      "variantSize": [
+        1500,
+        643
+      ],
+      "displayed": [
+        750,
+        322
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "detail-beach-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "detail",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        605,
+        403
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 0.99
+    },
+    {
+      "key": "detail-night-bg-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "detail",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-1280.webp",
+      "variantSize": [
+        1280,
+        853
+      ],
+      "displayed": [
+        620,
+        413
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.03
+    },
+    {
+      "key": "areas-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-sunny-beach",
+      "role": "area",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        560,
+        420
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.07
+    },
+    {
+      "key": "areas-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "area",
+      "variant": "coast-nessebar-1500.webp",
+      "variantSize": [
+        1500,
+        643
+      ],
+      "displayed": [
+        560,
+        240
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.34
+    },
+    {
+      "key": "areas-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-sveti-vlas",
+      "role": "area",
+      "variant": "coast-marina-1300.webp",
+      "variantSize": [
+        1300,
+        732
+      ],
+      "displayed": [
+        560,
+        315
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "areas-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-elenite",
+      "role": "area",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        560,
+        283
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.07
+    },
+    {
+      "key": "beaches-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-1672.webp",
+      "variantSize": [
+        1672,
+        941
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 0.9
+    },
+    {
+      "key": "beaches-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        0.76,
+        1
+      ],
+      "sourcePerPhysical": 1.24
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-simple-food",
+      "role": "list",
+      "variant": "place-central-budget-food-window-308da5625d3e-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.78
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-north",
+      "role": "list",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 1.94
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-central",
+      "role": "list",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 2.25
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-nessebar",
+      "role": "list",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.64,
+        1
+      ],
+      "sourcePerPhysical": 1.25
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-pier",
+      "role": "list",
+      "variant": "place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.78
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-marina",
+      "role": "list",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 1.64
+    },
+    {
+      "key": "places-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "place-elenite",
+      "role": "list",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 1.78
+    },
+    {
+      "key": "night-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-clubs",
+      "role": "night",
+      "variant": "evening-night-clubs-f648955f9ed8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "night-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-late-food",
+      "role": "night",
+      "variant": "evening-late-night-food-c4cc0bd44067-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "night-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "night",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "night-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-live-music",
+      "role": "night",
+      "variant": "evening-live-music-f67f0a122ae9-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.16
+    },
+    {
+      "key": "nav-text-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-1672.webp",
+      "variantSize": [
+        1672,
+        941
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 0.9
+    },
+    {
+      "key": "nav-text-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-text-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        0.76,
+        1
+      ],
+      "sourcePerPhysical": 1.24
+    },
+    {
+      "key": "nav-photo-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-1672.webp",
+      "variantSize": [
+        1672,
+        941
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 0.9
+    },
+    {
+      "key": "nav-photo-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-1200.webp",
+      "variantSize": [
+        1200,
+        900
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "nav-photo-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        0.76,
+        1
+      ],
+      "sourcePerPhysical": 1.24
+    },
+    {
+      "key": "detail-area-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "areadetail",
+      "variant": "coast-nessebar-1500.webp",
+      "variantSize": [
+        1500,
+        643
+      ],
+      "displayed": [
+        750,
+        322
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "detail-beach-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "detail",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        620,
+        413
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 0.97
+    },
+    {
+      "key": "detail-night-en-1440",
+      "width": 1440,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "detail",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-1280.webp",
+      "variantSize": [
+        1280,
+        853
+      ],
+      "displayed": [
+        620,
+        413
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.03
+    },
+    {
+      "key": "areas-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-sunny-beach",
+      "role": "area",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        263
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "areas-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "area",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        350,
+        150
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "areas-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-sveti-vlas",
+      "role": "area",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "areas-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-elenite",
+      "role": "area",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        177
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.23
+    },
+    {
+      "key": "beaches-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "beaches-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "beaches-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        0.9,
+        1
+      ],
+      "sourcePerPhysical": 1.54
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-simple-food",
+      "role": "list",
+      "variant": "place-central-budget-food-window-308da5625d3e-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.89,
+        1
+      ],
+      "sourcePerPhysical": 2.54
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-north",
+      "role": "list",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 3.13
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-central",
+      "role": "list",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.75,
+        1
+      ],
+      "sourcePerPhysical": 3.21
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-nessebar",
+      "role": "list",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.57,
+        1
+      ],
+      "sourcePerPhysical": 1.79
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-pier",
+      "role": "list",
+      "variant": "place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.89,
+        1
+      ],
+      "sourcePerPhysical": 2.54
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-marina",
+      "role": "list",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.75,
+        1
+      ],
+      "sourcePerPhysical": 2.35
+    },
+    {
+      "key": "places-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-elenite",
+      "role": "list",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.86
+    },
+    {
+      "key": "night-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-clubs",
+      "role": "night",
+      "variant": "evening-night-clubs-f648955f9ed8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "night-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-late-food",
+      "role": "night",
+      "variant": "evening-late-night-food-c4cc0bd44067-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "night-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "night",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "night-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-live-music",
+      "role": "night",
+      "variant": "evening-live-music-f67f0a122ae9-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "nav-text-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.23
+    },
+    {
+      "key": "nav-text-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-text-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-text-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-text-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-text-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        0.9,
+        1
+      ],
+      "sourcePerPhysical": 1.54
+    },
+    {
+      "key": "nav-photo-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.23
+    },
+    {
+      "key": "nav-photo-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-photo-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-photo-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-photo-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-photo-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        0.9,
+        1
+      ],
+      "sourcePerPhysical": 1.54
+    },
+    {
+      "key": "detail-area-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "areadetail",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        312,
+        134
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.12
+    },
+    {
+      "key": "detail-beach-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "detail",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        352,
+        235
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.7
+    },
+    {
+      "key": "detail-night-bg-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "detail",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-960.webp",
+      "variantSize": [
+        960,
+        640
+      ],
+      "displayed": [
+        352,
+        235
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.36
+    },
+    {
+      "key": "areas-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-sunny-beach",
+      "role": "area",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        263
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "areas-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "area",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        350,
+        150
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "areas-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-sveti-vlas",
+      "role": "area",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "areas-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-elenite",
+      "role": "area",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        177
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.23
+    },
+    {
+      "key": "beaches-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "beaches-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "beaches-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        0.9,
+        1
+      ],
+      "sourcePerPhysical": 1.54
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-simple-food",
+      "role": "list",
+      "variant": "place-central-budget-food-window-308da5625d3e-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.89,
+        1
+      ],
+      "sourcePerPhysical": 2.54
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-north",
+      "role": "list",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 3.13
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-central",
+      "role": "list",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.75,
+        1
+      ],
+      "sourcePerPhysical": 3.21
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-nessebar",
+      "role": "list",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.57,
+        1
+      ],
+      "sourcePerPhysical": 1.79
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-pier",
+      "role": "list",
+      "variant": "place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.89,
+        1
+      ],
+      "sourcePerPhysical": 2.54
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-marina",
+      "role": "list",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.75,
+        1
+      ],
+      "sourcePerPhysical": 2.35
+    },
+    {
+      "key": "places-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "place-elenite",
+      "role": "list",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.86
+    },
+    {
+      "key": "night-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-clubs",
+      "role": "night",
+      "variant": "evening-night-clubs-f648955f9ed8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "night-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-late-food",
+      "role": "night",
+      "variant": "evening-late-night-food-c4cc0bd44067-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "night-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "night",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "night-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-live-music",
+      "role": "night",
+      "variant": "evening-live-music-f67f0a122ae9-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.17
+    },
+    {
+      "key": "nav-text-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.23
+    },
+    {
+      "key": "nav-text-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-text-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-text-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-text-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-text-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        0.9,
+        1
+      ],
+      "sourcePerPhysical": 1.54
+    },
+    {
+      "key": "nav-photo-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.23
+    },
+    {
+      "key": "nav-photo-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-photo-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1
+    },
+    {
+      "key": "nav-photo-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-photo-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "nav-photo-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-1200.webp",
+      "variantSize": [
+        1200,
+        607
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        0.9,
+        1
+      ],
+      "sourcePerPhysical": 1.54
+    },
+    {
+      "key": "detail-area-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "area-nessebar",
+      "role": "areadetail",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        312,
+        134
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.12
+    },
+    {
+      "key": "detail-beach-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "beach-nessebar",
+      "role": "detail",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        352,
+        235
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.7
+    },
+    {
+      "key": "detail-night-en-390",
+      "width": 390,
+      "dpr": 2,
+      "id": "night-cocktails",
+      "role": "detail",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-960.webp",
+      "variantSize": [
+        960,
+        640
+      ],
+      "displayed": [
+        352,
+        235
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.36
+    },
+    {
+      "key": "areas-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "area-sunny-beach",
+      "role": "area",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        560,
+        420
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.25
+    },
+    {
+      "key": "areas-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "area-nessebar",
+      "role": "area",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        560,
+        240
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.25
+    },
+    {
+      "key": "areas-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "area-sveti-vlas",
+      "role": "area",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        560,
+        315
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.25
+    },
+    {
+      "key": "areas-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "area-elenite",
+      "role": "area",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        560,
+        283
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.7
+    },
+    {
+      "key": "beaches-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        784,
+        523
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 1.03
+    },
+    {
+      "key": "beaches-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.9
+    },
+    {
+      "key": "beaches-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        368,
+        207
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.9
+    },
+    {
+      "key": "beaches-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-600.webp",
+      "variantSize": [
+        600,
+        400
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-600.webp",
+      "variantSize": [
+        600,
+        400
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.63
+    },
+    {
+      "key": "beaches-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        368,
+        245
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 1.74
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-simple-food",
+      "role": "list",
+      "variant": "place-central-budget-food-window-308da5625d3e-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 3.56
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-north",
+      "role": "list",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 3.89
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-central",
+      "role": "list",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 4.5
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-nessebar",
+      "role": "list",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.64,
+        1
+      ],
+      "sourcePerPhysical": 2.5
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-pier",
+      "role": "list",
+      "variant": "place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 3.56
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-marina",
+      "role": "list",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        0.84,
+        1
+      ],
+      "sourcePerPhysical": 3.28
+    },
+    {
+      "key": "places-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "place-elenite",
+      "role": "list",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        180,
+        120
+      ],
+      "visibleShare": [
+        1,
+        0.89
+      ],
+      "sourcePerPhysical": 3.56
+    },
+    {
+      "key": "night-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "night-clubs",
+      "role": "night",
+      "variant": "evening-night-clubs-f648955f9ed8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.32
+    },
+    {
+      "key": "night-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "night-late-food",
+      "role": "night",
+      "variant": "evening-late-night-food-c4cc0bd44067-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.32
+    },
+    {
+      "key": "night-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "night-cocktails",
+      "role": "night",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.32
+    },
+    {
+      "key": "night-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "night-live-music",
+      "role": "night",
+      "variant": "evening-live-music-f67f0a122ae9-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        276,
+        184
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.32
+    },
+    {
+      "key": "detail-area-nessebar-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "area-nessebar",
+      "role": "areadetail",
+      "variant": "coast-nessebar-1500.webp",
+      "variantSize": [
+        1500,
+        643
+      ],
+      "displayed": [
+        750,
+        322
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2
+    },
+    {
+      "key": "detail-night-cocktails-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "night-cocktails",
+      "role": "detail",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        620,
+        413
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.03
+    },
+    {
+      "key": "detail-beach-nessebar-en-1440-dpr1",
+      "width": 1440,
+      "dpr": 1,
+      "id": "beach-nessebar",
+      "role": "detail",
+      "variant": "beach-nessebar-commons-1200.webp",
+      "variantSize": [
+        1200,
+        800
+      ],
+      "displayed": [
+        620,
+        413
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.94
+    },
+    {
+      "key": "areas-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "area-sunny-beach",
+      "role": "area",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        263
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2
+    },
+    {
+      "key": "areas-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "area-nessebar",
+      "role": "area",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        350,
+        150
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2
+    },
+    {
+      "key": "areas-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "area-sveti-vlas",
+      "role": "area",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2
+    },
+    {
+      "key": "areas-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "area-elenite",
+      "role": "area",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        350,
+        177
+      ],
+      "visibleShare": [
+        1,
+        0.67
+      ],
+      "sourcePerPhysical": 1.83
+    },
+    {
+      "key": "beaches-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-central",
+      "role": "lead",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        390,
+        219
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.46
+    },
+    {
+      "key": "beaches-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-north",
+      "role": "support",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 2
+    },
+    {
+      "key": "beaches-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-south",
+      "role": "support",
+      "variant": "coast-beach-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 2
+    },
+    {
+      "key": "beaches-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-nessebar",
+      "role": "support",
+      "variant": "beach-nessebar-commons-600.webp",
+      "variantSize": [
+        600,
+        400
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-vlas",
+      "role": "support",
+      "variant": "beach-vlas-commons-600.webp",
+      "variantSize": [
+        600,
+        400
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.84
+      ],
+      "sourcePerPhysical": 1.71
+    },
+    {
+      "key": "beaches-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-elenite",
+      "role": "support",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        350,
+        197
+      ],
+      "visibleShare": [
+        1,
+        0.75
+      ],
+      "sourcePerPhysical": 1.83
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-simple-food",
+      "role": "list",
+      "variant": "place-central-budget-food-window-308da5625d3e-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.89,
+        1
+      ],
+      "sourcePerPhysical": 5.08
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-north",
+      "role": "list",
+      "variant": "coast-day-700.webp",
+      "variantSize": [
+        700,
+        525
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 6.25
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-central",
+      "role": "list",
+      "variant": "hero-desktop-960.webp",
+      "variantSize": [
+        960,
+        540
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.75,
+        1
+      ],
+      "sourcePerPhysical": 6.43
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-nessebar",
+      "role": "list",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.57,
+        1
+      ],
+      "sourcePerPhysical": 3.57
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-pier",
+      "role": "list",
+      "variant": "place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.89,
+        1
+      ],
+      "sourcePerPhysical": 5.08
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-marina",
+      "role": "list",
+      "variant": "coast-marina-700.webp",
+      "variantSize": [
+        700,
+        394
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        0.75,
+        1
+      ],
+      "sourcePerPhysical": 4.69
+    },
+    {
+      "key": "places-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "place-elenite",
+      "role": "list",
+      "variant": "coast-elenite-640.webp",
+      "variantSize": [
+        640,
+        480
+      ],
+      "displayed": [
+        112,
+        84
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 5.71
+    },
+    {
+      "key": "night-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "night-clubs",
+      "role": "night",
+      "variant": "evening-night-clubs-f648955f9ed8-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.34
+    },
+    {
+      "key": "night-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "night-late-food",
+      "role": "night",
+      "variant": "evening-late-night-food-c4cc0bd44067-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.34
+    },
+    {
+      "key": "night-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "night-cocktails",
+      "role": "night",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.34
+    },
+    {
+      "key": "night-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "night-live-music",
+      "role": "night",
+      "variant": "evening-live-music-f67f0a122ae9-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        273,
+        182
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.34
+    },
+    {
+      "key": "detail-area-nessebar-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "area-nessebar",
+      "role": "areadetail",
+      "variant": "coast-nessebar-700.webp",
+      "variantSize": [
+        700,
+        300
+      ],
+      "displayed": [
+        312,
+        134
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 2.24
+    },
+    {
+      "key": "detail-night-cocktails-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "night-cocktails",
+      "role": "detail",
+      "variant": "evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "variantSize": [
+        640,
+        427
+      ],
+      "displayed": [
+        352,
+        235
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.82
+    },
+    {
+      "key": "detail-beach-nessebar-en-390-dpr1",
+      "width": 390,
+      "dpr": 1,
+      "id": "beach-nessebar",
+      "role": "detail",
+      "variant": "beach-nessebar-commons-600.webp",
+      "variantSize": [
+        600,
+        400
+      ],
+      "displayed": [
+        352,
+        235
+      ],
+      "visibleShare": [
+        1,
+        1
+      ],
+      "sourcePerPhysical": 1.7
+    }
+  ]
+}
