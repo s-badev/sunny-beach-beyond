@@ -197,6 +197,10 @@ export function DiscoverPage() {
   return (
     <div className="guide-page guide-page--discover" data-layout={layout} data-page-path="/discover" data-no-translate>
       <header className="discover-intro">
+        <figure className="discover-intro__photo">
+          <img src={discoverHero.small} srcSet={discoverHero.small + ' 960w, ' + discoverHero.large + ' 1672w'} sizes="(min-width: 1024px) 520px, 100vw"
+            width={discoverHero.width} height={discoverHero.height} alt={text('hero.imageAlt')} loading="eager" fetchPriority="high" />
+        </figure>
         <div className="coast-container discover-intro__grid">
           <div className="discover-intro__text">
             <p className="discover-intro__eyebrow">{text('discover.eyebrow')}</p>
@@ -215,10 +219,6 @@ export function DiscoverPage() {
               {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} replace to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
             </div>
           </div>
-          <figure className="discover-intro__photo">
-            <img src={discoverHero.small} srcSet={discoverHero.small + ' 960w, ' + discoverHero.large + ' 1672w'} sizes="(min-width: 1024px) 520px, 100vw"
-              width={discoverHero.width} height={discoverHero.height} alt={text('hero.imageAlt')} loading="eager" fetchPriority="high" />
-          </figure>
         </div>
       </header>
       <div className="discover-switch" data-layout={layout}>

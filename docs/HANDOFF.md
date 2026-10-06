@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-06)
 
+## Latest task: Discover introductory photo integration — 2026-10-06
+
+- From clean `104925b` on `redesign-phase3`, the existing Discover hero `<img>` moved beneath the intro content. Scoped CSS places it at the right edge with a navy blend on desktop, and fades a 200 px mobile/tablet photo field to solid navy before the text. The old frame/border is removed. Image source, responsive markup, alt, copy, controls and other Discover sections are unchanged.
+- Production-preview [verification](creative-pass/discover-intro/verification.json) passed BG/EN at 360/390/768/1440 px: contrast ≥6.15:1 over sampled intro pixels, targets ≥44 px, text ≥12 px, no horizontal overflow, direct URL, search, example queries, view controls, keyboard focus/activation and reduced-motion visibility. Matched [390 BG and 1440 EN captures](baseline.md#discover-introductory-photo-integration---2026-10-06) were inspected. At DPR 2 the browser chose 960×540 at 390 px (1.23 source/device pixel), 1672×941 at 1440 px (1.14 BG / 1.21 EN); the photo is a limited right-edge field, not full-bleed.
+- Build, lint, working/staged diff checks: exit 0. Physical devices, other browsers, screen-reader speech, zoom and field delivery remain unmeasured. Existing image provenance and publication-rights uncertainty remains. One local commit; no push or deployment.
+
 ## Latest task: Discover page-level composition - 2026-10-06
 
 - **Start and model.** Started clean at `5d20bcd`. The real views match the expectation: `areas`, `beaches`, `places`, `night` (Evening); there is no saved view (removed in `e02556e`).

@@ -1,0 +1,260 @@
+[
+  {
+    "lang": "bg",
+    "dpr": 2,
+    "viewport": [
+      390,
+      844
+    ],
+    "intro": {
+      "x": 0,
+      "y": 69,
+      "width": 390,
+      "height": 454.15625,
+      "top": 69,
+      "right": 390,
+      "bottom": 523.15625,
+      "left": 0
+    },
+    "text": {
+      "x": 20,
+      "y": 223,
+      "width": 350,
+      "height": 264.15625,
+      "top": 223,
+      "right": 370,
+      "bottom": 487.15625,
+      "left": 20
+    },
+    "photo": {
+      "x": 0,
+      "y": 69,
+      "width": 390,
+      "height": 200,
+      "top": 69,
+      "right": 390,
+      "bottom": 269,
+      "left": 0
+    },
+    "image": {
+      "x": 0,
+      "y": 69,
+      "width": 390,
+      "height": 200,
+      "top": 69,
+      "right": 390,
+      "bottom": 269,
+      "left": 0
+    },
+    "heading": {
+      "x": 20,
+      "y": 255,
+      "width": 350,
+      "height": 48.15625,
+      "top": 255,
+      "right": 370,
+      "bottom": 303.15625,
+      "left": 20
+    },
+    "lead": {
+      "x": 20,
+      "y": 315.15625,
+      "width": 350,
+      "height": 48,
+      "top": 315.15625,
+      "right": 370,
+      "bottom": 363.15625,
+      "left": 20
+    },
+    "search": {
+      "x": 20,
+      "y": 379.15625,
+      "width": 350,
+      "height": 52,
+      "top": 379.15625,
+      "right": 370,
+      "bottom": 431.15625,
+      "left": 20
+    },
+    "examples": {
+      "x": 20,
+      "y": 443.15625,
+      "width": 350,
+      "height": 44,
+      "top": 443.15625,
+      "right": 370,
+      "bottom": 487.15625,
+      "left": 20
+    },
+    "switch": {
+      "x": 0,
+      "y": 523.15625,
+      "width": 390,
+      "height": 212,
+      "top": 523.15625,
+      "right": 390,
+      "bottom": 735.15625,
+      "left": 0
+    },
+    "views": {
+      "x": 20,
+      "y": 599.15625,
+      "width": 350,
+      "height": 136,
+      "top": 599.15625,
+      "right": 370,
+      "bottom": 735.15625,
+      "left": 20
+    },
+    "results": {
+      "x": 20,
+      "y": 785.15625,
+      "width": 350,
+      "height": 1697.28125,
+      "top": 785.15625,
+      "right": 370,
+      "bottom": 2482.4375,
+      "left": 20
+    },
+    "src": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+    "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+    "sizes": "(min-width: 1024px) 520px, 100vw",
+    "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+    "natural": [
+      389,
+      219
+    ],
+    "fit": "cover",
+    "position": "62% 55%",
+    "overflow": 0
+  },
+  {
+    "lang": "en",
+    "dpr": 2,
+    "viewport": [
+      1440,
+      900
+    ],
+    "intro": {
+      "x": 0,
+      "y": 69,
+      "width": 1425,
+      "height": 387.671875,
+      "top": 69,
+      "right": 1425,
+      "bottom": 456.671875,
+      "left": 0
+    },
+    "text": {
+      "x": 72.5,
+      "y": 113,
+      "width": 712,
+      "height": 291.671875,
+      "top": 113,
+      "right": 784.5,
+      "bottom": 404.671875,
+      "left": 72.5
+    },
+    "photo": {
+      "x": 825,
+      "y": 69,
+      "width": 600,
+      "height": 387.671875,
+      "top": 69,
+      "right": 1425,
+      "bottom": 456.671875,
+      "left": 825
+    },
+    "image": {
+      "x": 825,
+      "y": 69,
+      "width": 600,
+      "height": 387.671875,
+      "top": 69,
+      "right": 1425,
+      "bottom": 456.671875,
+      "left": 825
+    },
+    "heading": {
+      "x": 72.5,
+      "y": 145,
+      "width": 712,
+      "height": 82.078125,
+      "top": 145,
+      "right": 784.5,
+      "bottom": 227.078125,
+      "left": 72.5
+    },
+    "lead": {
+      "x": 72.5,
+      "y": 245.078125,
+      "width": 524.875,
+      "height": 25.59375,
+      "top": 245.078125,
+      "right": 597.375,
+      "bottom": 270.671875,
+      "left": 72.5
+    },
+    "search": {
+      "x": 72.5,
+      "y": 292.671875,
+      "width": 620,
+      "height": 56,
+      "top": 292.671875,
+      "right": 692.5,
+      "bottom": 348.671875,
+      "left": 72.5
+    },
+    "examples": {
+      "x": 72.5,
+      "y": 360.671875,
+      "width": 712,
+      "height": 44,
+      "top": 360.671875,
+      "right": 784.5,
+      "bottom": 404.671875,
+      "left": 72.5
+    },
+    "switch": {
+      "x": 0,
+      "y": 456.671875,
+      "width": 1425,
+      "height": 172,
+      "top": 456.671875,
+      "right": 1425,
+      "bottom": 628.671875,
+      "left": 0
+    },
+    "views": {
+      "x": 72.5,
+      "y": 544.671875,
+      "width": 1280,
+      "height": 84,
+      "top": 544.671875,
+      "right": 1352.5,
+      "bottom": 628.671875,
+      "left": 72.5
+    },
+    "results": {
+      "x": 72.5,
+      "y": 688.671875,
+      "width": 1280,
+      "height": 1874.640625,
+      "top": 688.671875,
+      "right": 1352.5,
+      "bottom": 2563.3125,
+      "left": 72.5
+    },
+    "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+    "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+    "sizes": "(min-width: 1024px) 520px, 100vw",
+    "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+    "natural": [
+      520,
+      292
+    ],
+    "fit": "cover",
+    "position": "62% 55%",
+    "overflow": 0
+  }
+]
