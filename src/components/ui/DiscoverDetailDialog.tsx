@@ -2,28 +2,18 @@ import { useAnimate } from 'framer-motion'
 import { ArrowLeft, ArrowRight, X } from 'lucide-react'
 import { useLayoutEffect, useRef, useState, type CSSProperties, type PointerEvent, type RefObject } from 'react'
 import { Link } from 'react-router-dom'
-import { mediaForEntry, subjectForEntry } from '../../data/discoverMedia'
+import { subjectForEntry } from '../../data/discoverMedia'
+import { presentationMedia } from './discoverPresentation'
 import { slotIdForEntry } from '../../data/mediaSlots'
 import { MediaSlot } from './MediaSlot'
 import { AreaStoryDetails } from './AreaStoryDetails'
 import { useMotionPreference } from './useMotionPreference'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
-import { entryTitle, localize, type AreaId, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
+import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpening'
 import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetailMotion'
 import './DiscoverDetailDialog.css'
-
-// The opened area: its photograph at no more than it can bear (--cap, 1/1.8 of its pixel width), beside
-// the title on desktop; first and full-width on mobile, where Nessebar's panorama is a 16:9 crop. The
-// Nessebar panorama is shown at its native width on a 2x screen (--native, 750 px), one source pixel per
-// 2x2 device pixels with no enlargement, since its 1500 px source has no reserve for it.
-const areaDetailSizes: Record<AreaId, string> = {
-  'sunny-beach': '(min-width: 1024px) and (min-height: 680px) min(667px, calc(92vw - 435px)), (min-width: 768px) 667px, 100vw',
-  nessebar: '(min-width: 1024px) and (min-height: 680px) min(750px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw',
-  'sveti-vlas': '(min-width: 1024px) and (min-height: 680px) min(722px, calc(92vw - 435px)), (min-width: 768px) 722px, 100vw',
-  elenite: '(min-width: 1024px) and (min-height: 680px) min(667px, calc(92vw - 435px)), (min-width: 768px) 667px, 100vw',
-}
 
 type Props = { entry: DiscoverEntry | null; view: DiscoverView; onClose: () => void; onPlanNavigate: (to: string, focusId?: string) => void; trigger: RefObject<HTMLElement | null>; photoOriginRef: RefObject<AreaPhotoOrigin | null> }
 
@@ -134,11 +124,14 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
     return () => { cancelled = true; stopOpening?.(); stopClosing?.(); controls.forEach(control => control.stop()) }
   }, [entry, reducedMotion, animate, scope, trigger, photoOriginRef, visibleEntry, language])
 
-  const media = visibleEntry ? mediaForEntry(visibleEntry) : null
+  const media = visibleEntry ? presentationMedia(visibleEntry) : null
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
-  // An area detail takes its chapter's light and photograph treatment; compact details are unchanged.
-  const areaLight = visibleEntry?.areaStory && visibleEntry.areaId ? visibleEntry.areaId : undefined
-  const areaFrame = areaLight && media ? { '--ratio': `${media.width} / ${media.height}`, '--cap': `${Math.round(media.width / 1.8)}px`, '--native': `${media.width / 2}px` } as CSSProperties : undefined
+  // Two depths: an area opens a 900 px reading surface with its photograph first, at most its native width
+  // on a 2x screen (never stretched or cropped tall); beach, place and evening details are a 620 px card.
+  const isArea = !!visibleEntry?.areaStory
+  const nativeWidth = media ? Math.min(750, media.width / 2) : 0
+  const frame = media ? { '--ratio': `${media.width} / ${media.height}`, '--native': `${nativeWidth}px` } as CSSProperties : undefined
+  const photoSizes = isArea ? `(min-width: 768px) ${nativeWidth}px, calc(100vw - 40px)` : '(min-width: 768px) 620px, calc(100vw - 32px)'
   const rhythm = visibleEntry?.planRhythm ?? (visibleEntry?.areaId === 'nessebar' ? 'old-town' : visibleEntry?.areaId === 'sveti-vlas' ? 'sunset' : visibleEntry?.view === 'night' ? 'night' : 'beach')
   const requestClose = () => {
     if (!entry || closing.current) return
@@ -154,7 +147,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
     return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom
   }
   return (
-    <dialog ref={scope} className="discover-dialog" data-presentation={visibleEntry?.areaStory ? 'drawer' : 'compact'} data-area-light={areaLight} data-view-light={visibleEntry && !visibleEntry.areaStory ? visibleEntry.view : undefined} aria-labelledby="discover-dialog-title" data-no-translate
+    <dialog ref={scope} className="discover-dialog" data-presentation={visibleEntry?.areaStory ? 'drawer' : 'compact'} data-mood={visibleEntry?.view === 'night' ? 'night' : undefined} aria-labelledby="discover-dialog-title" data-no-translate
       onCancel={event => { event.preventDefault(); requestClose() }}
       onPointerDown={event => {
         backdropDown.current = !closing.current && performance.now() - openedAt.current >= 200 && isBackdropPointer(event) ? event.pointerId : null
@@ -184,9 +177,9 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
             <span className="discover-dialog__return"><ArrowLeft size={20} aria-hidden="true" /><span className="discover-sr-only">{text('nav.backTo')} </span>{text(`discover.${view}`)}</span>
           </button>
         </div>
-        <div className="discover-dialog__content" style={areaFrame}>
+        <div className="discover-dialog__content" style={frame}>
         {visibleEntry && <figure className="discover-dialog__media">
-          <MediaSlot media={media} subject={subjectForEntry(visibleEntry)} slotId={slotIdForEntry(visibleEntry)} animateLoad={false} sizes={areaLight ? areaDetailSizes[areaLight] : '(min-width: 768px) 620px, calc(100vw - 32px)'} />
+          <MediaSlot media={media} subject={subjectForEntry(visibleEntry)} slotId={slotIdForEntry(visibleEntry)} animateLoad={false} sizes={photoSizes} />
           {media?.credit && <figcaption className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a><span>{text('discover.photoEdited')}</span></figcaption>}
         </figure>}
         <div className="discover-dialog__copy">

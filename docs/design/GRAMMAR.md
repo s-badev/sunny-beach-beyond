@@ -1,6 +1,15 @@
 # Discover visual grammar — proposal for owner approval
 
-**Date:** 2026-10-06. **Status:** design proposal with a static prototype; not implemented. Nothing under `src/`, data, translations, media, tokens or packages changed. **Prototype:** open [`discover-prototype/index.html`](discover-prototype/index.html), which links every view and state in BG and EN, both navigation alternatives, three opened details and the [two handoff stills](discover-prototype/handoff.html).
+**Owner approval — 2026-10-06.** The owner approved this grammar and the prototype (commit `2aab709`) as the base for implementation, with three decisions:
+1. **Navigation:** option A, text-led. Option B is not built.
+2. **Beaches:** all six cards are **equal**. This supersedes §1/§2's rule that Central Sunny Beach leads the Sunny Beach group.
+3. **Shoreline rail** (Beaches only), approved from an interactive mockup: beaches in a presentation-only south-to-north order, a sticky original coastline with one dot per visible beach on desktop, a compact horizontal rail on mobile, a short drawing prelude, and relative positions only (never coordinates or distances).
+
+Photographs listed as unfit in §10 (items 1–3) are not rendered; their frames show the existing placeholder.
+
+**Implementation status — 2026-10-06:** implemented in the application (all four views, introduction, view controls A, both detail depths, the shoreline rail). Differences from the prototype, the withheld slot ids and the photograph decisions are recorded in [baseline.md](../baseline.md#discover-approved-design-implementation---2026-10-06).
+
+**Date:** 2026-10-06. **Status (original):** design proposal with a static prototype. Nothing under `src/`, data, translations, media, tokens or packages changed. **Prototype:** open [`discover-prototype/index.html`](discover-prototype/index.html), which links every view and state in BG and EN, both navigation alternatives, three opened details and the [two handoff stills](discover-prototype/handoff.html).
 
 **Inputs.** The rules follow the measured observations in [REFERENCE-STUDY.md](REFERENCE-STUDY.md); the study was not repeated. Son Daven's later sections and a nocturnal Faith section were **not** reliably available and are not used as evidence. Content is a frozen snapshot of the current records and BG/EN copy (`discover-prototype/content.js`, extracted read-only by `_extract.cjs`); images are the existing project files referenced by relative path. The prototype uses the Georgia / system-sans fallback, because no local Cormorant Garamond or Inter files exist (the application loads them from Google Fonts). Final type will set slightly narrower.
 

@@ -2,6 +2,92 @@
 
 Latest checkpoint: [Discover desktop photo reach](#discover-desktop-photo-reach---2026-10-06).
 
+## Discover approved design implementation — 2026-10-06
+
+- **Start and approval.** Started clean at `2aab709` on `redesign-phase3`; `docs/design/GRAMMAR.md` and the prototype matched that commit. Recorded in GRAMMAR.md:
+  - the owner's approval;
+  - navigation A, text-led (B not built);
+  - six **equal** beaches, superseding the prototype's lead;
+  - the shoreline rail.
+- **Changed.**
+  - `src/pages/DiscoverPage.tsx`/`.css` rewritten to the grammar.
+  - New: `src/components/ui/ShorelineRail.tsx`, `src/components/ui/discoverPresentation.ts` (withheld photographs, south-to-north presentation sort) and `src/motion/shorelinePrelude.ts`.
+  - `DiscoverDetailDialog.tsx`/`.css` set to two depths.
+  - Rail strings added to `src/i18n/copy.ts` in BG and EN.
+  - The obsolete `src/motion/areaChapters.ts` removed.
+  - Unchanged: editorial copy, other translations, data and facts, records, media files, manifest, credits, alt text, tokens, dependencies, homepage, Plan, header, footer, back-to-top and routing.
+- **The page.**
+  - **Introduction:** navy, with text and an underlined search.
+  - **View controls (A):** text tabs with counts. Arrows, Home and End move focus. The active view has a gold underline.
+  - **Fields:** text area filters, then one field per view, **cream or navy** only.
+  - **One anatomy everywhere:** photograph or placeholder, 12 px tracked label, serif title, description, gold-underlined "Details →", always on a flat field. Real lists with headings.
+  - **No masks, no decorative numbering** (both verified absent).
+  - **Areas:** four equal rows; 560 px photographs at their own proportions (the Nessebar panorama stays a panorama).
+  - **Places:** grouped under real area headings, comparison list, no lead.
+  - **Night:** an equal set on navy. Desktop has up to four columns, and 1–3 results take that many narrower columns (no empty column). Below 1024 px it's a native swipe strip with the next item visible; items are keyboard-reachable and exposed to assistive technology.
+  - **Details:**
+    - area: a 900 px reading surface, photograph first at most its native 2× width, then title, lead, facts, reading;
+    - beach and place: a 620 px card with a plain bar above the photograph;
+    - Night: the same card on raised navy.
+  - **Motion:** one reveal (the existing result entrance) and one hover (photograph 1.025, arrow nudge). The large-area and compact photo transitions are kept, measuring the new row geometry.
+- **Shoreline rail (Beaches only).**
+  - **Order:** presentation-only, south to north: Nessebar, South, Central, North, Sveti Vlas, Elenite. Positions are equal relative steps along an original drawn coastline: no coordinates or distances.
+  - **Desktop:** a sticky vertical rail (north at the top), one labelled dot button per visible beach, a gold progress line and a ring marker moving to the active dot. One equal row per beach (480 × 320 photograph beside the text).
+  - **Below 1024 px:** a compact sticky horizontal rail (south at the left) above stacked rows, with the active beach named under it.
+  - **Active beach:** the row nearest the upper third of the viewport, from the shared rAF reader. React state changes only when the index does.
+  - **Dots:** 44 px buttons named by the full beach title, with `aria-current` on the active one, inside a labelled `nav`. The line and marker are `aria-hidden`. Activating a dot scrolls with header clearance and never moves focus.
+  - **Prelude (about 1.5 s desktop, 1.1 s compact):** the line draws, the dots appear, the visible rows rise.
+    - Plays on view-control entry, an in-app push or a direct load; not on Back/Forward or filter changes.
+    - Content never waits; resize or reduced motion cancels it to the final state.
+  - **Filters:** a filter crossfades the dots; one result gives one dot; zero results hide the rail and show the empty state.
+- **Differences from the prototype, and why.**
+  1. Real Cormorant Garamond / Inter set narrower than the prototype's fallback.
+  2. The title keeps the homepage's gold accent word, and the three existing example searches stay under the search field (existing functionality).
+  3. The "Browse by" label and the "See example days" Plan link stay above the controls (the Plan entry and contextual return).
+  4. Cream and navy fields only; the prototype's sand tints were dropped (owner rule).
+  5. Beaches are equal rows with the rail, replacing the prototype's lead group (owner decisions).
+  6. Withheld photographs show placeholders (below).
+  7. The compact card has square edges and a plain bar above the photo instead of pills over it; its photo keeps its natural proportions up to 420 px tall rather than a fixed 3:2, so shallow sources are not enlarged.
+  8. Areas and Night switch to their desktop layouts at 1024 px (stacked or strip on tablet); a 560 px photo at 768 px left a sliver of text.
+  9. View controls gained arrow/Home/End focus movement.
+  10. Search keeps a ruled list with area labels.
+- **Withheld slot ids** (GRAMMAR §10, items 1–3; presentation level only, files and manifest untouched): `evening-chill-cocktail-bars`, `evening-night-clubs`, `evening-late-night-food`, `evening-live-music`, `place-central-budget-food-window`, `place-nessebar-old-town-pier`. Their frames, including in the details, show the existing type placeholder at the same size.
+- **Photograph decisions** (`currentSrc`, real file width, CSS size, DPR; `discover-approved/verification.json`).
+  - **Areas rows**, 560 px wide at 1440:
+    - DPR 2: Sunny Beach `coast-day-1200` 560 × 420 (1.07); Nessebar `coast-nessebar-1500` 560 × 240 (1.34); Sveti Vlas `coast-marina-1300` (1.16); Elenite `coast-elenite-1200` (1.07).
+    - DPR 1: the 640–700 variants (1.14–1.25).
+    - 390: 350 px wide (1.00–2.00).
+    - Judged sharp. **Limited** to 560 px; none can bear a full-width row.
+  - **Beach rows**, 480 × 320 at 1440, DPR 2:
+    - North, South, Nessebar and Sveti Vlas: 1.25.
+    - Central `hero-desktop-1672`: 1.47. **Corrected:** the first hint loaded the 960 variant (0.84), because the 3:2 frame crops the 16:9 source by height; `sizes` now asks for 600 px.
+    - Elenite `coast-elenite-1200`: **0.95**, visibly a little soft, mostly from the source. It stays at the shared 480 px frame because the six rows must be equal; it is never shown larger. Its 607 px height is why beach rows are 480, not 560.
+    - 390: 350 × 233 (1.00–1.71).
+  - **Area detail:** at most the native 2× width (Nessebar 750 × 322: 1.00 at DPR 2, 2.00 at DPR 1). Nearest sampling only where that 1:1 mapping holds (≥ 1024 px, 2×).
+  - **Compact detail:** natural proportions, ≤ 420 px tall. Beach Elenite 620 × 314 (0.97 DPR 2, 1.03 DPR 1).
+  - **Places list photos:** 180 × 120 / 112 × 84 (≥ 1.9).
+  - **Night:** all four withheld.
+  - Device-pixel crops of Central, Elenite and North at DPR 2 were inspected.
+- **Verification** (Chrome headless, production preview).
+  - [Focused harness](creative-pass/verify-discover-approved.mjs) **75/75** ([report](creative-pass/discover-approved/verification.json)):
+    - **Content and grammar:** BG/EN at 390 and 1440 for all four views. Every record a list item, no masks or numbering, withheld photographs not rendered, text ≥ 12 px, targets ≥ 44 px.
+    - **Contrast:** every text/field pair ≥ 4.5:1, lowest **6.15:1** (gold on navy).
+    - **Overflow:** `scrollWidth = clientWidth` with `innerWidth` equal to the requested width at 360, 390, 768 and 1440.
+    - **View controls:** arrows, Home and End.
+    - **Prelude:** plays on view-control entry and direct load; not on filter or Back/Forward; interrupted by resize or live reduced motion it leaves the final state.
+    - **Active dot:** follows scroll down and up (desktop and mobile); the ring sits on the active dot.
+    - **Dots:** click and keyboard activation scroll below the header with focus kept; one beach gives one dot.
+    - **Details:** direct `?detail=`, Escape without a dangling URL, area travel from the new row photo, Back/Forward, focus return. Compact travel both ways (620 px); the withheld Night photograph uses the reveal on the raised-navy card.
+  - **Counts:** 0/1/2/3/full for every view at 390 and 1440, **40/40**, using a throwaway `__drop` test parameter built to a scratch folder. The source file was restored byte for byte and nothing of it is committed.
+  - **Earlier harnesses:**
+    - Area opening **97/97**.
+    - Compact continuity **112/112**, with its withheld Evening fixture swapped for Marina Dinevi in a scratch copy.
+    - Compact motion **12/16**: the four failures assert the previous presentation (controls over the photo, an illustrative label beside the locality pill). The committed harness files are unchanged.
+  - **Recording:** [rail prelude stills and a scroll recording](creative-pass/discover-approved/8-rail-prelude-0-300-650-1000-1500ms-and-recorded-scroll.jpg): 77 headless screencast frames over 3.1 s ([data](creative-pass/discover-approved/rail-recording.json)), showing the ring and gold line following the rows. A headless frame sample, not a device smoothness test.
+  - **Frames (8):** `creative-pass/discover-approved/1…7-*-before-prototype-after.jpg` (before is the app at `82ec991`).
+  - Build, lint and `git diff --check` exit 0.
+- **Not verified.** Physical devices and real-time smoothness, Safari/Firefox (sticky rail, `color-mix`, scroll-snap), screen-reader speech and zoom. Contrast was computed from flat text/field pairs; text never sits on a photograph, and no illustrative chip is rendered now. Media provenance and rights remain unresolved. No push or deployment.
+
 ## Discover Beaches, Places, Evening and compact details — 2026-10-06
 
 - **Start and scope.** Started clean at `bdb1d7b` on `redesign-phase3` (no unstaged ROADMAP edit).

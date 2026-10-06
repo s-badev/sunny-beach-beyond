@@ -1,5 +1,28 @@
 # Handoff — redesign-phase3 (updated 2026-10-06)
 
+## Latest task: Discover approved design implementation — 2026-10-06
+
+- **Start and approval.** Started clean at `2aab709`. Implemented the approved grammar and prototype with the owner's decisions recorded in GRAMMAR.md: navigation A, six equal beaches, and the Beaches shoreline rail.
+- **Changed.** The Discover page and its CSS were rewritten, plus a new `ShorelineRail` component, a presentation helper (withheld photographs, south-to-north sort), a prelude helper, two-depth details and rail copy in BG and EN. The chapter motion helper was removed. Nothing outside Discover changed.
+- **Result.**
+  - Navy introduction, text-led view controls (arrows, Home, End), cream or navy fields.
+  - One anatomy everywhere, no masks, no numbering.
+  - Areas: four equal rows at natural photo proportions.
+  - Beaches: equal rows on the sticky south-to-north rail with its prelude; horizontal rail on mobile.
+  - Places: grouped comparison list.
+  - Night: an equal navy set; mobile swipe strip.
+  - Details: 900 px area reading surface; 620 px compact card (raised navy for Night).
+- **Withheld slots:** `evening-chill-cocktail-bars`, `evening-night-clubs`, `evening-late-night-food`, `evening-live-music`, `place-central-budget-food-window`, `place-nessebar-old-town-pier`. They show placeholders.
+- **Photographs.** All prominent photos sit at 1.0–1.47 source px per physical px at DPR 2.
+  - Central Sunny Beach's variant selection was corrected (0.84 → 1.47).
+  - Elenite is 0.95 and slightly soft, kept at the shared frame because rows must be equal.
+- **Evidence.** Details in the [baseline](baseline.md#discover-approved-design-implementation---2026-10-06).
+  - Focused harness 75/75; counts 0–full 40/40 (throwaway test data, discarded).
+  - Area opening 97/97; compact continuity 112/112 (fixture swap); compact motion 12/16 (old-presentation assertions).
+  - Eight frames and a 77-frame headless scroll recording.
+  - Build, lint and diff check exit 0.
+- **Limits.** Devices, other browsers, screen readers, zoom and real smoothness are unverified. One local commit; no push or deployment.
+
 ## Latest task: Discover Beaches, Places, Evening and compact details — 2026-10-06
 
 - **Start and scope.** Started clean at `bdb1d7b`. Changed: the three views (`DiscoverPage.tsx`/`.css`), compact details (`DiscoverDetailDialog.tsx`/`.css`), `compactDetailMotion.ts`, and a new `softEdge.ts` shared with the area travel. Areas and its large details are pixel-identical; copy, data, images, routes, tokens and other pages are unchanged.

@@ -1,0 +1,1855 @@
+{
+  "checkedAt": "2026-10-06T19:26:19.200Z",
+  "base": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "bg/390 areas: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 areas: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 beaches: all 6 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 beaches: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 beaches: presentation order south to north",
+      "pass": true,
+      "actual": [
+        "beach-nessebar",
+        "beach-south",
+        "beach-central",
+        "beach-north",
+        "beach-vlas",
+        "beach-elenite"
+      ]
+    },
+    {
+      "name": "bg/390 places: all 7 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 places: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 night: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 night: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 areas: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 areas: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 beaches: all 6 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 beaches: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 beaches: presentation order south to north",
+      "pass": true,
+      "actual": [
+        "beach-nessebar",
+        "beach-south",
+        "beach-central",
+        "beach-north",
+        "beach-vlas",
+        "beach-elenite"
+      ]
+    },
+    {
+      "name": "en/390 places: all 7 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 places: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 night: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 night: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 areas: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 areas: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 beaches: all 6 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 beaches: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 beaches: presentation order south to north",
+      "pass": true,
+      "actual": [
+        "beach-nessebar",
+        "beach-south",
+        "beach-central",
+        "beach-north",
+        "beach-vlas",
+        "beach-elenite"
+      ]
+    },
+    {
+      "name": "bg/1440 places: all 7 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 places: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 night: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 night: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 areas: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 areas: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 beaches: all 6 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 beaches: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 6,
+        "lists": 6,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 beaches: presentation order south to north",
+      "pass": true,
+      "actual": [
+        "beach-nessebar",
+        "beach-south",
+        "beach-central",
+        "beach-north",
+        "beach-vlas",
+        "beach-elenite"
+      ]
+    },
+    {
+      "name": "en/1440 places: all 7 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 places: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 7,
+        "lists": 7,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "place-central-budget-food-window",
+          "place-nessebar-old-town-pier"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 night: all 4 records as list items; no masks or numbering; withheld photos not rendered",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 night: text >= 12 px, targets >= 44 px, no overflow",
+      "pass": true,
+      "actual": {
+        "n": 4,
+        "lists": 4,
+        "masks": 0,
+        "numbering": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "withheldShown": 0,
+        "placeholders": [
+          "evening-night-clubs",
+          "evening-late-night-food",
+          "evening-chill-cocktail-bars",
+          "evening-live-music"
+        ],
+        "overflow": 0
+      }
+    },
+    {
+      "name": "areas: every text/field pair >= 4.5:1",
+      "pass": true,
+      "actual": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "name": "beaches: every text/field pair >= 4.5:1",
+      "pass": true,
+      "actual": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "shoreline-rail__end": 10.52,
+        "shoreline-rail__label": 10.52,
+        "discover-result__label": 6.26,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "name": "places: every text/field pair >= 4.5:1",
+      "pass": true,
+      "actual": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "name": "night: every text/field pair >= 4.5:1",
+      "pass": true,
+      "actual": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "discover-result__label": 6.15,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "name": "overflow 360 areas: scrollWidth = clientWidth (±1), innerWidth 360",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 360
+      }
+    },
+    {
+      "name": "overflow 360 beaches: scrollWidth = clientWidth (±1), innerWidth 360",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 360
+      }
+    },
+    {
+      "name": "overflow 360 places: scrollWidth = clientWidth (±1), innerWidth 360",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 360
+      }
+    },
+    {
+      "name": "overflow 360 night: scrollWidth = clientWidth (±1), innerWidth 360",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 360
+      }
+    },
+    {
+      "name": "overflow 390 areas: scrollWidth = clientWidth (±1), innerWidth 390",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 390
+      }
+    },
+    {
+      "name": "overflow 390 beaches: scrollWidth = clientWidth (±1), innerWidth 390",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 390
+      }
+    },
+    {
+      "name": "overflow 390 places: scrollWidth = clientWidth (±1), innerWidth 390",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 390
+      }
+    },
+    {
+      "name": "overflow 390 night: scrollWidth = clientWidth (±1), innerWidth 390",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 390
+      }
+    },
+    {
+      "name": "overflow 768 areas: scrollWidth = clientWidth (±1), innerWidth 768",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 768
+      }
+    },
+    {
+      "name": "overflow 768 beaches: scrollWidth = clientWidth (±1), innerWidth 768",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 768
+      }
+    },
+    {
+      "name": "overflow 768 places: scrollWidth = clientWidth (±1), innerWidth 768",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 768
+      }
+    },
+    {
+      "name": "overflow 768 night: scrollWidth = clientWidth (±1), innerWidth 768",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 768
+      }
+    },
+    {
+      "name": "overflow 1440 areas: scrollWidth = clientWidth (±1), innerWidth 1440",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 1440
+      }
+    },
+    {
+      "name": "overflow 1440 beaches: scrollWidth = clientWidth (±1), innerWidth 1440",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 1440
+      }
+    },
+    {
+      "name": "overflow 1440 places: scrollWidth = clientWidth (±1), innerWidth 1440",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 1440
+      }
+    },
+    {
+      "name": "overflow 1440 night: scrollWidth = clientWidth (±1), innerWidth 1440",
+      "pass": true,
+      "actual": {
+        "diff": 0,
+        "inner": 1440
+      }
+    },
+    {
+      "name": "view controls: ArrowRight/End/Home/ArrowLeft move focus (wrapping)",
+      "pass": true,
+      "actual": [
+        "beaches",
+        "places",
+        "night",
+        "areas",
+        "night"
+      ]
+    },
+    {
+      "name": "prelude plays on entry from the view controls; rows exist immediately",
+      "pass": true,
+      "actual": {
+        "running": 12,
+        "rowsReady": true
+      }
+    },
+    {
+      "name": "prelude ends in the final state with every row visible",
+      "pass": true
+    },
+    {
+      "name": "filter change does not replay the prelude",
+      "pass": true
+    },
+    {
+      "name": "Back/Forward restoration into Beaches does not replay the prelude",
+      "pass": true
+    },
+    {
+      "name": "a direct load of ?view=beaches plays the prelude",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "an interrupted prelude (resize) leaves the final state",
+      "pass": true
+    },
+    {
+      "name": "switching reduced motion on mid-prelude shows everything at once",
+      "pass": true
+    },
+    {
+      "name": "active dot follows the row nearest the upper third, down and up",
+      "pass": true,
+      "actual": {
+        "down": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "up": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "name": "ring marker sits on the active dot; marker and line hidden from AT; rail is a labelled nav",
+      "pass": true,
+      "actual": {
+        "dx": 0,
+        "dy": 0,
+        "hidden": "true",
+        "svg": "true",
+        "label": "Shoreline: beaches from south to north"
+      }
+    },
+    {
+      "name": "clicking a dot scrolls its row below the header; focus stays on the dot",
+      "pass": true,
+      "actual": {
+        "top": 85,
+        "header": 69,
+        "focus": null,
+        "current": 3
+      }
+    },
+    {
+      "name": "keyboard Enter on a dot scrolls to its row; visible focus; >= 44 px",
+      "pass": true,
+      "actual": {
+        "top": 237,
+        "focus": "Elenite Beach",
+        "ring": "solid",
+        "size": [
+          101.734375,
+          44
+        ]
+      }
+    },
+    {
+      "name": "one beach: one dot",
+      "pass": true
+    },
+    {
+      "name": "mobile: horizontal sticky rail follows the visible row; no overflow",
+      "pass": true,
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "name": "direct ?detail= opens the area reading surface (900 px)",
+      "pass": true
+    },
+    {
+      "name": "Escape closes a direct-URL detail without a dangling ?detail=",
+      "pass": true
+    },
+    {
+      "name": "area card → detail travels from the new row photo; Back/Forward; Escape returns focus",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true
+      }
+    },
+    {
+      "name": "compact card → detail travels both ways from the new row geometry (620 px card)",
+      "pass": true,
+      "actual": {
+        "compactOpen": {
+          "mode": "travel",
+          "width": 620
+        },
+        "compactClose": "travel"
+      }
+    },
+    {
+      "name": "withheld photograph: Evening detail shows the placeholder (no travel), raised navy card",
+      "pass": true,
+      "actual": {
+        "mode": "reveal",
+        "mood": "night",
+        "img": false,
+        "panel": "oklab(0.347823 -0.0364529 -0.0478427 / 0.923729)"
+      }
+    }
+  ],
+  "photos": [
+    {
+      "route": "/discover?view=areas",
+      "width": 1440,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "area-sunny-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 560,
+          "cssHeight": 420,
+          "dpr": 1,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 560,
+          "cssHeight": 240,
+          "dpr": 1,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 394,
+          "cssWidth": 560,
+          "cssHeight": 315,
+          "dpr": 1,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "area-elenite",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 560,
+          "cssHeight": 283,
+          "dpr": 1,
+          "sourcePerPhysical": 1.14
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches",
+      "width": 1440,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "beach-nessebar-beach",
+          "currentSrc": "beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 600,
+          "naturalHeight": 400,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 1,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "currentSrc": "coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 1,
+          "sourcePerPhysical": 1.46
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 1,
+          "sourcePerPhysical": 1.69
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 1,
+          "sourcePerPhysical": 1.46
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "currentSrc": "beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 600,
+          "naturalHeight": 400,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 1,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 1,
+          "sourcePerPhysical": 1.33
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas&detail=area-nessebar",
+      "width": 1440,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "naturalWidth": 1500,
+          "naturalHeight": 643,
+          "cssWidth": 750,
+          "cssHeight": 322,
+          "dpr": 1,
+          "sourcePerPhysical": 2
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches&detail=beach-elenite",
+      "width": 1440,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 620,
+          "cssHeight": 314,
+          "dpr": 1,
+          "sourcePerPhysical": 1.03
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=places",
+      "width": 1440,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "place-north-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 1,
+          "sourcePerPhysical": 3.89
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 1,
+          "sourcePerPhysical": 4.5
+        },
+        {
+          "slot": "place-old-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 1,
+          "sourcePerPhysical": 2.5
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 394,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 1,
+          "sourcePerPhysical": 3.28
+        },
+        {
+          "slot": "place-elenite-bay",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 1,
+          "sourcePerPhysical": 3.56
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas",
+      "width": 390,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "area-sunny-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 350,
+          "cssHeight": 263,
+          "dpr": 1,
+          "sourcePerPhysical": 2
+        },
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 350,
+          "cssHeight": 150,
+          "dpr": 1,
+          "sourcePerPhysical": 2
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 394,
+          "cssWidth": 350,
+          "cssHeight": 197,
+          "dpr": 1,
+          "sourcePerPhysical": 2
+        },
+        {
+          "slot": "area-elenite",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 350,
+          "cssHeight": 177,
+          "dpr": 1,
+          "sourcePerPhysical": 1.83
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches",
+      "width": 390,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "beach-nessebar-beach",
+          "currentSrc": "beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 600,
+          "naturalHeight": 400,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 1,
+          "sourcePerPhysical": 1.71
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "currentSrc": "coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 1,
+          "sourcePerPhysical": 2
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 1,
+          "sourcePerPhysical": 2.31
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 1,
+          "sourcePerPhysical": 2
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "currentSrc": "beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 600,
+          "naturalHeight": 400,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 1,
+          "sourcePerPhysical": 1.71
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 1,
+          "sourcePerPhysical": 1.83
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas&detail=area-nessebar",
+      "width": 390,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 334,
+          "cssHeight": 143,
+          "dpr": 1,
+          "sourcePerPhysical": 2.1
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches&detail=beach-elenite",
+      "width": 390,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 358,
+          "cssHeight": 181,
+          "dpr": 1,
+          "sourcePerPhysical": 1.79
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=places",
+      "width": 390,
+      "dpr": 1,
+      "rows": [
+        {
+          "slot": "place-north-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 1,
+          "sourcePerPhysical": 6.25
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 1,
+          "sourcePerPhysical": 6.43
+        },
+        {
+          "slot": "place-old-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 1,
+          "sourcePerPhysical": 3.57
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 394,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 1,
+          "sourcePerPhysical": 4.69
+        },
+        {
+          "slot": "place-elenite-bay",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 1,
+          "sourcePerPhysical": 5.71
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas",
+      "width": 1440,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "area-sunny-beach",
+          "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 900,
+          "cssWidth": 560,
+          "cssHeight": 420,
+          "dpr": 2,
+          "sourcePerPhysical": 1.07
+        },
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "naturalWidth": 1500,
+          "naturalHeight": 643,
+          "cssWidth": 560,
+          "cssHeight": 240,
+          "dpr": 2,
+          "sourcePerPhysical": 1.34
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+          "naturalWidth": 1300,
+          "naturalHeight": 732,
+          "cssWidth": 560,
+          "cssHeight": 315,
+          "dpr": 2,
+          "sourcePerPhysical": 1.16
+        },
+        {
+          "slot": "area-elenite",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 560,
+          "cssHeight": 283,
+          "dpr": 2,
+          "sourcePerPhysical": 1.07
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches",
+      "width": 1440,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "beach-nessebar-beach",
+          "currentSrc": "beach-nessebar-commons-1200-D1IFljPZ.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 2,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "currentSrc": "coast-beach-1200-vIY9mrOk.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 900,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 2,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "currentSrc": "hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 2,
+          "sourcePerPhysical": 1.47
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 900,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 2,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "currentSrc": "beach-vlas-commons-1200-7Z3MaXUo.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 2,
+          "sourcePerPhysical": 1.25
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 480,
+          "cssHeight": 320,
+          "dpr": 2,
+          "sourcePerPhysical": 0.95
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas&detail=area-nessebar",
+      "width": 1440,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "naturalWidth": 1500,
+          "naturalHeight": 643,
+          "cssWidth": 750,
+          "cssHeight": 322,
+          "dpr": 2,
+          "sourcePerPhysical": 1
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches&detail=beach-elenite",
+      "width": 1440,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 620,
+          "cssHeight": 314,
+          "dpr": 2,
+          "sourcePerPhysical": 0.97
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=places",
+      "width": 1440,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "place-north-beach",
+          "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 900,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 2,
+          "sourcePerPhysical": 3.33
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 2,
+          "sourcePerPhysical": 2.25
+        },
+        {
+          "slot": "place-old-nessebar",
+          "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "naturalWidth": 1500,
+          "naturalHeight": 643,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 2,
+          "sourcePerPhysical": 2.68
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+          "naturalWidth": 1300,
+          "naturalHeight": 732,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 2,
+          "sourcePerPhysical": 3.05
+        },
+        {
+          "slot": "place-elenite-bay",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 180,
+          "cssHeight": 120,
+          "dpr": 2,
+          "sourcePerPhysical": 2.53
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas",
+      "width": 390,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "area-sunny-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 350,
+          "cssHeight": 263,
+          "dpr": 2,
+          "sourcePerPhysical": 1
+        },
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 350,
+          "cssHeight": 150,
+          "dpr": 2,
+          "sourcePerPhysical": 1
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 394,
+          "cssWidth": 350,
+          "cssHeight": 197,
+          "dpr": 2,
+          "sourcePerPhysical": 1
+        },
+        {
+          "slot": "area-elenite",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 350,
+          "cssHeight": 177,
+          "dpr": 2,
+          "sourcePerPhysical": 1.71
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches",
+      "width": 390,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "beach-nessebar-beach",
+          "currentSrc": "beach-nessebar-commons-1200-D1IFljPZ.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 2,
+          "sourcePerPhysical": 1.71
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "currentSrc": "coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 2,
+          "sourcePerPhysical": 1
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 2,
+          "sourcePerPhysical": 1.16
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 2,
+          "sourcePerPhysical": 1
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "currentSrc": "beach-vlas-commons-1200-7Z3MaXUo.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 800,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 2,
+          "sourcePerPhysical": 1.71
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 350,
+          "cssHeight": 233,
+          "dpr": 2,
+          "sourcePerPhysical": 1.3
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=areas&detail=area-nessebar",
+      "width": 390,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "area-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 334,
+          "cssHeight": 143,
+          "dpr": 2,
+          "sourcePerPhysical": 1.05
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=beaches&detail=beach-elenite",
+      "width": 390,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "beach-elenite-beach",
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "naturalWidth": 1200,
+          "naturalHeight": 607,
+          "cssWidth": 358,
+          "cssHeight": 181,
+          "dpr": 2,
+          "sourcePerPhysical": 1.68
+        }
+      ]
+    },
+    {
+      "route": "/discover?view=places",
+      "width": 390,
+      "dpr": 2,
+      "rows": [
+        {
+          "slot": "place-north-beach",
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 525,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 2,
+          "sourcePerPhysical": 3.13
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "currentSrc": "hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 960,
+          "naturalHeight": 540,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 2,
+          "sourcePerPhysical": 3.21
+        },
+        {
+          "slot": "place-old-nessebar",
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 300,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 2,
+          "sourcePerPhysical": 1.79
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "naturalWidth": 700,
+          "naturalHeight": 394,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 2,
+          "sourcePerPhysical": 2.35
+        },
+        {
+          "slot": "place-elenite-bay",
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 640,
+          "naturalHeight": 480,
+          "cssWidth": 112,
+          "cssHeight": 84,
+          "dpr": 2,
+          "sourcePerPhysical": 2.86
+        }
+      ]
+    }
+  ],
+  "contrast": [
+    {
+      "view": "areas",
+      "pairs": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "view": "beaches",
+      "pairs": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "shoreline-rail__end": 10.52,
+        "shoreline-rail__label": 10.52,
+        "discover-result__label": 6.26,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "view": "places",
+      "pairs": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    },
+    {
+      "view": "night",
+      "pairs": {
+        "discover-intro__eyebrow": 12.37,
+        "SPAN": 13.94,
+        "accent-word": 6.15,
+        "discover-intro__lead": 12.37,
+        "A": 12.37,
+        "H2": 10.52,
+        "discover-view__name": 13.94,
+        "SMALL": 10.52,
+        "discover-count": 10.52,
+        "discover-result__label": 6.15,
+        "discover-result__title": 13.94,
+        "discover-result__summary": 13.94,
+        "discover-result__action": 13.94
+      }
+    }
+  ],
+  "summary": {
+    "passed": 75,
+    "total": 75
+  }
+}
