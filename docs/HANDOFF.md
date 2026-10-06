@@ -1,5 +1,26 @@
 # Handoff — redesign-phase3 (updated 2026-10-06)
 
+## Latest task: Discover Areas chapters and area details — 2026-10-06
+
+- **Start and scope.** Started clean at `20448e1`. Changed: the Areas presentation (`DiscoverPage.tsx`/`.css`), the large area detail (`DiscoverDetailDialog.tsx`/`.css`), the area photo travel (`areaDetailOpening.ts`) and a new `src/motion/areaChapters.ts`. Copy, facts, records, images, URLs, filters, the other views, compact details, Plan, homepage, tokens, dependencies and media are unchanged.
+- **Nessebar before.** The detail was **cropped and enlarged, not stretched**. Its 1500×643 panorama was cover-cropped into a 521×687 portrait column: 32% of the width visible, uniform scale, **0.47** source px per physical px at DPR 2 (0.44 at DPR 1, where the 700w variant was chosen).
+- **Areas now.** Four connected chapters across one day of light, using scoped token mixes (no new tokens): morning sea, warm noon, sunset, then twilight that meets the navy footer.
+  - Each chapter blends from the previous light. Photographs dissolve into it through eased masks.
+  - Desktop compositions differ: Sunny Beach has a timed entrance; Nessebar is a wide uncropped panorama answered diagonally; Sveti Vlas has its name high and photo low; Elenite is centred.
+  - Mobile is its own short sequence; tablet is stacked with capped photos.
+  - One rAF helper writes `--arrive` per later chapter, and CSS reveals the photo and lifts the name during normal scrolling. No pinning and no React state. Reduced motion settles everything, including live.
+- **Details now.** The panel takes the chapter's light.
+  - Desktop: one scrolling destination page. The capped photo sits top right, the title on its soft edge, the lead beside the facts band, then reading with hung section heads. Close and Plan stay fixed.
+  - Mobile: photo first, then normal flow.
+  - The opening travel now carries and dissolves both soft edges, and the surface fade is shorter (180 ms).
+  - All chapter and desktop-detail photos are capped at about **0.90** source px per physical px at DPR 2 (Nessebar 833×357 chapter, 805×345 detail, whole width).
+- **Evidence.** Full detail in the [baseline](baseline.md#discover-areas-chapters-and-area-details---2026-10-06).
+  - [166/166 focused checks](creative-pass/discover-areas/verification.json): BG/EN 390/1440 plus 768/1920, all four chapters and details. Lowest text contrast 5.26:1, text ≥12 px, targets ≥44 px, 3 px focus, zero overflow.
+  - Earlier harnesses: area opening 91/97 (the six failures are the old "size must change mid-travel" clause, since photos now travel at their honest size; start and handoff are exact); compact continuity 112/112; compact motion 109/110 (pre-existing failure).
+  - Before/after, intermediate and recorded frames were inspected.
+  - Build, lint and `git diff --check` exit 0.
+- **Limits.** Nessebar is near native only at its current size. Anything larger needs a higher-resolution source of the same scene. Smoothness was reviewed only as headless screencast frames. Devices, Safari/Firefox, screen readers and zoom are untested. One local commit; no push or deployment.
+
 ## Latest task: Discover desktop photo reach — 2026-10-06
 
 - From clean `822da63`, widened only the desktop Discover intro photo field to a resolution-capped 820 px and moved its navy blend toward the copy. The image still reaches the right edge; header, text, image source/semantics, layout height, view controls, 390/768 composition and all other pages remain unchanged.

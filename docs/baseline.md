@@ -2,6 +2,61 @@
 
 Latest checkpoint: [Discover desktop photo reach](#discover-desktop-photo-reach---2026-10-06).
 
+## Discover Areas chapters and area details — 2026-10-06
+
+- **Start and scope.** Started clean at `20448e1` on `redesign-phase3` (no unstaged ROADMAP edit present). Changed: the Areas presentation in `DiscoverPage.tsx`/`.css`; the large area detail in `DiscoverDetailDialog.tsx`/`.css`; the area photo travel in `src/motion/areaDetailOpening.ts`; and one new helper, `src/motion/areaChapters.ts`. Unchanged: copy, translations, facts, area records, image files/srcSet/alt, URLs, search/filters, the other Discover views, compact details, Plan, homepage, header, footer, routes, tokens, dependencies and the media pipeline. The harness helper `creative-pass/browser.mjs` gained a backward-compatible CDP event hook (`on`) so frames could be recorded.
+- **Before: what the Nessebar detail actually did.** The detail placed every area photograph in a 521×687 CSS px portrait column, using `object-fit: cover`. For the 1500×643 Nessebar source this is **not a geometric stretch**: horizontal and vertical scale were identical (sx = sy). It was a **heavy crop and enlargement**. Only **32%** of the panorama's width was visible, enlarged to **0.47 source px per physical px** at DPR 2. At DPR 1 it was **0.44**, because `sizes="620px"` made Chrome pick the 700w variant. Sunny Beach, Sveti Vlas and Elenite measured 0.66, 0.53 and 0.44 at DPR 2. In the Areas view itself, the four photographs were already within their limits (0.90–1.33 at DPR 2), but they read as four repeated hard-edged rows on one cream field. Method: [measurement script](creative-pass/measure-discover-areas.mjs). File sizes were probed separately because `naturalWidth` is density-corrected for srcset images. Data: [before](creative-pass/discover-areas/measure-before.json) / [after](creative-pass/discover-areas/measure-after.json).
+- **Areas: one day of light.** The four chapters keep their order, copy and actions. Each chapter re-maps the field to scoped `color-mix` blends of existing tokens, with no new tokens: Sunny Beach morning cream/sea-mist, Nessebar warm noon, Sveti Vlas terracotta sunset, Elenite muted twilight (cream text), which then meets the navy footer. Each chapter's light fills the width and blends from the previous light across its own content-free top padding; the dusk before Elenite is longest (240 px desktop). Photographs dissolve into the light through eased CSS masks; there is no hard rectangle repeated four times.
+  - Desktop compositions (12-column field):
+    - Sunny Beach: photo right; a 7rem name low on the left, running onto the left/bottom fade; timed entrance.
+    - Nessebar: an uncropped 833×357 panorama upper left; the text answers diagonally lower right.
+    - Sveti Vlas: name high on the left; photo lower right, dissolving up into the sunset.
+    - Elenite: centred, with the name over the photo's soft crown and soft sides.
+  - Mobile has its own sequence of short chapters (587/530/475–501/588 px at 390). Sunny Beach is full-bleed with the name on its fading foot. Nessebar puts its name first, then a 16:9 panorama keeping 76% of the width and the whole peninsula. Sveti Vlas steps in from the right edge. Elenite rises out of twilight. Tablet (768) uses the stacked flow with each photo at its cap.
+  - Each chapter has a decorative, `aria-hidden` chapter number (01–04).
+- **Photograph sizes.** Every chapter and desktop detail photograph is capped at 1/1.8 of its pixel width, or less. At DPR 2: chapters **0.90** source px per physical px (Nessebar 833×357, whole width); desktop details **0.90 / 0.93 / 0.90 / 0.90** (Sunny Beach 667×400 at a 5:3 crop; Nessebar 805×345 whole width; Sveti Vlas 722×407; Elenite 667×337); mobile details **1.47–1.67**. `sizes` now matches these frames, so DPR 1 desktop picks the 1200–1500w variants (1.8 source px per physical px). Scale is used for typography and colour fields instead of enlarging pixels.
+- **Motion.**
+  - Handover: `trackAreaChapters` uses the shared rAF scroll reader to write one `--arrive` (0 → 1) per later chapter as its top moves from the viewport foot to 40% from the top. CSS turns that into the photograph opening (clip and 40 px rise) and the name and number rising. There is no pinning and no React state. During a scroll, the only DOM mutations on the results were inline `style` writes.
+  - First chapter: a CSS entrance that ends by 900–940 ms.
+  - Ownership: the old per-card WAAPI entrance is skipped for Areas, so each element has one motion owner.
+  - Reduced motion: the helper detaches and the entrance is disabled. Chapters show settled at once, including when the setting changes live mid-handover.
+- **Large area details: entering the destination.** The panel, bar and footer take the chapter's light. Desktop (≥1024 × ≥680) is one scrolling destination page:
+  - the photograph flush top right at its own proportions and cap, dissolving left and down;
+  - the large title on that soft edge, with the lead beside the sourced-facts band;
+  - then the reading, with section heads hung in a margin column, a history rule, and the practical note as a tinted panel.
+  Close and Plan stay fixed and visible. Mobile puts the photograph first, then normal reading flow, with facts as value/label rows. Copy, links, sources, modal semantics, focus trap and return, Escape, backdrop safeguards and scroll lock are unchanged.
+  - The existing opening travel is kept. The flight now carries both mask sets (chapter edge and detail edge, intersected) and animates `mask-size` from the chapter's settled edge to the detail's. `--edge-out` is the smallest size that pushes a 38% ramp out of the frame (162%), so the edge dissolves evenly across the 600 ms travel, with no hard frame at either end.
+  - The panel surface now turns opaque in 180 ms instead of 300 ms. This shortens a pre-existing ~100–150 ms phase where page text showed through the arriving panel.
+  - The title entrance (360 ms) is unchanged, and there is no typewriter effect. Sveti Vlas's existing 1.2 s count-up on its three numeric facts (with screen-reader values) is unchanged.
+  - Area closing is still the existing 160 ms fade; there was no closing travel to keep.
+- **Verification** (Chrome headless, production preview, no throttling).
+  - [Focused harness](creative-pass/verify-discover-areas.mjs), [report](creative-pass/discover-areas/verification.json): **166/166**. Coverage:
+    - BG/EN at 390 and 1440 with EN 768 / BG 1920 spots, all four chapters and all four details.
+    - `scrollWidth = clientWidth` everywhere, and detail content without horizontal overflow.
+    - Text ≥12 px; detail targets ≥44 px; 3 px solid focus rings on chapters and every dialog stop; Close/Plan visible.
+    - Contrast: the lowest per-pixel minimum against rendered pixels, text hidden, was **5.26:1** (Sunny Beach number, 1440). Chapter titles ≥5.64, detail titles ≥5.72.
+    - Nessebar at DPR 2; scroll handover monotonic and settled by 40%; live reduced motion; first-chapter timing.
+    - Behaviour: travel with carried edges for all four; Back/Forward/Escape focus return; rapid reopen; direct URL; refresh; backdrop click with scroll restore; missing image (blocked URL → placeholder, local reveal, no flight); partly offscreen source; reduced-motion detail.
+    - Unchanged elsewhere: search, area filter, Beaches/Places/Evening and the compact detail.
+  - Fixes found by the harness, made before the final run:
+    - the chapter number overlapped the photo foot at 390 (3.89:1);
+    - the 768 Nessebar title overlapped the photo's hard top (2.42:1);
+    - the Elenite desktop title sat on the photo crown (4.29–4.46:1);
+    - the original 400% `--edge-out` dissolved edges in the first and last ~60 ms only.
+  - Earlier harnesses rerun on the final build:
+    - [Area opening](creative-pass/verify-area-opening.mjs): **91/97**. All six failures are one sub-clause, "photo size changes mid-travel" (> 5 px). Sveti Vlas and Elenite now travel at exactly the same honest size (722×407, 667×337), and Nessebar goes 833×357 → 805×345. In every case the start matches the source and the final handoff is exact (< 1 px). This is the intended result of capping detail photos, not a regression.
+    - Compact continuity **112/112**.
+    - Compact motion **109/110**: "direct URL uses local reveal" is the pre-existing failure recorded earlier on the unchanged build.
+- **Inspected images** in `creative-pass/discover-areas/`:
+  - Complete sequence before/after: [EN 1440 before](creative-pass/discover-areas/before-sequence-en-1440.jpg) / [after](creative-pass/discover-areas/after-sequence-en-1440.jpg), [BG 390 before](creative-pass/discover-areas/before-sequence-bg-390.jpg) / [after](creative-pass/discover-areas/after-sequence-bg-390.jpg). Static sheets show the settled (reduced-motion) state.
+  - Arrival/settled scroll frames: `after-handovers-*.jpg`.
+  - Details: [Nessebar 1440 before](creative-pass/discover-areas/before-detail-nessebar-en-1440.jpg) / [after](creative-pass/discover-areas/after-detail-nessebar-en-1440.jpg), plus 390 and the other three areas.
+  - Nessebar crop at device pixels: [1440 DPR 2](creative-pass/discover-areas/nessebar-crop-detail-dpr2-1440.jpg), [390 DPR 2](creative-pass/discover-areas/nessebar-crop-detail-dpr2-390.jpg).
+  - Opening paused at [0/150/300/450/600/700 ms](creative-pass/discover-areas/opening-nessebar-en-1440-0-150-300-450-600-700ms.jpg).
+  - Spots at 768, 1920 and BG details: `spot-*.jpg`.
+- **Motion review.** Screencast recordings (about 57 frames/s headless) of the [opening](creative-pass/discover-areas/opening-nessebar-en-1440-recorded.jpg) and of [wheel scrolling through the handovers](creative-pass/discover-areas/scroll-handover-en-1440-recorded.jpg) were reviewed as frame sequences. The scroll recording shows the restored keyboard focus ring on Nessebar from the previous Escape test. This is headless frame evidence, not smoothness on physical hardware.
+- **Limits.** The Nessebar source stays **1500×643**. Uncropped at 805–833 CSS px it is near native (0.90–0.93 source px per physical px at DPR 2), and the crop looked acceptably detailed when inspected at device pixels. Even so, it cannot be shown larger or taller without visible softening. A larger or taller Nessebar treatment needs a higher-resolution source of the same scene; CSS has not made it sharper. At DPR 1 on mobile, Elenite's 640w variant is a 4:3 crop that differs from its 1200×607 large variant (pre-existing asset). Final `npm.cmd run build`, `npm.cmd run lint` and `git diff --check` exited **0**. Unmeasured: physical devices, Safari/Firefox (`mask-composite` and `color-mix` support), screen-reader speech, 200% zoom and field performance. Media provenance and rights remain unresolved. No push or deployment.
+
 ## Discover desktop photo reach — 2026-10-06
 
 - Started clean at `822da63817b3e126128a5df3471c5570c3b0b47a` on `redesign-phase3`. Changed only the desktop `min-width: 1024px` Discover intro CSS: the right-edge `<img>` field grows from `min(600px, 44vw)` to `min(820px, 48vw)`, with an earlier navy-to-photo fade and a stronger navy scrim at the text edge. There is no markup, source/srcSet, copy, mobile/tablet, height, navigation or data change. The solid navy site header remains separate.

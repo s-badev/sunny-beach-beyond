@@ -14,6 +14,7 @@ import { areaMedia, rhythmMedia } from './guideMedia'
 import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
 import { captureAreaPhoto, type AreaPhotoOrigin } from '../motion/areaDetailOpening'
 import { captureCompactPhoto } from '../motion/compactDetailMotion'
+import { trackAreaChapters } from '../motion/areaChapters'
 import './GuidePages.css'
 import './DiscoverPage.css'
 
@@ -33,9 +34,17 @@ const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places
 
 // Each view (and search) has its own composition; the first result can lead, the rest follow.
 type Layout = DiscoverView | 'search'
+// Area chapters: each photograph's displayed width per breakpoint, never past what it can bear
+// (--cap, 1/1.8 of its pixel width). The mobile Nessebar panorama is a 16:9 crop of its height.
+const areaChapterSizes: Record<AreaId, string> = {
+  'sunny-beach': '(min-width: 1024px) min(667px, 52vw), (min-width: 768px) 667px, 100vw',
+  nessebar: '(min-width: 1024px) min(833px, 66vw), (min-width: 768px) 833px, 131vw',
+  'sveti-vlas': '(min-width: 1024px) min(722px, 56vw), (min-width: 768px) 722px, 88vw',
+  elenite: '(min-width: 1024px) min(667px, 56vw), (min-width: 768px) 667px, 100vw',
+}
 // Responsive image sizes per layout and position, matching the CSS composition.
-function photoSizes(layout: Layout, lead: boolean) {
-  if (layout === 'areas') return lead ? '(min-width: 900px) min(670px, 60vw), 100vw' : '(min-width: 900px) min(570px, 44vw), 100vw'
+function photoSizes(layout: Layout, lead: boolean, areaId?: AreaId) {
+  if (layout === 'areas') return areaId ? areaChapterSizes[areaId] : '100vw'
   if (layout === 'beaches') return lead ? '(min-width: 1024px) min(820px, 58vw), (min-width: 768px) 92vw, 100vw' : '(min-width: 768px) 46vw, 128px'
   // The Evening lead is a tall crop: its height, not its width, decides the variant it needs.
   if (layout === 'night') return lead ? '(min-width: 900px) 760px, 100vw' : '(min-width: 768px) 240px, 136px'
@@ -76,7 +85,8 @@ export function DiscoverPage() {
     const changed = previousResultsKey.current !== resultsKey
     previousResultsKey.current = resultsKey
     cancelResultAnimations()
-    if (!changed || reducedMotion || !resultsScope.current) return
+    // Area chapters have their own entrance and scroll handover (CSS and trackAreaChapters).
+    if (!changed || reducedMotion || !resultsScope.current || resultsScope.current.dataset.view === 'areas') return
 
     let visibleIndex = 0
     for (const card of resultsScope.current.querySelectorAll<HTMLElement>('.discover-result')) {
@@ -113,6 +123,13 @@ export function DiscoverPage() {
   useEffect(() => {
     if (!activeEntry) cancelResultAnimations()
   }, [activeEntry, cancelResultAnimations])
+
+  // The chapter handover follows normal scrolling; reduced motion leaves every chapter settled.
+  const areaChapters = !query && view === 'areas' && results.length > 1
+  useLayoutEffect(() => {
+    if (!areaChapters || reducedMotion || !resultsScope.current) return
+    return trackAreaChapters(resultsScope.current)
+  }, [areaChapters, reducedMotion, resultsKey])
   const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
@@ -169,7 +186,9 @@ export function DiscoverPage() {
     // The photograph's natural proportions and the largest size it can bear: 1/1.8 of its pixel width,
     // so it stays close to sharp on a 2x screen (see baseline: per-photograph decisions).
     const frame = media ? { '--ratio': `${media.width} / ${media.height}`, '--cap': `${Math.round(media.width / 1.8)}px` } as CSSProperties : undefined
-    return <button key={entry.id} type="button" id={'guide-trigger-' + entry.id} className="discover-result" data-lead={lead || undefined} style={frame}
+    // Area chapters carry their place's light (shared with the opened detail) and chapter number.
+    const chapter = layout === 'areas' && entry.areaId ? entry.areaId : undefined
+    return <button key={entry.id} type="button" id={'guide-trigger-' + entry.id} className="discover-result" data-lead={lead || undefined} data-area-light={chapter} style={frame}
       aria-label={text('discover.details') + ': ' + title} aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
       onClick={event => {
         triggerRef.current = event.currentTarget
@@ -184,8 +203,9 @@ export function DiscoverPage() {
         setSearchParams(next, { state: markDialogEntry(planOrigin().from, entry.id) })
       }}>
       <span className="discover-result__media"><MediaSlot media={media} subject={subjectForEntry(entry)} slotId={slotIdForEntry(entry)}
-        animateLoad={!entry.areaStory} sizes={photoSizes(layout, lead)} /></span>
+        animateLoad={!entry.areaStory} sizes={photoSizes(layout, lead, chapter)} /></span>
       <span className="discover-result__body">
+        {chapter && <span className="discover-result__index" aria-hidden="true">{String(areaIds.indexOf(chapter) + 1).padStart(2, '0')}</span>}
         {(area === 'all' || query) && layout !== 'areas' && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}
         <span className="discover-result__title" role="heading" aria-level={2}>{title}</span>
         <span className="discover-result__summary">{localize(entry.summary, language)}</span>

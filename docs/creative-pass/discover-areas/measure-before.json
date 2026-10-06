@@ -1,0 +1,1124 @@
+{
+  "phase": "before",
+  "base": "http://127.0.0.1:4174",
+  "date": "2026-10-06",
+  "profile": "Chrome headless, EN, 390×844 mobile / 1440×900, DPR 1 and 2",
+  "rows": [
+    {
+      "where": "areas",
+      "width": 390,
+      "dpr": 1,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "frame": {
+            "x": 0,
+            "y": 785,
+            "width": 390,
+            "height": 293
+          },
+          "frameRatio": 1.333,
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "natural": [
+            700,
+            525
+          ],
+          "naturalRatio": 1.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.557,
+          "scaleY": 0.557,
+          "visibleSource": {
+            "width": 700,
+            "height": 525,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.79,
+          "dpr": 1
+        },
+        {
+          "slot": "area-nessebar",
+          "frame": {
+            "x": 0,
+            "y": 1303,
+            "width": 390,
+            "height": 167
+          },
+          "frameRatio": 2.333,
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "natural": [
+            700,
+            300
+          ],
+          "naturalRatio": 2.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.557,
+          "scaleY": 0.557,
+          "visibleSource": {
+            "width": 700,
+            "height": 300,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.79,
+          "dpr": 1
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "frame": {
+            "x": 0,
+            "y": 1695,
+            "width": 390,
+            "height": 220
+          },
+          "frameRatio": 1.776,
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "natural": [
+            700,
+            394
+          ],
+          "naturalRatio": 1.777,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.557,
+          "scaleY": 0.557,
+          "visibleSource": {
+            "width": 700,
+            "height": 394,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.79,
+          "dpr": 1
+        },
+        {
+          "slot": "area-elenite",
+          "frame": {
+            "x": 0,
+            "y": 2140,
+            "width": 390,
+            "height": 197
+          },
+          "frameRatio": 1.977,
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "natural": [
+            640,
+            480
+          ],
+          "naturalRatio": 1.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.609,
+          "scaleY": 0.609,
+          "visibleSource": {
+            "width": 640,
+            "height": 324,
+            "widthShare": 1,
+            "heightShare": 0.67
+          },
+          "sourcePerPhysical": 1.64,
+          "dpr": 1
+        }
+      ]
+    },
+    {
+      "where": "detail",
+      "area": "sunny-beach",
+      "width": 390,
+      "dpr": 1,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-sunny-beach",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "naturalRatio": 1.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.557,
+        "scaleY": 0.557,
+        "visibleSource": {
+          "width": 700,
+          "height": 364,
+          "widthShare": 1,
+          "heightShare": 0.69
+        },
+        "sourcePerPhysical": 1.79,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "detail",
+      "area": "nessebar",
+      "width": 390,
+      "dpr": 1,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-nessebar",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "naturalRatio": 2.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.675,
+        "scaleY": 0.675,
+        "visibleSource": {
+          "width": 578,
+          "height": 300,
+          "widthShare": 0.83,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 1.48,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "detail",
+      "area": "sveti-vlas",
+      "width": 390,
+      "dpr": 1,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-sveti-vlas",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "naturalRatio": 1.777,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.557,
+        "scaleY": 0.557,
+        "visibleSource": {
+          "width": 700,
+          "height": 364,
+          "widthShare": 1,
+          "heightShare": 0.92
+        },
+        "sourcePerPhysical": 1.79,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "detail",
+      "area": "elenite",
+      "width": 390,
+      "dpr": 1,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-elenite",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+        "natural": [
+          640,
+          480
+        ],
+        "naturalRatio": 1.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.609,
+        "scaleY": 0.609,
+        "visibleSource": {
+          "width": 640,
+          "height": 332,
+          "widthShare": 1,
+          "heightShare": 0.69
+        },
+        "sourcePerPhysical": 1.64,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "areas",
+      "width": 1440,
+      "dpr": 1,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "frame": {
+            "x": 73,
+            "y": 689,
+            "width": 667,
+            "height": 500
+          },
+          "frameRatio": 1.333,
+          "currentSrc": "coast-day-700-DzHAKNVW.webp",
+          "natural": [
+            700,
+            525
+          ],
+          "naturalRatio": 1.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.953,
+          "scaleY": 0.953,
+          "visibleSource": {
+            "width": 700,
+            "height": 525,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.05,
+          "dpr": 1
+        },
+        {
+          "slot": "area-nessebar",
+          "frame": {
+            "x": 789,
+            "y": 1366,
+            "width": 563,
+            "height": 241
+          },
+          "frameRatio": 2.333,
+          "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+          "natural": [
+            700,
+            300
+          ],
+          "naturalRatio": 2.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.805,
+          "scaleY": 0.805,
+          "visibleSource": {
+            "width": 700,
+            "height": 300,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.24,
+          "dpr": 1
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "frame": {
+            "x": 73,
+            "y": 1784,
+            "width": 563,
+            "height": 317
+          },
+          "frameRatio": 1.776,
+          "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+          "natural": [
+            700,
+            394
+          ],
+          "naturalRatio": 1.777,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.805,
+          "scaleY": 0.805,
+          "visibleSource": {
+            "width": 700,
+            "height": 394,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.24,
+          "dpr": 1
+        },
+        {
+          "slot": "area-elenite",
+          "frame": {
+            "x": 789,
+            "y": 2278,
+            "width": 563,
+            "height": 285
+          },
+          "frameRatio": 1.977,
+          "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+          "natural": [
+            640,
+            480
+          ],
+          "naturalRatio": 1.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.88,
+          "scaleY": 0.88,
+          "visibleSource": {
+            "width": 640,
+            "height": 324,
+            "widthShare": 1,
+            "heightShare": 0.67
+          },
+          "sourcePerPhysical": 1.14,
+          "dpr": 1
+        }
+      ]
+    },
+    {
+      "where": "detail",
+      "area": "sunny-beach",
+      "width": 1440,
+      "dpr": 1,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-sunny-beach",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "naturalRatio": 1.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 1.309,
+        "scaleY": 1.309,
+        "visibleSource": {
+          "width": 398,
+          "height": 525,
+          "widthShare": 0.57,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.76,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "detail",
+      "area": "nessebar",
+      "width": 1440,
+      "dpr": 1,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-nessebar",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "naturalRatio": 2.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 2.29,
+        "scaleY": 2.29,
+        "visibleSource": {
+          "width": 227,
+          "height": 300,
+          "widthShare": 0.32,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.44,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "detail",
+      "area": "sveti-vlas",
+      "width": 1440,
+      "dpr": 1,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-sveti-vlas",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "naturalRatio": 1.777,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 1.744,
+        "scaleY": 1.744,
+        "visibleSource": {
+          "width": 299,
+          "height": 394,
+          "widthShare": 0.43,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.57,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "detail",
+      "area": "elenite",
+      "width": 1440,
+      "dpr": 1,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-elenite",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-elenite-640-iRtXrSen.webp",
+        "natural": [
+          640,
+          480
+        ],
+        "naturalRatio": 1.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 1.431,
+        "scaleY": 1.431,
+        "visibleSource": {
+          "width": 364,
+          "height": 480,
+          "widthShare": 0.57,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.7,
+        "dpr": 1
+      }
+    },
+    {
+      "where": "areas",
+      "width": 390,
+      "dpr": 2,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "frame": {
+            "x": 0,
+            "y": 785,
+            "width": 390,
+            "height": 293
+          },
+          "frameRatio": 1.333,
+          "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+          "natural": [
+            1200,
+            900
+          ],
+          "naturalRatio": 1.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.325,
+          "scaleY": 0.325,
+          "visibleSource": {
+            "width": 1200,
+            "height": 900,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.54,
+          "dpr": 2
+        },
+        {
+          "slot": "area-nessebar",
+          "frame": {
+            "x": 0,
+            "y": 1303,
+            "width": 390,
+            "height": 167
+          },
+          "frameRatio": 2.333,
+          "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "naturalRatio": 2.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.26,
+          "scaleY": 0.26,
+          "visibleSource": {
+            "width": 1500,
+            "height": 643,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.92,
+          "dpr": 2
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "frame": {
+            "x": 0,
+            "y": 1695,
+            "width": 390,
+            "height": 220
+          },
+          "frameRatio": 1.776,
+          "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+          "natural": [
+            1300,
+            732
+          ],
+          "naturalRatio": 1.776,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.3,
+          "scaleY": 0.3,
+          "visibleSource": {
+            "width": 1300,
+            "height": 732,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.67,
+          "dpr": 2
+        },
+        {
+          "slot": "area-elenite",
+          "frame": {
+            "x": 0,
+            "y": 2140,
+            "width": 390,
+            "height": 197
+          },
+          "frameRatio": 1.977,
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "natural": [
+            1200,
+            607
+          ],
+          "naturalRatio": 1.977,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.325,
+          "scaleY": 0.325,
+          "visibleSource": {
+            "width": 1200,
+            "height": 607,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.54,
+          "dpr": 2
+        }
+      ]
+    },
+    {
+      "where": "detail",
+      "area": "sunny-beach",
+      "width": 390,
+      "dpr": 2,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-sunny-beach",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+        "natural": [
+          1200,
+          900
+        ],
+        "naturalRatio": 1.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.325,
+        "scaleY": 0.325,
+        "visibleSource": {
+          "width": 1200,
+          "height": 623,
+          "widthShare": 1,
+          "heightShare": 0.69
+        },
+        "sourcePerPhysical": 1.54,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "detail",
+      "area": "nessebar",
+      "width": 390,
+      "dpr": 2,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-nessebar",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "naturalRatio": 2.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.315,
+        "scaleY": 0.315,
+        "visibleSource": {
+          "width": 1238,
+          "height": 643,
+          "widthShare": 0.83,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 1.59,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "detail",
+      "area": "sveti-vlas",
+      "width": 390,
+      "dpr": 2,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-sveti-vlas",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "naturalRatio": 1.776,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.3,
+        "scaleY": 0.3,
+        "visibleSource": {
+          "width": 1300,
+          "height": 675,
+          "widthShare": 1,
+          "heightShare": 0.92
+        },
+        "sourcePerPhysical": 1.67,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "detail",
+      "area": "elenite",
+      "width": 390,
+      "dpr": 2,
+      "panel": {
+        "width": 390,
+        "height": 844
+      },
+      "photo": {
+        "slot": "area-elenite",
+        "frame": {
+          "x": 0,
+          "y": 60,
+          "width": 390,
+          "height": 203
+        },
+        "frameRatio": 1.925,
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "naturalRatio": 1.977,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.334,
+        "scaleY": 0.334,
+        "visibleSource": {
+          "width": 1169,
+          "height": 607,
+          "widthShare": 0.97,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 1.5,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "areas",
+      "width": 1440,
+      "dpr": 2,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "frame": {
+            "x": 73,
+            "y": 689,
+            "width": 667,
+            "height": 500
+          },
+          "frameRatio": 1.333,
+          "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+          "natural": [
+            1200,
+            900
+          ],
+          "naturalRatio": 1.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.556,
+          "scaleY": 0.556,
+          "visibleSource": {
+            "width": 1200,
+            "height": 900,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 0.9,
+          "dpr": 2
+        },
+        {
+          "slot": "area-nessebar",
+          "frame": {
+            "x": 789,
+            "y": 1366,
+            "width": 563,
+            "height": 241
+          },
+          "frameRatio": 2.333,
+          "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "naturalRatio": 2.333,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.375,
+          "scaleY": 0.375,
+          "visibleSource": {
+            "width": 1500,
+            "height": 643,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.33,
+          "dpr": 2
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "frame": {
+            "x": 73,
+            "y": 1784,
+            "width": 563,
+            "height": 317
+          },
+          "frameRatio": 1.776,
+          "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+          "natural": [
+            1300,
+            732
+          ],
+          "naturalRatio": 1.776,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.433,
+          "scaleY": 0.433,
+          "visibleSource": {
+            "width": 1300,
+            "height": 732,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.15,
+          "dpr": 2
+        },
+        {
+          "slot": "area-elenite",
+          "frame": {
+            "x": 789,
+            "y": 2278,
+            "width": 563,
+            "height": 285
+          },
+          "frameRatio": 1.977,
+          "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+          "natural": [
+            1200,
+            607
+          ],
+          "naturalRatio": 1.977,
+          "objectFit": "cover",
+          "objectPosition": "50% 50%",
+          "transformScale": 1,
+          "scaleX": 0.469,
+          "scaleY": 0.469,
+          "visibleSource": {
+            "width": 1200,
+            "height": 607,
+            "widthShare": 1,
+            "heightShare": 1
+          },
+          "sourcePerPhysical": 1.07,
+          "dpr": 2
+        }
+      ]
+    },
+    {
+      "where": "detail",
+      "area": "sunny-beach",
+      "width": 1440,
+      "dpr": 2,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-sunny-beach",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-day-1200-C2_pWoCN.webp",
+        "natural": [
+          1200,
+          900
+        ],
+        "naturalRatio": 1.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.763,
+        "scaleY": 0.763,
+        "visibleSource": {
+          "width": 682,
+          "height": 900,
+          "widthShare": 0.57,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.66,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "detail",
+      "area": "nessebar",
+      "width": 1440,
+      "dpr": 2,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-nessebar",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "naturalRatio": 2.333,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 1.068,
+        "scaleY": 1.068,
+        "visibleSource": {
+          "width": 487,
+          "height": 643,
+          "widthShare": 0.32,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.47,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "detail",
+      "area": "sveti-vlas",
+      "width": 1440,
+      "dpr": 2,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-sveti-vlas",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "naturalRatio": 1.776,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 0.939,
+        "scaleY": 0.939,
+        "visibleSource": {
+          "width": 555,
+          "height": 732,
+          "widthShare": 0.43,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.53,
+        "dpr": 2
+      }
+    },
+    {
+      "where": "detail",
+      "area": "elenite",
+      "width": 1440,
+      "dpr": 2,
+      "panel": {
+        "width": 1240,
+        "height": 820
+      },
+      "photo": {
+        "slot": "area-elenite",
+        "frame": {
+          "x": 100,
+          "y": 100,
+          "width": 521,
+          "height": 687
+        },
+        "frameRatio": 0.758,
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "naturalRatio": 1.977,
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "transformScale": 1,
+        "scaleX": 1.132,
+        "scaleY": 1.132,
+        "visibleSource": {
+          "width": 460,
+          "height": 607,
+          "widthShare": 0.38,
+          "heightShare": 1
+        },
+        "sourcePerPhysical": 0.44,
+        "dpr": 2
+      }
+    }
+  ]
+}
