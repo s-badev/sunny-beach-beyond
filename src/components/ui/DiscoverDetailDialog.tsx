@@ -15,10 +15,12 @@ import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetai
 import './DiscoverDetailDialog.css'
 
 // The opened area: its photograph at no more than it can bear (--cap, 1/1.8 of its pixel width), beside
-// the title on desktop; first and full-width on mobile, where Nessebar's panorama is a 16:9 crop.
+// the title on desktop; first and full-width on mobile, where Nessebar's panorama is a 16:9 crop. The
+// Nessebar panorama is shown at its native width on a 2x screen (--native, 750 px), one source pixel per
+// 2x2 device pixels with no enlargement, since its 1500 px source has no reserve for it.
 const areaDetailSizes: Record<AreaId, string> = {
   'sunny-beach': '(min-width: 1024px) and (min-height: 680px) min(667px, calc(92vw - 435px)), (min-width: 768px) 667px, 100vw',
-  nessebar: '(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw',
+  nessebar: '(min-width: 1024px) and (min-height: 680px) min(750px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw',
   'sveti-vlas': '(min-width: 1024px) and (min-height: 680px) min(722px, calc(92vw - 435px)), (min-width: 768px) 722px, 100vw',
   elenite: '(min-width: 1024px) and (min-height: 680px) min(667px, calc(92vw - 435px)), (min-width: 768px) 667px, 100vw',
 }
@@ -136,7 +138,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
   // An area detail takes its chapter's light and photograph treatment; compact details are unchanged.
   const areaLight = visibleEntry?.areaStory && visibleEntry.areaId ? visibleEntry.areaId : undefined
-  const areaFrame = areaLight && media ? { '--ratio': `${media.width} / ${media.height}`, '--cap': `${Math.round(media.width / 1.8)}px` } as CSSProperties : undefined
+  const areaFrame = areaLight && media ? { '--ratio': `${media.width} / ${media.height}`, '--cap': `${Math.round(media.width / 1.8)}px`, '--native': `${media.width / 2}px` } as CSSProperties : undefined
   const rhythm = visibleEntry?.planRhythm ?? (visibleEntry?.areaId === 'nessebar' ? 'old-town' : visibleEntry?.areaId === 'sveti-vlas' ? 'sunset' : visibleEntry?.view === 'night' ? 'night' : 'beach')
   const requestClose = () => {
     if (!entry || closing.current) return

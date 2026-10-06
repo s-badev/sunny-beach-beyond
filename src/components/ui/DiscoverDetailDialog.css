@@ -127,6 +127,9 @@
   .discover-dialog[data-area-light] .discover-dialog__media { display: block; grid-column: 3; grid-row: 1; min-width: 0; }
   .discover-dialog[data-area-light] .discover-dialog__media .media-slot { width: 100%; aspect-ratio: var(--detail-ratio, var(--ratio)); }
   .discover-dialog[data-area-light="sunny-beach"] { --detail-ratio: 5 / 3; }
+  /* Nessebar: the panorama at its native 2x width (one source pixel per two device pixels), not the
+     1/1.8 cap, which resampled it by 1.07x. More sharpness needs a larger original of the same scene. */
+  .discover-dialog[data-area-light="nessebar"] .discover-dialog__content { grid-template-columns: var(--pad) minmax(0, 1fr) min(var(--native, var(--cap)), calc(100% - 420px)); }
   .discover-dialog[data-area-light] .discover-dialog__copy h2 { grid-column: 2; grid-row: 1; align-self: end; margin: 0 -96px -.08em 0; font-size: clamp(3.75rem, 5.6vw, 5.75rem); }
   .discover-dialog[data-area-light] .discover-dialog__lead { grid-column: 2; grid-row: 2; align-self: start; max-width: 34ch; padding: 28px 32px 0 0; }
   .discover-dialog[data-area-light] .discover-area > :not(.discover-dialog__lead) { grid-column: 2 / -1; margin-right: var(--pad); }
@@ -136,4 +139,11 @@
   .discover-dialog[data-area-light] .discover-area section > h3 { padding-top: 2px; }
   .discover-dialog[data-area-light] .discover-area :is(.discover-area__profile, .discover-area__practical) { max-width: 62ch; margin-left: calc(var(--label) + 40px); }
   .discover-dialog[data-area-light] .discover-area__profile { margin-top: 48px; font-size: 1.0625rem; }
+}
+/* At exactly 2x and that native width (from 1300 px wide), each source pixel covers 2x2 device pixels, yet
+   default filtering still resampled the settled image (measured: 45% of the source's fine detail). Nearest
+   sampling reproduces the source pixels exactly here; it adds no detail and is not a sharpening filter.
+   At every other scale the default filtering stays, so nothing aliases. */
+@media (min-width: 1300px) and (min-height: 680px) and (resolution: 2dppx) {
+  .discover-dialog[data-area-light="nessebar"] .discover-dialog__media img { image-rendering: pixelated; }
 }

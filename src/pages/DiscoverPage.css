@@ -20,6 +20,11 @@
   --edge-right: linear-gradient(270deg, transparent, rgb(0 0 0 / .1) 9%, rgb(0 0 0 / .45) 21%, #000 38%);
   --edge-top: linear-gradient(180deg, transparent, rgb(0 0 0 / .1) 9%, rgb(0 0 0 / .45) 21%, #000 38%);
   --edge-bottom: linear-gradient(0deg, transparent, rgb(0 0 0 / .1) 9%, rgb(0 0 0 / .45) 21%, #000 38%);
+  /* Short ramps (22%, --edge-out 129%) where a side should soften without eating into the scene. */
+  --edge-top-short: linear-gradient(180deg, transparent, rgb(0 0 0 / .25) 7%, rgb(0 0 0 / .7) 15%, #000 22%);
+  --edge-right-short: linear-gradient(270deg, transparent, rgb(0 0 0 / .25) 7%, rgb(0 0 0 / .7) 15%, #000 22%);
+  --edge-bottom-short: linear-gradient(0deg, transparent, rgb(0 0 0 / .25) 7%, rgb(0 0 0 / .7) 15%, #000 22%);
+  --edge-left-short: linear-gradient(90deg, transparent, rgb(0 0 0 / .25) 7%, rgb(0 0 0 / .7) 15%, #000 22%);
 }
 .guide-page--discover [data-layout="beaches"] { --field: color-mix(in srgb, var(--cream-100) 78%, var(--gold-500)); --field-panel: var(--cream-50); }
 .guide-page--discover [data-layout="places"] { --field: var(--cream-100); }
@@ -154,11 +159,11 @@
 .discover-results[data-view="areas"] [data-area-light="nessebar"] .media-slot { aspect-ratio: 16 / 9; }
 .discover-results[data-view="areas"] [data-area-light="nessebar"] .discover-result__summary { margin-top: 2px; }
 .discover-results[data-view="areas"] [data-area-light="nessebar"] .discover-result__action { justify-self: start; margin-top: 10px; }
-/* Sveti Vlas: the photograph steps in from the right edge and fades toward the text side. */
-.discover-results[data-view="areas"] [data-area-light="sveti-vlas"] { --edge: var(--edge-left), var(--edge-bottom); --edge-at: 100% 50%, 50% 0; --edge-out: 162% 100%, 100% 162%; }
+/* Sveti Vlas: the photograph steps in from the right edge, past which it bleeds, and dissolves on its other three sides. */
+.discover-results[data-view="areas"] [data-area-light="sveti-vlas"] { --edge: var(--edge-left), var(--edge-bottom), var(--edge-top-short); --edge-at: 100% 50%, 50% 0, 50% 100%; --edge-out: 162% 100%, 100% 162%, 100% 129%; }
 .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] .discover-result__media { margin-left: 12vw; }
 /* Elenite: twilight rises into the photograph from both sides. */
-.discover-results[data-view="areas"] [data-area-light="elenite"] { --edge: var(--edge-top), var(--edge-bottom); --edge-at: 50% 100%, 50% 0; --edge-out: 100% 162%, 100% 162%; }
+.discover-results[data-view="areas"] [data-area-light="elenite"] { --edge: var(--edge-top-short), var(--edge-bottom); --edge-at: 50% 100%, 50% 0; --edge-out: 100% 129%, 100% 162%; }
 /* Dusk falls across a longer blend before twilight; the chapter's text always starts below it. */
 .discover-results[data-view="areas"] .discover-result[data-area-light="elenite"] { --blend: 150px; padding-top: 96px; }
 /* The handover: a later chapter's photograph opens and its name rises as it arrives (--arrive). */
@@ -312,7 +317,8 @@
   .discover-results[data-view="areas"] [data-area-light="nessebar"] { --edge: var(--edge-right), var(--edge-bottom); --edge-at: 0 50%, 50% 0; --edge-out: 162% 100%, 100% 162%; }
   .discover-results[data-view="areas"] [data-area-light="nessebar"] .media-slot { aspect-ratio: var(--ratio); }
   .discover-results[data-view="areas"] [data-area-light="nessebar"] .discover-result__title { margin-bottom: 16px; }
-  .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] .discover-result__media { margin-left: 0; }
+  .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] .discover-result__media { margin-left: 0; margin-right: calc(-1 * var(--gutter)); }
+  .discover-results[data-view="areas"] [data-area-light="elenite"] { --edge: var(--edge-top-short), var(--edge-bottom), var(--edge-left-short), var(--edge-right-short); --edge-at: 50% 100%, 50% 0, 100% 50%, 0 50%; --edge-out: 100% 129%, 100% 162%, 129% 100%, 129% 100%; }
   .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__media { justify-self: center; }
 }
 /* Area chapters, desktop: four compositions on a 12-column field, photograph and text overlapping. */
@@ -338,18 +344,21 @@
   .discover-results[data-view="areas"] [data-area-light="nessebar"] .discover-result__title { margin-bottom: 0; }
   .discover-results[data-view="areas"] [data-area-light="nessebar"] .discover-result__media { grid-column: 1 / 10; justify-self: start; margin-bottom: 112px; }
   /* Sveti Vlas, sunset: the name stands high; the photograph sits lower right and fades up into the light. */
-  .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] { --edge: var(--edge-top), var(--edge-left); --edge-at: 50% 100%, 100% 50%; --edge-out: 100% 162%, 162% 100%; }
-  .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] .discover-result__media { grid-column: 5 / -1; margin-top: 112px; }
+  .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] { --edge: var(--edge-top), var(--edge-left), var(--edge-right-short), var(--edge-bottom-short); --edge-at: 50% 100%, 100% 50%, 0 50%, 50% 0; --edge-out: 100% 162%, 162% 100%, 129% 100%, 100% 129%; }
+  .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] .discover-result__media { grid-column: 5 / -1; margin-top: 112px; margin-right: 0; }
   .discover-results[data-view="areas"] [data-area-light="sveti-vlas"] .discover-result__body { grid-column: 1 / 7; align-self: start; }
-  /* Elenite, twilight: one centred view; the name over the photograph's crown, which dissolves on every side. */
-  .discover-results[data-view="areas"] [data-area-light="elenite"] { --edge: linear-gradient(90deg, transparent, rgb(0 0 0 / .4) 9%, #000 22%, #000 78%, rgb(0 0 0 / .4) 91%, transparent), linear-gradient(180deg, transparent, rgb(0 0 0 / .4) 10%, #000 26%, #000 66%, rgb(0 0 0 / .4) 84%, transparent); --edge-at: 50% 50%, 50% 50%; --edge-out: 180% 100%, 100% 320%; grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; }
-  .discover-results[data-view="areas"] [data-area-light="elenite"] > * { grid-row: auto; }
+  /* Elenite, twilight: one centred view, anchored rather than floating. The name stands on the photograph's
+     crown; the photograph (at its cap) keeps short soft edges so most of the scene reads at full strength,
+     and dissolves into a local pool of lighter twilight that spans the chapter; the introduction and the
+     action sit on its foot as one caption line across the photograph's width. */
+  .discover-results[data-view="areas"] [data-area-light="elenite"] { --edge: linear-gradient(90deg, transparent, rgb(0 0 0 / .35) 5%, #000 13%, #000 87%, rgb(0 0 0 / .35) 95%, transparent), linear-gradient(180deg, transparent, rgb(0 0 0 / .35) 6%, #000 16%, #000 80%, rgb(0 0 0 / .35) 92%, transparent); --edge-at: 50% 50%, 50% 50%; --edge-out: 136% 100%, 100% 168%; --glow: color-mix(in srgb, var(--sea-mist) 38%, var(--field)); grid-template-columns: minmax(0, 1fr) min(var(--cap, 100%), 100%) minmax(0, 1fr); justify-items: center; text-align: center; }
+  .discover-results[data-view="areas"] [data-area-light="elenite"]::after { content: ''; grid-area: 2 / 1 / 5 / -1; align-self: stretch; z-index: -1; width: min(100%, 1180px); margin-block: -24px -40px; pointer-events: none; background: radial-gradient(50% 50% at 50% 50%, var(--glow), color-mix(in srgb, var(--glow) 55%, transparent) 55%, transparent); }
   .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__body { display: contents; }
-  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__index { order: -3; margin-bottom: 14px; }
-  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__title { order: -2; position: relative; z-index: 1; margin-bottom: -.12em; }
-  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__media { order: -1; }
-  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__summary { max-width: 40ch; margin-top: -8px; }
-  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__action { align-self: center; margin-top: 16px; }
+  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__index { grid-area: 1 / 1 / 2 / -1; margin-bottom: 14px; }
+  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__title { grid-area: 2 / 1 / 3 / -1; position: relative; z-index: 1; margin-bottom: -.12em; }
+  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__media { grid-area: 3 / 2; }
+  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__summary { grid-area: 4 / 2; justify-self: start; max-width: 32ch; margin-top: 20px; text-align: left; }
+  .discover-results[data-view="areas"] [data-area-light="elenite"] .discover-result__action { grid-area: 4 / 2; justify-self: end; align-self: start; margin-top: 20px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .guide-page--discover *, .guide-page--discover *::before, .guide-page--discover *::after { transition: none !important; }

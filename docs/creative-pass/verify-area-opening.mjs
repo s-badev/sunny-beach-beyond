@@ -67,7 +67,12 @@ try {
       check(`${name}: restrained title reveal measured`, frames.some(f=>Number(f.titleOpacity)>0&&Number(f.titleOpacity)<1)&&final.titleTransform==='none')
       if (width === 1440) {
         const first=moving[0],middle=moving.find(f=>f.t>180&&f.t<400),last=moving.at(-1)
-        check(`${name}: source-to-destination travel and exact handoff`, Math.abs(first.flight.left-before.source.left)<8 && !!middle && Math.abs(middle.flight.height-first.flight.height)>5 && ['left','top','width','height'].every(k=>Math.abs(last.flight[k]-last.target[k])<1), {source:before.source,first:first?.flight,middle:middle?.flight,last:last?.flight,target:last?.target})
+        // A photograph may travel at its own size (capped photographs often keep it): the flight must start
+        // at the source, visibly move toward the destination mid-travel (between the two, not merely resize),
+        // and hand off exactly onto the destination box.
+        const between=(v,a,z)=>v>=Math.min(a,z)-2&&v<=Math.max(a,z)+2
+        const moved=!!middle&&Math.hypot(middle.flight.left-first.flight.left,middle.flight.top-first.flight.top)>5&&between(middle.flight.left,first.flight.left,last.target.left)&&between(middle.flight.top,first.flight.top,last.target.top)
+        check(`${name}: source-to-destination travel and exact handoff`, Math.abs(first.flight.left-before.source.left)<8 && Math.abs(first.flight.top-before.source.top)<8 && moved && ['left','top','width','height'].every(k=>Math.abs(last.flight[k]-last.target[k])<1), {source:before.source,first:first?.flight,middle:middle?.flight,last:last?.flight,target:last?.target})
         check(`${name}: intrinsic crop, hidden noninteractive layer, 600ms geometry`, moving.every(f=>f.fit==='cover'&&f.uniform&&f.hidden==='true'&&f.pointer==='none')&&first.active.some(a=>a.id==='area-photo-travel'&&a.duration===600))
       }
       report.samples.push({ name, frames: frames.filter((_,i)=>i%6===0||i===frames.length-1) })

@@ -1,5 +1,28 @@
 # Handoff — redesign-phase3 (updated 2026-10-06)
 
+## Latest task: Discover Areas finishing pass — 2026-10-06
+
+- **Start and scope.** Started clean at `dedf6dc`. Changed only the Areas CSS, the area-detail CSS/TSX and one obsolete harness assertion; the four-chapter design and all behaviour are unchanged.
+- **Nessebar detail: corrected rendering defect; the source limit remains.** Chrome already chose the largest variant (1500×643). The softness came from two causes:
+  - the 805 px frame enlarged it by 1.07×;
+  - default filtering resampled even an exact 1:1 mapping.
+  It now shows the whole panorama at its native 2x width (750×321.5, on whole device pixels), using nearest sampling only where the mapping is exactly 1:1 (DPR 2, ≥1300 px). This is not sharpening. Source px per physical px went **0.93 → 1.00**; rendered fine detail went from **43.5% → 98.2%** of the file's. Any further sharpness needs a higher-resolution original of the same scene.
+- **Sveti Vlas: corrected.** The hard sides were the raw image box (the masks left them uncovered).
+  - Desktop: short right and bottom ramps; all sides now soft (edge jump 233/195 → ≤ 6.1).
+  - Tablet and mobile: the photo genuinely bleeds off the right edge, and gains a soft top (45–47 → 4.3–4.4).
+  - Size and density unchanged (0.90/0.94/1.08).
+- **Elenite: recomposed, not enlarged** (still 667×337 at 0.90).
+  - Shorter soft edges: the full-strength area goes from 22% to 47% of the photo.
+  - A local pool of lighter twilight anchors it.
+  - The introduction and action sit as one caption line on its foot.
+  - Tablet's hard sides are softened; mobile gets a short top ramp. The handover to navy is unchanged.
+- **Evidence.** In the [baseline](baseline.md#discover-areas-finishing-pass---2026-10-06) and `creative-pass/discover-areas-finish/`.
+  - Areas harness 166/166; lowest contrast 5.20:1 (was 5.26).
+  - Area opening: old assertion 91/97 → 93/97; updated assertion (source position, mid-travel motion between source and destination, exact handoff) **97/97**.
+  - Compact 112/112 and 109/110 (pre-existing failure).
+  - Build, lint and `git diff --check` exit 0.
+- **Limits.** Nessebar is at its source's full fidelity, not sharper than the source. Physical 2x displays, Safari/Firefox, screen readers and zoom are untested. One local commit; no push or deployment.
+
 ## Latest task: Discover Areas chapters and area details — 2026-10-06
 
 - **Start and scope.** Started clean at `20448e1`. Changed: the Areas presentation (`DiscoverPage.tsx`/`.css`), the large area detail (`DiscoverDetailDialog.tsx`/`.css`), the area photo travel (`areaDetailOpening.ts`) and a new `src/motion/areaChapters.ts`. Copy, facts, records, images, URLs, filters, the other views, compact details, Plan, homepage, tokens, dependencies and media are unchanged.

@@ -1,0 +1,29 @@
+{
+  "method": "Laplacian variance over the same scene region (upper-right 45%x55%); render captured at DPR 2 device pixels",
+  "source": {
+    "file": "coast-nessebar-1500.webp",
+    "size": [
+      1500,
+      643
+    ],
+    "laplacianVariance": 385
+  },
+  "before": {
+    "rendered": [
+      1610,
+      690
+    ],
+    "devicePxPerSourcePx": 1.073,
+    "laplacianVariance": 167.3,
+    "shareOfSourceDetail": 0.435
+  },
+  "after": {
+    "rendered": [
+      1500,
+      642
+    ],
+    "devicePxPerSourcePx": 1,
+    "laplacianVariance": 378.2,
+    "shareOfSourceDetail": 0.982
+  }
+}

@@ -2,6 +2,51 @@
 
 Latest checkpoint: [Discover desktop photo reach](#discover-desktop-photo-reach---2026-10-06).
 
+## Discover Areas finishing pass — 2026-10-06
+
+- **Start and scope.** Started clean at `dedf6dc` on `redesign-phase3`. Edited only `DiscoverPage.css` (Areas rules), `DiscoverDetailDialog.tsx`/`.css` (area detail) and the obsolete assertion in `creative-pass/verify-area-opening.mjs`. The four-chapter design, colour progression, scrolling, entrance and opening/closing motion, URL/history, focus and reduced motion are unchanged. Copy, data, images, manifest, tokens and other views are also unchanged.
+- **Method.** [Focused harness](creative-pass/verify-areas-finish.mjs) on settled (reduced-motion) production-preview frames at DPR 2: BG/EN 390 and 1440, EN 768, BG 1920. Data: [before](creative-pass/discover-areas-finish/before.json) / [after](creative-pass/discover-areas-finish/after.json). Per photograph it records rendered bounds, currentSrc, the file's own dimensions, crop and source px per physical px. Per chapter photo side it records what bounds that side and the **edge jump**: the mean RGB difference between pixels 3 CSS px inside and outside the boundary, with the chapter text hidden. Soft sides measure about 1–12; a hard cut measures about 45–233.
+- **1. Nessebar detail: a corrected rendering defect, plus a source limit.**
+  - Selection was correct: Chrome chose the largest variant, `coast-nessebar-1500` (1500×643), at DPR 2. No transform, filter, opacity or will-change layer sat on the settled image.
+  - Two real causes of softness:
+    - The 805×345 frame (the 1/1.8 cap) enlarged the panorama by a non-integer 1.07× at DPR 2.
+    - Even at an exact 1:1 mapping, Chrome's default filtering still resampled the settled image.
+  - Diagnostic on the rendered photograph: Laplacian variance (fine-detail energy) over the unmasked upper-right scene region, against the same region of the source file (385).
+    - As rendered: 171.5 (45%).
+    - With the mask removed: unchanged, so the mask is not the cause.
+    - With nearest sampling: 378 (98%).
+  - Fix:
+    - The desktop detail now shows the whole panorama at its native 2x width, **750×321.5** CSS px, starting on whole device pixels (x = 575 at 1440, 815 at 1920), with matching `sizes`.
+    - Where that mapping is exactly 1:1 (DPR 2, at least 1300 px wide and 680 px tall), the image uses `image-rendering: pixelated`. At that scale, nearest sampling reproduces the file's own pixels: no detail is added and nothing is sharpened. At 1280 px, at DPR 1 and on mobile the default filtering stays (verified `auto`), so nothing aliases.
+  - Result ([metrics](creative-pass/discover-areas-finish/nessebar-sharpness.json)): **0.93 → 1.00** source px per physical px; rendered fine detail **43.5% → 98.2%** of the source. Evidence: [settled DPR 2 frame](creative-pass/discover-areas-finish/after-nessebar-detail-en-1440-dpr2.jpg) and a [device-pixel crop comparison](creative-pass/discover-areas-finish/compare-nessebar-detail-dpr2-detail-crop.png). In the comparison the before crop is rescaled 1610→1500 for alignment; the metric uses unscaled captures.
+  - **Limit:** this is now the 1500 px file at full fidelity. Any remaining softness belongs to the source and its WebP derivative. A larger or crisper Nessebar needs a higher-resolution original of the same scene; CSS cannot add detail. Mobile (390×219, 16:9 crop, 1.47) and 768 (753×323, 0.996) are unchanged.
+- **2. Sveti Vlas edge: a corrected defect.**
+  - Cause: the raw **image box**. The masks covered only top and left (desktop) or left and bottom (tablet, mobile). The wrapper clip-path rests on the box when settled and was not the cause, and neither was the chapter boundary.
+  - Edge jumps before: desktop right 233 and bottom 195; tablet right 231 and top 45; mobile top 47.
+  - Desktop: short 22% right and bottom ramps join the existing top and left fades. All sides now measure **≤ 6.1** at 1440 and 1920. The marina, quay and town stay fully readable, and the foot dissolves into the sunset before the dusk handover.
+  - Tablet: the photo now genuinely bleeds off the right viewport edge, as on mobile, and gains a short top ramp. Left 1.6, top 4.3, bottom 2.2.
+  - Mobile: still bleeds right, with a short top ramp. Top 47 → **4.4**.
+  - Size and density are unchanged: 722×407 / 0.90 desktop, 692×389 / 0.94 tablet, 323×182 / 1.08 mobile.
+  - Comparisons: [EN 1440](creative-pass/discover-areas-finish/compare-sveti-vlas-en-1440.jpg), [EN 768](creative-pass/discover-areas-finish/compare-sveti-vlas-en-768.jpg), [BG 390](creative-pass/discover-areas-finish/compare-sveti-vlas-bg-390.jpg), [BG 1920](creative-pass/discover-areas-finish/compare-sveti-vlas-bg-1920.jpg). Handover frames are `before-/after-handover-vlas-elenite-*.jpg`.
+- **3. Elenite presence: composition, no enlargement.**
+  - The photo stays at its cap, 667×337 (0.90 at DPR 2); 390×197 (1.54) on mobile. Enlarging it would have dropped below 0.9.
+  - Desktop:
+    - The four-sided ramps were 22–34% and left only **56%×40%** (22% of the area) at full strength; they now leave **74%×64%** (47%).
+    - The photo dissolves into a local pool of lighter twilight (a radial `color-mix` of sea-mist and the twilight field, no token) that spans the chapter behind name, photo and caption.
+    - The introduction and action now sit on the photo's foot as one caption line across its width, rather than floating centred below it.
+    - The name still stands on the crown. The layout remains centred and distinct from the other three chapters.
+  - Tablet: its previously hard sides (left 48, right 136) get short ramps (now 1.4 / 1.9).
+  - Mobile: a short top ramp, so more of the scene shows out of the dusk.
+  - The twilight-to-navy handover is unchanged.
+  - Comparisons: [EN 1440](creative-pass/discover-areas-finish/compare-elenite-en-1440.jpg), [EN 768](creative-pass/discover-areas-finish/compare-elenite-en-768.jpg), [BG 390](creative-pass/discover-areas-finish/compare-elenite-bg-390.jpg), [BG 1920](creative-pass/discover-areas-finish/compare-elenite-bg-1920.jpg).
+- **Verification** (final build):
+  - The [Areas harness](creative-pass/verify-discover-areas.mjs) is **166/166** ([report](creative-pass/discover-areas-finish/regression-verification.json)). It covers BG/EN 390/1440 with 768/1920 spots: overflow, text ≥12 px, targets, focus, all four details, travel with carried edges, Back/Forward/Escape, rapid reopen, direct URL, refresh, backdrop, missing image, offscreen source, reduced motion, live reduced motion and the other views.
+  - Contrast: the lowest per-pixel minimum is 5.26 → **5.20:1** (Elenite title on the lighter glow). Elenite summary 7.40 → 6.53, action 8.72 → 7.70; Sveti Vlas and Nessebar text are unchanged.
+  - Area-opening harness: the old assertion gave **91/97** at `dedf6dc` and **93/97** on this build ([report](creative-pass/discover-areas-finish/area-opening-old-assertion-verification.json)). It failed only Sveti Vlas and Elenite, which travel without changing size; Nessebar now changes size (833 → 750). The assertion was replaced with: the flight starts at the source; mid-travel it has moved more than 5 px and lies between source and destination; it hands off exactly (< 1 px). Result: **97/97** ([report](creative-pass/discover-areas-finish/area-opening-updated-verification.json)). No other check changed.
+  - Compact continuity 112/112. Compact motion 109/110, with the pre-existing "direct URL uses local reveal" failure.
+  - `npm.cmd run build`, `npm.cmd run lint` and `git diff --check` exited **0**.
+  - Not verified: physical 2x displays, Safari/Firefox (`image-rendering`, `mask-composite`, `color-mix`), screen readers, zoom, and real-time smoothness beyond headless frames. No push or deployment.
+
 ## Discover Areas chapters and area details — 2026-10-06
 
 - **Start and scope.** Started clean at `20448e1` on `redesign-phase3` (no unstaged ROADMAP edit present). Changed: the Areas presentation in `DiscoverPage.tsx`/`.css`; the large area detail in `DiscoverDetailDialog.tsx`/`.css`; the area photo travel in `src/motion/areaDetailOpening.ts`; and one new helper, `src/motion/areaChapters.ts`. Unchanged: copy, translations, facts, area records, image files/srcSet/alt, URLs, search/filters, the other Discover views, compact details, Plan, homepage, header, footer, routes, tokens, dependencies and the media pipeline. The harness helper `creative-pass/browser.mjs` gained a backward-compatible CDP event hook (`on`) so frames could be recorded.
