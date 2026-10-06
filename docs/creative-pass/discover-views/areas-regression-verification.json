@@ -1,0 +1,8034 @@
+{
+  "checkedAt": "2026-10-06T14:32:43.308Z",
+  "profile": "Chrome headless (new), production preview, no throttling",
+  "checks": [
+    {
+      "name": "bg/390: four chapters in order with four distinct lights",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          587,
+          530,
+          475,
+          588
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "bg/390: no horizontal overflow (scrollWidth = clientWidth)",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390: text at least 12 px",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "bg/390: reduced motion shows settled chapters immediately",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          587,
+          530,
+          475,
+          588
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "bg/390: every chapter photograph has a soft edge",
+      "pass": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/390: chapter focus rings are 3 px and solid",
+      "pass": true,
+      "actual": [
+        {
+          "a": "sunny-beach",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #faf7ef 92%, #708d96)"
+        },
+        {
+          "a": "nessebar",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #f1e9d9 84%, #c5a164)"
+        },
+        {
+          "a": "sveti-vlas",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))"
+        },
+        {
+          "a": "elenite",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(197, 161, 100)",
+          "field": "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        }
+      ]
+    },
+    {
+      "name": "bg/390 sunny-beach detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 sunny-beach detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 sunny-beach detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 sunny-beach detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390 nessebar detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 nessebar detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 nessebar detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 nessebar detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390 sveti-vlas detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 sveti-vlas detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 sveti-vlas detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 sveti-vlas detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390 elenite detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 elenite detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 elenite detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/390 elenite detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390: four chapters in order with four distinct lights",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          587,
+          530,
+          501,
+          588
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "en/390: no horizontal overflow (scrollWidth = clientWidth)",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390: text at least 12 px",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "en/390: reduced motion shows settled chapters immediately",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          587,
+          530,
+          501,
+          588
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "en/390: every chapter photograph has a soft edge",
+      "pass": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/390: chapter focus rings are 3 px and solid",
+      "pass": true,
+      "actual": [
+        {
+          "a": "sunny-beach",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #faf7ef 92%, #708d96)"
+        },
+        {
+          "a": "nessebar",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #f1e9d9 84%, #c5a164)"
+        },
+        {
+          "a": "sveti-vlas",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))"
+        },
+        {
+          "a": "elenite",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(197, 161, 100)",
+          "field": "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        }
+      ]
+    },
+    {
+      "name": "en/390 sunny-beach detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 sunny-beach detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 sunny-beach detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 sunny-beach detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390 nessebar detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 nessebar detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 nessebar detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 nessebar detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390 sveti-vlas detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 sveti-vlas detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 sveti-vlas detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 sveti-vlas detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390 elenite detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 elenite detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 elenite detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/390 elenite detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440: four chapters in order with four distinct lights",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          692,
+          701,
+          751,
+          871
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "bg/1440: no horizontal overflow (scrollWidth = clientWidth)",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440: text at least 12 px",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "bg/1440: reduced motion shows settled chapters immediately",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          692,
+          701,
+          751,
+          871
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "bg/1440: every chapter photograph has a soft edge",
+      "pass": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1440: chapter focus rings are 3 px and solid",
+      "pass": true,
+      "actual": [
+        {
+          "a": "sunny-beach",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #faf7ef 92%, #708d96)"
+        },
+        {
+          "a": "nessebar",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #f1e9d9 84%, #c5a164)"
+        },
+        {
+          "a": "sveti-vlas",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))"
+        },
+        {
+          "a": "elenite",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(197, 161, 100)",
+          "field": "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        }
+      ]
+    },
+    {
+      "name": "bg/1440 sunny-beach detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 sunny-beach detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 sunny-beach detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 sunny-beach detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440 nessebar detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 nessebar detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 nessebar detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 nessebar detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440 sveti-vlas detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 sveti-vlas detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 sveti-vlas detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 sveti-vlas detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440 elenite detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 elenite detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 elenite detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1440 elenite detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440: four chapters in order with four distinct lights",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          692,
+          701,
+          751,
+          871
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "en/1440: no horizontal overflow (scrollWidth = clientWidth)",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440: text at least 12 px",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "en/1440: reduced motion shows settled chapters immediately",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          692,
+          701,
+          751,
+          871
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "en/1440: every chapter photograph has a soft edge",
+      "pass": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/1440: chapter focus rings are 3 px and solid",
+      "pass": true,
+      "actual": [
+        {
+          "a": "sunny-beach",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #faf7ef 92%, #708d96)"
+        },
+        {
+          "a": "nessebar",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #f1e9d9 84%, #c5a164)"
+        },
+        {
+          "a": "sveti-vlas",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))"
+        },
+        {
+          "a": "elenite",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(197, 161, 100)",
+          "field": "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        }
+      ]
+    },
+    {
+      "name": "en/1440 sunny-beach detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 sunny-beach detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 sunny-beach detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 sunny-beach detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440 nessebar detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 nessebar detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 nessebar detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 nessebar detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440 sveti-vlas detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 sveti-vlas detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 sveti-vlas detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 sveti-vlas detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440 elenite detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 elenite detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 elenite detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/1440 elenite detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768: four chapters in order with four distinct lights",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          866,
+          695,
+          756,
+          752
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "en/768: no horizontal overflow (scrollWidth = clientWidth)",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768: text at least 12 px",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "en/768: reduced motion shows settled chapters immediately",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          866,
+          695,
+          756,
+          752
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "en/768: every chapter photograph has a soft edge",
+      "pass": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/768: chapter focus rings are 3 px and solid",
+      "pass": true,
+      "actual": [
+        {
+          "a": "sunny-beach",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #faf7ef 92%, #708d96)"
+        },
+        {
+          "a": "nessebar",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #f1e9d9 84%, #c5a164)"
+        },
+        {
+          "a": "sveti-vlas",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))"
+        },
+        {
+          "a": "elenite",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(197, 161, 100)",
+          "field": "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        }
+      ]
+    },
+    {
+      "name": "en/768 sunny-beach detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 sunny-beach detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 sunny-beach detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 sunny-beach detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768 nessebar detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 nessebar detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 nessebar detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 nessebar detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768 sveti-vlas detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 sveti-vlas detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 sveti-vlas detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 sveti-vlas detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768 elenite detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 elenite detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 elenite detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "en/768 elenite detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920: four chapters in order with four distinct lights",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          692,
+          701,
+          751,
+          883
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "bg/1920: no horizontal overflow (scrollWidth = clientWidth)",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920: text at least 12 px",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "bg/1920: reduced motion shows settled chapters immediately",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "chapters": [
+          "sunny-beach",
+          "nessebar",
+          "sveti-vlas",
+          "elenite"
+        ],
+        "lights": [
+          "color-mix(in srgb, #faf7ef 92%, #708d96)",
+          "color-mix(in srgb, #f1e9d9 84%, #c5a164)",
+          "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))",
+          "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        ],
+        "minFont": 12,
+        "heights": [
+          692,
+          701,
+          751,
+          883
+        ],
+        "arrive": [
+          "",
+          "",
+          "",
+          ""
+        ],
+        "running": 0,
+        "edges": [
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "name": "bg/1920: every chapter photograph has a soft edge",
+      "pass": true,
+      "actual": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1920: chapter focus rings are 3 px and solid",
+      "pass": true,
+      "actual": [
+        {
+          "a": "sunny-beach",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #faf7ef 92%, #708d96)"
+        },
+        {
+          "a": "nessebar",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #f1e9d9 84%, #c5a164)"
+        },
+        {
+          "a": "sveti-vlas",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(121, 85, 31)",
+          "field": "color-mix(in srgb, #a75d46 18%, color-mix(in srgb, #f1e9d9 85%, #c5a164))"
+        },
+        {
+          "a": "elenite",
+          "visible": true,
+          "width": 3,
+          "style": "solid",
+          "color": "rgb(197, 161, 100)",
+          "field": "color-mix(in srgb, #a75d46 8%, color-mix(in srgb, #082a3c 70%, #708d96))"
+        }
+      ]
+    },
+    {
+      "name": "bg/1920 sunny-beach detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 sunny-beach detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 sunny-beach detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sunny-beach",
+        "field": "color(srgb 0.937098 0.935373 0.909333)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 sunny-beach detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920 nessebar detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 nessebar detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 nessebar detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "nessebar",
+        "field": "color(srgb 0.91749 0.868549 0.777569)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 nessebar detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920 sveti-vlas detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 sveti-vlas detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 sveti-vlas detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "sveti-vlas",
+        "field": "color(srgb 0.871639 0.780173 0.69078)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 3,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 sveti-vlas detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920 elenite detail: carries the chapter light, modal, Close focused, full content",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 elenite detail: no horizontal overflow; text >= 12 px; targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 elenite detail: Close and Plan always visible",
+      "pass": true,
+      "actual": {
+        "light": "elenite",
+        "field": "color(srgb 0.19382 0.287859 0.335843)",
+        "overflow": 0,
+        "pageOverflow": 0,
+        "minFont": 12,
+        "smallTargets": [],
+        "titleOverPhoto": true,
+        "titleOpacity": "1",
+        "focus": "discover-dialog__close",
+        "modal": true,
+        "facts": 0,
+        "closeVisible": true,
+        "planVisible": true
+      }
+    },
+    {
+      "name": "bg/1920 elenite detail: every focus stop has a 3 px solid ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "Nessebar DPR 2 390: largest variant, uniform scale (not stretched), >= .9 source px per physical px",
+      "pass": true,
+      "actual": {
+        "chapter": {
+          "frame": [
+            390,
+            219
+          ],
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "fit": "cover",
+          "visibleShare": [
+            0.76,
+            1
+          ],
+          "sourcePerPhysical": 1.47
+        },
+        "detail": {
+          "frame": [
+            390,
+            219
+          ],
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "fit": "cover",
+          "visibleShare": [
+            0.76,
+            1
+          ],
+          "sourcePerPhysical": 1.47
+        }
+      }
+    },
+    {
+      "name": "Nessebar DPR 2 390: whole width at desktop, at least 3/4 of the width on mobile (peninsula retained)",
+      "pass": true,
+      "actual": {
+        "chapter": [
+          0.76,
+          1
+        ],
+        "detail": [
+          0.76,
+          1
+        ]
+      }
+    },
+    {
+      "name": "Nessebar DPR 2 1440: largest variant, uniform scale (not stretched), >= .9 source px per physical px",
+      "pass": true,
+      "actual": {
+        "chapter": {
+          "frame": [
+            833,
+            357
+          ],
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "fit": "cover",
+          "visibleShare": [
+            1,
+            1
+          ],
+          "sourcePerPhysical": 0.9
+        },
+        "detail": {
+          "frame": [
+            750,
+            322
+          ],
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "fit": "cover",
+          "visibleShare": [
+            1,
+            1
+          ],
+          "sourcePerPhysical": 1
+        }
+      }
+    },
+    {
+      "name": "Nessebar DPR 2 1440: whole width at desktop, at least 3/4 of the width on mobile (peninsula retained)",
+      "pass": true,
+      "actual": {
+        "chapter": [
+          1,
+          1
+        ],
+        "detail": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "name": "handover: --arrive rises 0 -> 1 with scroll, monotonic, settled by 40% from the top",
+      "pass": true,
+      "actual": [
+        [
+          945,
+          0
+        ],
+        [
+          918,
+          0
+        ],
+        [
+          891,
+          0.017
+        ],
+        [
+          864,
+          0.067
+        ],
+        [
+          837,
+          0.117
+        ],
+        [
+          810,
+          0.167
+        ],
+        [
+          783,
+          0.217
+        ],
+        [
+          756,
+          0.267
+        ],
+        [
+          729,
+          0.317
+        ],
+        [
+          702,
+          0.367
+        ],
+        [
+          675,
+          0.417
+        ],
+        [
+          648,
+          0.467
+        ],
+        [
+          621,
+          0.517
+        ],
+        [
+          594,
+          0.567
+        ],
+        [
+          567,
+          0.617
+        ],
+        [
+          540,
+          0.667
+        ],
+        [
+          513,
+          0.717
+        ],
+        [
+          486,
+          0.767
+        ],
+        [
+          459,
+          0.817
+        ],
+        [
+          432,
+          0.867
+        ],
+        [
+          405,
+          0.917
+        ],
+        [
+          378,
+          0.967
+        ],
+        [
+          351,
+          1
+        ],
+        [
+          324,
+          1
+        ],
+        [
+          297,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "handover: scroll only writes inline style (no React re-render of the chapters, no pinning)",
+      "pass": true,
+      "actual": [
+        "attributes:style"
+      ]
+    },
+    {
+      "name": "live reduced motion settles a chapter caught mid-handover",
+      "pass": true,
+      "actual": {
+        "before": "0.334",
+        "after": {
+          "arrive": "",
+          "title": "1",
+          "clip": "inset(0% 0px 0px)"
+        }
+      }
+    },
+    {
+      "name": "first chapter: photo and text entrance ends by 1 s",
+      "pass": true,
+      "actual": [
+        {
+          "name": "area-chapter-photo",
+          "end": 900
+        },
+        {
+          "name": "area-chapter-text",
+          "end": 840
+        },
+        {
+          "name": "area-chapter-text",
+          "end": 840
+        },
+        {
+          "name": "area-chapter-text",
+          "end": 940
+        },
+        {
+          "name": "area-chapter-text",
+          "end": 940
+        }
+      ]
+    },
+    {
+      "name": "sunny-beach: opening travels from the chapter and dissolves its edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "image": 4,
+        "composite": "intersect, intersect, intersect, intersect",
+        "from": "100% 100%, 100% 100%, 162% 100%, 100% 162%",
+        "to": "162% 100%, 100% 162%, 100% 100%, 100% 100%"
+      }
+    },
+    {
+      "name": "sunny-beach: opening settles with no temporary layer and the source photo visible",
+      "pass": true
+    },
+    {
+      "name": "sunny-beach: Back/Forward and Escape return to closed Discover with focus on the chapter",
+      "pass": true,
+      "actual": {
+        "index": 1
+      }
+    },
+    {
+      "name": "nessebar: opening travels from the chapter and dissolves its edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "image": 4,
+        "composite": "intersect, intersect, intersect, intersect",
+        "from": "100% 100%, 100% 100%, 162% 100%, 100% 162%",
+        "to": "162% 100%, 100% 162%, 100% 100%, 100% 100%"
+      }
+    },
+    {
+      "name": "nessebar: opening settles with no temporary layer and the source photo visible",
+      "pass": true
+    },
+    {
+      "name": "nessebar: Back/Forward and Escape return to closed Discover with focus on the chapter",
+      "pass": true,
+      "actual": {
+        "index": 1
+      }
+    },
+    {
+      "name": "sveti-vlas: opening travels from the chapter and dissolves its edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "image": 6,
+        "composite": "intersect, intersect, intersect, intersect, intersect, intersect",
+        "from": "100% 100%, 100% 100%, 100% 100%, 100% 100%, 162% 100%, 100% 162%",
+        "to": "100% 162%, 162% 100%, 129% 100%, 100% 129%, 100% 100%, 100% 100%"
+      }
+    },
+    {
+      "name": "sveti-vlas: opening settles with no temporary layer and the source photo visible",
+      "pass": true
+    },
+    {
+      "name": "sveti-vlas: Back/Forward and Escape return to closed Discover with focus on the chapter",
+      "pass": true,
+      "actual": {
+        "index": 1
+      }
+    },
+    {
+      "name": "elenite: opening travels from the chapter and dissolves its edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "image": 4,
+        "composite": "intersect, intersect, intersect, intersect",
+        "from": "100% 100%, 100% 100%, 162% 100%, 100% 162%",
+        "to": "136% 100%, 100% 168%, 100% 100%, 100% 100%"
+      }
+    },
+    {
+      "name": "elenite: opening settles with no temporary layer and the source photo visible",
+      "pass": true
+    },
+    {
+      "name": "elenite: Back/Forward and Escape return to closed Discover with focus on the chapter",
+      "pass": true,
+      "actual": {
+        "index": 1
+      }
+    },
+    {
+      "name": "rapid reopen settles on one open detail with no leftover layer",
+      "pass": true
+    },
+    {
+      "name": "direct URL opens the area detail without travel",
+      "pass": true
+    },
+    {
+      "name": "refresh keeps the detail open and complete",
+      "pass": true
+    },
+    {
+      "name": "backdrop click closes; scroll position and lock restored",
+      "pass": true
+    },
+    {
+      "name": "missing image: placeholder, local reveal, no flight or blank frame",
+      "pass": true,
+      "actual": {
+        "mode": "mask",
+        "flight": false,
+        "placeholder": "visible"
+      }
+    },
+    {
+      "name": "partly offscreen source uses the local reveal",
+      "pass": true
+    },
+    {
+      "name": "reduced motion: area detail is complete immediately",
+      "pass": true
+    },
+    {
+      "name": "search keeps its index composition (no area light)",
+      "pass": true
+    },
+    {
+      "name": "area filter in Areas shows one complete chapter from the cream band",
+      "pass": true
+    },
+    {
+      "name": "beaches: unchanged composition, no area light, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "beaches",
+        "light": false,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "places: unchanged composition, no area light, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "places",
+        "light": false,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "night: unchanged composition, no area light, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "light": false,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "compact detail keeps its presentation (no area light, 620 px panel)",
+      "pass": true
+    },
+    {
+      "name": "all sampled text >= 4.5:1 against rendered pixels",
+      "pass": true,
+      "actual": []
+    }
+  ],
+  "contrast": [
+    {
+      "where": "bg/390 chapter sunny-beach",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.9
+    },
+    {
+      "where": "bg/390 chapter sunny-beach",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 12.81
+    },
+    {
+      "where": "bg/390 chapter sunny-beach",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.66
+    },
+    {
+      "where": "bg/390 chapter sunny-beach",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.81
+    },
+    {
+      "where": "bg/390 chapter nessebar",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.38
+    },
+    {
+      "where": "bg/390 chapter nessebar",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 10.65
+    },
+    {
+      "where": "bg/390 chapter nessebar",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.38
+    },
+    {
+      "where": "bg/390 chapter nessebar",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.11
+    },
+    {
+      "where": "bg/390 chapter sveti-vlas",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 5.78
+    },
+    {
+      "where": "bg/390 chapter sveti-vlas",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 9.11
+    },
+    {
+      "where": "bg/390 chapter sveti-vlas",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 16,
+      "min": 6.87
+    },
+    {
+      "where": "bg/390 chapter sveti-vlas",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.11
+    },
+    {
+      "where": "bg/390 chapter elenite",
+      "name": "index",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.69
+    },
+    {
+      "where": "bg/390 chapter elenite",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 8.72
+    },
+    {
+      "where": "bg/390 chapter elenite",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 16,
+      "min": 7.73
+    },
+    {
+      "where": "bg/390 chapter elenite",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.72
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/390 detail sunny-beach top",
+      "name": "plan",
+      "color": "color(srgb 0.937098 0.935373 0.909333)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.88
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "text#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail sunny-beach reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 8.58
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/390 detail nessebar top",
+      "name": "plan",
+      "color": "color(srgb 0.91749 0.868549 0.777569)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.17
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#3",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#4",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#5",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#6",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail nessebar reading",
+      "name": "item#7",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 6.82
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/390 detail sveti-vlas top",
+      "name": "plan",
+      "color": "color(srgb 0.871639 0.780173 0.69078)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail sveti-vlas reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail elenite top",
+      "name": "bar",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.84
+    },
+    {
+      "where": "bg/390 detail elenite top",
+      "name": "close",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 13,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite top",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 5.72
+    },
+    {
+      "where": "bg/390 detail elenite top",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 19,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite top",
+      "name": "plan",
+      "color": "color(srgb 0.19382 0.287859 0.335843)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.8
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "heading",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "heading#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "text",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "text#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "item",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "item#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/390 detail elenite reading",
+      "name": "practical",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 chapter sunny-beach",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.9
+    },
+    {
+      "where": "en/390 chapter sunny-beach",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 12.81
+    },
+    {
+      "where": "en/390 chapter sunny-beach",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.66
+    },
+    {
+      "where": "en/390 chapter sunny-beach",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.81
+    },
+    {
+      "where": "en/390 chapter nessebar",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.38
+    },
+    {
+      "where": "en/390 chapter nessebar",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 10.65
+    },
+    {
+      "where": "en/390 chapter nessebar",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.38
+    },
+    {
+      "where": "en/390 chapter nessebar",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.11
+    },
+    {
+      "where": "en/390 chapter sveti-vlas",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 5.78
+    },
+    {
+      "where": "en/390 chapter sveti-vlas",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 9.11
+    },
+    {
+      "where": "en/390 chapter sveti-vlas",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 16,
+      "min": 6.87
+    },
+    {
+      "where": "en/390 chapter sveti-vlas",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.11
+    },
+    {
+      "where": "en/390 chapter elenite",
+      "name": "index",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.6
+    },
+    {
+      "where": "en/390 chapter elenite",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 50.7,
+      "min": 8.72
+    },
+    {
+      "where": "en/390 chapter elenite",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 16,
+      "min": 7.73
+    },
+    {
+      "where": "en/390 chapter elenite",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.72
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/390 detail sunny-beach top",
+      "name": "plan",
+      "color": "color(srgb 0.937098 0.935373 0.909333)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.88
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "text#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail sunny-beach reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 8.58
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/390 detail nessebar top",
+      "name": "plan",
+      "color": "color(srgb 0.91749 0.868549 0.777569)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.17
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#3",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#4",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#5",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#6",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail nessebar reading",
+      "name": "item#7",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 6.82
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 31.2,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/390 detail sveti-vlas top",
+      "name": "plan",
+      "color": "color(srgb 0.871639 0.780173 0.69078)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail sveti-vlas reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail elenite top",
+      "name": "bar",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.84
+    },
+    {
+      "where": "en/390 detail elenite top",
+      "name": "close",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 13,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite top",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 48.75,
+      "min": 5.72
+    },
+    {
+      "where": "en/390 detail elenite top",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 19,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite top",
+      "name": "plan",
+      "color": "color(srgb 0.19382 0.287859 0.335843)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.8
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "heading",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "heading#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "text",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "text#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "item",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "item#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/390 detail elenite reading",
+      "name": "practical",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 chapter sunny-beach",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 5.64
+    },
+    {
+      "where": "bg/1440 chapter sunny-beach",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 100.8,
+      "min": 5.72
+    },
+    {
+      "where": "bg/1440 chapter sunny-beach",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 9.66
+    },
+    {
+      "where": "bg/1440 chapter sunny-beach",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.81
+    },
+    {
+      "where": "bg/1440 chapter nessebar",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.63
+    },
+    {
+      "where": "bg/1440 chapter nessebar",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 10.2
+    },
+    {
+      "where": "bg/1440 chapter nessebar",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 8.3
+    },
+    {
+      "where": "bg/1440 chapter nessebar",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.11
+    },
+    {
+      "where": "bg/1440 chapter sveti-vlas",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1440 chapter sveti-vlas",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 9.11
+    },
+    {
+      "where": "bg/1440 chapter sveti-vlas",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 6.87
+    },
+    {
+      "where": "bg/1440 chapter sveti-vlas",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.11
+    },
+    {
+      "where": "bg/1440 chapter elenite",
+      "name": "index",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.61
+    },
+    {
+      "where": "bg/1440 chapter elenite",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 5.2
+    },
+    {
+      "where": "bg/1440 chapter elenite",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 18,
+      "min": 6.54
+    },
+    {
+      "where": "bg/1440 chapter elenite",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 7.7
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 11.71
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1440 detail sunny-beach top",
+      "name": "plan",
+      "color": "color(srgb 0.937098 0.935373 0.909333)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.88
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "text#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail sunny-beach reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 9.72
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1440 detail nessebar top",
+      "name": "plan",
+      "color": "color(srgb 0.91749 0.868549 0.777569)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.17
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#3",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#4",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#5",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#6",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail nessebar reading",
+      "name": "item#7",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 8.41
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas top",
+      "name": "plan",
+      "color": "color(srgb 0.871639 0.780173 0.69078)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail sveti-vlas reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1440 detail elenite top",
+      "name": "bar",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.84
+    },
+    {
+      "where": "bg/1440 detail elenite top",
+      "name": "close",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 13,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite top",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 7.63
+    },
+    {
+      "where": "bg/1440 detail elenite top",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 19,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite top",
+      "name": "plan",
+      "color": "color(srgb 0.19382 0.287859 0.335843)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.8
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "heading",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "heading#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "text",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "text#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "item",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "item#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1440 detail elenite reading",
+      "name": "practical",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 chapter sunny-beach",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 5.26
+    },
+    {
+      "where": "en/1440 chapter sunny-beach",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 100.8,
+      "min": 5.64
+    },
+    {
+      "where": "en/1440 chapter sunny-beach",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 9.66
+    },
+    {
+      "where": "en/1440 chapter sunny-beach",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.81
+    },
+    {
+      "where": "en/1440 chapter nessebar",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.63
+    },
+    {
+      "where": "en/1440 chapter nessebar",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 10.18
+    },
+    {
+      "where": "en/1440 chapter nessebar",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 8.3
+    },
+    {
+      "where": "en/1440 chapter nessebar",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.11
+    },
+    {
+      "where": "en/1440 chapter sveti-vlas",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/1440 chapter sveti-vlas",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 9.11
+    },
+    {
+      "where": "en/1440 chapter sveti-vlas",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 6.87
+    },
+    {
+      "where": "en/1440 chapter sveti-vlas",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.11
+    },
+    {
+      "where": "en/1440 chapter elenite",
+      "name": "index",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.61
+    },
+    {
+      "where": "en/1440 chapter elenite",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 5.5
+    },
+    {
+      "where": "en/1440 chapter elenite",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 18,
+      "min": 6.53
+    },
+    {
+      "where": "en/1440 chapter elenite",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 7.82
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 11.71
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/1440 detail sunny-beach top",
+      "name": "plan",
+      "color": "color(srgb 0.937098 0.935373 0.909333)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.88
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "text#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail sunny-beach reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 9.72
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/1440 detail nessebar top",
+      "name": "plan",
+      "color": "color(srgb 0.91749 0.868549 0.777569)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.17
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#3",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#4",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#5",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#6",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail nessebar reading",
+      "name": "item#7",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 8.41
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 37.44,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/1440 detail sveti-vlas top",
+      "name": "plan",
+      "color": "color(srgb 0.871639 0.780173 0.69078)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail sveti-vlas reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/1440 detail elenite top",
+      "name": "bar",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.84
+    },
+    {
+      "where": "en/1440 detail elenite top",
+      "name": "close",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 13,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite top",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 80.64,
+      "min": 7.63
+    },
+    {
+      "where": "en/1440 detail elenite top",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 19,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite top",
+      "name": "plan",
+      "color": "color(srgb 0.19382 0.287859 0.335843)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.8
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "heading",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "heading#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "text",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "text#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "item",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "item#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/1440 detail elenite reading",
+      "name": "practical",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 chapter sunny-beach",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.82
+    },
+    {
+      "where": "en/768 chapter sunny-beach",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 61.44,
+      "min": 12.81
+    },
+    {
+      "where": "en/768 chapter sunny-beach",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 17,
+      "min": 9.66
+    },
+    {
+      "where": "en/768 chapter sunny-beach",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.81
+    },
+    {
+      "where": "en/768 chapter nessebar",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.38
+    },
+    {
+      "where": "en/768 chapter nessebar",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 61.44,
+      "min": 11.11
+    },
+    {
+      "where": "en/768 chapter nessebar",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 17,
+      "min": 8.38
+    },
+    {
+      "where": "en/768 chapter nessebar",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.11
+    },
+    {
+      "where": "en/768 chapter sveti-vlas",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 5.84
+    },
+    {
+      "where": "en/768 chapter sveti-vlas",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 61.44,
+      "min": 9.11
+    },
+    {
+      "where": "en/768 chapter sveti-vlas",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 17,
+      "min": 6.87
+    },
+    {
+      "where": "en/768 chapter sveti-vlas",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.11
+    },
+    {
+      "where": "en/768 chapter elenite",
+      "name": "index",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.8
+    },
+    {
+      "where": "en/768 chapter elenite",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 61.44,
+      "min": 8.72
+    },
+    {
+      "where": "en/768 chapter elenite",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 17,
+      "min": 7.73
+    },
+    {
+      "where": "en/768 chapter elenite",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.72
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 57.6,
+      "min": 11.53
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "en/768 detail sunny-beach top",
+      "name": "plan",
+      "color": "color(srgb 0.937098 0.935373 0.909333)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.88
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "text#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail sunny-beach reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 57.6,
+      "min": 8.12
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "en/768 detail nessebar top",
+      "name": "plan",
+      "color": "color(srgb 0.91749 0.868549 0.777569)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.17
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#3",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#4",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#5",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#6",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail nessebar reading",
+      "name": "item#7",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 57.6,
+      "min": 7.47
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 32,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "en/768 detail sveti-vlas top",
+      "name": "plan",
+      "color": "color(srgb 0.871639 0.780173 0.69078)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail sveti-vlas reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "en/768 detail elenite top",
+      "name": "bar",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.84
+    },
+    {
+      "where": "en/768 detail elenite top",
+      "name": "close",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 13,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite top",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 57.6,
+      "min": 7.7
+    },
+    {
+      "where": "en/768 detail elenite top",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 19,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite top",
+      "name": "plan",
+      "color": "color(srgb 0.19382 0.287859 0.335843)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.8
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "heading",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "heading#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "text",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "text#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "item",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "item#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "en/768 detail elenite reading",
+      "name": "practical",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 chapter sunny-beach",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 5.49
+    },
+    {
+      "where": "bg/1920 chapter sunny-beach",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 116,
+      "min": 5.72
+    },
+    {
+      "where": "bg/1920 chapter sunny-beach",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 9.66
+    },
+    {
+      "where": "bg/1920 chapter sunny-beach",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.81
+    },
+    {
+      "where": "bg/1920 chapter nessebar",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.59
+    },
+    {
+      "where": "bg/1920 chapter nessebar",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 94.4,
+      "min": 10.09
+    },
+    {
+      "where": "bg/1920 chapter nessebar",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 8.3
+    },
+    {
+      "where": "bg/1920 chapter nessebar",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.11
+    },
+    {
+      "where": "bg/1920 chapter sveti-vlas",
+      "name": "index",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1920 chapter sveti-vlas",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 94.4,
+      "min": 9.11
+    },
+    {
+      "where": "bg/1920 chapter sveti-vlas",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 18,
+      "min": 6.87
+    },
+    {
+      "where": "bg/1920 chapter sveti-vlas",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.11
+    },
+    {
+      "where": "bg/1920 chapter elenite",
+      "name": "index",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.61
+    },
+    {
+      "where": "bg/1920 chapter elenite",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 94.4,
+      "min": 5.24
+    },
+    {
+      "where": "bg/1920 chapter elenite",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 18,
+      "min": 6.62
+    },
+    {
+      "where": "bg/1920 chapter elenite",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 7.71
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 92,
+      "min": 10.81
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 9.75
+    },
+    {
+      "where": "bg/1920 detail sunny-beach top",
+      "name": "plan",
+      "color": "color(srgb 0.937098 0.935373 0.909333)",
+      "opacity": "1",
+      "font": 14,
+      "min": 12.88
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "text#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail sunny-beach reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 12.92
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 92,
+      "min": 9.58
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 8.4
+    },
+    {
+      "where": "bg/1920 detail nessebar top",
+      "name": "plan",
+      "color": "color(srgb 0.91749 0.868549 0.777569)",
+      "opacity": "1",
+      "font": 14,
+      "min": 11.17
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "heading#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#3",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#4",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#5",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#6",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail nessebar reading",
+      "name": "item#7",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 11.13
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "bar",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "close",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 13,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 92,
+      "min": 8.14
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 19,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "value",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "value#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "value#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 41.6,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "label",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "label#1",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "label#2",
+      "color": "rgb(18, 63, 84)",
+      "opacity": "1",
+      "font": 12,
+      "min": 6.92
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas top",
+      "name": "plan",
+      "color": "color(srgb 0.871639 0.780173 0.69078)",
+      "opacity": "1",
+      "font": 14,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "heading",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "heading#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 28,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "text",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "text#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "item",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "item#1",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "item#2",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail sveti-vlas reading",
+      "name": "practical",
+      "color": "rgb(8, 42, 60)",
+      "opacity": "1",
+      "font": 16,
+      "min": 9.17
+    },
+    {
+      "where": "bg/1920 detail elenite top",
+      "name": "bar",
+      "color": "rgb(241, 233, 217)",
+      "opacity": "1",
+      "font": 12,
+      "min": 7.84
+    },
+    {
+      "where": "bg/1920 detail elenite top",
+      "name": "close",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 13,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite top",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 92,
+      "min": 7.19
+    },
+    {
+      "where": "bg/1920 detail elenite top",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 19,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite top",
+      "name": "plan",
+      "color": "color(srgb 0.19382 0.287859 0.335843)",
+      "opacity": "1",
+      "font": 14,
+      "min": 8.8
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "heading",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "heading#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 28,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "text",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "text#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "item",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "item#1",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    },
+    {
+      "where": "bg/1920 detail elenite reading",
+      "name": "practical",
+      "color": "rgb(250, 247, 239)",
+      "opacity": "1",
+      "font": 16,
+      "min": 8.84
+    }
+  ],
+  "frames": [
+    {
+      "tag": "bg/390",
+      "chapterHeights": [
+        587,
+        530,
+        475,
+        588
+      ]
+    },
+    {
+      "tag": "bg/390",
+      "area": "sunny-beach",
+      "photo": {
+        "frame": [
+          390,
+          293
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.79
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "nessebar",
+      "photo": {
+        "frame": [
+          390,
+          219
+        ],
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.37
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "sveti-vlas",
+      "photo": {
+        "frame": [
+          323,
+          182
+        ],
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 2.17
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "elenite",
+      "photo": {
+        "frame": [
+          390,
+          197
+        ],
+        "src": "coast-elenite-640-iRtXrSen.webp",
+        "natural": [
+          640,
+          480
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          0.67
+        ],
+        "sourcePerPhysical": 1.64
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "sunny-beach",
+      "detail": {
+        "frame": [
+          390,
+          293
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.79
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "nessebar",
+      "detail": {
+        "frame": [
+          390,
+          219
+        ],
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.37
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "sveti-vlas",
+      "detail": {
+        "frame": [
+          390,
+          220
+        ],
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.79
+      }
+    },
+    {
+      "tag": "bg/390",
+      "area": "elenite",
+      "detail": {
+        "frame": [
+          390,
+          197
+        ],
+        "src": "coast-elenite-640-iRtXrSen.webp",
+        "natural": [
+          640,
+          480
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          0.67
+        ],
+        "sourcePerPhysical": 1.64
+      }
+    },
+    {
+      "tag": "en/390",
+      "chapterHeights": [
+        587,
+        530,
+        501,
+        588
+      ]
+    },
+    {
+      "tag": "en/390",
+      "area": "sunny-beach",
+      "photo": {
+        "frame": [
+          390,
+          293
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.79
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "nessebar",
+      "photo": {
+        "frame": [
+          390,
+          219
+        ],
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.37
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "sveti-vlas",
+      "photo": {
+        "frame": [
+          323,
+          182
+        ],
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 2.17
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "elenite",
+      "photo": {
+        "frame": [
+          390,
+          197
+        ],
+        "src": "coast-elenite-640-iRtXrSen.webp",
+        "natural": [
+          640,
+          480
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          0.67
+        ],
+        "sourcePerPhysical": 1.64
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "sunny-beach",
+      "detail": {
+        "frame": [
+          390,
+          293
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.79
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "nessebar",
+      "detail": {
+        "frame": [
+          390,
+          219
+        ],
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.37
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "sveti-vlas",
+      "detail": {
+        "frame": [
+          390,
+          220
+        ],
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.79
+      }
+    },
+    {
+      "tag": "en/390",
+      "area": "elenite",
+      "detail": {
+        "frame": [
+          390,
+          197
+        ],
+        "src": "coast-elenite-640-iRtXrSen.webp",
+        "natural": [
+          640,
+          480
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          0.67
+        ],
+        "sourcePerPhysical": 1.64
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "chapterHeights": [
+        692,
+        701,
+        751,
+        871
+      ]
+    },
+    {
+      "tag": "bg/1440",
+      "area": "sunny-beach",
+      "photo": {
+        "frame": [
+          667,
+          500
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.05
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "nessebar",
+      "photo": {
+        "frame": [
+          833,
+          357
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "sveti-vlas",
+      "photo": {
+        "frame": [
+          722,
+          407
+        ],
+        "src": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "elenite",
+      "photo": {
+        "frame": [
+          667,
+          337
+        ],
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "sunny-beach",
+      "detail": {
+        "frame": [
+          667,
+          400
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          0.8
+        ],
+        "sourcePerPhysical": 1.05
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "nessebar",
+      "detail": {
+        "frame": [
+          750,
+          322
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 2
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "sveti-vlas",
+      "detail": {
+        "frame": [
+          722,
+          407
+        ],
+        "src": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "bg/1440",
+      "area": "elenite",
+      "detail": {
+        "frame": [
+          667,
+          337
+        ],
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "en/1440",
+      "chapterHeights": [
+        692,
+        701,
+        751,
+        871
+      ]
+    },
+    {
+      "tag": "en/1440",
+      "area": "sunny-beach",
+      "photo": {
+        "frame": [
+          667,
+          500
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.05
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "nessebar",
+      "photo": {
+        "frame": [
+          833,
+          357
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "sveti-vlas",
+      "photo": {
+        "frame": [
+          722,
+          407
+        ],
+        "src": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "elenite",
+      "photo": {
+        "frame": [
+          667,
+          337
+        ],
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "sunny-beach",
+      "detail": {
+        "frame": [
+          667,
+          400
+        ],
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "natural": [
+          700,
+          525
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          0.8
+        ],
+        "sourcePerPhysical": 1.05
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "nessebar",
+      "detail": {
+        "frame": [
+          750,
+          322
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 2
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "sveti-vlas",
+      "detail": {
+        "frame": [
+          722,
+          407
+        ],
+        "src": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "en/1440",
+      "area": "elenite",
+      "detail": {
+        "frame": [
+          667,
+          337
+        ],
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.8
+      }
+    },
+    {
+      "tag": "nessebar DPR2 390",
+      "chapter": {
+        "frame": [
+          390,
+          219
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.47
+      },
+      "detail": {
+        "frame": [
+          390,
+          219
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.47
+      }
+    },
+    {
+      "tag": "nessebar DPR2 1440",
+      "chapter": {
+        "frame": [
+          833,
+          357
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9
+      },
+      "detail": {
+        "frame": [
+          750,
+          322
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1
+      }
+    },
+    {
+      "tag": "opening recorded",
+      "count": 42,
+      "ms": [
+        0,
+        37,
+        53,
+        70,
+        86,
+        102,
+        119,
+        135,
+        150,
+        167,
+        185,
+        203,
+        219,
+        235,
+        249,
+        265,
+        283,
+        299,
+        314,
+        331,
+        348,
+        364,
+        380,
+        397,
+        413,
+        431,
+        447,
+        465,
+        480,
+        497,
+        514,
+        532,
+        547,
+        563,
+        582,
+        598,
+        614,
+        629,
+        645,
+        662,
+        679,
+        698
+      ]
+    },
+    {
+      "tag": "scroll recorded",
+      "count": 56
+    }
+  ],
+  "summary": {
+    "passed": 166,
+    "total": 166,
+    "lowestContrast": [
+      {
+        "where": "bg/1440 chapter elenite",
+        "name": "title",
+        "color": "rgb(250, 247, 239)",
+        "opacity": "1",
+        "font": 80.64,
+        "min": 5.2
+      },
+      {
+        "where": "bg/1920 chapter elenite",
+        "name": "title",
+        "color": "rgb(250, 247, 239)",
+        "opacity": "1",
+        "font": 94.4,
+        "min": 5.24
+      },
+      {
+        "where": "en/1440 chapter sunny-beach",
+        "name": "index",
+        "color": "rgb(18, 63, 84)",
+        "opacity": "1",
+        "font": 12,
+        "min": 5.26
+      },
+      {
+        "where": "bg/1920 chapter sunny-beach",
+        "name": "index",
+        "color": "rgb(18, 63, 84)",
+        "opacity": "1",
+        "font": 12,
+        "min": 5.49
+      },
+      {
+        "where": "en/1440 chapter elenite",
+        "name": "title",
+        "color": "rgb(250, 247, 239)",
+        "opacity": "1",
+        "font": 80.64,
+        "min": 5.5
+      },
+      {
+        "where": "bg/1440 chapter sunny-beach",
+        "name": "index",
+        "color": "rgb(18, 63, 84)",
+        "opacity": "1",
+        "font": 12,
+        "min": 5.64
+      },
+      {
+        "where": "en/1440 chapter sunny-beach",
+        "name": "title",
+        "color": "rgb(8, 42, 60)",
+        "opacity": "1",
+        "font": 100.8,
+        "min": 5.64
+      },
+      {
+        "where": "bg/390 detail elenite top",
+        "name": "title",
+        "color": "rgb(250, 247, 239)",
+        "opacity": "1",
+        "font": 48.75,
+        "min": 5.72
+      }
+    ]
+  }
+}

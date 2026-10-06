@@ -2,6 +2,69 @@
 
 Latest checkpoint: [Discover desktop photo reach](#discover-desktop-photo-reach---2026-10-06).
 
+## Discover Beaches, Places, Evening and compact details — 2026-10-06
+
+- **Start and scope.** Started clean at `bdb1d7b` on `redesign-phase3` (no unstaged ROADMAP edit).
+  - Changed: `DiscoverPage.tsx`/`.css` (the three views); `DiscoverDetailDialog.tsx`/`.css` (compact details); `compactDetailMotion.ts`.
+  - New `src/motion/softEdge.ts`: the soft-edge mask carry, moved out of `areaDetailOpening.ts` so both photo travels share it. Areas behaviour is identical.
+  - Unchanged: Areas and its large details, copy, translations, records, images/srcSet/alt, credits, labels, routes/URLs, search/filters, tokens, homepage, Plan, header, footer and media.
+- **Before (inspected).**
+  - Beaches: a framed lead, then five cramped photo-and-text cards on white panels; the odd last one stretched across a row.
+  - Places: seven identical ruled rows.
+  - Evening: lead plus a thumbnail list. On mobile the illustrative label wrapped to two lines and covered a third of each small photo.
+  - Compact details: the same cream card in every view, including over the navy Evening scene.
+  - Captures: `creative-pass/discover-views/before-*`; [inventory](creative-pass/discover-views/before-inventory.json).
+- **Shared rules** (taken from the homepage and Areas):
+  - **Type:** large Cormorant names with tight leading; Inter summaries at 1rem/1.55; 12 px bold, tracked eyebrows.
+  - **Photos:** natural proportions or a modest crop, at no more than 1/1.8 of pixel width (about 0.9 source px per physical px at DPR 2), dissolving into the light through eased soft-edge masks instead of panels.
+  - **Light:** one light of the day per view, blended rather than banded. Beaches is sand to sea, Places noon cream, Evening night. These lights are scoped `color-mix` tokens: `--light-sand`, `--light-sea`, `--light-night-raised`.
+  - **Spacing:** generous gaps between groups; text never pressed against a photo; hairline rules only where scanning needs them.
+  - **Action:** the whole item is the button; "Details →" in bold with a 2 px gold underline; hover enlarges the photo slightly and nudges the arrow.
+  - **Motion:** one language. The 180 ms category bar; the existing short entrance for visible results; compact photo travel that now carries soft edges both ways. No new animation system and no scroll-driven state.
+- **Beaches: sand to sea.**
+  - The lead beach sits on sand. Desktop: the photo spans 8 of 12 columns, dissolving right and down; the name runs onto that edge. Mobile: full-bleed with a soft foot.
+  - The other five follow on a full-width band that blends from sand to `--light-sea`: the visible handover. Desktop and tablet show a two-sided path, each beach half a step below the last (explicit grid rows). Mobile alternates 84% offsets.
+  - An odd count ends the path; it never leaves a half-empty row.
+  - Each photo keeps its own proportions, because a common 3:2 crop would enlarge Elenite's 1200×607 to 0.78. On the lead, the eyebrow overlapping the photo uses soft navy, since gold on sand fell to 4.2–4.3:1.
+- **Places: an editorial list.**
+  - Records sit under numbered area headings (01–04 plus the area name, both existing strings) in the existing order. Desktop headings hang in a sticky left rail. The heading is decorative; each result keeps its own visually hidden area label.
+  - The first place of each area leads: a 400×300 photo with a soft foot and a 2.4–3 rem name. The rest are compact rows for comparison: a 220 px photo with name, note and action in columns; on mobile, a 156 px photo beside the text.
+  - Search keeps a ruled index with visible area labels; its 0, 1 and many states work. Nothing was invented: no coordinates, categories or facts.
+- **Evening: one night scene.**
+  - The lead stands in a soft pool of light. Its photo (737×491 desktop) dissolves into navy, with the name on its edge.
+  - The other evenings follow as a programme on a fine gold line with a mark at each item. Desktop is a three-up row. Mobile is a native horizontal scroll strip with a visible peek (VISION E12); no scroll hijacking, and lazy images load as they are swiped in.
+  - Two records put the second at the end of the programme, under the lead's text; one record is just the lead; zero shows the existing empty state.
+  - The field runs into the navy footer.
+- **Illustrative labels everywhere** are now a small translucent navy chip with 12 px cream text at the top left, never a band. The harness checks that no label is truncated. Mobile Places thumbnails grew from 112 to 156 px so the BG label fits on one line.
+- **Compact details.** One component and interaction model. The dialog takes `data-view-light` from the view and its light: sand, noon cream, or a raised night navy with cream text and a cream Plan action. The photo has a soft foot into the panel.
+  - The opening surface now fades from a translucent version of the panel's own colour. Previously it always started from cream, which flashed on Evening.
+  - Card → detail and detail → card travel carry both soft edges (`carryEdges`).
+  - Unchanged: modal semantics, focus trap and return, Escape, backdrop safeguards, scroll lock, `?detail=`, direct URLs, Back/Forward and reduced motion.
+- **Photograph sizes at DPR 2** ([inventory](creative-pass/discover-views/after-inventory.json)). Photos made substantially larger are all at 0.99–1.22 source px per physical px:
+  - Beaches: lead 845×476 (1672w, 0.99); others 582 wide (1200w, 1.03).
+  - Places: area leads 400×300 (1.01–1.42).
+  - Evening: lead 737×491 (1600w, 1.09); programme 395×263 (960w, 1.22).
+  - The focused harness also checks ≥ 0.9 for every photo at 390 and 1440.
+  - Limit: Elenite (1200×607) and the Nessebar panorama (1500×643) cannot be shown larger or taller than this. The beach and place sources would not support a full-width treatment either.
+- **Verification** (Chrome headless, production preview):
+  - [Focused harness](creative-pass/verify-discover-views.mjs), [report](creative-pass/discover-views/verification.json): **168/168**. Coverage:
+    - BG/EN at 390 and 1440, with EN 768 / BG 1920 spots, for all three views and one compact detail per view.
+    - Layout and access: `scrollWidth = clientWidth`; text ≥12 px; targets ≥44 px; 3 px focus rings on results and every dialog stop; whole labels.
+    - Contrast against rendered pixels, with fixed chrome excluded and rounded controls sampled inside their curve. Lowest **4.98:1** (gold eyebrows on the sea band).
+    - Densities; filter and search layouts (night 0/1/2/4, beaches 1/3, places 2, search 0/1/many); rapid view changes.
+    - Compact travel both ways with carried edges, at 1440 and 390. Back/Forward, Escape focus/scroll/URL restore, direct URL, reduced motion, and missing images (blocked → placeholder on card and detail, local reveal, no flight).
+  - Fixes found by the harness: the lead-beach eyebrow contrast; the BG label truncating on 144 px thumbnails; a right-column width bug.
+  - Earlier harnesses: area opening **97/97**; compact continuity **112/112**; compact motion **109/110** (the pre-existing "direct URL uses local reveal"); [Areas](creative-pass/discover-views/areas-regression-verification.json) **166/166**. Settled Areas captures before/after are pixel-identical (mean difference 0.000).
+- **Evidence.**
+  - Before | after sheets: `creative-pass/discover-views/compare-view-{beaches,places,night}-{en-1440,bg-390}.jpg` and `compare-detail-{beach-central,place-nessebar,night-clubs}-*.jpg`.
+  - Evening detail opening/closing paused at fixed times: [1440](creative-pass/discover-views/frames-evening-detail-1440-open-0-120-250-400-580-close-80-200ms.jpg), [390](creative-pass/discover-views/frames-evening-detail-390-open-0-120-250-400-580-close-80-200ms.jpg).
+  - A [screencast](creative-pass/discover-views/frames-evening-detail-1440-recorded.jpg) reviewed as a frame sequence.
+- **Limits.**
+  - During the first ~100 ms of opening the page still shows faintly through the arriving panel. This timing predates this change and is no longer a colour jump.
+  - Smoothness is judged from headless frames, not physical devices. Safari/Firefox (`mask-composite`, `color-mix`, horizontal strip), screen readers and zoom are untested.
+  - Media provenance and rights remain unresolved.
+  - Build, lint and `git diff --check` exit 0. No push or deployment.
+
 ## Discover Areas finishing pass — 2026-10-06
 
 - **Start and scope.** Started clean at `dedf6dc` on `redesign-phase3`. Edited only `DiscoverPage.css` (Areas rules), `DiscoverDetailDialog.tsx`/`.css` (area detail) and the obsolete assertion in `creative-pass/verify-area-opening.mjs`. The four-chapter design, colour progression, scrolling, entrance and opening/closing motion, URL/history, focus and reduced motion are unchanged. Copy, data, images, manifest, tokens and other views are also unchanged.

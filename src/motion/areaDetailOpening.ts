@@ -1,16 +1,8 @@
+import { carryEdges, readEdge, type Edge } from './softEdge'
+
 type Box = { left: number; top: number; width: number; height: number }
-// A soft photographic edge: the slot's mask layers and the mask size (--edge-out) that pushes each
-// ramp outside the frame. Animating mask-size between the two dissolves an edge in or out.
-type Edge = { image: string; position: string; out: string; layers: number }
 export type AreaPhotoOrigin = {
   image: HTMLImageElement; box: Box; src: string; slot: string; scale: number; position: string; edge?: Edge | null
-}
-
-function readEdge(slot: HTMLElement): Edge | null {
-  const style = getComputedStyle(slot)
-  const out = style.getPropertyValue('--edge-out').trim()
-  if (!style.maskImage || style.maskImage === 'none' || !out) return null
-  return { image: style.maskImage, position: style.maskPosition, out, layers: style.maskPosition.split(',').length }
 }
 
 // Capture before showModal makes the card inert (and removes its hover state).
@@ -90,21 +82,8 @@ export function openAreaDetail(dialog: HTMLDialogElement, origin: AreaPhotoOrigi
       run(image, 'area-photo-crop', [{ transform: `scale(${origin.scale})`, objectPosition: origin.position }, { transform: 'scale(1)', objectPosition: getComputedStyle(photo).objectPosition }], 600, 0, 'cubic-bezier(.4, 0, .2, 1)')
       // The chapter's soft edge dissolves while the detail's own edge forms, so the photograph never
       // shows a hard frame at either end of the travel. Both mask sets intersect on the flight.
-      const edges = [origin.edge, readEdge(slot)]
-      const [from, to] = edges
-      if (from || to) {
-        const settled = (edge: Edge) => Array(edge.layers).fill('100% 100%').join(', ')
-        const sizes = (a: string | undefined, b: string | undefined) => [a, b].filter(Boolean).join(', ')
-        Object.assign(flight.style, {
-          maskImage: edges.flatMap(edge => edge ? [edge.image] : []).join(', '),
-          maskPosition: edges.flatMap(edge => edge ? [edge.position] : []).join(', '),
-          maskRepeat: 'no-repeat', maskComposite: 'intersect',
-        })
-        run(flight, 'area-photo-edge', [
-          { maskSize: sizes(from ? settled(from) : undefined, to?.out) },
-          { maskSize: sizes(from?.out, to ? settled(to) : undefined) },
-        ], 600, 0, 'cubic-bezier(.4, 0, .2, 1)')
-      }
+      const edgeFrames = carryEdges(flight, origin.edge, readEdge(slot))
+      if (edgeFrames) run(flight, 'area-photo-edge', edgeFrames, 600, 0, 'cubic-bezier(.4, 0, .2, 1)')
       run(flight, 'area-photo-fade', [{ opacity: 1 }, { opacity: 1, offset: .9 }, { opacity: 0 }], 650, 0, 'linear')
       run(photo, 'area-photo-handoff', [{ opacity: 0 }, { opacity: 0, offset: .9 }, { opacity: 1 }], 650, 0, 'linear')
     } else {

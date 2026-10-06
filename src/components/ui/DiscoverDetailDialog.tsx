@@ -154,7 +154,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
     return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom
   }
   return (
-    <dialog ref={scope} className="discover-dialog" data-presentation={visibleEntry?.areaStory ? 'drawer' : 'compact'} data-area-light={areaLight} aria-labelledby="discover-dialog-title" data-no-translate
+    <dialog ref={scope} className="discover-dialog" data-presentation={visibleEntry?.areaStory ? 'drawer' : 'compact'} data-area-light={areaLight} data-view-light={visibleEntry && !visibleEntry.areaStory ? visibleEntry.view : undefined} aria-labelledby="discover-dialog-title" data-no-translate
       onCancel={event => { event.preventDefault(); requestClose() }}
       onPointerDown={event => {
         backdropDown.current = !closing.current && performance.now() - openedAt.current >= 200 && isBackdropPointer(event) ? event.pointerId : null

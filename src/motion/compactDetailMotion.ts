@@ -1,5 +1,7 @@
+import { carryEdges, readEdge, type Edge } from './softEdge'
+
 type Box = { left: number; top: number; width: number; height: number }
-export type CompactPhotoOrigin = { image: HTMLImageElement; box: Box; src: string; slot: string; scale: number; position: string }
+export type CompactPhotoOrigin = { image: HTMLImageElement; box: Box; src: string; slot: string; scale: number; position: string; edge?: Edge | null }
 
 // Read the actual rendered crop before the native dialog makes the card inert.
 export function captureCompactPhoto(card: HTMLElement | null, behindDialog = false): CompactPhotoOrigin | null {
@@ -13,7 +15,7 @@ export function captureCompactPhoto(card: HTMLElement | null, behindDialog = fal
   const style = getComputedStyle(image)
   const matrix = new DOMMatrixReadOnly(style.transform)
   if (matrix.b || matrix.c || Math.abs(matrix.a - matrix.d) > .001) return null
-  return { image, box, src: image.currentSrc, slot: slot.dataset.slotId ?? '', scale: matrix.a, position: style.objectPosition }
+  return { image, box, src: image.currentSrc, slot: slot.dataset.slotId ?? '', scale: matrix.a, position: style.objectPosition, edge: readEdge(slot) }
 }
 
 function compactParts(dialog: HTMLDialogElement) {
@@ -102,7 +104,8 @@ export function openCompactDetail(dialog: HTMLDialogElement, origin: CompactPhot
     const travel = !!(origin && origin.image.isConnected && origin.image.complete && origin.image.naturalWidth && origin.slot === slot.dataset.slotId && photo)
     dialog.dataset.compactOpening = travel ? 'travel' : 'reveal'
     run(backdrop, 'compact-backdrop', [{ opacity: 0 }, { opacity: 1 }], 180)
-    run(panel, 'compact-surface', [{ backgroundColor: 'color-mix(in srgb, var(--cream-50) 85%, transparent)' }, { backgroundColor: getComputedStyle(panel).backgroundColor }], 260)
+    const surface = getComputedStyle(panel).backgroundColor
+    run(panel, 'compact-surface', [{ backgroundColor: `color-mix(in srgb, ${surface} 85%, transparent)` }, { backgroundColor: surface }], 260)
     run(copy, 'compact-copy', [{ opacity: .65 }, { opacity: 1 }], 260)
     run(title, 'compact-title', [{ opacity: .3, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], 260)
     if (travel && origin && photo) {
@@ -111,6 +114,9 @@ export function openCompactDetail(dialog: HTMLDialogElement, origin: CompactPhot
       flight = flightLayer(origin.src, origin.position)
       dialog.append(flight)
       run(flight, 'compact-photo-travel', flightFrames(origin.box, end, dialog.getBoundingClientRect(), '0px', clipRadius(end, panel)), 500)
+      // The card's soft edge dissolves while the detail photo's soft foot forms.
+      const edgeFrames = carryEdges(flight, origin.edge, readEdge(slot))
+      if (edgeFrames) run(flight, 'compact-photo-edge', edgeFrames, 500)
       if (Math.abs(origin.scale - 1) > .001) run(flight.firstElementChild!, 'compact-photo-crop', [{ transform: `scale(${origin.scale})` }, { transform: 'none' }], 500)
       // Fade only after arrival, over an identical crop that is already visible beneath.
       run(flight, 'compact-photo-handoff', [{ opacity: 1 }, { opacity: 0 }], 80, 500)
@@ -169,6 +175,8 @@ export function closeCompactDetail(dialog: HTMLDialogElement, card: HTMLElement 
       flight = flightLayer(photo.currentSrc, getComputedStyle(photo).objectPosition)
       dialog.append(flight)
       run(flight, 'compact-photo-return', flightFrames(start, source.box, dialog.getBoundingClientRect(), clipRadius(start, panel), '0px'), 320)
+      const edgeFrames = carryEdges(flight, readEdge(slot), source.edge)
+      if (edgeFrames) run(flight, 'compact-photo-return-edge', edgeFrames, 320)
       if (Math.abs(source.scale - 1) > .001) run(flight.firstElementChild!, 'compact-photo-return-crop', [{ transform: 'none' }, { transform: `scale(${source.scale})` }], 320)
     }
     window.addEventListener('resize', onResize, { passive: true })

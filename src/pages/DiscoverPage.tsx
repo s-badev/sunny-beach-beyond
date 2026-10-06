@@ -9,7 +9,7 @@ import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { useCopy } from '../i18n/useCopy'
 import { AccentText } from '../components/ui/AccentText'
 import { useLanguage } from '../i18n/useLanguage'
-import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverView } from '../lib/guideContent'
+import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverEntry, type DiscoverView } from '../lib/guideContent'
 import { areaMedia, rhythmMedia } from './guideMedia'
 import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
 import { captureAreaPhoto, type AreaPhotoOrigin } from '../motion/areaDetailOpening'
@@ -30,6 +30,17 @@ function discoverViewUrl(view: DiscoverView, query: string) {
   return '/discover?' + params
 }
 
+// Consecutive places of the same area form one group, in the existing record order.
+function placeGroups(entries: DiscoverEntry[]) {
+  const groups: { areaId: AreaId; entries: DiscoverEntry[] }[] = []
+  for (const entry of entries) {
+    const areaId = entry.areaId ?? areaIds[0]
+    if (groups.at(-1)?.areaId === areaId) groups.at(-1)!.entries.push(entry)
+    else groups.push({ areaId, entries: [entry] })
+  }
+  return groups
+}
+
 const tileMedia = { areas: areaMedia.elenite, beaches: rhythmMedia.beach, places: areaMedia.nessebar, night: rhythmMedia.night }
 
 // Each view (and search) has its own composition; the first result can lead, the rest follow.
@@ -45,10 +56,11 @@ const areaChapterSizes: Record<AreaId, string> = {
 // Responsive image sizes per layout and position, matching the CSS composition.
 function photoSizes(layout: Layout, lead: boolean, areaId?: AreaId) {
   if (layout === 'areas') return areaId ? areaChapterSizes[areaId] : '100vw'
-  if (layout === 'beaches') return lead ? '(min-width: 1024px) min(820px, 58vw), (min-width: 768px) 92vw, 100vw' : '(min-width: 768px) 46vw, 128px'
-  // The Evening lead is a tall crop: its height, not its width, decides the variant it needs.
-  if (layout === 'night') return lead ? '(min-width: 900px) 760px, 100vw' : '(min-width: 768px) 240px, 136px'
-  // Small index photographs are 4:3 crops; panoramas need a taller variant than their width implies.
+  if (layout === 'beaches') return lead ? '(min-width: 1024px) min(929px, 62vw), 100vw' : '(min-width: 1024px) 520px, (min-width: 768px) 46vw, 74vw'
+  if (layout === 'night') return lead ? '(min-width: 1024px) min(780px, 58vw), 100vw' : '(min-width: 1024px) 400px, (min-width: 768px) 46vw, 78vw'
+  // Places: the first place of each area leads at 4:3; the rest are small 3:2 crops. Panoramas need a
+  // taller variant than their width implies, so the hints are generous.
+  if (layout === 'places') return lead ? '(min-width: 1024px) 640px, 100vw' : '(min-width: 768px) 360px, 240px'
   return '(min-width: 768px) 360px, 200px'
 }
 
@@ -276,7 +288,14 @@ export function DiscoverPage() {
                 {discoverViews.filter(choice => choice !== view && countForView(choice) > 0).map(choice => <Link key={choice} to={discoverViewUrl(choice, '')}>{text(`discover.${choice}`)} · {countLabel(countForView(choice))}</Link>)}
               </>}
             </div>
-          </section> : <div ref={resultsScope} className="discover-results" data-count={results.length} data-view={layout}>
+          </section> : layout === 'places' ? <div ref={resultsScope} className="discover-results" data-count={results.length} data-view={layout}>
+            {/* Places read as an editorial list under their area: the first place of each area leads. The
+                visible heading is decorative; each result keeps its own (visually hidden) area label. */}
+            {placeGroups(results).map(group => <div key={group.areaId} className="discover-place-group">
+              <p className="discover-place-group__area" aria-hidden="true"><span>{String(areaIds.indexOf(group.areaId) + 1).padStart(2, '0')}</span>{text(`area.${group.areaId}`)}</p>
+              <div className="discover-place-group__items">{group.entries.map((entry, index) => renderResult(entry, index === 0))}</div>
+            </div>)}
+          </div> : <div ref={resultsScope} className="discover-results" data-count={results.length} data-view={layout}>
             {renderResult(results[0], true)}
             {results.length > 1 && <div className="discover-rest" data-count={results.length - 1}>{results.slice(1).map(entry => renderResult(entry, false))}</div>}
           </div>}

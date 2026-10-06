@@ -147,3 +147,26 @@
 @media (min-width: 1300px) and (min-height: 680px) and (resolution: 2dppx) {
   .discover-dialog[data-area-light="nessebar"] .discover-dialog__media img { image-rendering: pixelated; }
 }
+
+/* ---------- Compact details: a continuation of the view behind them ----------
+   One component and one interaction; each view lends its light (sand, noon cream, raised night; the
+   lights are defined with the Discover page) and the photograph dissolves into it at its foot. */
+.discover-dialog[data-view-light="beaches"] { --field: var(--light-sand); --field-ink: var(--navy-950); --field-soft: var(--navy-800); --field-rule: color-mix(in srgb, var(--navy-950) 16%, transparent); --field-accent: var(--gold-700); }
+.discover-dialog[data-view-light="places"] { --field: var(--cream-100); --field-ink: var(--navy-950); --field-soft: var(--navy-800); --field-rule: color-mix(in srgb, var(--navy-950) 16%, transparent); --field-accent: var(--gold-700); }
+.discover-dialog[data-view-light="night"] { --field: var(--light-night-raised); --field-ink: var(--cream-50); --field-soft: var(--cream-100); --field-rule: color-mix(in srgb, var(--cream-50) 18%, transparent); --field-accent: var(--gold-500); }
+.discover-dialog[data-view-light] .discover-dialog__panel { background: var(--field); color: var(--field-ink); }
+.discover-dialog[data-view-light="night"] .discover-dialog__panel { box-shadow: 0 0 0 1px var(--field-rule), 0 24px 64px color-mix(in srgb, #000 40%, transparent); }
+.discover-dialog[data-view-light] .discover-dialog__media .media-slot { --edge: var(--edge-bottom-short); --edge-at: 50% 0; --edge-out: 100% 129%; background: transparent; mask-image: var(--edge); mask-position: var(--edge-at); mask-size: 100% 100%; mask-repeat: no-repeat; }
+.discover-dialog[data-view-light] .media-slot__placeholder { color: var(--field-soft); background: color-mix(in srgb, var(--field-ink) 7%, var(--field)); }
+.discover-dialog[data-view-light="night"] .media-slot__placeholder { color: var(--gold-500); background: var(--navy-800); }
+.discover-dialog[data-view-light] .media-slot__kind { padding: 3px 8px; border-radius: 3px; background: color-mix(in srgb, var(--navy-950) 80%, transparent); color: var(--cream-50); line-height: 1.35; white-space: nowrap; }
+.discover-dialog[data-view-light] .discover-dialog__copy { padding-top: 8px; }
+.discover-dialog[data-view-light] .discover-dialog__copy h2 { color: var(--field-ink); }
+.discover-dialog[data-view-light] .discover-dialog__copy p { color: var(--field-ink); }
+.discover-dialog[data-view-light] .discover-dialog__lead { color: var(--field-ink); }
+.discover-dialog[data-view-light] .discover-dialog__lead + p { color: var(--field-soft); }
+.discover-dialog[data-view-light] .discover-dialog__credit, .discover-dialog[data-view-light] .discover-dialog__credit a { color: var(--field-soft); }
+.discover-dialog[data-view-light] .discover-dialog__footer { border-top-color: var(--field-rule); }
+.discover-dialog[data-view-light] .discover-dialog__plan { background: var(--field-ink); color: var(--field); font-weight: 600; }
+.discover-dialog[data-view-light] :is(a, button):focus-visible { outline-color: var(--field-accent); }
+.discover-dialog[data-view-light] .discover-dialog__bar button:focus-visible { outline-color: var(--gold-500); }

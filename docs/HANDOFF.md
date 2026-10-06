@@ -1,5 +1,25 @@
 # Handoff — redesign-phase3 (updated 2026-10-06)
 
+## Latest task: Discover Beaches, Places, Evening and compact details — 2026-10-06
+
+- **Start and scope.** Started clean at `bdb1d7b`. Changed: the three views (`DiscoverPage.tsx`/`.css`), compact details (`DiscoverDetailDialog.tsx`/`.css`), `compactDetailMotion.ts`, and a new `softEdge.ts` shared with the area travel. Areas and its large details are pixel-identical; copy, data, images, routes, tokens and other pages are unchanged.
+- **Shared rules** (from the homepage and Areas): serif names over tracked eyebrows; photos at their proportions within 1/1.8 of pixel width, dissolving into the view's light; one light per view; generous spacing; the gold-underlined action; one motion language.
+- **Beaches:** a lead on sand, then the other five on a band that blends to sea, as a two-sided path (desktop/tablet) or alternating offsets (mobile). The odd last beach ends the path.
+- **Places:** an editorial list under numbered area headings (existing names only). One lead per area, compact rows to compare, and a sticky area rail on desktop. Search keeps a ruled index.
+- **Evening:** a lead in a pool of light, then a programme on a gold line: a row on desktop, a native swipe strip on mobile (E12). Handles 0/1/2/4 records.
+- **Labels:** small translucent chips, always whole.
+- **Compact details:** take their view's light (sand, cream, raised navy). The photo has a soft foot, and the travel carries soft edges both ways. The Evening detail is no longer a cream card.
+- **Evidence.** Details in the [baseline](baseline.md#discover-beaches-places-evening-and-compact-details---2026-10-06).
+  - Photos at DPR 2: 0.99–1.22 source px per physical px.
+  - [168/168 focused checks](creative-pass/discover-views/verification.json); lowest contrast 4.98:1.
+  - Area opening 97/97, Areas 166/166, compact 112/112 and 109/110 (pre-existing failure).
+  - Before/after, paused and recorded frames inspected. Build, lint and diff check exit 0.
+- **Limits.**
+  - The panel's ~100 ms translucent start predates this change.
+  - Shallow sources (Elenite, Nessebar) cap photo sizes.
+  - Devices, other browsers, screen readers and zoom are untested.
+  - One local commit; no push or deployment.
+
 ## Latest task: Discover Areas finishing pass — 2026-10-06
 
 - **Start and scope.** Started clean at `dedf6dc`. Changed only the Areas CSS, the area-detail CSS/TSX and one obsolete harness assertion; the four-chapter design and all behaviour are unchanged.

@@ -15,6 +15,10 @@
   --light-noon: color-mix(in srgb, var(--cream-100) 84%, var(--gold-500));
   --light-sunset: color-mix(in srgb, var(--terracotta) 18%, color-mix(in srgb, var(--cream-100) 85%, var(--gold-500)));
   --light-twilight: color-mix(in srgb, var(--terracotta) 8%, color-mix(in srgb, var(--navy-950) 70%, var(--sea-mist)));
+  /* The other views' light, shared with their compact details: sand to sea, noon, night. */
+  --light-sand: color-mix(in srgb, var(--cream-100) 78%, var(--gold-500));
+  --light-sea: color-mix(in srgb, var(--cream-50) 78%, var(--sea-mist));
+  --light-night-raised: color-mix(in srgb, var(--navy-950) 86%, var(--sea-mist));
   /* Soft photographic edges: eased masks, so a photograph dissolves into its light. */
   --edge-left: linear-gradient(90deg, transparent, rgb(0 0 0 / .1) 9%, rgb(0 0 0 / .45) 21%, #000 38%);
   --edge-right: linear-gradient(270deg, transparent, rgb(0 0 0 / .1) 9%, rgb(0 0 0 / .45) 21%, #000 38%);
@@ -26,7 +30,7 @@
   --edge-bottom-short: linear-gradient(0deg, transparent, rgb(0 0 0 / .25) 7%, rgb(0 0 0 / .7) 15%, #000 22%);
   --edge-left-short: linear-gradient(90deg, transparent, rgb(0 0 0 / .25) 7%, rgb(0 0 0 / .7) 15%, #000 22%);
 }
-.guide-page--discover [data-layout="beaches"] { --field: color-mix(in srgb, var(--cream-100) 78%, var(--gold-500)); --field-panel: var(--cream-50); }
+.guide-page--discover [data-layout="beaches"] { --field: var(--light-sand); --field-panel: var(--cream-50); }
 .guide-page--discover [data-layout="places"] { --field: var(--cream-100); }
 .guide-page--discover [data-layout="night"] {
   --field: var(--navy-950);
@@ -98,7 +102,7 @@
 .discover-switch[data-layout="night"] .discover-view[aria-current] small { color: var(--navy-800); }
 
 /* ---------- The view's field ---------- */
-.discover-field { padding-bottom: 112px; background: var(--field); color: var(--field-ink); }
+.discover-field { padding-bottom: 112px; overflow-x: clip; background: var(--field); color: var(--field-ink); }
 .discover-body { padding-top: 28px; }
 .discover-areas { display: flex; flex-wrap: wrap; gap: 6px 8px; }
 .discover-areas a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--field-rule); border-radius: 24px; color: var(--field-ink); font-size: .8125rem; text-decoration: none; }
@@ -176,41 +180,85 @@
 @keyframes area-chapter-photo { from { clip-path: inset(16% 0 0 0); translate: 0 36px; } to { clip-path: inset(0); translate: 0 0; } }
 @keyframes area-chapter-text { from { opacity: 0; translate: 0 26px; } to { opacity: 1; translate: 0 0; } }
 
-/* Beaches: a lead beach at the scale its photograph allows, then a comparison grid. */
-.discover-results[data-view="beaches"] { display: grid; gap: 28px; }
-.discover-results[data-view="beaches"] .discover-result[data-lead] { gap: 18px; }
+/* ---------- Beaches, Places, Evening: one system, three compositions ----------
+   Shared with Areas: serif names over a 12 px tracked eyebrow, photographs at their proportions and within
+   their limit (--cap), soft edges into the view's light instead of panels, the gold-underlined action.
+   --edge is a photograph's soft-edge mask; the compact photo travel carries it (--edge-out). */
+.discover-results:not([data-view="areas"]) .media-slot { background: transparent; mask-image: var(--edge, none); mask-position: var(--edge-at, 0 0); mask-size: 100% 100%; mask-repeat: no-repeat; mask-composite: intersect; }
+.discover-results:not([data-view="areas"]) .media-slot__placeholder { background: color-mix(in srgb, var(--field-ink) 7%, var(--field)); }
+.discover-results:not([data-view="areas"]) .discover-result__action { border-bottom: 2px solid var(--field-accent); }
+/* Illustrative-photo labels: a small translucent chip at the top left, readable on any photograph, never a band. */
+.discover-results .media-slot__kind { top: 10px; right: auto; bottom: auto; left: 10px; max-width: calc(100% - 20px); padding: 3px 8px; border-radius: 3px; background: color-mix(in srgb, var(--navy-950) 80%, transparent); color: var(--cream-50); font-size: .75rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Beaches: sand to sea. A lead beach on the sand; the others follow on a band whose light turns to the sea,
+   as a two-sided path rather than a grid, so an odd count ends the path instead of leaving a gap. */
+.discover-results[data-view="beaches"] { display: grid; }
+.discover-results[data-view="beaches"] .discover-result[data-lead] { --edge: var(--edge-bottom); --edge-at: 50% 0; --edge-out: 100% 162%; gap: 0; }
 .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__media { margin-inline: calc(-1 * var(--gutter)); }
 .discover-results[data-view="beaches"] .discover-result[data-lead] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
-.discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2.3rem, 8vw, 3rem); }
-.discover-results[data-view="beaches"] .discover-rest { display: grid; gap: 12px; }
-.discover-results[data-view="beaches"] .discover-rest .discover-result { grid-template-columns: 136px minmax(0, 1fr); gap: 16px; padding: 12px; background: var(--field-panel); }
-.discover-results[data-view="beaches"] .discover-rest .media-slot { aspect-ratio: 1; }
-.discover-results[data-view="beaches"] .discover-rest .discover-result__body { gap: 6px; }
-.discover-results[data-view="beaches"] .discover-rest .discover-result__summary { font-size: .875rem; }
+.discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__body { position: relative; z-index: 1; gap: 12px; margin-top: -4px; }
+.discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2.6rem, 11vw, 3.2rem); line-height: .98; letter-spacing: -.02em; }
+/* Its eyebrow runs onto the photograph's soft edge, where gold on sand would fall below 4.5:1. */
+.discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__label { color: var(--field-soft); }
+.discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__summary { max-width: 34ch; font-size: 1rem; }
+.discover-results[data-view="beaches"] .discover-rest { position: relative; isolation: isolate; display: grid; gap: 48px; margin-top: 40px; padding-top: 64px; }
+.discover-results[data-view="beaches"] .discover-rest::before { content: ''; position: absolute; inset: 0 calc(50% - 50vw) -112px; z-index: -1; pointer-events: none; background: linear-gradient(180deg, var(--field), var(--light-sea) 240px, var(--light-sea)); }
+.discover-results[data-view="beaches"] .discover-rest .discover-result { --edge: var(--edge-bottom-short); --edge-at: 50% 0; --edge-out: 100% 129%; width: 84%; gap: 14px; }
+.discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(even) { justify-self: end; }
+/* Each at its own proportions: a common 3:2 crop would enlarge the shallow Elenite source past its limit. */
+.discover-results[data-view="beaches"] .discover-rest .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+.discover-results[data-view="beaches"] .discover-rest .discover-result__body { gap: 8px; }
+.discover-results[data-view="beaches"] .discover-rest .discover-result__title { font-size: clamp(1.75rem, 7.4vw, 2.1rem); }
+.discover-results[data-view="beaches"] .discover-rest .discover-result__summary { max-width: 36ch; }
 
-/* Places (and search): a ruled index for comparison — small photograph, name, note, action. */
-.discover-results:is([data-view="places"], [data-view="search"]) { display: grid; border-top: 1px solid var(--field-rule); }
-.discover-results:is([data-view="places"], [data-view="search"]) .discover-result { grid-template-columns: 136px minmax(0, 1fr); gap: 16px; padding-block: 18px; border-bottom: 1px solid var(--field-rule); }
-/* Small photographs keep their illustrative label as a slim band along the foot of the photo. */
-.discover-rest .media-slot__kind, .discover-results:is([data-view="places"], [data-view="search"]) .media-slot__kind { inset: auto 0 0 0; padding: 3px 6px; line-height: 1.25; }
-.discover-results:is([data-view="places"], [data-view="search"]) .media-slot, .discover-results[data-view="night"] .discover-rest .media-slot { aspect-ratio: 4 / 3; }
-.discover-results:is([data-view="places"], [data-view="search"]) .discover-result__body { gap: 6px; }
-.discover-results:is([data-view="places"], [data-view="search"]) .discover-result__title { font-size: clamp(1.5rem, 2vw, 1.85rem); }
-.discover-results:is([data-view="places"], [data-view="search"]) .discover-result__summary { font-size: .875rem; }
+/* Places: an editorial list under each area. The first place of an area leads with a larger photograph;
+   the rest are compact for scanning. The area heading is decorative; each result keeps its area label. */
+.discover-results[data-view="places"] { display: grid; gap: 56px; }
+.discover-results[data-view="places"] .discover-result__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.discover-place-group__area { display: flex; align-items: baseline; gap: 14px; margin: 0 0 20px; padding-bottom: 12px; border-bottom: 1px solid var(--field-rule); color: var(--field-ink); font: 600 1.875rem/1.05 "Cormorant Garamond", Georgia, serif; }
+.discover-place-group__area span { color: var(--field-soft); font: 700 .75rem/1 Inter, ui-sans-serif, system-ui, sans-serif; letter-spacing: .16em; font-variant-numeric: tabular-nums; }
+.discover-place-group__items { display: grid; }
+.discover-results[data-view="places"] .discover-result { grid-template-columns: 156px minmax(0, 1fr); gap: 16px; padding-block: 18px; border-top: 1px solid var(--field-rule); }
+.discover-results[data-view="places"] .media-slot { aspect-ratio: 4 / 3; }
+.discover-results[data-view="places"] .discover-result__body { gap: 4px; }
+.discover-results[data-view="places"] .discover-result__title { font-size: clamp(1.5rem, 1.9vw, 1.75rem); }
+.discover-results[data-view="places"] .discover-result__summary { font-size: .9375rem; }
+.discover-results[data-view="places"] .discover-result[data-lead] { --edge: var(--edge-bottom-short); --edge-at: 50% 0; --edge-out: 100% 129%; grid-template-columns: none; gap: 12px; padding-top: 0; border-top: 0; }
+.discover-results[data-view="places"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2rem, 9vw, 2.4rem); }
+.discover-results[data-view="places"] .discover-result[data-lead] .discover-result__body { gap: 8px; }
+/* The illustrative label stays on small photographs as the same chip, shortened if it must be. */
+.discover-results[data-view="places"] .discover-result:not([data-lead]) .media-slot__kind { top: auto; bottom: 4px; left: 4px; max-width: calc(100% - 8px); padding: 2px 5px; }
 
-/* Evening: a dark field; a lead evening and the rest as a programme beside it. */
-.discover-results[data-view="night"] { display: grid; gap: 20px; }
-.discover-results[data-view="night"] .discover-result { gap: 16px; }
-.discover-results[data-view="night"] .discover-result[data-lead] .media-slot { aspect-ratio: 4 / 3; }
-.discover-results[data-view="night"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2.2rem, 7.5vw, 3rem); }
-.discover-results[data-view="night"] .discover-rest { display: grid; gap: 0; border-top: 1px solid var(--field-rule); }
-.discover-results[data-view="night"] .discover-rest .discover-result { grid-template-columns: 136px minmax(0, 1fr); padding-block: 18px; border-bottom: 1px solid var(--field-rule); }
-.discover-results[data-view="night"] .discover-rest .discover-result__body { gap: 6px; }
-.discover-results[data-view="night"] .discover-rest .discover-result__summary { font-size: .875rem; }
-.discover-results[data-view="night"] .discover-result__action { border-bottom: 1px solid var(--gold-500); }
-.discover-results[data-view="night"] .media-slot { background: var(--navy-800); }
+/* Search: a ruled index across every kind of record, with the area label visible. */
+.discover-results[data-view="search"] { display: grid; border-top: 1px solid var(--field-rule); }
+.discover-results[data-view="search"] .discover-result { grid-template-columns: 156px minmax(0, 1fr); gap: 16px; padding-block: 18px; border-bottom: 1px solid var(--field-rule); }
+.discover-results[data-view="search"] .media-slot { aspect-ratio: 4 / 3; }
+.discover-results[data-view="search"] .discover-result__body { gap: 6px; }
+.discover-results[data-view="search"] .discover-result__title { font-size: clamp(1.5rem, 2vw, 1.85rem); }
+.discover-results[data-view="search"] .discover-result__summary { font-size: .875rem; }
+.discover-results[data-view="search"] .media-slot__kind { top: auto; bottom: 4px; left: 4px; max-width: calc(100% - 8px); padding: 2px 5px; }
+
+/* Evening: one night scene. The lead stands in a pool of light; the other evenings follow as a programme
+   on a fine gold line, a gallery to swipe on mobile (VISION E12) and a row on wider screens. */
+.discover-results[data-view="night"] { position: relative; isolation: isolate; display: grid; }
+.discover-results[data-view="night"]::before { content: ''; position: absolute; inset: -40px calc(50% - 50vw) auto; height: min(760px, 120vw); z-index: -1; pointer-events: none; background: radial-gradient(70% 60% at 30% 35%, color-mix(in srgb, var(--sea-mist) 16%, var(--navy-950)), transparent 72%); }
 .discover-results[data-view="night"] .media-slot__placeholder { color: var(--gold-500); background: var(--navy-800); }
 .discover-results[data-view="night"] .media-slot__placeholder::before { background: repeating-radial-gradient(ellipse at 28% 76%, transparent 0 24px, var(--gold-500) 25px 26px, transparent 27px 49px); }
+.discover-results[data-view="night"] .discover-result[data-lead] { --edge: var(--edge-bottom); --edge-at: 50% 0; --edge-out: 100% 162%; gap: 0; }
+.discover-results[data-view="night"] .discover-result[data-lead] .discover-result__media { margin-inline: calc(-1 * var(--gutter)); }
+.discover-results[data-view="night"] .discover-result[data-lead] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+.discover-results[data-view="night"] .discover-result[data-lead] .media-slot__kind { left: var(--gutter); }
+.discover-results[data-view="night"] .discover-result[data-lead] .discover-result__body { position: relative; z-index: 1; gap: 12px; margin-top: -18px; }
+.discover-results[data-view="night"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2.6rem, 11vw, 3.2rem); line-height: .98; letter-spacing: -.02em; }
+.discover-results[data-view="night"] .discover-rest { display: flex; gap: 16px; margin: 48px calc(-1 * var(--gutter)) 0; padding: 30px var(--gutter) 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); scrollbar-width: none; }
+.discover-results[data-view="night"] .discover-rest::-webkit-scrollbar { display: none; }
+.discover-results[data-view="night"] .discover-rest .discover-result { --edge: var(--edge-bottom-short); --edge-at: 50% 0; --edge-out: 100% 129%; position: relative; flex: 0 0 78%; gap: 14px; scroll-snap-align: start; }
+/* The programme line runs through every item's top, with a gold mark at each evening. */
+.discover-results[data-view="night"] .discover-rest .discover-result::before { content: ''; position: absolute; top: -17px; left: 0; width: 9px; height: 9px; border-radius: 50%; background: var(--gold-500); box-shadow: 0 0 0 4px var(--navy-950); }
+.discover-results[data-view="night"] .discover-rest .discover-result::after { content: ''; position: absolute; top: -13px; left: 0; right: -16px; height: 1px; z-index: -1; background: color-mix(in srgb, var(--gold-500) 55%, transparent); }
+.discover-results[data-view="night"] .discover-rest .media-slot { aspect-ratio: 3 / 2; }
+.discover-results[data-view="night"] .discover-rest .discover-result__body { gap: 8px; }
+.discover-results[data-view="night"] .discover-rest .discover-result__title { font-size: 1.875rem; }
 
 /* ---------- Focus and accessibility ---------- */
 .discover-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
@@ -238,41 +286,6 @@
   .discover-view { grid-template-columns: 56px minmax(0, 1fr); min-height: 76px; }
   .discover-view img { width: 56px; height: 52px; }
   .discover-view span { font-size: 1.25rem; }
-
-  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__media { margin-inline: 0; }
-  .discover-results[data-view="beaches"] .discover-rest { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
-  .discover-results[data-view="beaches"] .discover-rest .discover-result { grid-template-columns: none; grid-template-rows: auto 1fr; gap: 0; padding: 0; }
-  .discover-results[data-view="beaches"] .discover-rest .media-slot { aspect-ratio: 3 / 2; }
-  .discover-results[data-view="beaches"] .discover-rest .discover-result__body { gap: 8px; padding: 18px 20px 14px; }
-  /* An odd last beach takes the whole row, side by side: no half-empty row. */
-  .discover-results[data-view="beaches"] .discover-rest > .discover-result:last-child:nth-child(odd) { grid-column: 1 / -1; grid-template-columns: minmax(0, 40%) minmax(0, 1fr); grid-template-rows: none; align-items: center; }
-
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result { grid-template-columns: 200px minmax(0, 1fr); gap: 28px; padding-block: 22px; align-items: center; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__body { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "label action" "title action" "summary summary"; column-gap: 24px; row-gap: 4px; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__label { grid-area: label; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__title { grid-area: title; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__summary { grid-area: summary; margin-top: 4px; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__action { grid-area: action; align-self: center; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result:hover { background: var(--field-panel); }
-
-  .discover-results[data-view="night"] .discover-rest .discover-result { grid-template-columns: 200px minmax(0, 1fr); gap: 24px; align-items: center; }
-}
-@media (min-width: 900px) {
-  /* Evening: the lead beside a programme of the rest; two evenings are an equal pair. */
-  .discover-results[data-view="night"] { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; align-items: stretch; }
-  .discover-results[data-view="night"] > .discover-result[data-lead] { grid-template-rows: minmax(0, 1fr) auto; }
-  .discover-results[data-view="night"] > .discover-result[data-lead] .discover-result__media { min-height: 300px; }
-  .discover-results[data-view="night"] > .discover-result[data-lead] .media-slot { aspect-ratio: auto; height: 100%; max-width: var(--cap, none); }
-  .discover-results[data-view="night"] .discover-rest { align-content: start; }
-  .discover-results[data-view="night"] .discover-rest > .discover-result:first-child { padding-top: 0; }
-  .discover-results[data-view="night"] .discover-rest { border-top: 0; }
-  .discover-results[data-view="night"] .discover-rest > .discover-result:last-child { border-bottom: 0; }
-  .discover-results[data-view="night"]:has(> .discover-rest > :only-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .discover-results[data-view="night"]:has(> .discover-rest > :only-child) .discover-rest { align-content: stretch; }
-  .discover-results[data-view="night"] > .discover-rest > .discover-result:only-child { grid-template-columns: none; grid-template-rows: minmax(0, 1fr) auto; gap: 16px; padding-block: 0; border: 0; }
-  .discover-results[data-view="night"] > .discover-rest > .discover-result:only-child .media-slot { aspect-ratio: auto; height: 100%; min-height: 300px; }
-  .discover-results[data-view="night"] > .discover-result:only-child { grid-column: 1 / -1; grid-template-columns: min(50%, var(--cap, 50%)) minmax(0, 1fr); grid-template-rows: none; gap: 40px; align-items: center; }
-  .discover-results[data-view="night"] > .discover-result:only-child .media-slot { aspect-ratio: 4 / 3; height: auto; }
 }
 @media (min-width: 1024px) {
   .discover-intro__grid { padding-block: 44px 52px; }
@@ -285,24 +298,86 @@
   .discover-view img { width: 76px; height: 64px; }
   .discover-view span { font-size: 1.45rem; }
   .discover-body { padding-top: 32px; }
+}
+/* Beaches, Places, Evening on wider screens. */
+@media (min-width: 768px) {
+  /* Beaches: the path becomes two sides, each beach half a step lower than the one before. */
+  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__media { width: min(100%, var(--cap)); margin-inline: 0; }
+  .discover-results[data-view="beaches"] .discover-rest { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(40px, 8vw, 128px); row-gap: 56px; padding-top: 104px; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result, .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(even) { width: auto; justify-self: stretch; align-self: start; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(odd) { grid-column: 1; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(even) { grid-column: 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(1) { grid-row: 1 / span 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(2) { grid-row: 2 / span 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(3) { grid-row: 3 / span 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(4) { grid-row: 4 / span 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(5) { grid-row: 5 / span 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result:nth-child(6) { grid-row: 6 / span 2; }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result__title { font-size: clamp(1.9rem, 2.6vw, 2.5rem); }
+  .discover-results[data-view="beaches"] .discover-rest .discover-result__summary { font-size: 1.0625rem; }
 
-  /* Beaches lead: photograph and text side by side, the photograph at most what it can bear. */
-  .discover-results[data-view="beaches"] { gap: 40px; }
-  .discover-results[data-view="beaches"] .discover-result[data-lead] { grid-template-columns: min(58%, var(--cap, 58%)) minmax(0, 1fr); gap: 48px; align-items: center; }
-  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2.8rem, 4vw, 4rem); }
-  .discover-results[data-view="beaches"] .discover-result[data-lead] { grid-template-columns: min(64%, var(--cap, 64%)) minmax(0, 1fr); }
-  /* The rest become compact side-by-side comparisons, so the lead is clearly the largest. */
-  .discover-results[data-view="beaches"] .discover-rest { gap: 20px 24px; }
-  .discover-results[data-view="beaches"] .discover-rest .discover-result { grid-template-columns: minmax(0, 44%) minmax(0, 1fr); grid-template-rows: none; align-items: center; }
-  .discover-results[data-view="beaches"] .discover-rest .media-slot { aspect-ratio: 4 / 3; }
-  .discover-results[data-view="beaches"] .discover-rest .discover-result__body { padding: 16px 20px 12px 0; }
-  .discover-results[data-view="beaches"] .discover-rest > .discover-result:last-child:nth-child(odd) { grid-template-columns: minmax(0, 21%) minmax(0, 1fr); }
+  .discover-results[data-view="places"] .discover-result { grid-template-columns: 200px minmax(0, 1fr); gap: 28px; align-items: center; padding-block: 22px; }
+  .discover-results[data-view="places"] .media-slot { aspect-ratio: 3 / 2; }
+  .discover-results[data-view="places"] .discover-result__body { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title action" "summary action"; column-gap: 32px; row-gap: 4px; }
+  .discover-results[data-view="places"] .discover-result__title { grid-area: title; }
+  .discover-results[data-view="places"] .discover-result__summary { grid-area: summary; }
+  .discover-results[data-view="places"] .discover-result__action { grid-area: action; align-self: center; }
+  .discover-results[data-view="places"] .discover-result[data-lead] { grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 40px; align-items: end; padding-block: 0 28px; }
+  .discover-results[data-view="places"] .discover-result[data-lead] .media-slot { aspect-ratio: 4 / 3; }
+  .discover-results[data-view="places"] .discover-result[data-lead] .discover-result__body { grid-template-columns: none; grid-template-areas: "title" "summary" "action"; row-gap: 10px; padding-bottom: 6px; }
+  .discover-results[data-view="places"] .discover-result[data-lead] .discover-result__action { justify-self: start; }
+  .discover-results[data-view="places"] .discover-result[data-lead] .discover-result__summary { font-size: 1.0625rem; }
+  .discover-results[data-view="places"] .discover-result:not([data-lead]):hover { background: var(--field-panel); }
 
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result { grid-template-columns: 220px minmax(0, 1fr); }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__body { grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr) auto; grid-template-areas: "label summary action" "title summary action"; column-gap: 36px; }
-  .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__summary { margin-top: 0; align-self: center; }
+  .discover-results[data-view="search"] .discover-result { grid-template-columns: 200px minmax(0, 1fr); gap: 28px; padding-block: 22px; align-items: center; }
+  .discover-results[data-view="search"] .discover-result__body { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "label action" "title action" "summary summary"; column-gap: 24px; row-gap: 4px; }
+  .discover-results[data-view="search"] .discover-result__label { grid-area: label; }
+  .discover-results[data-view="search"] .discover-result__title { grid-area: title; }
+  .discover-results[data-view="search"] .discover-result__summary { grid-area: summary; margin-top: 4px; }
+  .discover-results[data-view="search"] .discover-result__action { grid-area: action; align-self: center; }
+  .discover-results[data-view="search"] .discover-result:hover { background: var(--field-panel); }
 
-  .discover-results[data-view="night"] .discover-rest .discover-result { grid-template-columns: 240px minmax(0, 1fr); }
+  .discover-results[data-view="night"] .discover-result[data-lead] .discover-result__media { width: min(100%, var(--cap)); margin-inline: 0; }
+  .discover-results[data-view="night"] .discover-result[data-lead] .media-slot__kind { left: 10px; }
+  .discover-results[data-view="night"] .discover-rest { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin: 80px 0 0; padding: 36px 0 0; overflow: visible; }
+  .discover-results[data-view="night"] .discover-rest::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: color-mix(in srgb, var(--gold-500) 55%, transparent); }
+  .discover-results[data-view="night"] .discover-rest { position: relative; }
+  .discover-results[data-view="night"] .discover-rest .discover-result::before { top: -40px; }
+  .discover-results[data-view="night"] .discover-rest .discover-result::after { content: none; }
+  /* Two evenings: the second stands alone at the programme's end, beneath the lead's text. */
+  .discover-results[data-view="night"] .discover-rest:has(> :only-child) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .discover-results[data-view="night"] .discover-rest > .discover-result:only-child { grid-column: 2; }
+}
+@media (min-width: 1024px) {
+  .discover-results[data-view="beaches"] .discover-result[data-lead] { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: center; --edge: var(--edge-right), var(--edge-bottom-short); --edge-at: 0 50%, 50% 0; --edge-out: 162% 100%, 100% 129%; }
+  .discover-results[data-view="beaches"] .discover-result[data-lead] > * { grid-row: 1; }
+  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__media { grid-column: 1 / 9; }
+  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__body { grid-column: 8 / -1; margin-top: 0; gap: 16px; }
+  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__title { font-size: clamp(3.4rem, 5.2vw, 5.4rem); }
+  .discover-results[data-view="beaches"] .discover-result[data-lead] .discover-result__summary { max-width: 26ch; font-size: 1.125rem; line-height: 1.55; }
+  .discover-results[data-view="beaches"] .discover-rest { margin-top: 56px; padding-top: 112px; }
+
+  .discover-results[data-view="places"] { gap: 72px; }
+  .discover-place-group { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start; }
+  .discover-place-group__area { position: sticky; top: calc(var(--site-header-height) + 28px); grid-column: 1 / 4; flex-direction: column; align-items: flex-start; gap: 10px; margin: 0; padding: 14px 0 0; border-top: 2px solid var(--field-accent); border-bottom: 0; font-size: clamp(2rem, 2.6vw, 2.5rem); }
+  .discover-place-group__items { grid-column: 4 / -1; }
+  .discover-results[data-view="places"] .discover-result[data-lead] { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); gap: 48px; }
+  .discover-results[data-view="places"] .discover-result[data-lead] .discover-result__title { font-size: clamp(2.4rem, 3.2vw, 3rem); }
+  .discover-results[data-view="places"] .discover-result:not([data-lead]) { grid-template-columns: 220px minmax(0, 1fr); }
+  .discover-results[data-view="places"] .discover-result:not([data-lead]) .discover-result__body { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr) auto; grid-template-areas: "title summary action"; column-gap: 32px; align-items: center; }
+
+  .discover-results[data-view="search"] .discover-result { grid-template-columns: 220px minmax(0, 1fr); }
+  .discover-results[data-view="search"] .discover-result__body { grid-template-columns: minmax(0, .9fr) minmax(0, 1.2fr) auto; grid-template-areas: "label summary action" "title summary action"; column-gap: 36px; }
+  .discover-results[data-view="search"] .discover-result__summary { margin-top: 0; align-self: center; }
+
+  .discover-results[data-view="night"] .discover-result[data-lead] { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: end; --edge: var(--edge-right), var(--edge-bottom); --edge-at: 0 50%, 50% 0; --edge-out: 162% 100%, 100% 162%; }
+  .discover-results[data-view="night"] .discover-result[data-lead] > * { grid-row: 1; }
+  .discover-results[data-view="night"] .discover-result[data-lead] .discover-result__media { grid-column: 1 / 8; }
+  .discover-results[data-view="night"] .discover-result[data-lead] .discover-result__body { grid-column: 7 / -1; margin-top: 0; padding-bottom: 32px; gap: 16px; }
+  .discover-results[data-view="night"] .discover-result[data-lead] .discover-result__title { font-size: clamp(3.2rem, 5vw, 5rem); }
+  .discover-results[data-view="night"] .discover-result[data-lead] .discover-result__summary { max-width: 30ch; font-size: 1.125rem; line-height: 1.55; }
+  .discover-results[data-view="night"] .discover-rest { gap: 48px; margin-top: 96px; }
+  .discover-results[data-view="night"] .discover-rest .discover-result__title { font-size: clamp(1.75rem, 2.2vw, 2.1rem); }
 }
 /* Area chapters, tablet: stacked like mobile, but each photograph at no more than it can bear. */
 @media (min-width: 768px) {
