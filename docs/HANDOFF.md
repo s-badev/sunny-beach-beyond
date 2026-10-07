@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-07)
 
+## Discover category navigation band — 2026-10-07
+
+- Replaced the four cream-field headings with one content-width navy segmented band: four equal segments from 768 px, a 2×2 composition at 390 px, cream/navy active reversal, one 3 px gold indicator, quiet separators, restrained inactive hover and an unclipped 3 px keyboard-focus outline. Names remain serif; the localized dynamic count is a 14 px sans-serif second line inside the same link. The EN navigation label is now “Evening” while existing non-navigation Night copy is unchanged.
+- The standalone live result count remains in the DOM with `role=status`; it is visually hidden only when it duplicates the unfiltered selected-category total, and remains visible for area filters, searches and zero results. The separate area-filter counts and all counting/filter logic are unchanged.
+- [Focused verification](technical-stabilization/category-band/verification.json) passed 93/93 in Chrome 154 production preview: BG/EN at 390/768/1440/1920, real pointer activation, active/hover/focus states, dynamic totals, filter/search/zero states, Back/Forward, reduced motion, one compact detail open/close and zero horizontal overflow. Lowest measured count contrast was 10.52:1; control heights were 72.7–91 px. [Desktop](technical-stabilization/category-band/compare-desktop.jpg) and [mobile](technical-stabilization/category-band/compare-mobile.jpg) comparisons were inspected. Build, lint and diff checks passed; physical devices, other engines and screen-reader speech remain unmeasured. No push or deployment.
+
 ## Discover Places scale and compact details — 2026-10-07
 
 - From `aaadfbf`, enlarged only Places' consistent editorial rows (180→400 px photos at native ratio, 27.2→40.32 px names and 14→17 px summaries at 1440) and the shared compact detail on desktop (620→820 px panel, source-capped photo, 596 px inner reading width). The 390 px Places rows now stack a 350 px image over text; the compact dialog remains 358 px. Corrected responsive `sizes`; category pointer behaviour, other result layouts, large area details, content, media, routing and motion helpers are unchanged.

@@ -170,6 +170,7 @@ export function DiscoverPage() {
   const countForView = (choice: DiscoverView) => (searchResults ?? discoverEntries).filter(entry => entry.view === choice).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
+  const showStandaloneCount = !!query || area !== 'all'
 
   function setQuery(value: string) {
     const next = new URLSearchParams(searchParams)
@@ -329,7 +330,8 @@ export function DiscoverPage() {
           <nav className="discover-views" aria-label={text('discover.viewLabel')} onKeyDown={onViewKey}>
             {discoverViews.map(choice => <Link key={choice} className="discover-view" data-view={choice} to={discoverViewUrl(choice, query)} state={{ discoverViewEntry: true }}
               aria-current={!query && view === choice ? 'page' : undefined}>
-              <span className="discover-view__name">{text(`discover.${choice}`)}</span><small>{countForView(choice)}<span className="discover-sr-only"> {text(countForView(choice) === 1 ? 'discover.result' : 'discover.results')}</span></small>
+              <span className="discover-view__name">{text(choice === 'night' ? 'discover.eveningView' : `discover.${choice}`)}</span>
+              <small className="discover-view__count">{countLabel(countForView(choice))}</small>
             </Link>)}
           </nav>
           {view !== 'areas' && <nav className="discover-areas" aria-label={text('discover.areaLabel')}>
@@ -339,7 +341,7 @@ export function DiscoverPage() {
             </Link>)}
           </nav>}
           {query && <div className="discover-search-state"><p>{text('discover.searchResults')} <strong>{query}</strong></p><button type="button" onClick={() => setQuery('')}>{text('discover.clearSearch')}</button></div>}
-          <p className="discover-count" role="status">{countLabel(results.length)}</p>
+          <p className={'discover-count' + (showStandaloneCount ? '' : ' discover-sr-only')} role="status">{countLabel(results.length)}</p>
         </div>
       </div>
       <div className="discover-field" data-layout={layout}>
