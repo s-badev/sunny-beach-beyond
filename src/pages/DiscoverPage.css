@@ -73,7 +73,7 @@
 
 /* ---------- One result anatomy ---------- */
 .discover-list { margin: 0; padding: 0; list-style: none; }
-.discover-result { display: grid; width: 100%; min-width: 0; margin: 0; padding: 0; border: 0; background: transparent; color: var(--field-ink); font: inherit; text-align: left; cursor: pointer; }
+.discover-result { position: relative; display: grid; width: 100%; min-width: 0; margin: 0; padding: 0; border: 0; background: transparent; color: var(--field-ink); font: inherit; text-align: left; cursor: pointer; }
 .discover-result__media { display: block; min-width: 0; overflow: hidden; }
 .discover-result .media-slot { aspect-ratio: 3 / 2; background: color-mix(in srgb, var(--field-ink) 6%, var(--field)); }
 .discover-result__body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
@@ -102,7 +102,7 @@
 .shoreline { position: relative; }
 .discover-beach-list > li + li:not(.discover-beach-item--navy) { border-top: 1px solid var(--field-rule); }
 .discover-beach-item--navy { background: var(--navy-950); }
-.discover-results[data-view="beaches"] .discover-result { position: relative; gap: 14px; padding-block: 8px 28px; }
+.discover-results[data-view="beaches"] .discover-result { gap: 14px; padding-block: 8px 28px; }
 .discover-results[data-view="beaches"] .discover-result__media { width: min(100%, 250px); }
 .discover-results[data-view="beaches"] .discover-result__title { margin: 0; font-size: clamp(2rem, 8.2vw, 2.5rem); }
 .discover-results[data-view="beaches"] .discover-result__label { margin: 6px 0 0; }

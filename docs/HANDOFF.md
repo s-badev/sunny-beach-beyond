@@ -1,5 +1,12 @@
 # Handoff — redesign-phase3 (updated 2026-10-07)
 
+## Discover category pointer regression — 2026-10-07
+
+- Confirmed with real Chrome pointer input: all 52 sampled category clicks initially hit result triggers instead of their links. At BG 1440 px, the Beaches link centre was `x=550.5, y=700`, but `elementFromPoint()` and the actual click landed on `#guide-trigger-area-elenite`, opening `?detail=area-elenite`. The absolute `inset: 0` trigger `::after` had no card-level containing block outside Beaches; the later Elenite trigger painted above the category row. The category handler and URL routing were not the cause.
+- Set `position: relative` on every `.discover-result` and removed the now-redundant Beaches-only declaration. The full-card hit area remains inside its own card. No markup, copy, assets, data, dialog motion or routing changed.
+- [Focused pointer evidence](technical-stabilization/category-click.md) and [reproducible harness](technical-stabilization/category-pointer.mjs): final 52/52 centre/edge/category/return pointer cases and 48/48 card opening, Escape/cleanup, rapid selection, Back/Forward and keyboard checks in BG/EN at 1440/390 px. URLs select `view=areas|beaches|places|night` with current record counts 4/6/7/4 and no unintended `detail`. An intermediate test run clicked during POP scroll restoration; the final harness waits for that existing restoration to settle before returning to the category row.
+- Build, lint, working and staged diff checks exited 0. Physical touch devices and other browser engines were not tested. Existing untracked `docs/creative-pass/discover-stage1/` evidence was preserved; no push or deployment.
+
 ## Discover technical stabilization — 2026-10-07
 
 - Restored six already-published Places/Evening images without changing their rights status; shared media now retries a published base variant once and collapses permanently failed or missing photo columns to complete text. The dotted generated-manifest import is fixed. An isolated media transaction fixture passed 61/61 checks; the owner manifest and assets were not changed.
