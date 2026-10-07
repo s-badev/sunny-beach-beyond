@@ -126,11 +126,12 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
   const media = visibleEntry ? presentationMedia(visibleEntry) : null
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
   // Two depths: an area opens a 900 px reading surface with its photograph first, at most its native width
-  // on a 2x screen (never stretched or cropped tall); beach, place and evening details are a 620 px card.
+  // on a 2x screen (never stretched or cropped tall); compact details use a responsive desktop panel.
   const isArea = !!visibleEntry?.areaStory
   const nativeWidth = media ? Math.min(750, media.width / 2) : 0
-  const frame = media ? { '--ratio': `${media.width} / ${media.height}`, '--native': `${nativeWidth}px` } as CSSProperties : undefined
-  const photoSizes = isArea ? `(min-width: 768px) ${nativeWidth}px, calc(100vw - 40px)` : '(min-width: 768px) 620px, calc(100vw - 32px)'
+  const compactPhotoWidth = media ? Math.min(760, media.width / 2) : 760
+  const frame = media ? { '--ratio': `${media.width} / ${media.height}`, '--native': `${nativeWidth}px`, '--compact-photo-max': `${compactPhotoWidth}px` } as CSSProperties : undefined
+  const photoSizes = isArea ? `(min-width: 768px) ${nativeWidth}px, calc(100vw - 40px)` : `(min-width: 1024px) ${compactPhotoWidth}px, (min-width: 768px) 620px, calc(100vw - 32px)`
   const rhythm = visibleEntry?.planRhythm ?? (visibleEntry?.areaId === 'nessebar' ? 'old-town' : visibleEntry?.areaId === 'sveti-vlas' ? 'sunset' : visibleEntry?.view === 'night' ? 'night' : 'beach')
   const requestClose = () => {
     if (!entry || closing.current) return

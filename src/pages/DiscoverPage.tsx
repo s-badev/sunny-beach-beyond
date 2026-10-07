@@ -55,7 +55,7 @@ const photoSizes: Record<Layout, string> = {
   areas: '(min-width: 768px) 560px, calc(100vw - 40px)',
   // 480 x 320 frames crop wide sources by height; the hint covers the 16:9 hero's 569 px cover width.
   beaches: '(min-width: 768px) 600px, calc(100vw - 40px)',
-  places: '(min-width: 768px) 360px, 240px',
+  places: '(min-width: 1200px) 400px, (min-width: 768px) 38vw, calc(100vw - 40px)',
   night: '(min-width: 1024px) 276px, 78vw',
   search: '(min-width: 768px) 360px, 240px',
 }

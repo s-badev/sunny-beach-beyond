@@ -1,0 +1,6434 @@
+{
+  "phase": "before",
+  "date": "2026-10-07T15:59:29.341Z",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+  "places": [
+    {
+      "language": "bg",
+      "viewport": 1440,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 72.5,
+            "y": 849,
+            "width": 1280,
+            "height": 498,
+            "right": 1352.5,
+            "bottom": 1347
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 853,
+            "width": 220,
+            "height": 476,
+            "right": 292.5,
+            "bottom": 1329
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 342.5,
+                "y": 853,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1013
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 873,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 993
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 873,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 993
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 878.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 987.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 878.109375,
+                  "width": 284.890625,
+                  "height": 29.375,
+                  "right": 831.390625,
+                  "bottom": 907.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 913.484375,
+                  "width": 291.421875,
+                  "height": 22.390625,
+                  "right": 837.921875,
+                  "bottom": 935.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 943.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 987.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 342.5,
+                "y": 1014,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1174
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1034,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1154
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+                "natural": [
+                  700,
+                  525
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1034,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1154
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.8888888888888893,
+                "visibleSource": [
+                  700.0000000000001,
+                  466.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1039.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1148.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1039.109375,
+                  "width": 176.75,
+                  "height": 29.375,
+                  "right": 723.25,
+                  "bottom": 1068.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1074.484375,
+                  "width": 258.265625,
+                  "height": 22.390625,
+                  "right": 804.765625,
+                  "bottom": 1096.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1104.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1148.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 342.5,
+                "y": 1175,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1335
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1195,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1315
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+                "natural": [
+                  960,
+                  540
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1195,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1315
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 4.5,
+                "visibleSource": [
+                  810,
+                  540
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1200.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1309.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1200.109375,
+                  "width": 397.140625,
+                  "height": 29.375,
+                  "right": 943.640625,
+                  "bottom": 1229.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1235.484375,
+                  "width": 221.328125,
+                  "height": 22.390625,
+                  "right": 767.828125,
+                  "bottom": 1257.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1265.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1309.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 72.5,
+            "y": 1347,
+            "width": 1280,
+            "height": 362,
+            "right": 1352.5,
+            "bottom": 1709
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 1376,
+            "width": 220,
+            "height": 315,
+            "right": 292.5,
+            "bottom": 1691
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 342.5,
+                "y": 1376,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1536
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1396,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1516
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+                "natural": [
+                  700,
+                  300
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1396,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1516
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.5,
+                "visibleSource": [
+                  450,
+                  300
+                ],
+                "browserNatural": [
+                  360,
+                  154
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1401.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1510.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1401.109375,
+                  "width": 217.015625,
+                  "height": 29.375,
+                  "right": 763.515625,
+                  "bottom": 1430.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1436.484375,
+                  "width": 338.703125,
+                  "height": 22.390625,
+                  "right": 885.203125,
+                  "bottom": 1458.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1466.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1510.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 342.5,
+                "y": 1537,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1697
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1557,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1677
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1557,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1677
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1562.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1671.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1562.109375,
+                  "width": 380.203125,
+                  "height": 29.375,
+                  "right": 926.703125,
+                  "bottom": 1591.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1597.484375,
+                  "width": 221.65625,
+                  "height": 22.390625,
+                  "right": 768.15625,
+                  "bottom": 1619.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1627.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1671.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 72.5,
+            "y": 1709,
+            "width": 1280,
+            "height": 201,
+            "right": 1352.5,
+            "bottom": 1910
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 1738,
+            "width": 220,
+            "height": 154,
+            "right": 292.5,
+            "bottom": 1892
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 342.5,
+                "y": 1738,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1898
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1758,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1878
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+                "natural": [
+                  700,
+                  394
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1758,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1878
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.283333333333333,
+                "visibleSource": [
+                  591,
+                  393.99999999999994
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1763.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1872.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1763.109375,
+                  "width": 204.515625,
+                  "height": 29.375,
+                  "right": 751.015625,
+                  "bottom": 1792.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1798.484375,
+                  "width": 353.390625,
+                  "height": 22.390625,
+                  "right": 899.890625,
+                  "bottom": 1820.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1828.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1872.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 72.5,
+            "y": 1910,
+            "width": 1280,
+            "height": 201,
+            "right": 1352.5,
+            "bottom": 2111
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 1939,
+            "width": 220,
+            "height": 154,
+            "right": 292.5,
+            "bottom": 2093
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 342.5,
+                "y": 1939,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 2099
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1959,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 2079
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+                "natural": [
+                  640,
+                  480
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1959,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 2079
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1964.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 2073.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1964.109375,
+                  "width": 189.09375,
+                  "height": 29.375,
+                  "right": 735.59375,
+                  "bottom": 1993.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1999.484375,
+                  "width": 261.78125,
+                  "height": 22.390625,
+                  "right": 808.28125,
+                  "bottom": 2021.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 2029.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 2073.875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "viewport": 1920,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 312.5,
+            "y": 849,
+            "width": 1280,
+            "height": 498,
+            "right": 1592.5,
+            "bottom": 1347
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 853,
+            "width": 220,
+            "height": 476,
+            "right": 532.5,
+            "bottom": 1329
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 582.5,
+                "y": 853,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1013
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 873,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 993
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 873,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 993
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 878.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 987.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 878.109375,
+                  "width": 284.890625,
+                  "height": 29.375,
+                  "right": 1071.390625,
+                  "bottom": 907.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 913.484375,
+                  "width": 291.421875,
+                  "height": 22.390625,
+                  "right": 1077.921875,
+                  "bottom": 935.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 943.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 987.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 582.5,
+                "y": 1014,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1174
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1034,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1154
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+                "natural": [
+                  700,
+                  525
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1034,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1154
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.8888888888888893,
+                "visibleSource": [
+                  700.0000000000001,
+                  466.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1039.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1148.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1039.109375,
+                  "width": 176.75,
+                  "height": 29.375,
+                  "right": 963.25,
+                  "bottom": 1068.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1074.484375,
+                  "width": 258.265625,
+                  "height": 22.390625,
+                  "right": 1044.765625,
+                  "bottom": 1096.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1104.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1148.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 582.5,
+                "y": 1175,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1335
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1195,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1315
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+                "natural": [
+                  960,
+                  540
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1195,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1315
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 4.5,
+                "visibleSource": [
+                  810,
+                  540
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1200.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1309.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1200.109375,
+                  "width": 397.140625,
+                  "height": 29.375,
+                  "right": 1183.640625,
+                  "bottom": 1229.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1235.484375,
+                  "width": 221.328125,
+                  "height": 22.390625,
+                  "right": 1007.828125,
+                  "bottom": 1257.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1265.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1309.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 312.5,
+            "y": 1347,
+            "width": 1280,
+            "height": 362,
+            "right": 1592.5,
+            "bottom": 1709
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 1376,
+            "width": 220,
+            "height": 315,
+            "right": 532.5,
+            "bottom": 1691
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 582.5,
+                "y": 1376,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1536
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1396,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1516
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+                "natural": [
+                  700,
+                  300
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1396,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1516
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.5,
+                "visibleSource": [
+                  450,
+                  300
+                ],
+                "browserNatural": [
+                  360,
+                  154
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1401.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1510.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1401.109375,
+                  "width": 217.015625,
+                  "height": 29.375,
+                  "right": 1003.515625,
+                  "bottom": 1430.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1436.484375,
+                  "width": 338.703125,
+                  "height": 22.390625,
+                  "right": 1125.203125,
+                  "bottom": 1458.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1466.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1510.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 582.5,
+                "y": 1537,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1697
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1557,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1677
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1557,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1677
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1562.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1671.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1562.109375,
+                  "width": 380.203125,
+                  "height": 29.375,
+                  "right": 1166.703125,
+                  "bottom": 1591.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1597.484375,
+                  "width": 221.65625,
+                  "height": 22.390625,
+                  "right": 1008.15625,
+                  "bottom": 1619.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1627.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1671.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 312.5,
+            "y": 1709,
+            "width": 1280,
+            "height": 201,
+            "right": 1592.5,
+            "bottom": 1910
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 1738,
+            "width": 220,
+            "height": 154,
+            "right": 532.5,
+            "bottom": 1892
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 582.5,
+                "y": 1738,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1898
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1758,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1878
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+                "natural": [
+                  700,
+                  394
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1758,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1878
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.283333333333333,
+                "visibleSource": [
+                  591,
+                  393.99999999999994
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1763.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1872.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1763.109375,
+                  "width": 204.515625,
+                  "height": 29.375,
+                  "right": 991.015625,
+                  "bottom": 1792.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1798.484375,
+                  "width": 353.390625,
+                  "height": 22.390625,
+                  "right": 1139.890625,
+                  "bottom": 1820.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1828.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1872.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 312.5,
+            "y": 1910,
+            "width": 1280,
+            "height": 201,
+            "right": 1592.5,
+            "bottom": 2111
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 1939,
+            "width": 220,
+            "height": 154,
+            "right": 532.5,
+            "bottom": 2093
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 582.5,
+                "y": 1939,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 2099
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1959,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 2079
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+                "natural": [
+                  640,
+                  480
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1959,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 2079
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1964.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 2073.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1964.109375,
+                  "width": 189.09375,
+                  "height": 29.375,
+                  "right": 975.59375,
+                  "bottom": 1993.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1999.484375,
+                  "width": 261.78125,
+                  "height": 22.390625,
+                  "right": 1048.28125,
+                  "bottom": 2021.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 2029.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 2073.875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "viewport": 2560,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 632.5,
+            "y": 849,
+            "width": 1280,
+            "height": 498,
+            "right": 1912.5,
+            "bottom": 1347
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 853,
+            "width": 220,
+            "height": 476,
+            "right": 852.5,
+            "bottom": 1329
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 902.5,
+                "y": 853,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1013
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 873,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 993
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 873,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 993
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 878.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 987.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 878.109375,
+                  "width": 284.890625,
+                  "height": 29.375,
+                  "right": 1391.390625,
+                  "bottom": 907.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 913.484375,
+                  "width": 291.421875,
+                  "height": 22.390625,
+                  "right": 1397.921875,
+                  "bottom": 935.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 943.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 987.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 902.5,
+                "y": 1014,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1174
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1034,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1154
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+                "natural": [
+                  700,
+                  525
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1034,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1154
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.8888888888888893,
+                "visibleSource": [
+                  700.0000000000001,
+                  466.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1039.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1148.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1039.109375,
+                  "width": 176.75,
+                  "height": 29.375,
+                  "right": 1283.25,
+                  "bottom": 1068.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1074.484375,
+                  "width": 258.265625,
+                  "height": 22.390625,
+                  "right": 1364.765625,
+                  "bottom": 1096.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1104.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1148.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 902.5,
+                "y": 1175,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1335
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1195,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1315
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+                "natural": [
+                  960,
+                  540
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1195,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1315
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 4.5,
+                "visibleSource": [
+                  810,
+                  540
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1200.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1309.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1200.109375,
+                  "width": 397.140625,
+                  "height": 29.375,
+                  "right": 1503.640625,
+                  "bottom": 1229.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1235.484375,
+                  "width": 221.328125,
+                  "height": 22.390625,
+                  "right": 1327.828125,
+                  "bottom": 1257.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1265.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1309.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 632.5,
+            "y": 1347,
+            "width": 1280,
+            "height": 362,
+            "right": 1912.5,
+            "bottom": 1709
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 1376,
+            "width": 220,
+            "height": 315,
+            "right": 852.5,
+            "bottom": 1691
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 902.5,
+                "y": 1376,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1536
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1396,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1516
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+                "natural": [
+                  700,
+                  300
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1396,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1516
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.5,
+                "visibleSource": [
+                  450,
+                  300
+                ],
+                "browserNatural": [
+                  360,
+                  154
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1401.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1510.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1401.109375,
+                  "width": 217.015625,
+                  "height": 29.375,
+                  "right": 1323.515625,
+                  "bottom": 1430.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1436.484375,
+                  "width": 338.703125,
+                  "height": 22.390625,
+                  "right": 1445.203125,
+                  "bottom": 1458.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1466.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1510.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 902.5,
+                "y": 1537,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1697
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1557,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1677
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1557,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1677
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1562.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1671.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1562.109375,
+                  "width": 380.203125,
+                  "height": 29.375,
+                  "right": 1486.703125,
+                  "bottom": 1591.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1597.484375,
+                  "width": 221.65625,
+                  "height": 22.390625,
+                  "right": 1328.15625,
+                  "bottom": 1619.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1627.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1671.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 632.5,
+            "y": 1709,
+            "width": 1280,
+            "height": 201,
+            "right": 1912.5,
+            "bottom": 1910
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 1738,
+            "width": 220,
+            "height": 154,
+            "right": 852.5,
+            "bottom": 1892
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 902.5,
+                "y": 1738,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1898
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1758,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1878
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+                "natural": [
+                  700,
+                  394
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1758,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1878
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.283333333333333,
+                "visibleSource": [
+                  591,
+                  393.99999999999994
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1763.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1872.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1763.109375,
+                  "width": 204.515625,
+                  "height": 29.375,
+                  "right": 1311.015625,
+                  "bottom": 1792.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1798.484375,
+                  "width": 353.390625,
+                  "height": 22.390625,
+                  "right": 1459.890625,
+                  "bottom": 1820.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1828.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1872.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 632.5,
+            "y": 1910,
+            "width": 1280,
+            "height": 201,
+            "right": 1912.5,
+            "bottom": 2111
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 1939,
+            "width": 220,
+            "height": 154,
+            "right": 852.5,
+            "bottom": 2093
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 902.5,
+                "y": 1939,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 2099
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1959,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 2079
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+                "natural": [
+                  640,
+                  480
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1959,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 2079
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.5555555555555554,
+                "visibleSource": [
+                  640,
+                  426.6666666666667
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1964.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 2073.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1964.109375,
+                  "width": 189.09375,
+                  "height": 29.375,
+                  "right": 1295.59375,
+                  "bottom": 1993.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1999.484375,
+                  "width": 261.78125,
+                  "height": 22.390625,
+                  "right": 1368.28125,
+                  "bottom": 2021.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 2029.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 2073.875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "viewport": 1440,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 72.5,
+            "y": 849,
+            "width": 1280,
+            "height": 498,
+            "right": 1352.5,
+            "bottom": 1347
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 853,
+            "width": 220,
+            "height": 476,
+            "right": 292.5,
+            "bottom": 1329
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 342.5,
+                "y": 853,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1013
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 873,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 993
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp",
+                "natural": [
+                  960,
+                  640
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 873,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 993
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6666666666666665,
+                "visibleSource": [
+                  960,
+                  640
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 878.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 987.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 878.109375,
+                  "width": 284.890625,
+                  "height": 29.375,
+                  "right": 831.390625,
+                  "bottom": 907.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 913.484375,
+                  "width": 291.421875,
+                  "height": 22.390625,
+                  "right": 837.921875,
+                  "bottom": 935.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 943.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 987.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 342.5,
+                "y": 1014,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1174
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1034,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1154
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-1200-C2_pWoCN.webp",
+                "natural": [
+                  1200,
+                  900
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1034,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1154
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.3333333333333335,
+                "visibleSource": [
+                  1200,
+                  800
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1039.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1148.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1039.109375,
+                  "width": 176.75,
+                  "height": 29.375,
+                  "right": 723.25,
+                  "bottom": 1068.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1074.484375,
+                  "width": 258.265625,
+                  "height": 22.390625,
+                  "right": 804.765625,
+                  "bottom": 1096.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1104.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1148.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 342.5,
+                "y": 1175,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1335
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1195,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1315
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+                "natural": [
+                  1672,
+                  941
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1195,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1315
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.920833333333333,
+                "visibleSource": [
+                  1411.5,
+                  940.9999999999999
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1200.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1309.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1200.109375,
+                  "width": 397.140625,
+                  "height": 29.375,
+                  "right": 943.640625,
+                  "bottom": 1229.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1235.484375,
+                  "width": 221.328125,
+                  "height": 22.390625,
+                  "right": 767.828125,
+                  "bottom": 1257.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1265.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1309.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 72.5,
+            "y": 1347,
+            "width": 1280,
+            "height": 362,
+            "right": 1352.5,
+            "bottom": 1709
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 1376,
+            "width": 220,
+            "height": 315,
+            "right": 292.5,
+            "bottom": 1691
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 342.5,
+                "y": 1376,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1536
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1396,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1516
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-1500-oJ6hZiVT.webp",
+                "natural": [
+                  1500,
+                  643
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1396,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1516
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6791666666666667,
+                "visibleSource": [
+                  964.5,
+                  643
+                ],
+                "browserNatural": [
+                  360,
+                  154
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1401.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1510.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1401.109375,
+                  "width": 217.015625,
+                  "height": 29.375,
+                  "right": 763.515625,
+                  "bottom": 1430.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1436.484375,
+                  "width": 338.703125,
+                  "height": 22.390625,
+                  "right": 885.203125,
+                  "bottom": 1458.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1466.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1510.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 342.5,
+                "y": 1537,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1697
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1557,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1677
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp",
+                "natural": [
+                  960,
+                  640
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1557,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1677
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6666666666666665,
+                "visibleSource": [
+                  960,
+                  640
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1562.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1671.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1562.109375,
+                  "width": 380.203125,
+                  "height": 29.375,
+                  "right": 926.703125,
+                  "bottom": 1591.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1597.484375,
+                  "width": 221.65625,
+                  "height": 22.390625,
+                  "right": 768.15625,
+                  "bottom": 1619.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1627.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1671.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 72.5,
+            "y": 1709,
+            "width": 1280,
+            "height": 201,
+            "right": 1352.5,
+            "bottom": 1910
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 1738,
+            "width": 220,
+            "height": 154,
+            "right": 292.5,
+            "bottom": 1892
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 342.5,
+                "y": 1738,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 1898
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1758,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 1878
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-1300-DgExj6WS.webp",
+                "natural": [
+                  1300,
+                  732
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1758,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 1878
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.0500000000000003,
+                "visibleSource": [
+                  1098,
+                  732
+                ],
+                "browserNatural": [
+                  359,
+                  202
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1763.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 1872.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1763.109375,
+                  "width": 204.515625,
+                  "height": 29.375,
+                  "right": 751.015625,
+                  "bottom": 1792.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1798.484375,
+                  "width": 353.390625,
+                  "height": 22.390625,
+                  "right": 899.890625,
+                  "bottom": 1820.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 1828.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 1872.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 72.5,
+            "y": 1910,
+            "width": 1280,
+            "height": 201,
+            "right": 1352.5,
+            "bottom": 2111
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 72.5,
+            "y": 1939,
+            "width": 220,
+            "height": 154,
+            "right": 292.5,
+            "bottom": 2093
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 342.5,
+                "y": 1939,
+                "width": 1010,
+                "height": 160,
+                "right": 1352.5,
+                "bottom": 2099
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 342.5,
+                "y": 1959,
+                "width": 180,
+                "height": 120,
+                "right": 522.5,
+                "bottom": 2079
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-1200-Ctmo_do1.webp",
+                "natural": [
+                  1200,
+                  607
+                ],
+                "bounds": {
+                  "x": 342.5,
+                  "y": 1959,
+                  "width": 180,
+                  "height": 120,
+                  "right": 522.5,
+                  "bottom": 2079
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.529166666666667,
+                "visibleSource": [
+                  910.5,
+                  607
+                ],
+                "browserNatural": [
+                  360,
+                  182
+                ]
+              },
+              "body": {
+                "x": 546.5,
+                "y": 1964.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1352.5,
+                "bottom": 2073.875
+              },
+              "title": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1964.109375,
+                  "width": 189.09375,
+                  "height": 29.375,
+                  "right": 735.59375,
+                  "bottom": 1993.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 546.5,
+                  "y": 1999.484375,
+                  "width": 261.78125,
+                  "height": 22.390625,
+                  "right": 808.28125,
+                  "bottom": 2021.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 546.5,
+                "y": 2029.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 671.921875,
+                "bottom": 2073.875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "viewport": 1920,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 312.5,
+            "y": 849,
+            "width": 1280,
+            "height": 498,
+            "right": 1592.5,
+            "bottom": 1347
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 853,
+            "width": 220,
+            "height": 476,
+            "right": 532.5,
+            "bottom": 1329
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 582.5,
+                "y": 853,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1013
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 873,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 993
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp",
+                "natural": [
+                  960,
+                  640
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 873,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 993
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6666666666666665,
+                "visibleSource": [
+                  960,
+                  640
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 878.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 987.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 878.109375,
+                  "width": 284.890625,
+                  "height": 29.375,
+                  "right": 1071.390625,
+                  "bottom": 907.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 913.484375,
+                  "width": 291.421875,
+                  "height": 22.390625,
+                  "right": 1077.921875,
+                  "bottom": 935.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 943.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 987.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 582.5,
+                "y": 1014,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1174
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1034,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1154
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-1200-C2_pWoCN.webp",
+                "natural": [
+                  1200,
+                  900
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1034,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1154
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.3333333333333335,
+                "visibleSource": [
+                  1200,
+                  800
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1039.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1148.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1039.109375,
+                  "width": 176.75,
+                  "height": 29.375,
+                  "right": 963.25,
+                  "bottom": 1068.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1074.484375,
+                  "width": 258.265625,
+                  "height": 22.390625,
+                  "right": 1044.765625,
+                  "bottom": 1096.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1104.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1148.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 582.5,
+                "y": 1175,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1335
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1195,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1315
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+                "natural": [
+                  1672,
+                  941
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1195,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1315
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.920833333333333,
+                "visibleSource": [
+                  1411.5,
+                  940.9999999999999
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1200.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1309.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1200.109375,
+                  "width": 397.140625,
+                  "height": 29.375,
+                  "right": 1183.640625,
+                  "bottom": 1229.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1235.484375,
+                  "width": 221.328125,
+                  "height": 22.390625,
+                  "right": 1007.828125,
+                  "bottom": 1257.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1265.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1309.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 312.5,
+            "y": 1347,
+            "width": 1280,
+            "height": 362,
+            "right": 1592.5,
+            "bottom": 1709
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 1376,
+            "width": 220,
+            "height": 315,
+            "right": 532.5,
+            "bottom": 1691
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 582.5,
+                "y": 1376,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1536
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1396,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1516
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-1500-oJ6hZiVT.webp",
+                "natural": [
+                  1500,
+                  643
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1396,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1516
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6791666666666667,
+                "visibleSource": [
+                  964.5,
+                  643
+                ],
+                "browserNatural": [
+                  360,
+                  154
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1401.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1510.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1401.109375,
+                  "width": 217.015625,
+                  "height": 29.375,
+                  "right": 1003.515625,
+                  "bottom": 1430.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1436.484375,
+                  "width": 338.703125,
+                  "height": 22.390625,
+                  "right": 1125.203125,
+                  "bottom": 1458.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1466.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1510.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 582.5,
+                "y": 1537,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1697
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1557,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1677
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp",
+                "natural": [
+                  960,
+                  640
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1557,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1677
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6666666666666665,
+                "visibleSource": [
+                  960,
+                  640
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1562.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1671.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1562.109375,
+                  "width": 380.203125,
+                  "height": 29.375,
+                  "right": 1166.703125,
+                  "bottom": 1591.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1597.484375,
+                  "width": 221.65625,
+                  "height": 22.390625,
+                  "right": 1008.15625,
+                  "bottom": 1619.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1627.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1671.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 312.5,
+            "y": 1709,
+            "width": 1280,
+            "height": 201,
+            "right": 1592.5,
+            "bottom": 1910
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 1738,
+            "width": 220,
+            "height": 154,
+            "right": 532.5,
+            "bottom": 1892
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 582.5,
+                "y": 1738,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 1898
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1758,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 1878
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-1300-DgExj6WS.webp",
+                "natural": [
+                  1300,
+                  732
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1758,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 1878
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.0500000000000003,
+                "visibleSource": [
+                  1098,
+                  732
+                ],
+                "browserNatural": [
+                  359,
+                  202
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1763.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 1872.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1763.109375,
+                  "width": 204.515625,
+                  "height": 29.375,
+                  "right": 991.015625,
+                  "bottom": 1792.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1798.484375,
+                  "width": 353.390625,
+                  "height": 22.390625,
+                  "right": 1139.890625,
+                  "bottom": 1820.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 1828.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 1872.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 312.5,
+            "y": 1910,
+            "width": 1280,
+            "height": 201,
+            "right": 1592.5,
+            "bottom": 2111
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 312.5,
+            "y": 1939,
+            "width": 220,
+            "height": 154,
+            "right": 532.5,
+            "bottom": 2093
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 582.5,
+                "y": 1939,
+                "width": 1010,
+                "height": 160,
+                "right": 1592.5,
+                "bottom": 2099
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 582.5,
+                "y": 1959,
+                "width": 180,
+                "height": 120,
+                "right": 762.5,
+                "bottom": 2079
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-1200-Ctmo_do1.webp",
+                "natural": [
+                  1200,
+                  607
+                ],
+                "bounds": {
+                  "x": 582.5,
+                  "y": 1959,
+                  "width": 180,
+                  "height": 120,
+                  "right": 762.5,
+                  "bottom": 2079
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.529166666666667,
+                "visibleSource": [
+                  910.5,
+                  607
+                ],
+                "browserNatural": [
+                  360,
+                  182
+                ]
+              },
+              "body": {
+                "x": 786.5,
+                "y": 1964.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1592.5,
+                "bottom": 2073.875
+              },
+              "title": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1964.109375,
+                  "width": 189.09375,
+                  "height": 29.375,
+                  "right": 975.59375,
+                  "bottom": 1993.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 786.5,
+                  "y": 1999.484375,
+                  "width": 261.78125,
+                  "height": 22.390625,
+                  "right": 1048.28125,
+                  "bottom": 2021.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 786.5,
+                "y": 2029.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 911.921875,
+                "bottom": 2073.875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "viewport": 2560,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 632.5,
+            "y": 849,
+            "width": 1280,
+            "height": 498,
+            "right": 1912.5,
+            "bottom": 1347
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 853,
+            "width": 220,
+            "height": 476,
+            "right": 852.5,
+            "bottom": 1329
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 902.5,
+                "y": 853,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1013
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 873,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 993
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp",
+                "natural": [
+                  960,
+                  640
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 873,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 993
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6666666666666665,
+                "visibleSource": [
+                  960,
+                  640
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 878.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 987.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 878.109375,
+                  "width": 284.890625,
+                  "height": 29.375,
+                  "right": 1391.390625,
+                  "bottom": 907.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 913.484375,
+                  "width": 291.421875,
+                  "height": 22.390625,
+                  "right": 1397.921875,
+                  "bottom": 935.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 943.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 987.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 902.5,
+                "y": 1014,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1174
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1034,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1154
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-1200-C2_pWoCN.webp",
+                "natural": [
+                  1200,
+                  900
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1034,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1154
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.3333333333333335,
+                "visibleSource": [
+                  1200,
+                  800
+                ],
+                "browserNatural": [
+                  360,
+                  270
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1039.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1148.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1039.109375,
+                  "width": 176.75,
+                  "height": 29.375,
+                  "right": 1283.25,
+                  "bottom": 1068.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1074.484375,
+                  "width": 258.265625,
+                  "height": 22.390625,
+                  "right": 1364.765625,
+                  "bottom": 1096.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1104.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1148.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 902.5,
+                "y": 1175,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1335
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1195,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1315
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+                "natural": [
+                  1672,
+                  941
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1195,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1315
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.920833333333333,
+                "visibleSource": [
+                  1411.5,
+                  940.9999999999999
+                ],
+                "browserNatural": [
+                  360,
+                  202
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1200.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1309.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1200.109375,
+                  "width": 397.140625,
+                  "height": 29.375,
+                  "right": 1503.640625,
+                  "bottom": 1229.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1235.484375,
+                  "width": 221.328125,
+                  "height": 22.390625,
+                  "right": 1327.828125,
+                  "bottom": 1257.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1265.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1309.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 632.5,
+            "y": 1347,
+            "width": 1280,
+            "height": 362,
+            "right": 1912.5,
+            "bottom": 1709
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 1376,
+            "width": 220,
+            "height": 315,
+            "right": 852.5,
+            "bottom": 1691
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 902.5,
+                "y": 1376,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1536
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1396,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1516
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-1500-oJ6hZiVT.webp",
+                "natural": [
+                  1500,
+                  643
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1396,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1516
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6791666666666667,
+                "visibleSource": [
+                  964.5,
+                  643
+                ],
+                "browserNatural": [
+                  360,
+                  154
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1401.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1510.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1401.109375,
+                  "width": 217.015625,
+                  "height": 29.375,
+                  "right": 1323.515625,
+                  "bottom": 1430.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1436.484375,
+                  "width": 338.703125,
+                  "height": 22.390625,
+                  "right": 1445.203125,
+                  "bottom": 1458.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1466.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1510.875
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 902.5,
+                "y": 1537,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1697
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1557,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1677
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp",
+                "natural": [
+                  960,
+                  640
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1557,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1677
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.6666666666666665,
+                "visibleSource": [
+                  960,
+                  640
+                ],
+                "browserNatural": [
+                  360,
+                  240
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1562.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1671.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1562.109375,
+                  "width": 380.203125,
+                  "height": 29.375,
+                  "right": 1486.703125,
+                  "bottom": 1591.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1597.484375,
+                  "width": 221.65625,
+                  "height": 22.390625,
+                  "right": 1328.15625,
+                  "bottom": 1619.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1627.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1671.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 632.5,
+            "y": 1709,
+            "width": 1280,
+            "height": 201,
+            "right": 1912.5,
+            "bottom": 1910
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 1738,
+            "width": 220,
+            "height": 154,
+            "right": 852.5,
+            "bottom": 1892
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 902.5,
+                "y": 1738,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 1898
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1758,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 1878
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-1300-DgExj6WS.webp",
+                "natural": [
+                  1300,
+                  732
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1758,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 1878
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.0500000000000003,
+                "visibleSource": [
+                  1098,
+                  732
+                ],
+                "browserNatural": [
+                  359,
+                  202
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1763.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 1872.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1763.109375,
+                  "width": 204.515625,
+                  "height": 29.375,
+                  "right": 1311.015625,
+                  "bottom": 1792.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1798.484375,
+                  "width": 353.390625,
+                  "height": 22.390625,
+                  "right": 1459.890625,
+                  "bottom": 1820.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 1828.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 1872.875
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 632.5,
+            "y": 1910,
+            "width": 1280,
+            "height": 201,
+            "right": 1912.5,
+            "bottom": 2111
+          },
+          "columns": "220px 1010px",
+          "heading": {
+            "x": 632.5,
+            "y": 1939,
+            "width": 220,
+            "height": 154,
+            "right": 852.5,
+            "bottom": 2093
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 902.5,
+                "y": 1939,
+                "width": 1010,
+                "height": 160,
+                "right": 1912.5,
+                "bottom": 2099
+              },
+              "columns": "180px 806px",
+              "gap": "24px",
+              "imageBox": {
+                "x": 902.5,
+                "y": 1959,
+                "width": 180,
+                "height": 120,
+                "right": 1082.5,
+                "bottom": 2079
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-1200-Ctmo_do1.webp",
+                "natural": [
+                  1200,
+                  607
+                ],
+                "bounds": {
+                  "x": 902.5,
+                  "y": 1959,
+                  "width": 180,
+                  "height": 120,
+                  "right": 1082.5,
+                  "bottom": 2079
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.529166666666667,
+                "visibleSource": [
+                  910.5,
+                  607
+                ],
+                "browserNatural": [
+                  360,
+                  182
+                ]
+              },
+              "body": {
+                "x": 1106.5,
+                "y": 1964.109375,
+                "width": 806,
+                "height": 109.765625,
+                "right": 1912.5,
+                "bottom": 2073.875
+              },
+              "title": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1964.109375,
+                  "width": 189.09375,
+                  "height": 29.375,
+                  "right": 1295.59375,
+                  "bottom": 1993.484375
+                },
+                "size": "27.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 1106.5,
+                  "y": 1999.484375,
+                  "width": 261.78125,
+                  "height": 22.390625,
+                  "right": 1368.28125,
+                  "bottom": 2021.875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 1106.5,
+                "y": 2029.875,
+                "width": 125.421875,
+                "height": 44,
+                "right": 1231.921875,
+                "bottom": 2073.875
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "viewport": 390,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Слънчев бряг",
+          "box": {
+            "x": 20,
+            "y": 586.484375,
+            "width": 350,
+            "height": 593.25,
+            "right": 370,
+            "bottom": 1179.734375
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 590.484375,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 622.15625
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 20,
+                "y": 628.15625,
+                "width": 350,
+                "height": 188.875,
+                "right": 370,
+                "bottom": 817.03125
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 646.15625,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 730.15625
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 646.15625,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 730.15625
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 5.083333333333333,
+                "visibleSource": [
+                  569.3333333333334,
+                  427
+                ],
+                "browserNatural": [
+                  240,
+                  160
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 646.15625,
+                "width": 220,
+                "height": 152.875,
+                "right": 370,
+                "bottom": 799.03125
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 646.15625,
+                  "width": 220,
+                  "height": 50.09375,
+                  "right": 370,
+                  "bottom": 696.25
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 702.25,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 747.03125
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 755.03125,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 799.03125
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 20,
+                "y": 818.03125,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 981.859375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 836.03125,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 920.03125
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+                "natural": [
+                  700,
+                  525
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 836.03125,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 920.03125
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 6.25,
+                "visibleSource": [
+                  700,
+                  525
+                ],
+                "browserNatural": [
+                  239,
+                  179
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 836.03125,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 963.859375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 836.03125,
+                  "width": 150.765625,
+                  "height": 25.046875,
+                  "right": 300.765625,
+                  "bottom": 861.078125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 867.078125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 911.859375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 919.859375,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 963.859375
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 20,
+                "y": 982.859375,
+                "width": 350,
+                "height": 188.875,
+                "right": 370,
+                "bottom": 1171.734375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1000.859375,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1084.859375
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+                "natural": [
+                  1672,
+                  941
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1000.859375,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1084.859375
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 11.20238095238095,
+                "visibleSource": [
+                  1254.6666666666665,
+                  940.9999999999999
+                ],
+                "browserNatural": [
+                  240,
+                  135
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1000.859375,
+                "width": 220,
+                "height": 152.875,
+                "right": 370,
+                "bottom": 1153.734375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1000.859375,
+                  "width": 220,
+                  "height": 50.09375,
+                  "right": 370,
+                  "bottom": 1050.953125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1056.953125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1101.734375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1109.734375,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 1153.734375
+              }
+            }
+          ]
+        },
+        {
+          "area": "Несебър",
+          "box": {
+            "x": 20,
+            "y": 1179.734375,
+            "width": 350,
+            "height": 422.375,
+            "right": 370,
+            "bottom": 1602.109375
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 1202.734375,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 1234.40625
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 20,
+                "y": 1240.40625,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 1404.234375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1258.40625,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1342.40625
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+                "natural": [
+                  700,
+                  300
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1258.40625,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1342.40625
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.571428571428571,
+                "visibleSource": [
+                  399.99999999999994,
+                  299.99999999999994
+                ],
+                "browserNatural": [
+                  239,
+                  102
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1258.40625,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 1386.234375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1258.40625,
+                  "width": 185.09375,
+                  "height": 25.046875,
+                  "right": 335.09375,
+                  "bottom": 1283.453125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1289.453125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1334.234375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1342.234375,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 1386.234375
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 20,
+                "y": 1405.234375,
+                "width": 350,
+                "height": 188.875,
+                "right": 370,
+                "bottom": 1594.109375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1423.234375,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1507.234375
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1423.234375,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1507.234375
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 5.083333333333333,
+                "visibleSource": [
+                  569.3333333333334,
+                  427
+                ],
+                "browserNatural": [
+                  240,
+                  160
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1423.234375,
+                "width": 220,
+                "height": 152.875,
+                "right": 370,
+                "bottom": 1576.109375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1423.234375,
+                  "width": 220,
+                  "height": 50.09375,
+                  "right": 370,
+                  "bottom": 1473.328125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1479.328125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1524.109375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1532.109375,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 1576.109375
+              }
+            }
+          ]
+        },
+        {
+          "area": "Свети Влас",
+          "box": {
+            "x": 20,
+            "y": 1602.109375,
+            "width": 350,
+            "height": 232.5,
+            "right": 370,
+            "bottom": 1834.609375
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 1625.109375,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 1656.78125
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 20,
+                "y": 1662.78125,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 1826.609375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1680.78125,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1764.78125
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+                "natural": [
+                  700,
+                  394
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1680.78125,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1764.78125
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 4.690476190476191,
+                "visibleSource": [
+                  525.3333333333334,
+                  394
+                ],
+                "browserNatural": [
+                  239,
+                  135
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1680.78125,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 1808.609375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1680.78125,
+                  "width": 174.4375,
+                  "height": 25.046875,
+                  "right": 324.4375,
+                  "bottom": 1705.828125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1711.828125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1756.609375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1764.609375,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 1808.609375
+              }
+            }
+          ]
+        },
+        {
+          "area": "Елените",
+          "box": {
+            "x": 20,
+            "y": 1834.609375,
+            "width": 350,
+            "height": 232.5,
+            "right": 370,
+            "bottom": 2067.109375
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 1857.609375,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 1889.28125
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 20,
+                "y": 1895.28125,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 2059.109375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1913.28125,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1997.28125
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+                "natural": [
+                  640,
+                  480
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1913.28125,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1997.28125
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 5.714285714285714,
+                "visibleSource": [
+                  640,
+                  480.00000000000006
+                ],
+                "browserNatural": [
+                  240,
+                  180
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1913.28125,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 2041.109375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1913.28125,
+                  "width": 161.28125,
+                  "height": 25.046875,
+                  "right": 311.28125,
+                  "bottom": 1938.328125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1944.328125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1989.109375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1997.109375,
+                "width": 125.421875,
+                "height": 44,
+                "right": 275.421875,
+                "bottom": 2041.109375
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "viewport": 390,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "groups": [
+        {
+          "area": "Sunny Beach",
+          "box": {
+            "x": 20,
+            "y": 586.484375,
+            "width": 350,
+            "height": 520.765625,
+            "right": 370,
+            "bottom": 1107.25
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 590.484375,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 622.15625
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-simple-food",
+              "box": {
+                "x": 20,
+                "y": 628.15625,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 791.984375
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 646.15625,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 730.15625
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 646.15625,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 730.15625
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.5416666666666665,
+                "visibleSource": [
+                  569.3333333333334,
+                  427
+                ],
+                "browserNatural": [
+                  240,
+                  160
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 646.15625,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 773.984375
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 646.15625,
+                  "width": 165.796875,
+                  "height": 25.046875,
+                  "right": 315.796875,
+                  "bottom": 671.203125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 677.203125,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 721.984375
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 729.984375,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 773.984375
+              }
+            },
+            {
+              "id": "guide-trigger-place-north",
+              "box": {
+                "x": 20,
+                "y": 792.984375,
+                "width": 350,
+                "height": 141.4375,
+                "right": 370,
+                "bottom": 934.421875
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 810.984375,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 894.984375
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+                "natural": [
+                  700,
+                  525
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 810.984375,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 894.984375
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 3.125,
+                "visibleSource": [
+                  700,
+                  525
+                ],
+                "browserNatural": [
+                  239,
+                  179
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 810.984375,
+                "width": 220,
+                "height": 105.4375,
+                "right": 370,
+                "bottom": 916.421875
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 810.984375,
+                  "width": 115.28125,
+                  "height": 25.046875,
+                  "right": 265.28125,
+                  "bottom": 836.03125
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 842.03125,
+                  "width": 212.03125,
+                  "height": 22.390625,
+                  "right": 362.03125,
+                  "bottom": 864.421875
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 872.421875,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 916.421875
+              }
+            },
+            {
+              "id": "guide-trigger-place-central",
+              "box": {
+                "x": 20,
+                "y": 935.421875,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 1099.25
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 953.421875,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1037.421875
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+                "natural": [
+                  1672,
+                  941
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 953.421875,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1037.421875
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 5.601190476190475,
+                "visibleSource": [
+                  1254.6666666666665,
+                  940.9999999999999
+                ],
+                "browserNatural": [
+                  240,
+                  135
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 953.421875,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 1081.25
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 953.421875,
+                  "width": 191.125,
+                  "height": 25.046875,
+                  "right": 341.125,
+                  "bottom": 978.46875
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 984.46875,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1029.25
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1037.25,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 1081.25
+              }
+            }
+          ]
+        },
+        {
+          "area": "Nessebar",
+          "box": {
+            "x": 20,
+            "y": 1107.25,
+            "width": 350,
+            "height": 422.375,
+            "right": 370,
+            "bottom": 1529.625
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 1130.25,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 1161.921875
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-nessebar",
+              "box": {
+                "x": 20,
+                "y": 1167.921875,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 1331.75
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1185.921875,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1269.921875
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+                "natural": [
+                  700,
+                  300
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1185.921875,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1269.921875
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 1.7857142857142856,
+                "visibleSource": [
+                  399.99999999999994,
+                  299.99999999999994
+                ],
+                "browserNatural": [
+                  239,
+                  102
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1185.921875,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 1313.75
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1185.921875,
+                  "width": 122.875,
+                  "height": 25.046875,
+                  "right": 272.875,
+                  "bottom": 1210.96875
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1216.96875,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1261.75
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1269.75,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 1313.75
+              }
+            },
+            {
+              "id": "guide-trigger-place-pier",
+              "box": {
+                "x": 20,
+                "y": 1332.75,
+                "width": 350,
+                "height": 188.875,
+                "right": 370,
+                "bottom": 1521.625
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1350.75,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1434.75
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+                "natural": [
+                  640,
+                  427
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1350.75,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1434.75
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.5416666666666665,
+                "visibleSource": [
+                  569.3333333333334,
+                  427
+                ],
+                "browserNatural": [
+                  240,
+                  160
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1350.75,
+                "width": 220,
+                "height": 152.875,
+                "right": 370,
+                "bottom": 1503.625
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1350.75,
+                  "width": 220,
+                  "height": 50.09375,
+                  "right": 370,
+                  "bottom": 1400.84375
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1406.84375,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1451.625
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1459.625,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 1503.625
+              }
+            }
+          ]
+        },
+        {
+          "area": "Sveti Vlas",
+          "box": {
+            "x": 20,
+            "y": 1529.625,
+            "width": 350,
+            "height": 232.5,
+            "right": 370,
+            "bottom": 1762.125
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 1552.625,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 1584.296875
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-marina",
+              "box": {
+                "x": 20,
+                "y": 1590.296875,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 1754.125
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1608.296875,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1692.296875
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+                "natural": [
+                  700,
+                  394
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1608.296875,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1692.296875
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.3452380952380953,
+                "visibleSource": [
+                  525.3333333333334,
+                  394
+                ],
+                "browserNatural": [
+                  239,
+                  135
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1608.296875,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 1736.125
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1608.296875,
+                  "width": 131.734375,
+                  "height": 25.046875,
+                  "right": 281.734375,
+                  "bottom": 1633.34375
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1639.34375,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1684.125
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1692.125,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 1736.125
+              }
+            }
+          ]
+        },
+        {
+          "area": "Elenite",
+          "box": {
+            "x": 20,
+            "y": 1762.125,
+            "width": 350,
+            "height": 232.5,
+            "right": 370,
+            "bottom": 1994.625
+          },
+          "columns": "none",
+          "heading": {
+            "x": 20,
+            "y": 1785.125,
+            "width": 350,
+            "height": 31.671875,
+            "right": 370,
+            "bottom": 1816.796875
+          },
+          "rows": [
+            {
+              "id": "guide-trigger-place-elenite",
+              "box": {
+                "x": 20,
+                "y": 1822.796875,
+                "width": 350,
+                "height": 163.828125,
+                "right": 370,
+                "bottom": 1986.625
+              },
+              "columns": "112px 220px",
+              "gap": "18px",
+              "imageBox": {
+                "x": 20,
+                "y": 1840.796875,
+                "width": 112,
+                "height": 84,
+                "right": 132,
+                "bottom": 1924.796875
+              },
+              "image": {
+                "currentSrc": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+                "natural": [
+                  640,
+                  480
+                ],
+                "bounds": {
+                  "x": 20,
+                  "y": 1840.796875,
+                  "width": 112,
+                  "height": 84,
+                  "right": 132,
+                  "bottom": 1924.796875
+                },
+                "objectFit": "cover",
+                "objectPosition": "50% 50%",
+                "sizes": "(min-width: 768px) 360px, 240px",
+                "sourcePxPerDevice": 2.857142857142857,
+                "visibleSource": [
+                  640,
+                  480.00000000000006
+                ],
+                "browserNatural": [
+                  240,
+                  180
+                ]
+              },
+              "body": {
+                "x": 150,
+                "y": 1840.796875,
+                "width": 220,
+                "height": 127.828125,
+                "right": 370,
+                "bottom": 1968.625
+              },
+              "title": {
+                "box": {
+                  "x": 150,
+                  "y": 1840.796875,
+                  "width": 102.078125,
+                  "height": 25.046875,
+                  "right": 252.078125,
+                  "bottom": 1865.84375
+                },
+                "size": "23.2px",
+                "family": "\"Cormorant Garamond\", Georgia, serif"
+              },
+              "summary": {
+                "box": {
+                  "x": 150,
+                  "y": 1871.84375,
+                  "width": 220,
+                  "height": 44.78125,
+                  "right": 370,
+                  "bottom": 1916.625
+                },
+                "size": "14px",
+                "family": "Inter, ui-sans-serif, system-ui, sans-serif"
+              },
+              "action": {
+                "x": 150,
+                "y": 1924.625,
+                "width": 82.46875,
+                "height": 44,
+                "right": 232.46875,
+                "bottom": 1968.625
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "details": [
+    {
+      "view": "places",
+      "id": "place-nessebar",
+      "viewport": 1440,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "dialogOpen": true,
+      "panel": {
+        "x": 410,
+        "y": 146.75,
+        "width": 620,
+        "height": 606.5,
+        "right": 1030,
+        "bottom": 753.25
+      },
+      "content": {
+        "x": 410,
+        "y": 199.75,
+        "width": 620,
+        "height": 480.5,
+        "right": 1030,
+        "bottom": 680.25
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "bounds": {
+          "x": 410,
+          "y": 199.75,
+          "width": 620,
+          "height": 265.765625,
+          "right": 1030,
+          "bottom": 465.515625
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 1.1288141572108883,
+        "visibleSource": [
+          699.8647774707508,
+          300
+        ],
+        "browserNatural": [
+          620,
+          265
+        ]
+      },
+      "copy": {
+        "x": 410,
+        "y": 465.515625,
+        "width": 620,
+        "height": 214.734375,
+        "right": 1030,
+        "bottom": 680.25
+      },
+      "title": {
+        "box": {
+          "x": 438,
+          "y": 493.515625,
+          "width": 564,
+          "height": 41.46875,
+          "right": 1002,
+          "bottom": 534.984375
+        },
+        "size": "38.4px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 438,
+          "y": 552.984375,
+          "width": 564,
+          "height": 28.890625,
+          "right": 1002,
+          "bottom": 581.875
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 410,
+        "y": 146.75,
+        "width": 620,
+        "height": 53,
+        "right": 1030,
+        "bottom": 199.75
+      },
+      "footer": {
+        "x": 410,
+        "y": 680.25,
+        "width": 620,
+        "height": 73,
+        "right": 1030,
+        "bottom": 753.25
+      }
+    },
+    {
+      "view": "places",
+      "id": "place-nessebar",
+      "viewport": 1440,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "dialogOpen": true,
+      "panel": {
+        "x": 410,
+        "y": 146.75,
+        "width": 620,
+        "height": 606.5,
+        "right": 1030,
+        "bottom": 753.25
+      },
+      "content": {
+        "x": 410,
+        "y": 199.75,
+        "width": 620,
+        "height": 480.5,
+        "right": 1030,
+        "bottom": 680.25
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "bounds": {
+          "x": 410,
+          "y": 199.75,
+          "width": 620,
+          "height": 265.765625,
+          "right": 1030,
+          "bottom": 465.515625
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 1.2096774193548387,
+        "visibleSource": [
+          1500,
+          642.9813508064516
+        ],
+        "browserNatural": [
+          620,
+          265
+        ]
+      },
+      "copy": {
+        "x": 410,
+        "y": 465.515625,
+        "width": 620,
+        "height": 214.734375,
+        "right": 1030,
+        "bottom": 680.25
+      },
+      "title": {
+        "box": {
+          "x": 438,
+          "y": 493.515625,
+          "width": 564,
+          "height": 41.46875,
+          "right": 1002,
+          "bottom": 534.984375
+        },
+        "size": "38.4px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 438,
+          "y": 552.984375,
+          "width": 564,
+          "height": 28.890625,
+          "right": 1002,
+          "bottom": 581.875
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 410,
+        "y": 146.75,
+        "width": 620,
+        "height": 53,
+        "right": 1030,
+        "bottom": 199.75
+      },
+      "footer": {
+        "x": 410,
+        "y": 680.25,
+        "width": 620,
+        "height": 73,
+        "right": 1030,
+        "bottom": 753.25
+      }
+    },
+    {
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "viewport": 1440,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "dialogOpen": true,
+      "panel": {
+        "x": 410,
+        "y": 49.96875,
+        "width": 620,
+        "height": 800.0625,
+        "right": 1030,
+        "bottom": 850.03125
+      },
+      "content": {
+        "x": 410,
+        "y": 102.96875,
+        "width": 620,
+        "height": 674.0625,
+        "right": 1030,
+        "bottom": 777.03125
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/beach-nessebar-commons-1200-D1IFljPZ.webp",
+        "natural": [
+          1200,
+          800
+        ],
+        "bounds": {
+          "x": 410,
+          "y": 102.96875,
+          "width": 620,
+          "height": 413.328125,
+          "right": 1030,
+          "bottom": 516.296875
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 1.9354838709677418,
+        "visibleSource": [
+          1199.9999999999998,
+          799.9899193548387
+        ],
+        "browserNatural": [
+          620,
+          413
+        ]
+      },
+      "copy": {
+        "x": 410,
+        "y": 589.484375,
+        "width": 620,
+        "height": 187.546875,
+        "right": 1030,
+        "bottom": 777.03125
+      },
+      "title": {
+        "box": {
+          "x": 438,
+          "y": 617.484375,
+          "width": 564,
+          "height": 41.46875,
+          "right": 1002,
+          "bottom": 658.953125
+        },
+        "size": "38.4px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 438,
+          "y": 676.953125,
+          "width": 564,
+          "height": 28.890625,
+          "right": 1002,
+          "bottom": 705.84375
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 410,
+        "y": 49.96875,
+        "width": 620,
+        "height": 53,
+        "right": 1030,
+        "bottom": 102.96875
+      },
+      "footer": {
+        "x": 410,
+        "y": 777.03125,
+        "width": 620,
+        "height": 73,
+        "right": 1030,
+        "bottom": 850.03125
+      }
+    },
+    {
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "viewport": 1440,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "dialogOpen": true,
+      "panel": {
+        "x": 410,
+        "y": 49.96875,
+        "width": 620,
+        "height": 800.0625,
+        "right": 1030,
+        "bottom": 850.03125
+      },
+      "content": {
+        "x": 410,
+        "y": 102.96875,
+        "width": 620,
+        "height": 674.0625,
+        "right": 1030,
+        "bottom": 777.03125
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/beach-nessebar-commons-1200-D1IFljPZ.webp",
+        "natural": [
+          1200,
+          800
+        ],
+        "bounds": {
+          "x": 410,
+          "y": 102.96875,
+          "width": 620,
+          "height": 413.328125,
+          "right": 1030,
+          "bottom": 516.296875
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 0.9677419354838709,
+        "visibleSource": [
+          1199.9999999999998,
+          799.9899193548387
+        ],
+        "browserNatural": [
+          620,
+          413
+        ]
+      },
+      "copy": {
+        "x": 410,
+        "y": 589.484375,
+        "width": 620,
+        "height": 187.546875,
+        "right": 1030,
+        "bottom": 777.03125
+      },
+      "title": {
+        "box": {
+          "x": 438,
+          "y": 617.484375,
+          "width": 564,
+          "height": 41.46875,
+          "right": 1002,
+          "bottom": 658.953125
+        },
+        "size": "38.4px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 438,
+          "y": 676.953125,
+          "width": 564,
+          "height": 28.890625,
+          "right": 1002,
+          "bottom": 705.84375
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 410,
+        "y": 49.96875,
+        "width": 620,
+        "height": 53,
+        "right": 1030,
+        "bottom": 102.96875
+      },
+      "footer": {
+        "x": 410,
+        "y": 777.03125,
+        "width": 620,
+        "height": 73,
+        "right": 1030,
+        "bottom": 850.03125
+      }
+    },
+    {
+      "view": "night",
+      "id": "night-cocktails",
+      "viewport": 1440,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "mood": "night",
+      "dialogOpen": true,
+      "panel": {
+        "x": 410,
+        "y": 86.5,
+        "width": 620,
+        "height": 727,
+        "right": 1030,
+        "bottom": 813.5
+      },
+      "content": {
+        "x": 410,
+        "y": 139.5,
+        "width": 620,
+        "height": 601,
+        "right": 1030,
+        "bottom": 740.5
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+        "natural": [
+          640,
+          427
+        ],
+        "bounds": {
+          "x": 410,
+          "y": 139.5,
+          "width": 620,
+          "height": 413.453125,
+          "right": 1030,
+          "bottom": 552.953125
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 1.032258064516129,
+        "visibleSource": [
+          640,
+          426.7903225806452
+        ],
+        "browserNatural": [
+          620,
+          413
+        ]
+      },
+      "copy": {
+        "x": 410,
+        "y": 552.953125,
+        "width": 620,
+        "height": 187.546875,
+        "right": 1030,
+        "bottom": 740.5
+      },
+      "title": {
+        "box": {
+          "x": 438,
+          "y": 580.953125,
+          "width": 564,
+          "height": 41.46875,
+          "right": 1002,
+          "bottom": 622.421875
+        },
+        "size": "38.4px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 438,
+          "y": 640.421875,
+          "width": 564,
+          "height": 28.890625,
+          "right": 1002,
+          "bottom": 669.3125
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 410,
+        "y": 86.5,
+        "width": 620,
+        "height": 53,
+        "right": 1030,
+        "bottom": 139.5
+      },
+      "footer": {
+        "x": 410,
+        "y": 740.5,
+        "width": 620,
+        "height": 73,
+        "right": 1030,
+        "bottom": 813.5
+      }
+    },
+    {
+      "view": "night",
+      "id": "night-cocktails",
+      "viewport": 1440,
+      "dpr": 2,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "mood": "night",
+      "dialogOpen": true,
+      "panel": {
+        "x": 410,
+        "y": 86.5,
+        "width": 620,
+        "height": 727,
+        "right": 1030,
+        "bottom": 813.5
+      },
+      "content": {
+        "x": 410,
+        "y": 139.5,
+        "width": 620,
+        "height": 601,
+        "right": 1030,
+        "bottom": 740.5
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp",
+        "natural": [
+          1280,
+          853
+        ],
+        "bounds": {
+          "x": 410,
+          "y": 139.5,
+          "width": 620,
+          "height": 413.453125,
+          "right": 1030,
+          "bottom": 552.953125
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 1.0315558746834965,
+        "visibleSource": [
+          1279.1292846075355,
+          853
+        ],
+        "browserNatural": [
+          620,
+          413
+        ]
+      },
+      "copy": {
+        "x": 410,
+        "y": 552.953125,
+        "width": 620,
+        "height": 187.546875,
+        "right": 1030,
+        "bottom": 740.5
+      },
+      "title": {
+        "box": {
+          "x": 438,
+          "y": 580.953125,
+          "width": 564,
+          "height": 41.46875,
+          "right": 1002,
+          "bottom": 622.421875
+        },
+        "size": "38.4px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 438,
+          "y": 640.421875,
+          "width": 564,
+          "height": 28.890625,
+          "right": 1002,
+          "bottom": 669.3125
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 410,
+        "y": 86.5,
+        "width": 620,
+        "height": 53,
+        "right": 1030,
+        "bottom": 139.5
+      },
+      "footer": {
+        "x": 410,
+        "y": 740.5,
+        "width": 620,
+        "height": 73,
+        "right": 1030,
+        "bottom": 813.5
+      }
+    },
+    {
+      "view": "places",
+      "id": "place-nessebar",
+      "viewport": 390,
+      "dpr": 1,
+      "scale": 1,
+      "overflow": 0,
+      "presentation": "compact",
+      "dialogOpen": true,
+      "panel": {
+        "x": 16,
+        "y": 168.921875,
+        "width": 358,
+        "height": 506.15625,
+        "right": 374,
+        "bottom": 675.078125
+      },
+      "content": {
+        "x": 16,
+        "y": 221.921875,
+        "width": 358,
+        "height": 380.15625,
+        "right": 374,
+        "bottom": 602.078125
+      },
+      "image": {
+        "currentSrc": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+        "natural": [
+          700,
+          300
+        ],
+        "bounds": {
+          "x": 16,
+          "y": 221.921875,
+          "width": 358,
+          "height": 153.453125,
+          "right": 374,
+          "bottom": 375.375
+        },
+        "objectFit": "cover",
+        "objectPosition": "50% 50%",
+        "sizes": "(min-width: 768px) 620px, calc(100vw - 32px)",
+        "sourcePxPerDevice": 1.9549943997556258,
+        "visibleSource": [
+          699.8879951125141,
+          300
+        ],
+        "browserNatural": [
+          358,
+          153
+        ]
+      },
+      "copy": {
+        "x": 16,
+        "y": 375.375,
+        "width": 358,
+        "height": 226.703125,
+        "right": 374,
+        "bottom": 602.078125
+      },
+      "title": {
+        "box": {
+          "x": 36,
+          "y": 397.375,
+          "width": 318,
+          "height": 34.546875,
+          "right": 354,
+          "bottom": 431.921875
+        },
+        "size": "32px",
+        "family": "\"Cormorant Garamond\", Georgia, serif"
+      },
+      "paragraph": {
+        "box": {
+          "x": 36,
+          "y": 449.921875,
+          "width": 318,
+          "height": 57.78125,
+          "right": 354,
+          "bottom": 507.703125
+        },
+        "size": "17px",
+        "lineHeight": "28.9px"
+      },
+      "bar": {
+        "x": 16,
+        "y": 168.921875,
+        "width": 358,
+        "height": 53,
+        "right": 374,
+        "bottom": 221.921875
+      },
+      "footer": {
+        "x": 16,
+        "y": 602.078125,
+        "width": 358,
+        "height": 73,
+        "right": 374,
+        "bottom": 675.078125
+      }
+    }
+  ],
+  "homepage": {
+    "title": {
+      "size": "122.4px",
+      "family": "\"Cormorant Garamond\", Georgia, serif"
+    },
+    "lead": null,
+    "palette": {
+      "navy": "#082a3c",
+      "cream": "#faf7ef",
+      "gold": "#79551f"
+    }
+  }
+}

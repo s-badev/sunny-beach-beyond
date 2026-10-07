@@ -51,7 +51,7 @@
 .discover-dialog[data-presentation="drawer"] .discover-area__facts dd { order: 0; min-height: 0; font-size: 1.75rem; white-space: nowrap; }
 .discover-dialog[data-presentation="drawer"] .discover-area__facts dt { max-width: 55%; color: var(--navy-800); }
 
-/* ---------- Compact detail: a 620 px card ---------- */
+/* ---------- Compact detail: a larger desktop surface with source-limited photography ---------- */
 .discover-dialog[data-presentation="compact"] { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
 .discover-dialog[data-presentation="compact"] .discover-dialog__panel { width: min(620px, 100%); height: auto; overflow: hidden; box-shadow: 0 24px 64px color-mix(in srgb, var(--navy-950) 32%, transparent); }
 /* The photograph at its own proportions, cropped only past 420 px tall. */
@@ -87,6 +87,12 @@
   .discover-dialog[data-presentation="compact"] .discover-dialog__credit { padding-inline: 28px; }
   .discover-dialog[data-presentation="compact"] .discover-dialog__copy { padding: 28px; }
   .discover-dialog[data-presentation="compact"] .discover-dialog__copy h2 { font-size: 2.4rem; }
+}
+@media (min-width: 1024px) {
+  .discover-dialog[data-presentation="compact"] .discover-dialog__panel { width: min(820px, 100%); }
+  .discover-dialog[data-presentation="compact"] .discover-dialog__media .media-slot { width: min(100%, var(--compact-photo-max, 760px)); margin-inline: auto; }
+  .discover-dialog[data-presentation="compact"] .discover-dialog__copy { max-width: 660px; margin-inline: auto; padding: 28px 32px 32px; }
+  .discover-dialog[data-presentation="compact"] .discover-dialog__copy h2 { margin-bottom: 16px; font-size: 2.75rem; }
 }
 /* At 2x and the photograph's native width each source pixel covers 2x2 device pixels; default filtering
    would still resample it. Nearest sampling reproduces the source pixels exactly — it adds no detail and is

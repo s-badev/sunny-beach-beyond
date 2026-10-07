@@ -154,6 +154,11 @@
 .discover-results:is([data-view="places"], [data-view="search"]) .media-slot { aspect-ratio: 4 / 3; overflow: visible; }
 .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__title { font-size: 1.45rem; }
 .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__summary { margin-top: 6px; font-size: .875rem; }
+.discover-results[data-view="places"] .discover-result { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-block: 24px; }
+.discover-results[data-view="places"] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+.discover-results[data-view="places"] .discover-result__title { font-size: clamp(2rem, 7vw, 2.25rem); }
+.discover-results[data-view="places"] .discover-result__trigger { min-height: 44px; }
+.discover-results[data-view="places"] .discover-result__summary { font-size: 1rem; line-height: 1.6; }
 .discover-results[data-view="search"] { border-top: 1px solid var(--field-rule); }
 
 /* ---------- Night: an equal set on navy at a modest scale; a native strip on mobile ---------- */
@@ -199,6 +204,11 @@
   .discover-results:is([data-view="places"], [data-view="search"]) .discover-result { grid-template-columns: 180px minmax(0, 1fr); align-items: center; gap: 24px; padding-block: 20px; }
   .discover-results:is([data-view="places"], [data-view="search"]) .media-slot { aspect-ratio: 3 / 2; overflow: hidden; }
   .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__title { font-size: 1.7rem; }
+  .discover-place-group { display: block; }
+  .discover-results[data-view="places"] .discover-result { grid-template-columns: minmax(0, min(38vw, 400px)) minmax(0, 1fr); align-items: center; gap: 32px; padding-block: 28px; }
+  .discover-results[data-view="places"] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+  .discover-results[data-view="places"] .discover-result__title { font-size: clamp(2.25rem, 2.8vw, 2.75rem); line-height: 1.04; }
+  .discover-results[data-view="places"] .discover-result__summary { margin-top: 12px; font-size: 1.0625rem; }
 
 }
 @media (min-width: 1024px) {
@@ -252,6 +262,9 @@
 }
 @media (min-width: 1024px) and (max-width: 1199px) {
   .discover-results[data-view="beaches"] .discover-result { grid-template-columns: minmax(0, 50%) minmax(0, 1fr); gap: 32px; }
+}
+@media (min-width: 1200px) {
+  .discover-results[data-view="places"] .discover-place-group { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 32px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .guide-page--discover *, .guide-page--discover *::before, .guide-page--discover *::after { transition: none !important; animation: none !important; }

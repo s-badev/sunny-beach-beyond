@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-07)
 
+## Discover Places scale and compact details — 2026-10-07
+
+- From `aaadfbf`, enlarged only Places' consistent editorial rows (180→400 px photos at native ratio, 27.2→40.32 px names and 14→17 px summaries at 1440) and the shared compact detail on desktop (620→820 px panel, source-capped photo, 596 px inner reading width). The 390 px Places rows now stack a 350 px image over text; the compact dialog remains 358 px. Corrected responsive `sizes`; category pointer behaviour, other result layouts, large area details, content, media, routing and motion helpers are unchanged.
+- [Baseline measurements and comparisons](baseline.md#discover-places-scale-and-compact-details--2026-10-07), with [109/109 focused browser checks](technical-stabilization/places-scale/verification.json) in BG/EN at 390/1440. The 1440/1920/2560 DPR 1/2 image audit found >=1.20 source px per physical px for enlarged desktop Places at DPR 2; compact details and mobile Places stayed >=1.00. Real pointer category/detail clicks, travel endpoints in both directions, Escape/focus, Back/Forward, direct URL fallback, reduced motion, short-window scrolling, 44 px targets, computed contrast and zero overflow passed. Three inspected comparison sheets are linked from the baseline.
+- Build, lint, working and staged diff checks passed. Other browser engines, physical devices, screen-reader speech, zoom and perceived motion smoothness remain unmeasured. Existing media rights/release blockers remain. One local commit; no push or deployment.
+
 ## Discover category pointer regression — 2026-10-07
 
 - Confirmed with real Chrome pointer input: all 52 sampled category clicks initially hit result triggers instead of their links. At BG 1440 px, the Beaches link centre was `x=550.5, y=700`, but `elementFromPoint()` and the actual click landed on `#guide-trigger-area-elenite`, opening `?detail=area-elenite`. The absolute `inset: 0` trigger `::after` had no card-level containing block outside Beaches; the later Elenite trigger painted above the category row. The category handler and URL routing were not the cause.
