@@ -14,6 +14,7 @@
 .discover-dialog__return { display: none; }
 .discover-dialog__content { min-height: 0; overflow: auto; overscroll-behavior: contain; }
 .discover-dialog__media { margin: 0; }
+.discover-dialog__media:has(.media-slot[data-unavailable="true"]) { display: none; }
 .discover-dialog__media .media-slot { aspect-ratio: var(--ratio, 3 / 2); height: auto; background: color-mix(in srgb, var(--navy-950) 6%, var(--cream-50)); }
 .discover-dialog__credit { display: block; padding: 10px 0 0; color: var(--navy-800); font-size: .75rem; line-height: 1.6; }
 .discover-dialog__credit > span { display: block; }
@@ -32,11 +33,9 @@
 .discover-dialog__plan:focus-visible { outline-offset: 4px; }
 
 /* Photo travel layers (unchanged mechanics). */
-.discover-dialog[data-area-opening="travel"] .discover-dialog__media .media-slot__placeholder { visibility: hidden; }
 .discover-dialog__flight { position: absolute; z-index: 2; overflow: hidden; pointer-events: none; }
 .discover-dialog__flight > img { display: block; width: 100%; height: 100%; object-fit: cover; transition: none; }
 .discover-dialog__media .media-slot[data-compact-stand-in] { background: var(--compact-stand-in) var(--compact-stand-in-position, 50% 50%) / cover no-repeat var(--cream-100); }
-.discover-dialog__media .media-slot[data-compact-stand-in] .media-slot__placeholder { visibility: hidden; }
 .discover-dialog__compact-flight { position: absolute; z-index: 2; overflow: hidden; pointer-events: none; }
 .discover-dialog__compact-flight > img { display: block; width: 100%; height: 100%; object-fit: cover; transition: none; }
 
@@ -55,7 +54,7 @@
 /* ---------- Compact detail: a 620 px card ---------- */
 .discover-dialog[data-presentation="compact"] { padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); }
 .discover-dialog[data-presentation="compact"] .discover-dialog__panel { width: min(620px, 100%); height: auto; overflow: hidden; box-shadow: 0 24px 64px color-mix(in srgb, var(--navy-950) 32%, transparent); }
-/* The photograph at its own proportions, cropped only past 420 px tall; a withheld photograph keeps a 3:2 frame. */
+/* The photograph at its own proportions, cropped only past 420 px tall. */
 .discover-dialog[data-presentation="compact"] .discover-dialog__media .media-slot { max-height: 420px; }
 .discover-dialog[data-presentation="compact"] .media-slot__kind { top: 10px; left: 10px; padding: 4px 8px; background: var(--navy-950); color: var(--cream-50); }
 .discover-dialog[data-presentation="compact"] .discover-dialog__credit { padding-inline: 20px; }
@@ -64,7 +63,6 @@
 .discover-dialog[data-mood="night"] .discover-dialog__panel { background: var(--navy-800); color: var(--cream-50); box-shadow: 0 0 0 1px color-mix(in srgb, var(--cream-50) 16%, transparent), 0 24px 64px color-mix(in srgb, #000 40%, transparent); }
 .discover-dialog[data-mood="night"] :is(.discover-dialog__bar, .discover-dialog__footer) { border-color: color-mix(in srgb, var(--cream-50) 18%, transparent); }
 .discover-dialog[data-mood="night"] .discover-dialog__media .media-slot { background: var(--navy-950); }
-.discover-dialog[data-mood="night"] .media-slot__placeholder { color: var(--gold-500); background: var(--navy-950); }
 .discover-dialog[data-mood="night"] .discover-dialog__credit { color: var(--cream-100); }
 .discover-dialog[data-mood="night"] .discover-dialog__plan { background: var(--cream-50); color: var(--navy-950); }
 .discover-dialog[data-mood="night"] :is(a, button):focus-visible { outline-color: var(--gold-500); }

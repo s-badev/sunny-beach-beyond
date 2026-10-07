@@ -6,7 +6,8 @@ registerHooks({
   resolve(specifier, context, next) {
     if (specifier.startsWith('.') && context.parentURL) {
       const url = new URL(specifier, context.parentURL)
-      if (!/\.[a-z]+$/i.test(url.pathname)) {
+      // "mediaManifest.generated" is an extensionless TypeScript import despite its dotted name.
+      if (!/\.(?:[cm]?[jt]sx?|json|webp)$/i.test(url.pathname)) {
         for (const suffix of ['.ts', '/index.ts']) {
           const candidate = new URL(url.href + suffix)
           if (existsSync(fileURLToPath(candidate))) return next(candidate.href, context)

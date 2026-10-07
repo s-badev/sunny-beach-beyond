@@ -1,4 +1,11 @@
-# Handoff — redesign-phase3 (updated 2026-10-06)
+# Handoff — redesign-phase3 (updated 2026-10-07)
+
+## Discover technical stabilization — 2026-10-07
+
+- Restored six already-published Places/Evening images without changing their rights status; shared media now retries a published base variant once and collapses permanently failed or missing photo columns to complete text. The dotted generated-manifest import is fixed. An isolated media transaction fixture passed 61/61 checks; the owner manifest and assets were not changed.
+- Kept result titles semantic (`h2`/`h3`), preserved photo travel and trigger focus, synchronized the search draft to external URL changes, and made BG/EN selection work when localStorage is denied. Removed only the Discover intro compass; corrected Night token scope, Beaches rail paint/labels/breakpoint and a measured 1024 px overflow.
+- [Focused report and evidence](technical-stabilization/REPORT.md): production-preview Chrome 154, 266/266 assertions across BG/EN and 48 viewport/view cases, ordinary console errors 0, ordinary local asset failures 0; seven injected failures were expected. Build, lint, `media:check` and diff checks passed. Physical devices, other engines, screen-reader speech, 200% zoom, heap growth and motion smoothness remain unmeasured. Published image availability does not clear academic-demo rights or publication.
+- The unrelated untracked `docs/creative-pass/discover-stage1/` evidence was preserved. No push or deployment.
 
 ## Latest task: Discover approved design implementation — 2026-10-06
 

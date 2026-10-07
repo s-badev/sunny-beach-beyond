@@ -6,11 +6,10 @@ import type { CopyKey } from '../../i18n/copy'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
 import { localize, type PlanRhythm } from '../../lib/guideContent'
-import { MediaSlot, type SlotSubject } from '../ui/MediaSlot'
+import { MediaSlot } from '../ui/MediaSlot'
 import './PlanVenues.css'
 
 const typeIcon = { 'beach-bar': Martini, 'cocktail-bar': Martini, 'gastro-bar': Wine, restaurant: Utensils, 'piano-bar': Music, pub: Beer, 'beach-club': Umbrella } as const
-const typeSubject: Record<PlanVenue['type'], SlotSubject> = { 'beach-bar': 'bar', 'cocktail-bar': 'bar', 'gastro-bar': 'bar', restaurant: 'food', 'piano-bar': 'night', pub: 'bar', 'beach-club': 'beach' }
 
 // Only a published manifest entry is eligible. Illustrative media never proves the appearance of the named venue.
 function publishedTypeMedia(slotId: string): DiscoverMedia | null {
@@ -46,10 +45,10 @@ export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: rea
           return (
             <li className="guide-venues__item" key={venue.name} style={{ animationDelay: `${320 + index * 45}ms` }}>
               <article className="venue-card" data-has-image={media ? 'true' : 'false'}>
-                <div className="venue-card__media">
-                  <MediaSlot media={media} subject={typeSubject[venue.type]} slotId={venue.photoSlot} placeholderIcon={TypeIcon}
+                {media && <div className="venue-card__media">
+                  <MediaSlot media={media} slotId={venue.photoSlot}
                     sizes="(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)" />
-                </div>
+                </div>}
                 <div className="venue-card__body">
                   <p className="venue-card__type"><TypeIcon size={14} aria-hidden="true" />{text(`plan.venueType.${venue.type}` as CopyKey)}</p>
                   <h3>{venue.name}</h3>

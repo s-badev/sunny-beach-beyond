@@ -1,0 +1,1059 @@
+﻿{
+  "date": "2026-10-07T14:19:10.759Z",
+  "discover": [
+    {
+      "record": "area-sunny-beach",
+      "slot": "area-sunny-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-day-700.webp",
+          "width": 700,
+          "height": 525,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-day-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            900
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "area-nessebar",
+      "slot": "area-nessebar",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-nessebar-700.webp",
+          "width": 700,
+          "height": 300,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-nessebar-1500.webp",
+          "width": 1500,
+          "height": 643,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1500,
+            643
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "area-sveti-vlas",
+      "slot": "area-sveti-vlas",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-marina-700.webp",
+          "width": 700,
+          "height": 394,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-marina-1300.webp",
+          "width": 1300,
+          "height": 732,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1300,
+            732
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "area-elenite",
+      "slot": "area-elenite",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-elenite-640.webp",
+          "width": 640,
+          "height": 480,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-elenite-1200.webp",
+          "width": 1200,
+          "height": 607,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            607
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "beach-central",
+      "slot": "beach-central-sunny-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/hero-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/hero-desktop-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "beach-north",
+      "slot": "beach-north-sunny-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-day-700.webp",
+          "width": 700,
+          "height": 525,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-day-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            900
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "beach-south",
+      "slot": "beach-south-sunny-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-beach-700.webp",
+          "width": 700,
+          "height": 525,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-beach-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            900
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "beach-nessebar",
+      "slot": "beach-nessebar-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/beach-nessebar-commons-600.webp",
+          "width": 600,
+          "height": 400,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            600,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/beach-nessebar-commons-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            800
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "beach-vlas",
+      "slot": "beach-sveti-vlas-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/beach-vlas-commons-600.webp",
+          "width": 600,
+          "height": 400,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            600,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/beach-vlas-commons-1200.webp",
+          "width": 1200,
+          "height": 800,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            800
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "beach-elenite",
+      "slot": "beach-elenite-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-elenite-640.webp",
+          "width": 640,
+          "height": 480,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-elenite-1200.webp",
+          "width": 1200,
+          "height": 607,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            607
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "place-simple-food",
+      "slot": "place-central-budget-food-window",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/place-central-budget-food-window-308da5625d3e-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/place-central-budget-food-window-308da5625d3e-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/place-central-budget-food-window-308da5625d3e-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/place-central-budget-food-window-308da5625d3e-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "place-north",
+      "slot": "place-north-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-day-700.webp",
+          "width": 700,
+          "height": 525,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-day-1200.webp",
+          "width": 1200,
+          "height": 900,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            900
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "place-central",
+      "slot": "place-central-sunny-beach",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/hero-desktop-960.webp",
+          "width": 960,
+          "height": 540,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/hero-desktop-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1672,
+            941
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "place-nessebar",
+      "slot": "place-old-nessebar",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-nessebar-700.webp",
+          "width": 700,
+          "height": 300,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-nessebar-1500.webp",
+          "width": 1500,
+          "height": 643,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1500,
+            643
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "place-pier",
+      "slot": "place-nessebar-old-town-pier",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/place-nessebar-old-town-pier-0f831a64dce8-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/place-nessebar-old-town-pier-0f831a64dce8-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/place-nessebar-old-town-pier-0f831a64dce8-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "place-marina",
+      "slot": "place-marina-dinevi",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-marina-700.webp",
+          "width": 700,
+          "height": 394,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            700,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-marina-1300.webp",
+          "width": 1300,
+          "height": 732,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1300,
+            732
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "place-elenite",
+      "slot": "place-elenite-bay",
+      "mapping": "documented legacy",
+      "variants": [
+        {
+          "file": "src/assets/optimized/coast-elenite-640.webp",
+          "width": 640,
+          "height": 480,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            "not recorded"
+          ]
+        },
+        {
+          "file": "src/assets/optimized/coast-elenite-1200.webp",
+          "width": 1200,
+          "height": 607,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1200,
+            607
+          ]
+        }
+      ],
+      "original": "unrecorded",
+      "rights": "legacy: inspect credits separately"
+    },
+    {
+      "record": "night-clubs",
+      "slot": "evening-night-clubs",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/evening-night-clubs-f648955f9ed8-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-night-clubs-f648955f9ed8-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-night-clubs-f648955f9ed8-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-night-clubs-f648955f9ed8-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "night-late-food",
+      "slot": "evening-late-night-food",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/evening-late-night-food-c4cc0bd44067-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-late-night-food-c4cc0bd44067-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-late-night-food-c4cc0bd44067-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-late-night-food-c4cc0bd44067-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "night-cocktails",
+      "slot": "evening-chill-cocktail-bars",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/evening-chill-cocktail-bars-333b115a0344-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-chill-cocktail-bars-333b115a0344-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-chill-cocktail-bars-333b115a0344-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-chill-cocktail-bars-333b115a0344-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "night-live-music",
+      "slot": "evening-live-music",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/evening-live-music-f67f0a122ae9-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-live-music-f67f0a122ae9-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-live-music-f67f0a122ae9-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/evening-live-music-f67f0a122ae9-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    }
+  ],
+  "venues": [
+    {
+      "record": "Palm Beach Bar & Grill",
+      "slot": "venue-palm-beach-bar-grill",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-palm-beach-bar-grill-f7fd90dc7575-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "Beach Bar KIMBO",
+      "slot": "venue-beach-bar-kimbo",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-beach-bar-kimbo-7e5110b630f3-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-beach-bar-kimbo-7e5110b630f3-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-beach-bar-kimbo-7e5110b630f3-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-beach-bar-kimbo-7e5110b630f3-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "Sale Marino",
+      "slot": "venue-sale-marino",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-sale-marino-d8f708d63ebe-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "Vega",
+      "slot": "venue-vega",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-vega-29e50574b462-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "Dionis",
+      "slot": "venue-dionis",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-dionis-e188b896357b-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-dionis-e188b896357b-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "NOTI Piano Bar",
+      "slot": "venue-noti-piano-bar",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-noti-piano-bar-7efca51f217b-588.webp",
+          "width": 588,
+          "height": 392,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            588,
+            392
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "Soul Beach",
+      "slot": "venue-soul-beach",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-soul-beach-65d2fb0b6a7d-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "The Funny Pub",
+      "slot": "venue-the-funny-pub",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-the-funny-pub-5783b6758879-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-the-funny-pub-5783b6758879-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-the-funny-pub-5783b6758879-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1280,
+            853
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-the-funny-pub-5783b6758879-1600.webp",
+          "width": 1600,
+          "height": 1067,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            1600,
+            1067
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    },
+    {
+      "record": "Bedroom Beach Club",
+      "slot": "venue-bedroom-beach-club",
+      "mapping": "published manifest",
+      "variants": [
+        {
+          "file": "src/assets/photos/venue-bedroom-beach-club-a284a084f252-640.webp",
+          "width": 640,
+          "height": 427,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            640,
+            427
+          ]
+        },
+        {
+          "file": "src/assets/photos/venue-bedroom-beach-club-a284a084f252-960.webp",
+          "width": 960,
+          "height": 640,
+          "format": "webp",
+          "ok": true,
+          "declared": [
+            960,
+            640
+          ]
+        }
+      ],
+      "original": "hash matches recorded original",
+      "rights": "partial"
+    }
+  ],
+  "failures": []
+}

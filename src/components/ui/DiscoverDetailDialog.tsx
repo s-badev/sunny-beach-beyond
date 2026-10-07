@@ -2,7 +2,6 @@ import { useAnimate } from 'framer-motion'
 import { ArrowLeft, ArrowRight, X } from 'lucide-react'
 import { useLayoutEffect, useRef, useState, type CSSProperties, type PointerEvent, type RefObject } from 'react'
 import { Link } from 'react-router-dom'
-import { subjectForEntry } from '../../data/discoverMedia'
 import { presentationMedia } from './discoverPresentation'
 import { slotIdForEntry } from '../../data/mediaSlots'
 import { MediaSlot } from './MediaSlot'
@@ -109,7 +108,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
       backdropDown.current = null
       if (reducedMotion) { dialog.close(); restoreFocus(); return }
       if (visibleEntry && !visibleEntry.areaStory) {
-        stopClosing = closeCompactDetail(dialog, trigger.current, () => { if (!cancelled) { dialog.close(); restoreFocus() } })
+        stopClosing = closeCompactDetail(dialog, trigger.current?.closest<HTMLElement>('.discover-result') ?? trigger.current, () => { if (!cancelled) { dialog.close(); restoreFocus() } })
       } else {
         const close = async () => {
           controls.push(animate('.discover-dialog__backdrop', { opacity: 0 }, { duration: .16 }))
@@ -178,8 +177,8 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
           </button>
         </div>
         <div className="discover-dialog__content" style={frame}>
-        {visibleEntry && <figure className="discover-dialog__media">
-          <MediaSlot media={media} subject={subjectForEntry(visibleEntry)} slotId={slotIdForEntry(visibleEntry)} animateLoad={false} sizes={photoSizes} />
+        {visibleEntry && media && <figure className="discover-dialog__media">
+          <MediaSlot media={media} slotId={slotIdForEntry(visibleEntry)} sizes={photoSizes} />
           {media?.credit && <figcaption className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a><span>{text('discover.photoEdited')}</span></figcaption>}
         </figure>}
         <div className="discover-dialog__copy">

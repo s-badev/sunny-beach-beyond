@@ -1,12 +1,12 @@
 import { ArrowRight, Search } from 'lucide-react'
-import { useCallback, useEffect, useLayoutEffect, useRef, type CSSProperties, type KeyboardEvent } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type KeyboardEvent } from 'react'
 import { Link, useLocation, useNavigate, useNavigationType, useSearchParams } from 'react-router-dom'
 import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
-import { subjectForEntry } from '../data/discoverMedia'
+import { discoverHero } from '../data/discoverMedia'
 import { slotIdForEntry } from '../data/mediaSlots'
 import { MediaSlot } from '../components/ui/MediaSlot'
 import { ShorelineRail } from '../components/ui/ShorelineRail'
-import { presentationMedia, southToNorth } from '../components/ui/discoverPresentation'
+import { northToSouth, presentationMedia, shorelineDesktopQuery, southToNorth } from '../components/ui/discoverPresentation'
 import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { useCopy } from '../i18n/useCopy'
 import { AccentText } from '../components/ui/AccentText'
@@ -30,6 +30,13 @@ function discoverViewUrl(view: DiscoverView, query: string) {
   if (query) params.set('q', query)
   return '/discover?' + params
 }
+
+function subscribeToDesktop(update: () => void) {
+  const media = matchMedia(shorelineDesktopQuery)
+  media.addEventListener('change', update)
+  return () => media.removeEventListener('change', update)
+}
+const useDesktopDiscover = () => useSyncExternalStore(subscribeToDesktop, () => matchMedia(shorelineDesktopQuery).matches, () => true)
 
 // Places are compared within their area: consecutive records of one area form a group, in record order.
 function placeGroups(entries: DiscoverEntry[]) {
@@ -62,6 +69,7 @@ export function DiscoverPage() {
   const resultsScope = useRef<HTMLDivElement | null>(null)
   const resultAnimations = useRef(new Map<HTMLElement, Animation>())
   const reducedMotion = useMotionPreference()
+  const desktop = useDesktopDiscover()
   const [searchParams, setSearchParams] = useSearchParams()
   const navigate = useNavigate()
   const navigationType = useNavigationType()
@@ -75,9 +83,14 @@ export function DiscoverPage() {
   const view = readDiscoverView(searchParams.get('view'))
   const area = readAreaId(searchParams.get('area'))
   const query = searchParams.get('q')?.trim() ?? ''
+  const [searchState, setSearchState] = useState({ external: query, draft: query })
+  // URL navigation can change q while the search input remains mounted. Adjust only when that
+  // external value changes; typing itself never changes history until the form is submitted.
+  if (searchState.external !== query) setSearchState({ external: query, draft: query })
+  const searchDraft = searchState.external === query ? searchState.draft : query
   const layout: Layout = query ? 'search' : view
   const filtered = query ? searchGuideEntries(query) : discoverEntries.filter(entry => entry.view === view && (area === 'all' || entry.areaId === area))
-  const results = layout === 'beaches' ? southToNorth(filtered) : filtered
+  const results = layout === 'beaches' ? (desktop ? northToSouth(filtered) : southToNorth(filtered)) : filtered
   const activeEntry = results.find(entry => entry.id === searchParams.get('detail')) ?? null
   const resultsKey = `${view}|${area}|${query}|${results.map(entry => entry.id).join(',')}`
   const previousResultsKey = useRef(resultsKey)
@@ -104,7 +117,7 @@ export function DiscoverPage() {
     const rail = resultsScope.current.querySelector<HTMLElement>('.shoreline-rail')
     if (!fresh || !rail) return
     preludeFor.current = resultsKey
-    const stop = playShorelinePrelude(rail, [...resultsScope.current.querySelectorAll<HTMLElement>('.discover-result')], !matchMedia('(min-width: 1024px)').matches)
+    const stop = playShorelinePrelude(rail, [...resultsScope.current.querySelectorAll<HTMLElement>('.discover-result')], !matchMedia(shorelineDesktopQuery).matches)
     return () => { stop(); preludeFor.current = null }
     // Only a change of layout (or of the motion preference, which cancels) restarts this decision.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -153,7 +166,8 @@ export function DiscoverPage() {
     if (!activeEntry) cancelResultAnimations()
   }, [activeEntry, cancelResultAnimations])
 
-  const countForView = (choice: DiscoverView) => discoverEntries.filter(entry => entry.view === choice).length
+  const searchResults = query ? searchGuideEntries(query) : null
+  const countForView = (choice: DiscoverView) => (searchResults ?? discoverEntries).filter(entry => entry.view === choice).length
   const countForArea = (choice: AreaId | 'all') => discoverEntries.filter(entry => entry.view === view && (choice === 'all' || entry.areaId === choice)).length
   const countLabel = (count: number) => count + ' ' + text(count === 1 ? 'discover.result' : 'discover.results')
 
@@ -201,6 +215,20 @@ export function DiscoverPage() {
     }
   }
 
+  function openDetails(entry: DiscoverEntry, trigger: HTMLElement, photoSource: HTMLElement = trigger) {
+    triggerRef.current = trigger
+    const card = trigger.closest<HTMLElement>('.discover-result') ?? trigger
+    const openingAnimation = resultAnimations.current.get(card)
+    openingAnimation?.pause()
+    cancelResultAnimations(card)
+    photoOriginRef.current = entry.areaStory ? captureAreaPhoto(photoSource) : captureCompactPhoto(photoSource)
+    if (!photoOriginRef.current && openingAnimation) cancelResultAnimations()
+    pushedDetail.current = entry.id
+    const next = new URLSearchParams(searchParams)
+    next.set('detail', entry.id)
+    setSearchParams(next, { state: markDialogEntry(planOrigin().from, entry.id) })
+  }
+
   // View controls: links in one row; arrows, Home and End move focus between them.
   function onViewKey(event: KeyboardEvent<HTMLElement>) {
     const links = [...event.currentTarget.querySelectorAll<HTMLAnchorElement>('a')]
@@ -211,35 +239,50 @@ export function DiscoverPage() {
     links[(next + links.length) % links.length].focus()
   }
 
-  // One result, one anatomy everywhere: photograph (or its placeholder at the same frame), then a small
-  // spaced label, serif title, short description and the gold "Details →", on a plain field.
+  // A real heading contains the sole detail trigger; its card supplies the photograph for photo travel.
   function renderResult(entry: DiscoverEntry, headingLevel: 2 | 3, showLabel: boolean) {
     const title = entryTitle(entry, language)
     const media = presentationMedia(entry)
+    const Heading = headingLevel === 2 ? 'h2' : 'h3'
+    const summaryId = 'guide-summary-' + entry.id
     const frame = media ? { '--ratio': `${media.width} / ${media.height}` } as CSSProperties : undefined
-    return <button type="button" id={'guide-trigger-' + entry.id} className="discover-result" style={frame}
-      aria-label={text('discover.details') + ': ' + title} aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
-      onClick={event => {
-        triggerRef.current = event.currentTarget
-        const openingAnimation = resultAnimations.current.get(event.currentTarget)
-        openingAnimation?.pause()
-        cancelResultAnimations(event.currentTarget)
-        photoOriginRef.current = entry.areaStory ? captureAreaPhoto(event.currentTarget) : captureCompactPhoto(event.currentTarget)
-        if (!photoOriginRef.current && openingAnimation) cancelResultAnimations()
-        pushedDetail.current = entry.id
-        const next = new URLSearchParams(searchParams)
-        next.set('detail', entry.id)
-        setSearchParams(next, { state: markDialogEntry(planOrigin().from, entry.id) })
-      }}>
-      <span className="discover-result__media"><MediaSlot media={media} subject={subjectForEntry(entry)} slotId={slotIdForEntry(entry)}
-        animateLoad={!entry.areaStory} sizes={photoSizes[layout]} /></span>
-      <span className="discover-result__body">
+    return <article className={'discover-result' + (media ? '' : ' discover-result--text-only')} style={frame}>
+      {media && <span className="discover-result__media"><MediaSlot media={media} slotId={slotIdForEntry(entry)}
+        sizes={photoSizes[layout]} /></span>}
+      <div className="discover-result__body">
         {showLabel && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}
-        <span className="discover-result__title" role="heading" aria-level={headingLevel}>{title}</span>
-        <span className="discover-result__summary">{localize(entry.summary, language)}</span>
-        <span className="discover-result__action">{text('discover.details')} <ArrowRight size={18} aria-hidden="true" /></span>
-      </span>
-    </button>
+        <Heading className="discover-result__title"><button type="button" id={'guide-trigger-' + entry.id} className="discover-result__trigger"
+          aria-label={text('discover.details') + ': ' + title} aria-describedby={summaryId}
+          aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
+          onClick={event => openDetails(entry, event.currentTarget, event.currentTarget.closest<HTMLElement>('.discover-result') ?? event.currentTarget)}>{title}</button></Heading>
+        <span id={summaryId} className="discover-result__summary">{localize(entry.summary, language)}</span>
+        <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+      </div>
+    </article>
+  }
+
+  function renderBeachResult(entry: DiscoverEntry) {
+    const title = entryTitle(entry, language)
+    const media = presentationMedia(entry)
+    const summaryId = 'guide-summary-' + entry.id
+    const frame = media ? { '--ratio': `${media.width} / ${media.height}` } as CSSProperties : undefined
+    return <article className={'discover-result discover-beach-result' + (media ? '' : ' discover-result--text-only')} style={frame}>
+      {media && <span className="discover-result__media"><MediaSlot media={media} slotId={slotIdForEntry(entry)}
+        sizes={photoSizes.beaches} /></span>}
+      <div className="discover-result__body">
+        <h2 className="discover-result__title">
+          <button type="button" id={'guide-trigger-' + entry.id} className="discover-result__trigger"
+            aria-label={text('discover.details') + ': ' + title} aria-describedby={summaryId}
+            aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
+            onClick={event => openDetails(entry, event.currentTarget, event.currentTarget.closest<HTMLElement>('.discover-result') ?? event.currentTarget)}>
+            {title}
+          </button>
+        </h2>
+        <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.beaches')}</span>
+        <span id={summaryId} className="discover-result__summary">{localize(entry.summary, language)}</span>
+        <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+      </div>
+    </article>
   }
 
   const labelled = area === 'all' || !!query
@@ -249,6 +292,12 @@ export function DiscoverPage() {
   return (
     <div className="guide-page guide-page--discover" data-layout={layout} data-page-path="/discover" data-no-translate>
       <header className="discover-intro">
+        <div className="discover-intro__media">
+          <img src={discoverHero.small} srcSet={`${discoverHero.small} ${discoverHero.smallWidth}w, ${discoverHero.large} ${discoverHero.width}w`}
+            sizes="(min-width: 1024px) min(58vw, 836px), 100vw" width={discoverHero.width} height={discoverHero.height}
+            alt={text('hero.imageAlt')} loading="eager" fetchPriority="high" />
+        </div>
+        <div className="discover-intro__shade" aria-hidden="true" />
         <div className="coast-container discover-intro__grid">
           <div className="discover-intro__text">
             <p className="discover-intro__eyebrow">{text('discover.eyebrow')}</p>
@@ -262,7 +311,8 @@ export function DiscoverPage() {
             }}>
               <label className="discover-sr-only" htmlFor="guide-search-input">{text('discover.searchLabel')}</label>
               <Search size={18} aria-hidden="true" />
-              <input id="guide-search-input" key={query} name="q" type="search" defaultValue={query} placeholder={text('discover.searchHint')} autoComplete="off" />
+              <input id="guide-search-input" name="q" type="search" value={searchDraft} onChange={event => setSearchState({ external: query, draft: event.currentTarget.value })}
+                placeholder={text('discover.searchHint')} autoComplete="off" />
               <button type="submit" aria-label={text('discover.searchButton')}><ArrowRight size={20} aria-hidden="true" /></button>
             </form>
             <div className="discover-examples">
@@ -278,13 +328,14 @@ export function DiscoverPage() {
           }}>{text('discover.toPlan')} <ArrowRight size={17} aria-hidden="true" /></Link></div>
           <nav className="discover-views" aria-label={text('discover.viewLabel')} onKeyDown={onViewKey}>
             {discoverViews.map(choice => <Link key={choice} className="discover-view" data-view={choice} to={discoverViewUrl(choice, query)} state={{ discoverViewEntry: true }}
-              aria-current={view === choice ? 'page' : undefined}>
+              aria-current={!query && view === choice ? 'page' : undefined}>
               <span className="discover-view__name">{text(`discover.${choice}`)}</span><small>{countForView(choice)}<span className="discover-sr-only"> {text(countForView(choice) === 1 ? 'discover.result' : 'discover.results')}</span></small>
             </Link>)}
           </nav>
           {view !== 'areas' && <nav className="discover-areas" aria-label={text('discover.areaLabel')}>
             {(['all', ...areaIds] as const).map(choice => <Link key={choice} replace to={discoverUrl(view, choice)} aria-current={!query && area === choice ? 'page' : undefined}>
-              {choice === 'all' ? text('discover.allAreas') : text(`area.${choice}`)}
+              <span>{choice === 'all' ? text('discover.allAreas') : text(`area.${choice}`)}</span>
+              <small aria-hidden="true">{countForArea(choice)}</small>
             </Link>)}
           </nav>}
           {query && <div className="discover-search-state"><p>{text('discover.searchResults')} <strong>{query}</strong></p><button type="button" onClick={() => setQuery('')}>{text('discover.clearSearch')}</button></div>}
@@ -306,7 +357,8 @@ export function DiscoverPage() {
             {layout === 'areas' && list(results, 2, false)}
             {layout === 'beaches' && <div className="shoreline">
               <ShorelineRail entries={results.map(entry => ({ id: entry.id, title: entryTitle(entry, language) }))} />
-              {list(results, 2, labelled)}
+              <ul className="discover-list discover-beach-list" role="list">{results.map(entry =>
+                <li key={entry.id} className={entry.id === 'beach-central' ? 'discover-beach-item--navy' : undefined}>{renderBeachResult(entry)}</li>)}</ul>
             </div>}
             {layout === 'places' && placeGroups(results).map(group => <section key={group.areaId} className="discover-place-group" aria-labelledby={'place-group-' + group.areaId}>
               <h2 id={'place-group-' + group.areaId}>{text(`area.${group.areaId}`)}</h2>

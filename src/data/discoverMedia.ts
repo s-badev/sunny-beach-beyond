@@ -50,7 +50,7 @@ export const beachMedia: Record<string, DiscoverMedia> = {
 
 export function mediaForEntry(entry: DiscoverEntry): DiscoverMedia | null {
   const published = mediaManifest[slotIdForEntry(entry)]
-  if (published) {
+  if (published && published.variants.length > 0 && published.kind !== 'ai-generated' && published.provenance?.aiOriginDeclaration !== 'found') {
     const first = published.variants[0]
     const last = published.variants[published.variants.length - 1]
     return { small: first.src, large: last.src, smallWidth: first.width, width: last.width, height: last.height,
@@ -65,12 +65,4 @@ export function mediaForEntry(entry: DiscoverEntry): DiscoverMedia | null {
   if (entry.id === 'place-marina') return regional(areaMedia['sveti-vlas'], false)
   if (entry.id === 'place-elenite') return regional(areaMedia.elenite, false)
   return null
-}
-
-export function subjectForEntry(entry: DiscoverEntry): 'beach' | 'place' | 'food' | 'night' | 'bar' {
-  if (entry.id.includes('food')) return 'food'
-  if (entry.id.includes('cocktail')) return 'bar'
-  if (entry.view === 'night') return 'night'
-  if (entry.view === 'beaches' || entry.id === 'place-north' || entry.id === 'place-central') return 'beach'
-  return 'place'
 }

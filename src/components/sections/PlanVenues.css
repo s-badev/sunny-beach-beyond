@@ -17,11 +17,8 @@
 .guide-venues[data-rhythm="night"] .venue-card { background: color-mix(in srgb, var(--navy-800) 72%, var(--navy-950)); }
 .venue-card:focus-within { transform: translateY(-4px); box-shadow: 0 18px 36px color-mix(in srgb, var(--navy-950) 60%, transparent); }
 .venue-card__media { flex: none; overflow: hidden; }
+.venue-card__media:has(.media-slot[data-unavailable="true"]) { display: none; }
 .venue-card .media-slot { aspect-ratio: 16 / 10; background: var(--navy-950); }
-.venue-card .media-slot__placeholder { color: var(--gold-500); background: color-mix(in srgb, var(--navy-800) 55%, var(--navy-950)); }
-.venue-card .media-slot__placeholder::before { opacity: .16; background: repeating-radial-gradient(ellipse at 28% 76%, transparent 0 24px, var(--gold-500) 25px 26px, transparent 27px 49px); }
-/* 26 + 2 × 13 padding + 2 × 2 ring = 56px medallion. */
-.venue-card .media-slot__placeholder > svg { box-sizing: content-box; width: 26px; height: 26px; border: 2px solid var(--gold-500); border-radius: 50%; padding: 13px; background: var(--navy-800); }
 .venue-card__body { display: flex; min-width: 0; flex: 1; flex-direction: column; align-items: flex-start; padding: 22px 22px 24px; }
 .venue-card__type { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 12px; border: 1px solid color-mix(in srgb, var(--gold-500) 55%, transparent); border-radius: 999px; padding: 4px 10px; background: var(--navy-950); color: var(--gold-500); font-size: .75rem; font-weight: 600; letter-spacing: .04em; line-height: 1.4; }
 .venue-card__type svg { flex: none; }
@@ -46,6 +43,7 @@
 /* A lone card, or the tablet orphan of three, becomes one full-width horizontal row. */
 @media (min-width: 768px) {
   .guide-venues__list[data-count="1"] .venue-card { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .guide-venues__list[data-count="1"] .venue-card:is([data-has-image="false"], :has(.media-slot[data-unavailable="true"])) { display: flex; }
   .guide-venues__list[data-count="1"] .media-slot { height: 100%; min-height: 240px; aspect-ratio: auto; }
   .guide-venues__list[data-count="1"] .venue-card__body { justify-content: center; padding: 28px; }
   .guide-venues__list[data-count="1"] .venue-card__actions { margin-top: 0; }
@@ -53,6 +51,7 @@
 @media (min-width: 768px) and (max-width: 1023px) {
   .guide-venues__list[data-count="3"] > :last-child { grid-column: 1 / -1; }
   .guide-venues__list[data-count="3"] > :last-child .venue-card { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
+  .guide-venues__list[data-count="3"] > :last-child .venue-card:is([data-has-image="false"], :has(.media-slot[data-unavailable="true"])) { display: flex; }
   .guide-venues__list[data-count="3"] > :last-child .media-slot { height: 100%; min-height: 220px; aspect-ratio: auto; }
   .guide-venues__list[data-count="3"] > :last-child .venue-card__body { justify-content: center; padding: 28px; }
   .guide-venues__list[data-count="3"] > :last-child .venue-card__actions { margin-top: 0; }
