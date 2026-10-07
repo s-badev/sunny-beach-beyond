@@ -197,7 +197,7 @@
   .discover-intro__grid { min-height: 430px; align-content: center; padding-block: 48px 42px; }
   .discover-intro h1 { font-size: clamp(4.5rem, 7vw, 5.5rem); }
   .discover-intro__lead { margin-top: 16px; font-size: 1.0625rem; }
-  .discover-intro__search { max-width: calc(58vw - var(--gutter)); margin-top: 14px; }
+  .discover-intro__search { margin-top: 14px; }
   .discover-search input { font-size: .9375rem; }
   .discover-views { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .discover-view { padding: 20px 24px 19px; }
@@ -234,7 +234,7 @@
   .discover-intro__text { max-width: 700px; }
   .discover-intro h1 { font-size: clamp(4.5rem, 6.1vw, 5.5rem); line-height: .9; }
   .discover-intro__lead { max-width: 43ch; }
-  .discover-intro__search { max-width: 560px; margin-top: 24px; }
+  .discover-intro__search { max-width: clamp(23rem, calc(47vw - 7rem), 35rem); margin-top: 24px; }
   .discover-switch { padding-top: 18px; }
   .discover-view__name { font-size: 1.875rem; }
   .discover-body { padding-top: 24px; }
