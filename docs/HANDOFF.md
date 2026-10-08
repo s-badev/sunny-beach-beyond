@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-08)
 
+## Discover Areas photographic rhythm — 2026-10-08
+
+- Replaced the four natural-height area images with one `19:10` frame and one spacing/grid pattern. Area-scoped object positions retain Sunny Beach's main beach, the Nessebar peninsula and causeway, the Sveti Vlas marina and Elenite's wooded coast. The first row no longer receives exceptional spacing; content, media, details and motion are unchanged.
+- DPR 2 production measurements in BG/EN are identical per row: `350×184.20` at 390 px and `560×294.73` at 768/1440/1920 px. Cover-aware `sizes` selects the existing large variants; effective source density is 1.65–1.86 at 390 px and 1.03–1.16 at the larger widths. No photograph is stretched or enlarged beyond one source pixel per physical pixel.
+- Focused Chrome checks passed 42/42: all four desktop photo travels start at the new `560×294.73` frame and clean up on close, mobile retains the mask fallback, Escape returns a visible 3 px focus ring, reduced motion opens complete, minimum row-text contrast is 13.94:1 and all requested widths have zero horizontal overflow. The 1440 and 390 sequences were visually inspected. Physical devices, other engines and screen-reader speech remain unmeasured. No push or deployment.
+
 ## Discover full-bleed introduction — 2026-10-08
 
 - Replaced the desktop split-photo presentation with the existing coastal panorama covering the complete Discover introduction. A continuous token-based navy scrim and a masked 2 px blur are concentrated behind the existing copy; there is no panel edge, new media, copy, route, motion or category/result change. Mobile uses its own lower coastal crop while the header remains solid navy.

@@ -52,7 +52,7 @@ function placeGroups(entries: DiscoverEntry[]) {
 type Layout = DiscoverView | 'search'
 // Image frames per view (docs/design/GRAMMAR.md §2), each within what its photographs can bear.
 const photoSizes: Record<Layout, string> = {
-  areas: '(min-width: 768px) 560px, calc(100vw - 40px)',
+  areas: '(min-width: 768px) 690px, 123vw',
   // 480 x 320 frames crop wide sources by height; the hint covers the 16:9 hero's 569 px cover width.
   beaches: '(min-width: 768px) 600px, calc(100vw - 40px)',
   places: '(min-width: 1200px) 400px, (min-width: 768px) 38vw, calc(100vw - 40px)',
@@ -247,7 +247,7 @@ export function DiscoverPage() {
     const Heading = headingLevel === 2 ? 'h2' : 'h3'
     const summaryId = 'guide-summary-' + entry.id
     const frame = media ? { '--ratio': `${media.width} / ${media.height}` } as CSSProperties : undefined
-    return <article className={'discover-result' + (media ? '' : ' discover-result--text-only')} style={frame}>
+    return <article className={'discover-result' + (media ? '' : ' discover-result--text-only')} style={frame} data-area={entry.view === 'areas' ? entry.areaId : undefined}>
       {media && <span className="discover-result__media"><MediaSlot media={media} slotId={slotIdForEntry(entry)}
         sizes={photoSizes[layout]} /></span>}
       <div className="discover-result__body">

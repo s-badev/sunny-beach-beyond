@@ -100,11 +100,14 @@
 /* Illustrative-photo label: a small navy chip on the photograph; text never sits on the image otherwise. */
 .discover-results .media-slot__kind { top: 10px; left: 10px; padding: 4px 8px; background: var(--navy-950); color: var(--cream-50); font-size: .75rem; line-height: 1.4; }
 
-/* ---------- Areas: four equal rows; each photograph at its own proportions ---------- */
+/* ---------- Areas: four equal rows with one landscape frame ---------- */
 .discover-results[data-view="areas"] .discover-list > li + li { border-top: 1px solid var(--field-rule); }
-.discover-results[data-view="areas"] .discover-result { gap: 18px; padding-block: 24px 28px; }
-.discover-results[data-view="areas"] .discover-list > li:first-child .discover-result { padding-top: 4px; }
-.discover-results[data-view="areas"] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+.discover-results[data-view="areas"] .discover-result { gap: 20px; padding-block: 28px; }
+.discover-results[data-view="areas"] .media-slot { aspect-ratio: 19 / 10; }
+.discover-results[data-view="areas"] .discover-result[data-area="sunny-beach"] img { object-position: 50% 58%; }
+.discover-results[data-view="areas"] .discover-result[data-area="nessebar"] img { object-position: 50% 50%; }
+.discover-results[data-view="areas"] .discover-result[data-area="sveti-vlas"] img { object-position: 50% 55%; }
+.discover-results[data-view="areas"] .discover-result[data-area="elenite"] img { object-position: 42% 50%; }
 .discover-results[data-view="areas"] .discover-result__title { font-size: clamp(2.1rem, 8.5vw, 2.5rem); }
 .discover-results[data-view="areas"] .discover-result__summary { max-width: 38ch; font-size: 1rem; }
 
@@ -263,7 +266,6 @@
   .discover-place-group { grid-template-columns: 220px minmax(0, 1fr); gap: 50px; }
 
   .discover-results[data-view="areas"] .discover-result { grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 64px; align-items: center; padding-block: 40px; }
-  .discover-results[data-view="areas"] .discover-list > li:first-child .discover-result { padding-top: 8px; }
   .discover-results[data-view="areas"] .discover-result__title { font-size: 2.75rem; }
 
   /* Night: up to four equal columns; fewer results take fewer, narrower columns (no empty column). */
