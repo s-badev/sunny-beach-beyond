@@ -169,11 +169,20 @@
 .discover-results:is([data-view="places"], [data-view="search"]) .media-slot { aspect-ratio: 4 / 3; overflow: visible; }
 .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__title { font-size: 1.45rem; }
 .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__summary { margin-top: 6px; font-size: .875rem; }
-.discover-results[data-view="places"] .discover-result { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-block: 24px; }
-.discover-results[data-view="places"] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+.discover-results[data-view="places"] .discover-result { grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 28px; }
+.discover-results[data-view="places"] .discover-result__media { width: 100%; }
+.discover-results[data-view="places"] .media-slot { aspect-ratio: 3 / 2; overflow: hidden; }
+.discover-results[data-view="places"] .discover-result__body { width: 100%; }
 .discover-results[data-view="places"] .discover-result__title { font-size: clamp(2rem, 7vw, 2.25rem); }
 .discover-results[data-view="places"] .discover-result__trigger { min-height: 44px; }
 .discover-results[data-view="places"] .discover-result__summary { font-size: 1rem; line-height: 1.6; }
+.discover-results[data-view="places"] [data-place="place-simple-food"] img { object-position: 50% 52%; }
+.discover-results[data-view="places"] [data-place="place-north"] img { object-position: 50% 56%; }
+.discover-results[data-view="places"] [data-place="place-central"] img { object-position: 50% 55%; }
+.discover-results[data-view="places"] [data-place="place-nessebar"] img { object-position: 52% 50%; }
+.discover-results[data-view="places"] [data-place="place-pier"] img { object-position: 50% 55%; }
+.discover-results[data-view="places"] [data-place="place-marina"] img { object-position: 46% 50%; }
+.discover-results[data-view="places"] [data-place="place-elenite"] img { object-position: 42% 50%; }
 .discover-results[data-view="search"] { border-top: 1px solid var(--field-rule); }
 
 /* ---------- Night: an equal set on navy at a modest scale; a native strip on mobile ---------- */
@@ -229,8 +238,8 @@
   .discover-results:is([data-view="places"], [data-view="search"]) .media-slot { aspect-ratio: 3 / 2; overflow: hidden; }
   .discover-results:is([data-view="places"], [data-view="search"]) .discover-result__title { font-size: 1.7rem; }
   .discover-place-group { display: block; }
-  .discover-results[data-view="places"] .discover-result { grid-template-columns: minmax(0, min(38vw, 400px)) minmax(0, 1fr); align-items: center; gap: 32px; padding-block: 28px; }
-  .discover-results[data-view="places"] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
+  .discover-results[data-view="places"] .discover-result { grid-template-columns: minmax(0, min(38vw, 400px)) minmax(0, 1fr); align-items: center; gap: 32px; padding-block: 32px; }
+
   .discover-results[data-view="places"] .discover-result__title { font-size: clamp(2.25rem, 2.8vw, 2.75rem); line-height: 1.04; }
   .discover-results[data-view="places"] .discover-result__summary { margin-top: 12px; font-size: 1.0625rem; }
 

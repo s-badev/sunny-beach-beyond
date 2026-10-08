@@ -59,6 +59,12 @@ const photoSizes: Record<Layout, string> = {
   night: '(min-width: 1024px) 276px, 78vw',
   search: '(min-width: 768px) 360px, 240px',
 }
+const placeFrameRatio = 3 / 2
+function placePhotoSizes(media: { width: number; height: number }) {
+  const coverFactor = Math.max(1, media.width / media.height / placeFrameRatio)
+  return '(min-width: 1200px) ' + Math.ceil(400 * coverFactor) + 'px, (min-width: 768px) ' +
+    (38 * coverFactor).toFixed(2) + 'vw, calc(' + (100 * coverFactor).toFixed(2) + 'vw - ' + (40 * coverFactor).toFixed(1) + 'px)'
+}
 
 // The Beaches prelude plays on a fresh entry: the first Discover render of a document load that is not a
 // Back/Forward restoration, an in-app push into Discover, or a view-control choice. Never on POP or filters.
@@ -247,9 +253,10 @@ export function DiscoverPage() {
     const Heading = headingLevel === 2 ? 'h2' : 'h3'
     const summaryId = 'guide-summary-' + entry.id
     const frame = media ? { '--ratio': `${media.width} / ${media.height}` } as CSSProperties : undefined
-    return <article className={'discover-result' + (media ? '' : ' discover-result--text-only')} style={frame} data-area={entry.view === 'areas' ? entry.areaId : undefined}>
+    return <article className={'discover-result' + (media ? '' : ' discover-result--text-only')} style={frame}
+      data-area={entry.view === 'areas' ? entry.areaId : undefined} data-place={entry.view === 'places' ? entry.id : undefined}>
       {media && <span className="discover-result__media"><MediaSlot media={media} slotId={slotIdForEntry(entry)}
-        sizes={photoSizes[layout]} /></span>}
+        sizes={layout === 'places' ? placePhotoSizes(media) : photoSizes[layout]} /></span>}
       <div className="discover-result__body">
         {showLabel && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}
         <Heading className="discover-result__title"><button type="button" id={'guide-trigger-' + entry.id} className="discover-result__trigger"

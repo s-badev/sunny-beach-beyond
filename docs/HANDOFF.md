@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-08)
 
+## Discover Places photographic rhythm — 2026-10-08
+
+- Unified all seven Places peers on one substantial `3:2` image frame and one row grid: `350×233.33` at 390 px, `291.83×194.55` at 768 px and `400×266.66` at 1440/1920 px in both BG and EN. The former frames ranged from `150.03` to `262.5` px high at the same width. Record-specific crops retain the Old Nessebar peninsula and causeway, Marina Dinevi, the Sunny Beach coast and the Elenite wooded coast; the two existing illustrative-photo labels remain visible.
+- Cover-aware responsive `sizes` select existing variants according to each source crop. Measured effective density at DPR 2 is `1.00–2.42` source px per physical px: North Beach at 390 px is exactly `1.00`, and Marina Dinevi at 768 px is the narrowest margin at `1.01`. No asset, content, detail layout, route or motion helper changed.
+- Chrome production-preview checks passed 51/51: BG/EN layouts at 390/768/1440/1920, strict zero overflow, all seven pointer-open/photo-travel/Escape/focus-return flows, direct detail fallback, keyboard opening and visible focus, Back/Forward, area filtering, search, reduced motion and preserved group/illustrative-label semantics. Full BG/EN desktop and mobile sequences were visually inspected. Build, lint and diff checks passed. Physical devices, other engines, screen-reader speech and perceived motion smoothness remain unmeasured. No push or deployment.
+
 ## Discover Beaches photographic journey — 2026-10-08
 
 - Unified all six Beaches rows on one `16:9` photographic frame and one image/text grid. The isolated navy Central Sunny Beach band is removed; separators, cream field and the existing shoreline rail now form one continuous north/south journey. KUBE's useful principle is applied as shared scale for equal records; ERA's useful principle appears as a large scene beside a quiet, readable type field. Content, ordering, media, routes, dialog behaviour and motion helpers are unchanged.
