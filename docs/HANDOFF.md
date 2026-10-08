@@ -1,4 +1,10 @@
-# Handoff — redesign-phase3 (updated 2026-10-07)
+# Handoff — redesign-phase3 (updated 2026-10-08)
+
+## Discover full-bleed introduction — 2026-10-08
+
+- Replaced the desktop split-photo presentation with the existing coastal panorama covering the complete Discover introduction. A continuous token-based navy scrim and a masked 2 px blur are concentrated behind the existing copy; there is no panel edge, new media, copy, route, motion or category/result change. Mobile uses its own lower coastal crop while the header remains solid navy.
+- The responsive source hint now accounts for the mobile cover crop. At DPR 2 the 1672×941 variant provides about 1.28 source pixels per physical pixel at 390 px and 0.98 at 768 px, but only 0.59 at 1440 px and 0.44 at 1920 px. The wide presentation is therefore visibly source-limited; CSS does not improve its resolution.
+- Production Chrome checks passed 129/129 for BG/EN at 390/768/1440/1920 and 18/18 at 820–1366 px: full coverage, strict overflow, section boundary, ≥44 px target, keyboard focus, search/example URL behaviour, reduced motion and real-pixel contrast (minimum 4.52:1). Homepage comparisons at 390/1440 confirm the shared full-bleed photograph, serif/gold hierarchy and localized scrim; Discover remains intentionally shorter and denser, and its landscape source gives mobile a flatter crop than the homepage portrait source. Physical devices, other engines and screen-reader speech remain unmeasured. No push or deployment.
 
 ## Discover category navigation band — 2026-10-07
 

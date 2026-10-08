@@ -295,7 +295,7 @@ export function DiscoverPage() {
       <header className="discover-intro">
         <div className="discover-intro__media">
           <img src={discoverHero.small} srcSet={`${discoverHero.small} ${discoverHero.smallWidth}w, ${discoverHero.large} ${discoverHero.width}w`}
-            sizes="(min-width: 1024px) min(58vw, 836px), 100vw" width={discoverHero.width} height={discoverHero.height}
+            sizes="(max-width: 767px) 170vw, 100vw" width={discoverHero.width} height={discoverHero.height}
             alt={text('hero.imageAlt')} loading="eager" fetchPriority="high" />
         </div>
         <div className="discover-intro__shade" aria-hidden="true" />
