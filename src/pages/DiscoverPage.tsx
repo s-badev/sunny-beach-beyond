@@ -53,8 +53,8 @@ type Layout = DiscoverView | 'search'
 // Image frames per view (docs/design/GRAMMAR.md §2), each within what its photographs can bear.
 const photoSizes: Record<Layout, string> = {
   areas: '(min-width: 768px) 690px, 123vw',
-  // 480 x 320 frames crop wide sources by height; the hint covers the 16:9 hero's 569 px cover width.
-  beaches: '(min-width: 768px) 600px, calc(100vw - 40px)',
+  // One 16:9 editorial frame; the hint includes the shallow Elenite source's cover crop.
+  beaches: '(min-width: 1024px) 600px, (min-width: 768px) 520px, calc(100vw - 40px)',
   places: '(min-width: 1200px) 400px, (min-width: 768px) 38vw, calc(100vw - 40px)',
   night: '(min-width: 1024px) 276px, 78vw',
   search: '(min-width: 768px) 360px, 240px',
@@ -267,7 +267,7 @@ export function DiscoverPage() {
     const media = presentationMedia(entry)
     const summaryId = 'guide-summary-' + entry.id
     const frame = media ? { '--ratio': `${media.width} / ${media.height}` } as CSSProperties : undefined
-    return <article className={'discover-result discover-beach-result' + (media ? '' : ' discover-result--text-only')} style={frame}>
+    return <article className={'discover-result discover-beach-result' + (media ? '' : ' discover-result--text-only')} style={frame} data-beach={entry.id}>
       {media && <span className="discover-result__media"><MediaSlot media={media} slotId={slotIdForEntry(entry)}
         sizes={photoSizes.beaches} /></span>}
       <div className="discover-result__body">
@@ -360,7 +360,7 @@ export function DiscoverPage() {
             {layout === 'beaches' && <div className="shoreline">
               <ShorelineRail entries={results.map(entry => ({ id: entry.id, title: entryTitle(entry, language) }))} />
               <ul className="discover-list discover-beach-list" role="list">{results.map(entry =>
-                <li key={entry.id} className={entry.id === 'beach-central' ? 'discover-beach-item--navy' : undefined}>{renderBeachResult(entry)}</li>)}</ul>
+                <li key={entry.id}>{renderBeachResult(entry)}</li>)}</ul>
             </div>}
             {layout === 'places' && placeGroups(results).map(group => <section key={group.areaId} className="discover-place-group" aria-labelledby={'place-group-' + group.areaId}>
               <h2 id={'place-group-' + group.areaId}>{text(`area.${group.areaId}`)}</h2>

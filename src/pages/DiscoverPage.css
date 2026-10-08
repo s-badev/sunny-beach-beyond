@@ -111,24 +111,26 @@
 .discover-results[data-view="areas"] .discover-result__title { font-size: clamp(2.1rem, 8.5vw, 2.5rem); }
 .discover-results[data-view="areas"] .discover-result__summary { max-width: 38ch; font-size: 1rem; }
 
-/* ---------- Beaches: one coastal sequence ---------- */
+/* ---------- Beaches: one coastal sequence of equal photographic rows ---------- */
 .shoreline { position: relative; }
-.discover-beach-list > li + li:not(.discover-beach-item--navy) { border-top: 1px solid var(--field-rule); }
-.discover-beach-item--navy { background: var(--navy-950); }
-.discover-results[data-view="beaches"] .discover-result { gap: 14px; padding-block: 8px 28px; }
-.discover-results[data-view="beaches"] .discover-result__media { width: min(100%, 250px); }
-.discover-results[data-view="beaches"] .discover-result__title { margin: 0; font-size: clamp(2rem, 8.2vw, 2.5rem); }
-.discover-results[data-view="beaches"] .discover-result__label { margin: 6px 0 0; }
-.discover-results[data-view="beaches"] .discover-result__summary { max-width: 46ch; font-size: 1rem; line-height: 1.6; }
+.discover-beach-list > li + li { border-top: 1px solid var(--field-rule); }
+.discover-results[data-view="beaches"] .discover-result { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-block: 32px; }
+.discover-results[data-view="beaches"] .discover-result__media { width: 100%; max-width: 100%; }
+.discover-results[data-view="beaches"] .discover-result__body { width: 100%; }
+.discover-results[data-view="beaches"] .discover-result__title { margin: 0; font-size: clamp(2.15rem, 9vw, 2.65rem); line-height: 1; }
+.discover-results[data-view="beaches"] .discover-result__label { order: -1; margin: 0 0 8px; }
+.discover-results[data-view="beaches"] .discover-result__summary { max-width: 46ch; margin-top: 14px; font-size: 1rem; line-height: 1.6; }
+.discover-results[data-view="beaches"] .discover-result__action { margin-top: 4px; }
 .discover-results[data-view="beaches"] .media-slot { aspect-ratio: 16 / 9; }
+.discover-results[data-view="beaches"] .discover-result[data-beach="beach-central"] img { object-position: 50% 55%; }
+.discover-results[data-view="beaches"] .discover-result[data-beach="beach-north"] img { object-position: 50% 58%; }
+.discover-results[data-view="beaches"] .discover-result[data-beach="beach-south"] img { object-position: 48% 56%; }
+.discover-results[data-view="beaches"] .discover-result[data-beach="beach-nessebar"] img { object-position: 48% 50%; }
+.discover-results[data-view="beaches"] .discover-result[data-beach="beach-vlas"] img { object-position: 50% 62%; }
+.discover-results[data-view="beaches"] .discover-result[data-beach="beach-elenite"] img { object-position: 42% 50%; }
 .discover-result__trigger::after { position: absolute; inset: 0; content: ''; }
 .discover-results[data-view="beaches"] .discover-result--text-only { grid-template-columns: minmax(0, 680px); padding-block: 40px; }
 .discover-results[data-view="beaches"] .discover-result--text-only .discover-result__body { padding-left: clamp(20px, 4vw, 56px); border-left: 3px solid var(--gold-700); }
-.discover-beach-item--navy .discover-result { --field-ink: var(--cream-50); --field-accent: var(--gold-500); color: var(--cream-50); }
-.discover-beach-item--navy .discover-result__label, .discover-beach-item--navy .discover-result__summary,
-.discover-beach-item--navy .discover-result__title, .discover-beach-item--navy .discover-result__action { color: var(--cream-50); }
-.discover-beach-item--navy .discover-result__label { color: var(--gold-500); }
-.discover-beach-item--navy .discover-result__action { border-color: var(--gold-500); }
 .shoreline-rail { color: var(--navy-800); }
 .shoreline-rail__end { font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
 .shoreline-rail__track { position: relative; }
@@ -216,7 +218,8 @@
   .discover-areas { gap: 0 20px; }
 
 
-  .discover-results[data-view="beaches"] .discover-result__media { width: auto; max-width: 480px; }
+  .discover-results[data-view="beaches"] .discover-result { grid-template-columns: minmax(0, min(54vw, 460px)) minmax(0, 1fr); align-items: center; gap: 32px; padding-block: 38px; }
+  .discover-results[data-view="beaches"] .discover-result__media { width: 100%; max-width: none; }
   .discover-results[data-view="areas"] .discover-result__media { max-width: 560px; }
   .discover-results[data-view="night"] .discover-list > li { flex-basis: 46%; }
 
@@ -253,11 +256,8 @@
   .shoreline-rail[data-orientation="vertical"] .shoreline-rail__line { left: 0; top: 0; width: 64px; height: 100%; }
   .shoreline-rail[data-orientation="vertical"] .shoreline-rail__dots > li { left: calc(var(--x) * 64px); top: calc(var(--y) * 100%); transform: translate(-22px, -50%); }
   .shoreline-rail[data-orientation="vertical"] .shoreline-rail__marker { width: 64px; height: 100%; transform: translate(calc(var(--x) * 100%), calc(var(--y) * 100%)); }
-  .discover-results[data-view="beaches"] .discover-result { grid-template-columns: minmax(320px, 480px) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 48px; }
-  .discover-results[data-view="beaches"] .media-slot { aspect-ratio: var(--ratio, 3 / 2); }
-  .discover-results[data-view="beaches"] .discover-list > li:first-child .discover-result { padding-top: 8px; }
+  .discover-results[data-view="beaches"] .discover-result { grid-template-columns: minmax(320px, 500px) minmax(0, 1fr); gap: 48px; align-items: center; padding-block: 44px; }
   .discover-results[data-view="beaches"] .discover-result__title { font-size: clamp(2.75rem, 3.35vw, 3.4rem); line-height: .98; }
-  .discover-results[data-view="beaches"] .discover-result__label { order: -1; margin: 0 0 8px; }
   .discover-results[data-view="beaches"] .discover-result__summary { margin-top: 16px; font-size: 1.0625rem; }
   .discover-results[data-view="beaches"] .discover-result__action { margin-top: 6px; }
   .discover-results[data-view="beaches"] .discover-result--text-only { grid-template-columns: minmax(0, 700px); }

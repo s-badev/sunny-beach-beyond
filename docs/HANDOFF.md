@@ -1,5 +1,11 @@
 # Handoff — redesign-phase3 (updated 2026-10-08)
 
+## Discover Beaches photographic journey — 2026-10-08
+
+- Unified all six Beaches rows on one `16:9` photographic frame and one image/text grid. The isolated navy Central Sunny Beach band is removed; separators, cream field and the existing shoreline rail now form one continuous north/south journey. KUBE's useful principle is applied as shared scale for equal records; ERA's useful principle appears as a large scene beside a quiet, readable type field. Content, ordering, media, routes, dialog behaviour and motion helpers are unchanged.
+- Production measurements in BG/EN: `320×180` at 360 px, `350×196.88` at 390 px, `414.72×233.27` at 768 px and `500×281.25` at 1440/1920 px, all ratio `1.778`. The former 1440/1920 frames ranged from `480×242.8` to `480×360`; the former mobile frame was only `250×140.63`. Area-scoped object positions retain the Elenite coast, Sveti Vlas beach, Sunny Beach aerial subjects and the visible Nessebar peninsula/causeway.
+- At DPR 2, selected existing variants provide effective source density from `1.08×` (Elenite at 500 px) to `2.39×` (Central at 350 px); no source is enlarged beyond one source pixel per physical pixel. Focused Chrome production-preview checks covered BG/EN at 360, 390, 768, 1440, 1920 and a 1440×620 short desktop: zero horizontal overflow, correct horizontal/vertical rail modes, 44 px rail targets, rail tracking, all six detail open/Escape/focus-return flows, keyboard opening, detail Back/Forward, filter replace history, reduced-motion complete content and a real pointer opening. Unchanged token contrast is 13.94:1 for primary navy, 10.52:1 for secondary navy and 6.26:1 for gold on cream. Physical touch devices, other engines, screen-reader speech and perceived motion smoothness remain unmeasured. No push or deployment.
+
 ## Discover Areas photographic rhythm — 2026-10-08
 
 - Replaced the four natural-height area images with one `19:10` frame and one spacing/grid pattern. Area-scoped object positions retain Sunny Beach's main beach, the Nessebar peninsula and causeway, the Sveti Vlas marina and Elenite's wooded coast. The first row no longer receives exceptional spacing; content, media, details and motion are unchanged.
