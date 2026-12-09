@@ -27,8 +27,8 @@
 .discover-dialog__copy li { margin: 6px 0; }
 .discover-dialog__copy p:last-child { margin-bottom: 0; }
 .discover-dialog__lead { font-size: 1.0625rem !important; }
-.discover-dialog__footer { position: relative; z-index: 3; flex: 0 0 auto; padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; }
-.discover-dialog__plan { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: .9375rem; font-weight: 600; }
+.discover-dialog__footer { position: relative; z-index: 3; display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 12px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; }
+.discover-dialog__plan { display: flex; flex: 1 1 200px; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: .9375rem; font-weight: 600; }
 .discover-dialog :is(a, button):focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
 .discover-dialog__plan:focus-visible { outline-offset: 4px; }
 

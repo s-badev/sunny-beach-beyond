@@ -92,6 +92,7 @@
 .discover-result__trigger { max-width: 100%; margin: 0; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
 .discover-result__summary { display: block; max-width: 46ch; margin: 10px 0 8px; color: var(--field-ink); font-size: .9375rem; line-height: 1.6; }
 .discover-result__action { display: inline-flex; align-items: center; gap: 18px; min-height: 44px; padding: 6px 0; border-bottom: 1px solid var(--field-accent); color: var(--field-ink); font-size: .875rem; font-weight: 600; }
+.discover-result__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; }
 .discover-result__action svg { transition: transform var(--motion-fast) var(--ease-out); }
 /* The page's one hover: the photograph eases forward and the arrow nudges. */
 .discover-result:hover .discover-result__media img, .discover-result:focus-visible .discover-result__media img, .discover-result:focus-within .discover-result__media img { transform: scale(1.025); }

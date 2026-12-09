@@ -8,6 +8,7 @@ import { ScrollToTop } from './components/navigation/ScrollToTop'
 import { useLanguage } from './i18n/useLanguage'
 import { areaIds, planRhythms } from './lib/guideContent'
 import { legacyRouteDestinations } from './lib/legacyRoutes'
+import { SavedPlacesProvider } from './saved/SavedPlacesProvider'
 
 const HomePage = lazy(() => import('./pages/HomePage').then((module) => ({ default: module.HomePage })))
 const DiscoverPage = lazy(() => import('./pages/DiscoverPage').then((module) => ({ default: module.DiscoverPage })))
@@ -34,7 +35,7 @@ function App() {
   const { language } = useLanguage()
 
   return (
-    <>
+    <SavedPlacesProvider>
       <a className="skip-link" href="#main-content">{language === 'bg' ? 'Към основното съдържание' : 'Skip to main content'}</a>
       <ScrollToTop />
       <Nav />
@@ -53,7 +54,7 @@ function App() {
       </main>
       <Footer />
       <BackToTop />
-    </>
+    </SavedPlacesProvider>
   )
 }
 

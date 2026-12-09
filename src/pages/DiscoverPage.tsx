@@ -9,6 +9,7 @@ import { ShorelineRail } from '../components/ui/ShorelineRail'
 import { northToSouth, presentationMedia, shorelineDesktopQuery, southToNorth } from '../components/ui/discoverPresentation'
 import { useMotionPreference } from '../components/ui/useMotionPreference'
 import { useCopy } from '../i18n/useCopy'
+import { SaveButton } from '../saved/SaveButton'
 import { AccentText } from '../components/ui/AccentText'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, discoverEntries, discoverViews, entryTitle, localize, readAreaId, readDiscoverView, searchGuideEntries, type AreaId, type DiscoverEntry, type DiscoverView } from '../lib/guideContent'
@@ -246,6 +247,14 @@ export function DiscoverPage() {
     links[(next + links.length) % links.length].focus()
   }
 
+  // "Details" is the visual end of the card's one trigger; "Save" (beaches and places only) is its own button above it.
+  function resultActions(entry: DiscoverEntry) {
+    return <div className="discover-result__actions">
+      <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+      <SaveButton entry={entry} variant="row" />
+    </div>
+  }
+
   // A real heading contains the sole detail trigger; its card supplies the photograph for photo travel.
   function renderResult(entry: DiscoverEntry, headingLevel: 2 | 3, showLabel: boolean) {
     const title = entryTitle(entry, language)
@@ -264,7 +273,7 @@ export function DiscoverPage() {
           aria-haspopup="dialog" aria-expanded={activeEntry?.id === entry.id}
           onClick={event => openDetails(entry, event.currentTarget, event.currentTarget.closest<HTMLElement>('.discover-result') ?? event.currentTarget)}>{title}</button></Heading>
         <span id={summaryId} className="discover-result__summary">{localize(entry.summary, language)}</span>
-        <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+        {resultActions(entry)}
       </div>
     </article>
   }
@@ -288,7 +297,7 @@ export function DiscoverPage() {
         </h2>
         <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.beaches')}</span>
         <span id={summaryId} className="discover-result__summary">{localize(entry.summary, language)}</span>
-        <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+        {resultActions(entry)}
       </div>
     </article>
   }

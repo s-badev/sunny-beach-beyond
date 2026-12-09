@@ -8,6 +8,8 @@ import { MediaSlot } from './MediaSlot'
 import { AreaStoryDetails } from './AreaStoryDetails'
 import { useMotionPreference } from './useMotionPreference'
 import { useCopy } from '../../i18n/useCopy'
+import { SavedLiveRegion } from '../../saved/SavedLiveRegion'
+import { SaveButton } from '../../saved/SaveButton'
 import { useLanguage } from '../../i18n/useLanguage'
 import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpening'
@@ -191,11 +193,13 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         </div>
         </div>
         {visibleEntry && <footer className="discover-dialog__footer">
+            <SaveButton entry={visibleEntry} variant="dialog" />
             <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
               if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
                 event.preventDefault(); onPlanNavigate(`/plan?rhythm=${rhythm}`, visibleEntry ? `guide-trigger-${visibleEntry.id}` : undefined)
               }
             }}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>
+            <SavedLiveRegion />
         </footer>}
       </section>
     </dialog>

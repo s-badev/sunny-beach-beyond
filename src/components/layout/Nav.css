@@ -48,9 +48,41 @@
   align-items: center;
   gap: 4px;
 }
-.coast-nav__languages {
+.coast-nav__saved {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-left: clamp(0px, .6vw, 8px);
+  border: 0;
   border-left: 1px solid color-mix(in srgb, var(--cream-50) 32%, transparent);
-  padding-left: clamp(8px, 1.4vw, 20px);
+  border-radius: 0;
+  padding: 8px 10px 8px clamp(14px, 1.8vw, 24px);
+  background: transparent;
+  color: var(--cream-50);
+  font-size: .875rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.coast-nav__saved:hover,
+.coast-nav__saved[aria-expanded="true"] {
+  background: color-mix(in srgb, var(--cream-50) 12%, transparent);
+}
+.coast-nav__saved-count {
+  display: grid;
+  min-width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 10px;
+  padding: 0 6px;
+  background: var(--gold-500);
+  color: var(--navy-950);
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1;
 }
 .coast-nav__link,
 .coast-nav__languages button,
@@ -115,6 +147,9 @@
 .coast-nav__brand:is(:hover, :focus-visible) .coast-nav__mark svg {
   transform: rotate(20deg);
 }
+@media (max-width: 1000px) {
+  .coast-nav__saved-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
 @media (max-width: 767px) {
   .coast-nav__desktop {
     display: none;
@@ -131,7 +166,6 @@
 }
 @media (max-width: 389px) {
   .coast-nav__bar { gap: 8px; }
-  .coast-nav__languages { padding-left: 8px; }
   .coast-nav__languages button { padding-inline: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
