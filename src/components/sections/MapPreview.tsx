@@ -1,6 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { AlertTriangle, Check, Compass, ExternalLink, GitBranch, MapPin, Plus, RotateCcw, Search, ShieldCheck, X } from 'lucide-react'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from 'react'
 import sunnyBeachPanorama from '../../assets/section-backgrounds/sunny-beach-day-panorama.png'
 import { places } from '../../data/places'
 import type { AreaName, Place, PlaceCategory } from '../../types'
@@ -23,12 +23,12 @@ const mapZones = [
 ]
 
 const categoryTone: Record<PlaceCategory, string> = {
-  Beaches: 'bg-[color:var(--sand)] text-[color:var(--ink)]',
+  Beaches: 'bg-[color:var(--muted)] text-[color:var(--ink)]',
   Restaurants: 'bg-[color:var(--foam)] text-[color:var(--sea-deep)]',
-  Cafes: 'bg-white/82 text-[color:var(--ink)]',
-  Bars: 'bg-[color:var(--coral-soft)] text-[color:var(--ink)]',
-  Clubs: 'bg-[color:var(--coral)] text-white',
-  Hotels: 'bg-white/20 text-white',
+  Cafes: 'bg-[color:var(--card)] text-[color:var(--ink)]',
+  Bars: 'bg-[color:var(--accent-soft)] text-[color:var(--ink)]',
+  Clubs: 'bg-[color:var(--accent)] text-white',
+  Hotels: 'bg-[color:var(--primary)] text-white',
   Parking: 'bg-[color:var(--sea-deep)] text-white',
   Viewpoints: 'bg-[color:var(--turquoise)] text-[color:var(--night)]',
 }
@@ -42,6 +42,28 @@ const categoryShort: Record<PlaceCategory, string> = {
   Hotels: 'Stay',
   Parking: 'Park',
   Viewpoints: 'View',
+}
+
+const mobileMapQuery = '(max-width: 700px)'
+
+function subscribeToMapLayout(onChange: () => void) {
+  const media = window.matchMedia(mobileMapQuery)
+  media.addEventListener('change', onChange)
+  return () => media.removeEventListener('change', onChange)
+}
+
+function mapGoesFirst() {
+  return window.matchMedia(mobileMapQuery).matches
+}
+
+function MapLayout({ children: [filters, map, detail] }: { children: [ReactNode, ReactNode, ReactNode] }) {
+  const isMobile = useSyncExternalStore(subscribeToMapLayout, mapGoesFirst)
+
+  return (
+    <div className="map-layout grid min-w-0 gap-0 lg:grid-cols-[19rem_minmax(0,1fr)] xl:grid-cols-[20.5rem_minmax(0,1fr)_21rem]">
+      {isMobile ? [map, filters, detail] : [filters, map, detail]}
+    </div>
+  )
 }
 
 type MapPreviewProps = {
@@ -185,12 +207,12 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
   }
 
   return (
-    <MotionSection id="map" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#f3fbf8_0%,#e6f5f2_52%,#fff8e8_100%)] text-[color:var(--ink)]">
+    <MotionSection id="map" className="section-shell overflow-hidden bg-[color:var(--background)] text-[color:var(--ink)]">
       <SectionBackground
         image={sunnyBeachPanorama}
         position="center 52%"
         imageClassName="opacity-78 saturate-[1.1] contrast-[1.04]"
-        overlay="bg-[linear-gradient(180deg,rgba(243,251,248,0.5)_0%,rgba(230,245,242,0.2)_52%,rgba(255,248,232,0.5)_100%),linear-gradient(115deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_50%,rgba(223,246,237,0.34)),radial-gradient(circle_at_78%_14%,rgba(255,255,255,0.28),transparent_20rem)]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_50%,transparent)_0%,color-mix(in_srgb,var(--muted)_20%,transparent)_52%,color-mix(in_srgb,var(--background)_50%,transparent)_100%),linear-gradient(115deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_50%,color-mix(in_srgb,var(--accent-soft)_34%,transparent))]"
       />
       <div className="grain absolute inset-0 opacity-35" aria-hidden="true" />
       <div className="section-inner">
@@ -205,12 +227,12 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
         </motion.div>
 
         <motion.div
-          className="mt-9 overflow-hidden rounded-[1.75rem] border border-white/70 bg-white/54 shadow-[0_32px_90px_rgba(9,58,82,0.14)] backdrop-blur"
+          className="mt-9 overflow-hidden rounded-[1.75rem] border border-white/70 bg-[color:var(--card)] shadow-[0_32px_90px_rgba(9,58,82,0.14)]"
           variants={fadeUp}
         >
-          <div className="grid min-w-0 gap-0 lg:grid-cols-[19rem_minmax(0,1fr)] xl:grid-cols-[20.5rem_minmax(0,1fr)_21rem]">
-            <aside className="min-w-0 border-b border-[color:var(--border)]/75 bg-white/62 p-4 sm:p-5 lg:border-b-0 lg:border-r">
-              <div className="rounded-[1.35rem] border border-[color:var(--border)]/70 bg-white/78 p-3 shadow-soft">
+          <MapLayout>
+            <aside key="filters" className="map-filters min-w-0 border-b border-[color:var(--border)] bg-[color:var(--card)] p-4 sm:p-5 lg:border-b-0 lg:border-r">
+              <div className="rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-3 shadow-soft">
                 <div className="flex items-center gap-3 rounded-2xl bg-[color:var(--foam)] px-3 py-2.5 text-sm font-semibold text-[color:var(--sea-deep)]">
                   <Search size={16} aria-hidden="true" />
                   <span className="min-w-0 flex-1 whitespace-nowrap">
@@ -220,7 +242,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                     <button
                       type="button"
                       onClick={resetFilters}
-                      className="interactive-control inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)] shadow-sm hover:bg-[color:var(--sand)]"
+                      className="interactive-control inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)] shadow-sm hover:bg-[color:var(--muted)]"
                     >
                       <RotateCcw size={12} aria-hidden="true" />
                       Reset
@@ -228,7 +250,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                   )}
                 </div>
 
-                <div className="mt-4 rounded-[1.15rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/72 p-3">
+                <div className="mt-4 rounded-[1.15rem] border border-[color:var(--border)] bg-[color:var(--background)] p-3">
                   <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Current view</p>
                   <p className="mt-1.5 text-sm font-bold text-[color:var(--ink)]">{currentViewLabel}</p>
                   <p className="mt-1 text-xs leading-5 text-[color:var(--muted-foreground)]">
@@ -239,10 +261,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
               <div className="mt-5">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[color:var(--sea-deep)]/62">Area</p>
+                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">Area</p>
                   <span className="text-xs font-semibold text-[color:var(--muted-foreground)]">{selectedArea === 'All' ? 'whole coast' : selectedArea}</span>
                 </div>
-                <div className="mt-3 grid grid-cols-2 gap-2">
+                <div className="map-filter-chips mt-3 grid grid-cols-2 gap-2">
                   {areaFilters.map((area) => (
                     <motion.button
                       key={area}
@@ -252,8 +274,8 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       aria-pressed={selectedArea === area}
                       className={`interactive-control min-h-11 rounded-2xl border px-3 py-2 text-sm font-bold ${
                         selectedArea === area
-                          ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white shadow-[0_14px_34px_rgba(6,59,91,0.22)]'
-                          : 'border-[color:var(--border)]/80 bg-white/76 text-[color:var(--sea-deep)] hover:border-[color:var(--turquoise)] hover:bg-white'
+                          ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white shadow-[0_14px_34px_color-mix(in_srgb,var(--primary)_22%,transparent)]'
+                          : 'border-[color:var(--control-border)] bg-[color:var(--card)] text-[color:var(--sea-deep)] hover:border-[color:var(--accent)] hover:bg-[color:var(--muted)]'
                       }`}
                     >
                       {area}
@@ -264,10 +286,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
               <div className="mt-5">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[color:var(--sea-deep)]/62">Category</p>
+                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">Category</p>
                   <span className="text-xs font-semibold text-[color:var(--muted-foreground)]">{selectedCategory === 'All' ? 'all types' : selectedCategory}</span>
                 </div>
-                <div className="mt-3 grid grid-cols-2 gap-2">
+                <div className="map-filter-chips mt-3 grid grid-cols-2 gap-2">
                   {categoryFilters.map((category) => (
                     <motion.button
                       key={category}
@@ -277,8 +299,8 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       aria-pressed={selectedCategory === category}
                       className={`interactive-control min-h-11 rounded-2xl border px-3 py-2 text-sm font-bold ${
                         selectedCategory === category
-                          ? 'border-[color:var(--turquoise)] bg-[color:var(--turquoise)] text-[color:var(--night)] shadow-[0_14px_34px_rgba(32,199,189,0.2)]'
-                          : 'border-[color:var(--border)]/80 bg-white/76 text-[color:var(--sea-deep)] hover:border-[color:var(--turquoise)] hover:bg-white'
+                          ? 'border-[color:var(--turquoise)] bg-[color:var(--turquoise)] text-[color:var(--night)] shadow-[0_14px_34px_color-mix(in_srgb,var(--accent)_20%,transparent)]'
+                          : 'border-[color:var(--control-border)] bg-[color:var(--card)] text-[color:var(--sea-deep)] hover:border-[color:var(--accent)] hover:bg-[color:var(--muted)]'
                       }`}
                     >
                       {category}
@@ -289,7 +311,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
               <div className="mt-5">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[color:var(--sea-deep)]/62">Places</p>
+                  <p className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">Places</p>
                   <span className="rounded-full bg-[color:var(--foam)] px-2 py-1 text-xs font-bold text-[color:var(--sea-deep)]">{filteredPlaces.length}</span>
                 </div>
                 <div className="mt-3 grid max-h-[19rem] gap-2.5 overflow-x-hidden overflow-y-auto pr-1 sm:max-h-[22rem] lg:max-h-[25rem]">
@@ -305,7 +327,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                         className={`interactive-card active-rail w-full min-w-0 rounded-[1.15rem] border p-3 text-left ${
                           activePlace?.id === place.id
                             ? 'border-[color:var(--turquoise)] bg-white shadow-glow'
-                            : 'border-[color:var(--border)]/74 bg-white/72 hover:bg-white'
+                            : 'border-[color:var(--border)] bg-[color:var(--card)] hover:bg-white'
                         }`}
                       >
                         <span className="flex min-w-0 items-start justify-between gap-3">
@@ -322,7 +344,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       </motion.button>
                     ))
                   ) : (
-                    <div className="rounded-[1.15rem] border border-[color:var(--border)]/78 bg-white/72 p-4 text-sm leading-6 text-[color:var(--muted-foreground)]">
+                    <div className="rounded-[1.15rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 text-sm leading-6 text-[color:var(--muted-foreground)]">
                       <p className="font-bold text-[color:var(--ink)]">No places match this filter pair.</p>
                       <p className="mt-1">Reset filters or loosen one side to bring coast stops back.</p>
                       <button
@@ -339,11 +361,11 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
               </div>
 
               <div className="mt-4 grid gap-3">
-                <div className="rounded-[1.15rem] border border-[color:var(--border)]/70 bg-white/76 p-3 shadow-soft">
-                  <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Map legend</p>
+                <div className="rounded-[1.15rem] border border-[color:var(--border)] bg-[color:var(--card)] p-3 shadow-soft">
+                  <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Map legend</p>
                   <div className="mt-3 grid gap-2 text-xs font-semibold text-[color:var(--ink)]">
                     <div className="flex items-center gap-2">
-                      <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[color:var(--coral)] text-white">
+                      <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[color:var(--accent)] text-white">
                         <MapPin size={12} aria-hidden="true" />
                       </span>
                       Selected pin
@@ -363,7 +385,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                   </div>
                 </div>
 
-                <div className="rounded-[1.15rem] border border-[color:var(--turquoise)]/22 bg-[color:var(--foam)]/72 p-3 shadow-soft">
+                <div className="rounded-[1.15rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-3 shadow-soft">
                   <p className="inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
                     <Compass size={13} aria-hidden="true" />
                     Filter tip
@@ -375,21 +397,21 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
               </div>
             </aside>
 
-            <div className="flex min-w-0 bg-[linear-gradient(180deg,rgba(255,255,255,0.42),rgba(223,246,237,0.36))] p-3 sm:p-5 xl:p-6">
+            <div key="map" className="map-field flex min-w-0 bg-[color:var(--muted)] p-3 sm:p-5 xl:p-6">
               <div className="map-canvas min-h-full flex-1">
                 <svg className="absolute inset-0 z-10 h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-                  <path d="M27 2 C 33 12, 36 23, 34 34 C 32 47, 41 57, 44 68 C 48 80, 42 89, 36 98" fill="none" stroke="rgba(255,248,226,0.92)" strokeWidth="1.25" />
+                  <path d="M27 2 C 33 12, 36 23, 34 34 C 32 47, 41 57, 44 68 C 48 80, 42 89, 36 98" fill="none" stroke="var(--map-coastline)" strokeWidth="1.25" />
                   <path d="M33 3 C 42 15, 45 30, 43 43 C 41 57, 52 68, 59 79 C 64 87, 64 94, 60 100" fill="none" stroke="rgba(255,255,255,0.48)" strokeDasharray="3 4" strokeWidth="0.62" />
-                  <path d="M18 74 C 30 68, 42 59, 56 43 C 65 31, 74 23, 86 13" fill="none" stroke="rgba(240,111,97,0.72)" strokeDasharray="1.4 3" strokeWidth="0.55" />
+                  <path d="M18 74 C 30 68, 42 59, 56 43 C 65 31, 74 23, 86 13" fill="none" stroke="var(--accent-on-dark)" strokeDasharray="1.4 3" strokeWidth="0.55" />
                   <path d="M23 29 C 39 34, 55 39, 73 30" fill="none" stroke="rgba(255,255,255,0.38)" strokeDasharray="2 5" strokeWidth="0.5" />
-                  <path d="M26 85 C 37 75, 48 66, 59 59" fill="none" stroke="rgba(242,217,170,0.88)" strokeDasharray="1 3" strokeWidth="0.48" />
+                  <path d="M26 85 C 37 75, 48 66, 59 59" fill="none" stroke="var(--map-coastline)" strokeDasharray="1 3" strokeWidth="0.48" />
                   {routePath && (
                     <motion.path
                       key={routePath}
                       className="route-dash"
                       d={routePath}
                       fill="none"
-                      stroke="rgba(255,255,255,0.95)"
+                      stroke="var(--map-coastline)"
                       strokeLinecap="round"
                       strokeLinejoin="round"
                       strokeDasharray="5 5"
@@ -402,10 +424,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                 </svg>
 
                 <div className="absolute left-4 right-4 top-4 z-20 flex flex-wrap items-center gap-2 sm:left-5 sm:right-auto sm:top-5">
-                  <span className="rounded-full bg-[color:var(--coral)] px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white shadow-coral">
+                  <span className="rounded-full bg-[color:var(--accent)] px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white shadow-accent">
                     Coastal explorer
                   </span>
-                  <span className="rounded-full border border-white/30 bg-white/24 px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur">
+                  <span className="rounded-full border border-white/30 bg-[color:var(--primary)] px-3.5 py-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white">
                     Burgas Bay
                   </span>
                 </div>
@@ -414,7 +436,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                   {mapZones.map((zone) => (
                     <span
                       key={zone.label}
-                      className="absolute rounded-full border border-white/24 bg-[color:var(--night)]/24 px-3 py-1.5 text-[0.68rem] font-semibold leading-none text-white/82 shadow-soft backdrop-blur"
+                      className="absolute rounded-full border border-white/24 bg-[color:var(--night)] px-3 py-1.5 text-[0.68rem] font-semibold leading-none text-white/82 shadow-soft"
                       style={{ left: zone.x, top: zone.y }}
                     >
                       {zone.label}
@@ -433,7 +455,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       whileHover={{ scale: 1.08 }}
                       whileTap={{ scale: 0.94 }}
                       onClick={() => onSelectMapPlace(place.id)}
-                      className={`interactive-control group absolute z-30 -translate-x-1/2 -translate-y-1/2 rounded-full focus-visible:outline-white ${
+                      className={`interactive-control group absolute z-30 -translate-x-1/2 -translate-y-1/2 rounded-full ${
                         isActive ? 'marker-pulse' : ''
                       }`}
                       style={{ left: place.position.x, top: place.position.y }}
@@ -442,10 +464,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       <span
                         className={`grid size-10 place-items-center rounded-full border text-white ring-2 transition ${
                           isActive
-                            ? 'border-white bg-[color:var(--coral)] shadow-coral ring-white/65'
+                            ? 'border-white bg-[color:var(--accent)] shadow-accent ring-white/65'
                             : isStop
                               ? 'border-white bg-[color:var(--turquoise)] text-[color:var(--night)] ring-white/42 shadow-glow'
-                              : 'border-white/82 bg-[color:var(--sea-deep)]/92 ring-white/18 shadow-soft group-hover:border-white group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
+                              : 'border-white/82 bg-[color:var(--sea-deep)] ring-white/18 shadow-soft group-hover:border-white group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
                         }`}
                       >
                         <MapPin size={17} aria-hidden="true" />
@@ -456,7 +478,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                         </span>
                       )}
                       <span
-                        className={`pointer-events-none absolute left-1/2 top-[calc(100%+0.45rem)] max-w-[8rem] -translate-x-1/2 rounded-full border border-white/24 bg-[color:var(--night)]/72 px-2.5 py-1 text-center text-[0.68rem] font-bold leading-tight text-white shadow-soft backdrop-blur transition ${
+                        className={`pointer-events-none absolute left-1/2 top-[calc(100%+0.45rem)] max-w-[8rem] -translate-x-1/2 rounded-full border border-white/24 bg-[color:var(--night)] px-2.5 py-1 text-center text-[0.68rem] font-bold leading-tight text-white shadow-soft transition ${
                           isActive ? 'opacity-100' : 'opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100'
                         }`}
                       >
@@ -466,10 +488,10 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                   )
                 })}
 
-                <div className="absolute inset-x-4 bottom-4 z-20 rounded-[1.15rem] border border-white/22 bg-[color:var(--night)]/36 p-3 text-white shadow-soft backdrop-blur sm:left-auto sm:right-5 sm:w-[18rem]">
+                <div className="absolute inset-x-4 bottom-4 z-20 rounded-[1.15rem] border border-white/22 bg-[color:var(--night)] p-3 text-white shadow-soft sm:left-auto sm:right-5 sm:w-[18rem]">
                   <div className="flex items-center justify-between gap-3">
                     <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.16em] text-white/62">Map readout</p>
-                    <span className="rounded-full bg-white/16 px-2 py-0.5 text-[0.68rem] font-bold text-white/78">{pinsLabel}</span>
+                    <span className="rounded-full bg-[color:var(--primary)] px-2 py-0.5 text-[0.68rem] font-bold text-white/78">{pinsLabel}</span>
                   </div>
                   <p className="mt-2 text-sm font-semibold leading-5 text-white">
                     {activePlace ? `${activePlace.name} is selected.` : 'No stop selected.'}
@@ -481,7 +503,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
               </div>
             </div>
 
-            <aside className="min-w-0 border-t border-[color:var(--border)]/75 bg-white/64 p-4 sm:p-5 lg:col-span-2 xl:col-span-1 xl:border-l xl:border-t-0">
+            <aside key="detail" className="min-w-0 border-t border-[color:var(--border)] bg-[color:var(--card)] p-4 sm:p-5 lg:col-span-2 xl:col-span-1 xl:border-l xl:border-t-0">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={activePlace?.id ?? 'empty-map-result'}
@@ -489,7 +511,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 8 }}
                   transition={{ duration: 0.22 }}
-                  className="rounded-[1.35rem] border border-[color:var(--border)]/75 bg-white/84 p-4 shadow-soft sm:p-5"
+                  className="rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft sm:p-5"
                 >
                   {activePlace ? (
                     <>
@@ -501,7 +523,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                       </div>
                       <h3 className="mt-3 font-serif text-[2rem] leading-tight text-[color:var(--ink)]">{activePlace.name}</h3>
                       <p className="mt-2.5 text-sm leading-6 text-[color:var(--muted-foreground)]">{activePlace.description}</p>
-                      <div className="mt-4 rounded-[1.1rem] border border-[color:var(--border)]/78 bg-[color:var(--background)]/68 px-3.5 py-3">
+                      <div className="mt-4 rounded-[1.1rem] border border-[color:var(--border)] bg-[color:var(--background)] px-3.5 py-3">
                         <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea)]">Why go</p>
                         <p className="mt-1 text-sm font-bold leading-6 text-[color:var(--ink)]">{activePlace.bestFor}</p>
                       </div>
@@ -521,15 +543,15 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                           aria-pressed={activePlaceIsAdded}
                           className={`interactive-control inline-flex items-center justify-center gap-2 rounded-full px-3.5 py-2.5 text-center text-sm font-bold ${
                             activePlaceIsAdded
-                              ? 'bg-[color:var(--turquoise)]/22 text-[color:var(--sea-deep)]'
-                              : 'bg-[color:var(--coral)] text-white shadow-coral hover:bg-[#e55f52]'
+                              ? 'bg-[color:var(--accent-soft)] text-[color:var(--sea-deep)]'
+                              : 'bg-[color:var(--accent)] text-white shadow-accent hover:bg-[color:var(--primary-hover)]'
                           }`}
                         >
                           {activePlaceIsAdded || addedPlaceId === activePlace.id ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />}
                           {activePlaceIsAdded ? 'Already in route' : routeIsFull ? 'Replace oldest stop' : addedPlaceId === activePlace.id ? 'Added to route' : 'Add to route'}
                         </button>
                       </div>
-                      <p className="mt-3 rounded-[1rem] border border-[color:var(--border)]/70 bg-white/72 px-3 py-2 text-xs leading-5 text-[color:var(--muted-foreground)]">
+                      <p className="mt-3 rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-2 text-xs leading-5 text-[color:var(--muted-foreground)]">
                         {activePlaceIsAdded
                           ? 'This stop is already part of the route sketch.'
                           : routeIsFull
@@ -555,13 +577,13 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                 </motion.div>
               </AnimatePresence>
 
-              <div className="mt-4 rounded-[1.35rem] border border-[color:var(--border)]/75 bg-white/84 p-4 shadow-soft sm:p-5">
+              <div className="mt-4 rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft sm:p-5">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--sea-deep)]/62">
+                  <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--muted-foreground)]">
                     <GitBranch size={13} aria-hidden="true" />
                     Route sketch
                   </p>
-                  <span className={`rounded-full px-2.5 py-1 text-[0.68rem] font-bold ${routeIsFull ? 'bg-[color:var(--coral-soft)] text-[color:var(--ink)]' : 'bg-[color:var(--foam)] text-[color:var(--sea-deep)]'}`}>
+                  <span className={`rounded-full px-2.5 py-1 text-[0.68rem] font-bold ${routeIsFull ? 'bg-[color:var(--accent-soft)] text-[color:var(--ink)]' : 'bg-[color:var(--foam)] text-[color:var(--sea-deep)]'}`}>
                     {selectedStops.length}/4
                   </span>
                 </div>
@@ -574,9 +596,9 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                           initial={{ opacity: 0, x: -8 }}
                           animate={{ opacity: 1, x: 0 }}
                           exit={{ opacity: 0, x: 8 }}
-                          className="relative flex items-center justify-between gap-3 rounded-[1.1rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/76 px-3 py-2.5 text-sm font-semibold text-[color:var(--ink)]"
+                          className="relative flex items-center justify-between gap-3 rounded-[1.1rem] border border-[color:var(--border)] bg-[color:var(--background)] px-3 py-2.5 text-sm font-semibold text-[color:var(--ink)]"
                         >
-                          {index < selectedStops.length - 1 && <span className="absolute left-[1.38rem] top-[2.55rem] h-4 w-px bg-[color:var(--turquoise)]/55" aria-hidden="true" />}
+                          {index < selectedStops.length - 1 && <span className="absolute left-[1.38rem] top-[2.55rem] h-4 w-px bg-[color:var(--accent-soft)]" aria-hidden="true" />}
                           <span className="flex min-w-0 items-center gap-3">
                             <span className="grid size-6 shrink-0 place-items-center rounded-full bg-[color:var(--sea-deep)] font-mono text-[0.68rem] text-white">{index + 1}</span>
                             <span className="min-w-0">
@@ -589,14 +611,14 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                           <button
                             type="button"
                             onClick={() => onRemoveStop(stop.id)}
-                            className="interactive-control shrink-0 rounded-full p-1.5 text-[color:var(--muted-foreground)] hover:bg-[color:var(--coral-soft)] hover:text-[color:var(--ink)]"
+                            className="interactive-control shrink-0 rounded-full p-1.5 text-[color:var(--muted-foreground)] hover:bg-[color:var(--accent-soft)] hover:text-[color:var(--ink)]"
                             aria-label={`Remove ${stop.name}`}
                           >
                             <X size={14} aria-hidden="true" />
                           </button>
                         </motion.div>
                       ))}
-                      <div className="rounded-[1.1rem] border border-[color:var(--border)]/70 bg-white/72 px-3 py-2.5 text-xs leading-5 text-[color:var(--muted-foreground)]">
+                      <div className="rounded-[1.1rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-2.5 text-xs leading-5 text-[color:var(--muted-foreground)]">
                         <span className="font-bold text-[color:var(--ink)]">
                           {selectedStops.length} stops / {routeMood}
                         </span>
@@ -608,7 +630,7 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                     <motion.div
                       initial={{ opacity: 0 }}
                       animate={{ opacity: 1 }}
-                      className="mt-4 rounded-[1.1rem] border border-dashed border-[color:var(--border)] bg-[color:var(--background)]/58 p-4 text-sm leading-6 text-[color:var(--muted-foreground)]"
+                      className="mt-4 rounded-[1.1rem] border border-dashed border-[color:var(--border)] bg-[color:var(--background)] p-4 text-sm leading-6 text-[color:var(--muted-foreground)]"
                     >
                       <p className="font-bold text-[color:var(--ink)]">Start with one coast stop.</p>
                       <p className="mt-1">Choose a marker or place card, then add it here to build a simple day route.</p>
@@ -619,9 +641,9 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
 
               {activePlace && (
                 <div className="mt-4 grid gap-3">
-                  <div className="rounded-[1.25rem] border border-[color:var(--border)]/75 bg-white/82 p-4 shadow-soft">
+                  <div className="rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                     <div className="flex items-center justify-between gap-3">
-                      <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+                      <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                         <Compass size={13} aria-hidden="true" />
                         Stop context
                       </p>
@@ -635,14 +657,14 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                     </p>
                   </div>
 
-                  <div className="rounded-[1.25rem] border border-[color:var(--border)]/75 bg-white/82 p-4 shadow-soft">
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+                  <div className="rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                       <ShieldCheck size={13} aria-hidden="true" />
                       Route checklist
                     </p>
                     <div className="mt-3 grid gap-2">
                       {checklistItems.map((item) => (
-                        <div key={item.label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)]/68 px-3 py-2">
+                        <div key={item.label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
                           <span
                             className={`mt-0.5 grid size-6 shrink-0 place-items-center rounded-full ${
                               item.complete ? 'bg-[color:var(--turquoise)] text-[color:var(--night)]' : 'bg-white text-[color:var(--sea-deep)]'
@@ -659,20 +681,20 @@ export function MapPreview({ selectedMapPlace, selectedStops, onSelectMapPlace, 
                     </div>
                   </div>
 
-                  <div className="rounded-[1.25rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/24 p-4 shadow-soft">
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+                  <div className="rounded-[1.25rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] p-4 shadow-soft">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                       <AlertTriangle size={13} aria-hidden="true" />
                       {nextMove?.title}
                     </p>
                     <p className="mt-2 text-sm font-medium leading-6 text-[color:var(--ink)]">{nextMove?.text}</p>
-                    <p className="mt-2 border-t border-[color:var(--coral)]/14 pt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">
+                    <p className="mt-2 border-t border-[color:var(--accent)] pt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">
                       Build routes by day rhythm, transport friction, and timing. Distance alone is the least useful signal in peak summer.
                     </p>
                   </div>
                 </div>
               )}
             </aside>
-          </div>
+          </MapLayout>
         </motion.div>
       </div>
     </MotionSection>

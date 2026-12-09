@@ -88,7 +88,7 @@ export function ThenNow() {
         image={archiveImage}
         position="center 46%"
         imageClassName="opacity-52 sepia-[0.3] saturate-[0.82] contrast-[1.02]"
-        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.68)_0%,rgba(255,251,241,0.56)_44%,rgba(244,235,213,0.7)_100%),linear-gradient(108deg,rgba(255,248,226,0.5),rgba(255,255,255,0.08)_50%,rgba(216,176,111,0.22)),radial-gradient(circle_at_18%_24%,rgba(114,88,61,0.18),transparent_18rem)]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_68%,transparent)_0%,color-mix(in_srgb,var(--card)_56%,transparent)_44%,color-mix(in_srgb,var(--muted)_70%,transparent)_100%),linear-gradient(108deg,color-mix(in_srgb,var(--card)_50%,transparent),rgba(255,255,255,0.08)_50%,color-mix(in_srgb,var(--map-land)_22%,transparent))]"
       />
       <div className="grain absolute inset-0 opacity-18" aria-hidden="true" />
       <div className="section-inner">
@@ -104,10 +104,10 @@ export function ThenNow() {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[0.85rem] border border-[color:var(--sand-deep)]/24 bg-[color:var(--paper-soft)]/88 shadow-[0_18px_48px_rgba(73,52,31,0.08)]" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[0.85rem] border border-[color:var(--border)] bg-[color:var(--card)] shadow-[0_18px_48px_color-mix(in_srgb,var(--night)_8%,transparent)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,0.95fr)_minmax(22rem,1.05fr)]">
-            <div className="min-w-0 border-b border-[color:var(--sand-deep)]/20 bg-[rgba(255,248,232,0.58)] p-4 xl:border-b-0 xl:border-r">
-              <div className="flex w-fit rounded-[0.55rem] border border-[color:var(--sand-deep)]/24 bg-[color:var(--paper-soft)]/86 p-1">
+            <div className="min-w-0 border-b border-[color:var(--border)] bg-[color:var(--background)] p-4 xl:border-b-0 xl:border-r">
+              <div className="flex w-fit rounded-[0.55rem] border border-[color:var(--border)] bg-[color:var(--card)] p-1">
                 {(['then', 'now'] as const).map((mode) => (
                   <button
                     key={mode}
@@ -115,7 +115,7 @@ export function ThenNow() {
                     onClick={() => chooseArchiveMode(mode)}
                     aria-pressed={archiveMode === mode}
                     className={`interactive-control rounded-[0.4rem] px-4 py-2 text-sm font-bold ${
-                      archiveMode === mode ? 'bg-[color:var(--sea-deep)] text-white' : 'text-[color:var(--muted-foreground)] hover:bg-white/72 hover:text-[color:var(--ink)]'
+                      archiveMode === mode ? 'bg-[color:var(--sea-deep)] text-white' : 'text-[color:var(--muted-foreground)] hover:bg-[color:var(--card)] hover:text-[color:var(--ink)]'
                     }`}
                   >
                     {mode === 'then' ? 'Then' : 'Now'}
@@ -139,19 +139,19 @@ export function ThenNow() {
                       aria-pressed={isActive}
                       className={`interactive-card archive-museum-artifact group min-h-[17rem] rounded-[0.8rem] border p-4 text-left ${
                         mode === 'then' ? 'archive-museum-then' : 'archive-museum-now'
-                      } ${isActive ? 'ring-2 ring-[color:var(--coral)]/20' : 'opacity-88 hover:opacity-100'}`}
+                      } ${isActive ? 'ring-2 ring-[color:var(--accent)]/20' : 'border-[color:var(--control-border)]'}`}
                     >
                       <div className="relative z-10 flex h-full flex-col justify-between">
                         <div className="flex items-start justify-between gap-3">
-                          <span className="rounded-[0.35rem] border border-white/68 bg-white/88 px-3 py-1 font-mono text-[0.66rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]">
+                          <span className="rounded-[0.35rem] border border-white/68 bg-[color:var(--card)] px-3 py-1 font-mono text-[0.66rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]">
                             {copy.eyebrow}
                           </span>
-                          <span className="grid size-9 shrink-0 place-items-center rounded-[0.45rem] border border-white/28 bg-white/18 text-white">
+                          <span className="grid size-9 shrink-0 place-items-center rounded-[0.45rem] border border-white/28 bg-[color:var(--primary)] text-white">
                             {isActive ? <BadgeCheck size={17} aria-hidden="true" /> : <Archive size={17} aria-hidden="true" />}
                           </span>
                         </div>
                         <div>
-                          <span className="rounded-[0.35rem] border border-white/70 bg-white/86 px-3 py-1 font-mono text-[0.66rem] font-bold uppercase tracking-[0.14em] text-[color:var(--ink)]">
+                          <span className="rounded-[0.35rem] border border-white/70 bg-[color:var(--card)] px-3 py-1 font-mono text-[0.66rem] font-bold uppercase tracking-[0.14em] text-[color:var(--ink)]">
                             {copy.period}
                           </span>
                           <p className="mt-3 font-serif text-2xl leading-tight text-white sm:text-[1.65rem]">{copy.title}</p>
@@ -164,7 +164,7 @@ export function ThenNow() {
               </div>
             </div>
 
-            <div className="archive-paper min-w-0 p-4 sm:p-5">
+            <div className="archive-grid min-w-0 p-4 sm:p-5">
               <AnimatePresence mode="wait">
                 <motion.article
                   key={`${archiveMode}-${selectedArchive.id}`}
@@ -172,17 +172,17 @@ export function ThenNow() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: 8 }}
                   transition={{ duration: 0.24 }}
-                  className="archive-dossier-card relative overflow-hidden rounded-[0.75rem] border border-[color:var(--sand-deep)]/24 bg-[rgba(255,251,241,0.92)] p-4 shadow-[0_14px_34px_rgba(73,52,31,0.08)] sm:p-5"
+                  className="archive-dossier-card relative overflow-hidden rounded-[0.75rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-[0_14px_34px_color-mix(in_srgb,var(--night)_8%,transparent)] sm:p-5"
                 >
-                  <div className="absolute right-5 top-5 hidden rotate-3 rounded-[0.35rem] border border-[color:var(--sand-deep)]/34 px-3 py-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sand-deep)]/72 sm:block" aria-hidden="true">
+                  <div className="absolute right-5 top-5 hidden rotate-3 rounded-[0.35rem] border border-[color:var(--border)] px-3 py-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--border)]/72 sm:block" aria-hidden="true">
                     {selectedStory.stamp}
                   </div>
                   <div className="flex flex-wrap items-center gap-2 pr-0 sm:pr-28">
-                    <span className="inline-flex items-center gap-2 rounded-[0.4rem] border border-[color:var(--sand-deep)]/24 bg-white/88 px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
+                    <span className="inline-flex items-center gap-2 rounded-[0.4rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
                       <Clock3 size={13} aria-hidden="true" />
                       {selectedArchive.year}
                     </span>
-                    <span className="rounded-[0.4rem] border border-[color:var(--sand-deep)]/24 bg-[color:var(--paper)]/86 px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--ink)]">
+                    <span className="rounded-[0.4rem] border border-[color:var(--border)] bg-[color:var(--muted)] px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--ink)]">
                       {archiveMode === 'then' ? 'Then lens' : 'Now lens'}
                     </span>
                   </div>
@@ -192,22 +192,22 @@ export function ThenNow() {
                   <p className="mt-3 max-w-3xl leading-7 text-[color:var(--muted-foreground)]">{selectedArchive.description}</p>
 
                   <div className="mt-5 grid gap-3 lg:grid-cols-3">
-                    <div className="rounded-[0.55rem] border border-[color:var(--sea-deep)]/12 bg-[color:var(--foam)]/36 px-4 py-3">
-                      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">
+                    <div className="rounded-[0.55rem] border border-[color:var(--sea-deep)] bg-[color:var(--foam)] px-4 py-3">
+                      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
                         <Camera size={14} aria-hidden="true" />
                         {archiveMode === 'then' ? 'Then lens' : 'Now lens'}
                       </span>
                       <p className="mt-1.5 text-sm font-medium leading-6 text-[color:var(--ink)]">{selectedStory.lens}</p>
                     </div>
-                    <div className="rounded-[0.55rem] border border-[color:var(--sand-deep)]/22 bg-white/58 px-4 py-3">
-                      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">
+                    <div className="rounded-[0.55rem] border border-[color:var(--border)] bg-[color:var(--card)] px-4 py-3">
+                      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
                         <Layers size={14} aria-hidden="true" />
                         What changed
                       </span>
                       <p className="mt-1.5 text-sm font-medium leading-6 text-[color:var(--ink)]">{selectedStory.changed}</p>
                     </div>
-                    <div className="rounded-[0.55rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/20 px-4 py-3">
-                      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--coral)]">
+                    <div className="rounded-[0.55rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-4 py-3">
+                      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--accent)]">
                         <Stamp size={14} aria-hidden="true" />
                         Museum note
                       </span>
@@ -221,7 +221,7 @@ export function ThenNow() {
         </motion.div>
 
         <motion.div className="mt-5 flex flex-wrap items-center justify-end gap-3" variants={fadeUp}>
-          <span className="inline-flex items-center gap-2 rounded-[0.45rem] border border-[color:var(--sand-deep)]/24 bg-[color:var(--paper-soft)]/88 px-3 py-1.5 font-mono text-[0.68rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]">
+          <span className="inline-flex items-center gap-2 rounded-[0.45rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 font-mono text-[0.68rem] font-bold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]">
             <MapPinned size={14} aria-hidden="true" />
             {selectedStory.mood}
           </span>
@@ -244,21 +244,21 @@ export function ThenNow() {
                 aria-pressed={isActive}
                 aria-label={`Select archive entry ${entry.title}`}
                 className={`interactive-card active-rail archive-timeline-card group relative min-w-0 overflow-hidden rounded-[0.7rem] border p-5 pl-6 text-left ${
-                  isActive ? 'border-[color:var(--sea-deep)]/38 bg-[color:var(--paper-soft)]/94 ring-1 ring-[color:var(--sea-deep)]/12' : 'border-[color:var(--sand-deep)]/20 bg-[color:var(--paper-soft)]/72 hover:border-[color:var(--sand-deep)]/38 hover:bg-[color:var(--paper-soft)]/90'
+                  isActive ? 'border-[color:var(--sea-deep)] bg-[color:var(--card)] ring-1 ring-[color:var(--sea-deep)]/12' : 'border-[color:var(--border)] bg-[color:var(--card)] hover:border-[color:var(--border)] hover:bg-[color:var(--card)]'
                 }`}
               >
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-[0.35rem] border border-[color:var(--sand-deep)]/28 bg-white/86 px-3 py-1 font-mono text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)] transition group-hover:border-[color:var(--sea-deep)]/34">
+                  <span className="rounded-[0.35rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1 font-mono text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)] transition group-hover:border-[color:var(--sea-deep)]">
                     {archiveBadgeLabels[entry.id]}
                   </span>
-                  <span className="rounded-[0.35rem] border border-[color:var(--sand-deep)]/24 bg-[color:var(--sand)]/58 px-3 py-1 font-mono text-[0.64rem] font-bold leading-none text-[color:var(--ink)]">
+                  <span className="rounded-[0.35rem] border border-[color:var(--border)] bg-[color:var(--muted)] px-3 py-1 font-mono text-[0.64rem] font-bold leading-none text-[color:var(--ink)]">
                     {story.stamp}
                   </span>
                 </div>
                 <h3 className="mt-3 pr-8 font-serif text-2xl leading-tight text-[color:var(--ink)]">{entry.title}</h3>
                 <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{entry.subtitle}</p>
                 <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{entry.description}</p>
-                <p className="mt-4 rounded-[0.5rem] border border-[color:var(--sand-deep)]/18 bg-white/48 px-3 py-2 text-sm font-medium leading-6 text-[color:var(--ink)]">
+                <p className="mt-4 rounded-[0.5rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-2 text-sm font-medium leading-6 text-[color:var(--ink)]">
                   {story.changed}
                 </p>
               </motion.button>

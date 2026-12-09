@@ -222,7 +222,7 @@ function RouteLoading() {
 
   return (
     <div className="section-shell grid min-h-[40vh] place-items-center bg-[color:var(--background)] px-5 py-20">
-      <p className="rounded-full border border-[color:var(--border)] bg-white/80 px-4 py-2 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)] shadow-soft">
+      <p className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-4 py-2 font-mono text-xs font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)] shadow-soft">
         {t('Loading guide section...')}
       </p>
     </div>

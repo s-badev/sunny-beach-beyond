@@ -128,7 +128,7 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
               type="button"
               aria-label={t('Close guide search')}
               onClick={() => setIsOpen(false)}
-              className="absolute inset-0 bg-[color:var(--night)]/38 backdrop-blur-[2px]"
+              className="absolute inset-0 bg-[color:var(--night)]/38"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
@@ -142,12 +142,12 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 16, scale: 0.98 }}
               transition={{ duration: 0.22, ease: 'easeOut' }}
-              className="relative mx-auto flex max-h-[calc(100vh-2rem)] w-full max-w-4xl flex-col overflow-hidden rounded-[1.65rem] border border-white/72 bg-[color:var(--background)] shadow-[0_28px_100px_rgba(7,26,45,0.34)] sm:max-h-[calc(100vh-4rem)]"
+              className="relative mx-auto flex max-h-[calc(100vh-2rem)] w-full max-w-4xl flex-col overflow-hidden rounded-[1.65rem] border border-white/72 bg-[color:var(--background)] shadow-[0_28px_100px_color-mix(in_srgb,var(--night)_34%,transparent)] sm:max-h-[calc(100vh-4rem)]"
             >
-              <div className="border-b border-[color:var(--border)]/70 bg-white/78 p-4 backdrop-blur sm:p-5">
+              <div className="border-b border-[color:var(--border)] bg-[color:var(--card)] p-4 sm:p-5">
                 <div className="flex items-start justify-between gap-4">
                   <div>
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                       <Compass size={14} aria-hidden="true" />
                       {t('Ask the guide')}
                     </p>
@@ -158,14 +158,14 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                   <button
                     type="button"
                     onClick={() => setIsOpen(false)}
-                    className="interactive-control shrink-0 rounded-full border border-[color:var(--border)] bg-white p-2 text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]"
+                    className="interactive-control shrink-0 rounded-full border border-[color:var(--control-border)] bg-white p-2 text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]"
                     aria-label={t('Close guide search')}
                   >
                     <X size={18} aria-hidden="true" />
                   </button>
                 </div>
 
-                <label className="mt-4 flex min-w-0 items-center gap-3 rounded-[1.15rem] border border-[color:var(--turquoise)]/28 bg-[color:var(--foam)]/72 px-3.5 py-3 text-[color:var(--sea-deep)]">
+                <label className="mt-4 flex min-w-0 items-center gap-3 rounded-[1.15rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] px-3.5 py-3 text-[color:var(--sea-deep)]">
                   <Search size={18} aria-hidden="true" />
                   <span className="sr-only">{t('Search Sunny Beach guide')}</span>
                   <input
@@ -187,7 +187,7 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                       className={`interactive-control shrink-0 rounded-full border px-3 py-2 text-sm font-bold ${
                         activeIntent === action.id
                           ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white shadow-glow'
-                          : 'border-[color:var(--border)] bg-white/80 text-[color:var(--sea-deep)] hover:border-[color:var(--turquoise)] hover:bg-white'
+                          : 'border-[color:var(--border)] bg-[color:var(--card)] text-[color:var(--sea-deep)] hover:border-[color:var(--turquoise)] hover:bg-white'
                       }`}
                     >
                       {t(action.label)}
@@ -197,7 +197,7 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
               </div>
 
               <div className="min-h-0 flex-1 overflow-y-auto p-4 sm:p-5">
-                <div className="rounded-[1.15rem] border border-[color:var(--border)]/70 bg-white/72 p-3">
+                <div className="rounded-[1.15rem] border border-[color:var(--border)] bg-[color:var(--card)] p-3">
                   <p className="text-sm font-semibold leading-6 text-[color:var(--sea-deep)]" aria-live="polite">
                     {resultsSummary()}
                   </p>
@@ -208,10 +208,10 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                     const isAdded = selectedStops.some((stop) => stop.id === `guide-${result.place.id}`)
 
                     return (
-                      <article key={result.place.id} className="rounded-[1.2rem] border border-[color:var(--border)]/72 bg-white/86 p-4 shadow-soft">
+                      <article key={result.place.id} className="rounded-[1.2rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                         <div className="flex flex-wrap items-start justify-between gap-3">
                           <div className="min-w-0">
-                            <p className="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--coral)]">
+                            <p className="font-mono text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--accent)]">
                               {index === 0 ? t('Best match') : t('Guide result')}
                             </p>
                             <h3 className="mt-1 font-serif text-xl leading-tight text-[color:var(--ink)]">{t(result.place.name)}</h3>
@@ -220,7 +220,7 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                           <span className="rounded-full bg-[color:var(--foam)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{t(result.place.area)}</span>
                         </div>
                         <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{t(result.place.bestFor)}</p>
-                        <p className="mt-2 rounded-[0.95rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/70 px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">
+                        <p className="mt-2 rounded-[0.95rem] border border-[color:var(--border)] bg-[color:var(--background)] px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">
                           {t('Next move:')} {t(result.nextMove)}
                         </p>
                         <div className="mt-3 flex flex-wrap gap-2">
@@ -239,7 +239,7 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                             type="button"
                             onClick={() => onAddPlaceToRoute(result.place)}
                             className={`interactive-control inline-flex items-center gap-2 rounded-full px-3 py-2 text-xs font-bold ${
-                              isAdded ? 'bg-[color:var(--turquoise)]/24 text-[color:var(--sea-deep)]' : 'bg-[color:var(--coral)] text-white shadow-coral'
+                              isAdded ? 'bg-[color:var(--accent-soft)] text-[color:var(--sea-deep)]' : 'bg-[color:var(--accent)] text-white shadow-accent'
                             }`}
                           >
                             {isAdded ? <Check size={13} aria-hidden="true" /> : <Plus size={13} aria-hidden="true" />}
@@ -252,10 +252,10 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                 </div>
               </div>
 
-              <div className="border-t border-[color:var(--border)]/70 bg-white/82 p-4">
+              <div className="border-t border-[color:var(--border)] bg-[color:var(--card)] p-4">
                 <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                   <div className="min-w-0">
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                       <Route size={14} aria-hidden="true" />
                       {routePlanLabel}
                     </p>
@@ -267,12 +267,12 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                       <MapPinned size={13} aria-hidden="true" />
                       {t('Map')}
                     </Link>
-                    <Link to="/routes" onClick={() => setIsOpen(false)} className="interactive-control inline-flex items-center gap-2 rounded-full border border-[color:var(--border)] bg-white px-3 py-2 text-xs font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
+                    <Link to="/routes" onClick={() => setIsOpen(false)} className="interactive-control inline-flex items-center gap-2 rounded-full border border-[color:var(--control-border)] bg-white px-3 py-2 text-xs font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
                       <Route size={13} aria-hidden="true" />
                       {t('Routes')}
                     </Link>
                     {selectedStops.length > 0 && (
-                      <button type="button" onClick={onClearRoute} className="interactive-control inline-flex items-center gap-2 rounded-full border border-[color:var(--coral)]/22 bg-[color:var(--coral-soft)]/32 px-3 py-2 text-xs font-bold text-[color:var(--ink)] hover:bg-[color:var(--coral-soft)]">
+                      <button type="button" onClick={onClearRoute} className="interactive-control inline-flex items-center gap-2 rounded-full border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3 py-2 text-xs font-bold text-[color:var(--ink)] hover:bg-[color:var(--accent-soft)]">
                         <Trash2 size={13} aria-hidden="true" />
                         {t('Clear')}
                       </button>
@@ -285,7 +285,7 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
                       <div key={stop.id} className="flex shrink-0 items-center gap-2 rounded-full border border-[color:var(--border)] bg-white px-2.5 py-1.5 text-xs font-bold text-[color:var(--ink)]">
                         <span className="grid size-5 place-items-center rounded-full bg-[color:var(--sea-deep)] font-mono text-[0.6rem] text-white">{index + 1}</span>
                         <span className="max-w-[9rem] truncate">{t(stop.name)}</span>
-                        <button type="button" onClick={() => onRemoveStop(stop.id)} className="interactive-control rounded-full p-1 text-[color:var(--muted-foreground)] hover:bg-[color:var(--coral-soft)] hover:text-[color:var(--ink)]" aria-label={`${t('Remove')} ${t(stop.name)}`}>
+                        <button type="button" onClick={() => onRemoveStop(stop.id)} className="interactive-control rounded-full p-1 text-[color:var(--muted-foreground)] hover:bg-[color:var(--accent-soft)] hover:text-[color:var(--ink)]" aria-label={`${t('Remove')} ${t(stop.name)}`}>
                           <X size={12} aria-hidden="true" />
                         </button>
                       </div>
@@ -302,11 +302,11 @@ export function GuideCommand({ selectedStops, routeStatus, onOpenPlace, onAddPla
         type="button"
         onClick={() => setIsOpen(true)}
         aria-expanded={isOpen}
-        className="interactive-control fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 rounded-full border border-white/70 bg-[color:var(--sea-deep)] px-4 py-3 text-sm font-extrabold text-white shadow-[0_18px_50px_rgba(7,26,45,0.24)] backdrop-blur hover:bg-[color:var(--sea)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--turquoise)] sm:bottom-5 sm:right-5"
+        className="guide-launcher interactive-control fixed bottom-4 right-4 z-30 inline-flex items-center gap-2 rounded-full border border-white/70 bg-[color:var(--sea-deep)] px-4 py-3 text-sm font-extrabold text-white shadow-[0_18px_50px_color-mix(in_srgb,var(--night)_24%,transparent)] hover:bg-[color:var(--sea)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--focus-ring)] sm:bottom-5 sm:right-5"
       >
         <Search size={17} aria-hidden="true" />
         {t('Guide')}
-        {selectedStops.length > 0 && <span className="rounded-full bg-white/18 px-2 py-0.5 font-mono text-[0.65rem]">{selectedStops.length}</span>}
+        {selectedStops.length > 0 && <span className="rounded-full bg-[color:var(--primary)] px-2 py-0.5 font-mono text-[0.65rem]">{selectedStops.length}</span>}
       </button>
     </>
   )

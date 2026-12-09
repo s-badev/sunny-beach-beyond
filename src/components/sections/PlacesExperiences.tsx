@@ -115,15 +115,15 @@ const fitLevelLabels: Record<GuideFitLevel, string> = {
 }
 
 const budgetTone: Record<GuideBudget, string> = {
-  low: 'border-[color:var(--turquoise)]/22 bg-[color:var(--foam)] text-[color:var(--sea-deep)]',
-  medium: 'border-[color:var(--border)] bg-white/72 text-[color:var(--sea-deep)]',
-  high: 'border-[color:var(--coral)]/20 bg-[color:var(--coral-soft)]/38 text-[color:var(--ink)]',
+  low: 'border-[color:var(--turquoise)] bg-[color:var(--foam)] text-[color:var(--sea-deep)]',
+  medium: 'border-[color:var(--border)] bg-[color:var(--card)] text-[color:var(--sea-deep)]',
+  high: 'border-[color:var(--accent)] bg-[color:var(--accent-soft)] text-[color:var(--ink)]',
 }
 
 const noiseTone: Record<GuideNoise, string> = {
-  quiet: 'border-[color:var(--turquoise)]/22 bg-[color:var(--foam)] text-[color:var(--sea-deep)]',
-  medium: 'border-[color:var(--sand)]/70 bg-[color:var(--sand)]/34 text-[color:var(--ink)]',
-  loud: 'border-[color:var(--coral)]/22 bg-[color:var(--coral-soft)]/36 text-[color:var(--ink)]',
+  quiet: 'border-[color:var(--turquoise)] bg-[color:var(--foam)] text-[color:var(--sea-deep)]',
+  medium: 'border-[color:var(--muted)]/70 bg-[color:var(--muted)] text-[color:var(--ink)]',
+  loud: 'border-[color:var(--accent)] bg-[color:var(--accent-soft)] text-[color:var(--ink)]',
 }
 
 const placeGroupOrder: Array<Omit<PlaceGroup, 'places'> & { types: GuidePlaceType[] }> = [
@@ -258,12 +258,12 @@ function FilterButton({ option, isSelected, count, onSelect }: { option: FilterO
       className={`interactive-control inline-flex min-h-11 items-center gap-2 rounded-full border px-3.5 py-2 text-sm font-bold ${
         isSelected
           ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white shadow-glow'
-          : 'border-[color:var(--border)]/76 bg-white/70 text-[color:var(--sea-deep)] hover:border-[color:var(--turquoise)] hover:bg-white'
+          : 'border-[color:var(--border)] bg-[color:var(--card)] text-[color:var(--sea-deep)] hover:border-[color:var(--turquoise)] hover:bg-white'
       }`}
     >
       <Icon size={15} aria-hidden="true" />
       <span>{option.label}</span>
-      <span className={`rounded-full px-2 py-0.5 font-mono text-[0.62rem] ${isSelected ? 'bg-white/18 text-white/78' : 'bg-[color:var(--foam)] text-[color:var(--sea-deep)]/68'}`}>
+      <span className={`rounded-full px-2 py-0.5 font-mono text-[0.62rem] ${isSelected ? 'bg-[color:var(--primary)] text-white/78' : 'bg-[color:var(--foam)] text-[color:var(--muted-foreground)]'}`}>
         {count}
       </span>
     </button>
@@ -304,16 +304,16 @@ function PlacesCinematicIndex({
       </button>
 
       <div className="grid min-w-0 content-between gap-3">
-        <div className="rounded-[1.25rem] border border-white/72 bg-white/68 p-4">
+        <div className="rounded-[1.25rem] border border-white/72 bg-[color:var(--card)] p-4">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
-              <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+              <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                 <Camera size={14} aria-hidden="true" />
                 Gallery-ready focus
               </p>
               <h3 className="mt-2 font-serif text-2xl leading-tight text-[color:var(--ink)]">{selectedPlace.bestFor}</h3>
             </div>
-            <span className="rounded-full border border-[color:var(--turquoise)]/28 bg-[color:var(--foam)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
+            <span className="rounded-full border border-[color:var(--turquoise)] bg-[color:var(--foam)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
               {experiencePaceLabel(selectedPlace)}
             </span>
           </div>
@@ -325,21 +325,21 @@ function PlacesCinematicIndex({
               { label: 'Budget', value: priceFeelLabels[selectedPlace.priceFeel ?? 'mid-range'] },
               { label: 'Best time', value: bestTimeLabels[selectedPlace.bestTime] },
             ].map((item) => (
-              <div key={item.label} className="rounded-[0.95rem] border border-[color:var(--border)]/70 bg-white/70 px-3 py-2">
-                <p className="font-mono text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">{item.label}</p>
+              <div key={item.label} className="rounded-[0.95rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-2">
+                <p className="font-mono text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">{item.label}</p>
                 <p className="mt-1 text-sm font-bold leading-5 text-[color:var(--ink)]">{item.value}</p>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/62 p-4">
+        <div className="rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
               <Route size={14} aria-hidden="true" />
               Active route mood
             </p>
-            <button type="button" onClick={() => onSelectScenario(activeScenario)} className="interactive-control inline-flex items-center gap-2 rounded-full border border-[color:var(--turquoise)]/30 bg-[color:var(--foam)] px-3 py-1.5 text-xs font-bold text-[color:var(--sea-deep)]">
+            <button type="button" onClick={() => onSelectScenario(activeScenario)} className="interactive-control inline-flex items-center gap-2 rounded-full border border-[color:var(--turquoise)] bg-[color:var(--foam)] px-3 py-1.5 text-xs font-bold text-[color:var(--sea-deep)]">
               Use plan
               <ArrowRight size={13} aria-hidden="true" />
             </button>
@@ -348,7 +348,7 @@ function PlacesCinematicIndex({
           <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{activeScenario.routePairing}</p>
           <div className="mt-3 flex flex-wrap gap-1.5">
             {activeScenario.routeFlow.slice(0, 3).map((step, index) => (
-              <span key={step} className="rounded-full border border-white/80 bg-white/70 px-2.5 py-1 text-[0.7rem] font-bold text-[color:var(--sea-deep)]">
+              <span key={step} className="rounded-full border border-white/80 bg-[color:var(--card)] px-2.5 py-1 text-[0.7rem] font-bold text-[color:var(--sea-deep)]">
                 {index + 1}. {step}
               </span>
             ))}
@@ -365,7 +365,7 @@ function PlacesCinematicIndex({
                 type="button"
                 onClick={() => onSelectPlace(place)}
                 aria-label={`Preview ${place.name}`}
-                className="interactive-card group min-w-0 overflow-hidden rounded-[1rem] border border-white/70 bg-white/64 text-left shadow-soft"
+                className="interactive-card group min-w-0 overflow-hidden rounded-[1rem] border border-white/70 bg-[color:var(--card)] text-left shadow-soft"
               >
                 <PhotoFrame
                   mediaKey={place.photoKey}
@@ -401,7 +401,7 @@ function PlaceCard({ place, isSelected, isFeatured, onSelect }: { place: GuidePl
       aria-pressed={isSelected}
       aria-label={`Select ${place.name}`}
       className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border p-0 text-left shadow-soft ${isFeatured ? 'md:col-span-2' : ''} ${
-        isSelected ? 'border-[color:var(--coral)]/78 bg-white/92 ring-2 ring-[color:var(--coral)]/26 shadow-coral' : 'border-white/72 bg-white/64 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--accent)] bg-[color:var(--card)] ring-2 ring-[color:var(--accent)]/26 shadow-accent' : 'border-white/72 bg-[color:var(--card)] hover:bg-[color:var(--card)]'
       }`}
     >
       <div className={isFeatured ? 'grid h-full min-w-0 md:grid-cols-[minmax(15rem,0.95fr)_minmax(0,1.05fr)]' : ''}>
@@ -421,19 +421,19 @@ function PlaceCard({ place, isSelected, isFeatured, onSelect }: { place: GuidePl
 
         <div className="flex min-w-0 flex-col p-5">
           <div className="flex flex-wrap items-center gap-2">
-            {isSelected && <span className="rounded-full bg-[color:var(--coral)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-white shadow-coral">Selected</span>}
+            {isSelected && <span className="rounded-full bg-[color:var(--accent)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-white shadow-accent">Selected</span>}
             <span className={`rounded-full border px-3 py-1.5 text-[0.68rem] font-bold leading-none ${budgetTone[place.budget]}`}>{priceFeelLabels[place.priceFeel ?? 'mid-range']}</span>
             <span className={`rounded-full border px-3 py-1.5 text-[0.68rem] font-bold leading-none ${noiseTone[place.noise]}`}>{noiseLabels[place.noise]}</span>
-            <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)]">{bestTimeLabels[place.bestTime]}</span>
+            <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)]">{bestTimeLabels[place.bestTime]}</span>
           </div>
 
           <div className="mt-4 flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-2 rounded-full border border-[color:var(--turquoise)]/22 bg-[color:var(--foam)]/72 px-3 py-1.5 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">
+            <span className="inline-flex items-center gap-2 rounded-full border border-[color:var(--turquoise)] bg-[color:var(--foam)] px-3 py-1.5 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">
               <Compass size={13} aria-hidden="true" />
               {experiencePaceLabel(place)}
             </span>
             {place.photoReady && (
-              <span className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-white/68 px-3 py-1.5 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">
+              <span className="inline-flex items-center gap-2 rounded-full border border-white/80 bg-[color:var(--card)] px-3 py-1.5 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">
                 <Camera size={13} aria-hidden="true" />
                 Photo-ready
               </span>
@@ -443,31 +443,31 @@ function PlaceCard({ place, isSelected, isFeatured, onSelect }: { place: GuidePl
           <p className="mt-4 font-serif text-[1.35rem] leading-tight text-[color:var(--ink)]">{place.bestFor}</p>
           <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{place.description}</p>
           <div className="mt-4 grid gap-2 sm:grid-cols-3">
-            <div className="rounded-[0.95rem] bg-[color:var(--foam)]/66 px-3 py-2">
-              <p className="font-mono text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Family</p>
+            <div className="rounded-[0.95rem] bg-[color:var(--foam)] px-3 py-2">
+              <p className="font-mono text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">Family</p>
               <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{fitLevelLabels[place.familyFit ?? 'medium']}</p>
             </div>
-            <div className="rounded-[0.95rem] bg-white/66 px-3 py-2">
-              <p className="font-mono text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">View</p>
+            <div className="rounded-[0.95rem] bg-[color:var(--card)] px-3 py-2">
+              <p className="font-mono text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">View</p>
               <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{fitLevelLabels[place.viewValue ?? 'medium']}</p>
             </div>
-            <div className="rounded-[0.95rem] bg-white/66 px-3 py-2 sm:col-span-1">
-              <p className="font-mono text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Route</p>
+            <div className="rounded-[0.95rem] bg-[color:var(--card)] px-3 py-2 sm:col-span-1">
+              <p className="font-mono text-[0.6rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">Route</p>
               <p className="mt-1 text-sm font-bold leading-5 text-[color:var(--ink)]">{compactRouteLabel(place)}</p>
             </div>
           </div>
           <div className="mt-4 flex flex-wrap gap-1.5">
             {place.audience.slice(0, 4).map((audience) => (
-              <span key={audience} className="rounded-full border border-white/80 bg-white/62 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
+              <span key={audience} className="rounded-full border border-white/80 bg-[color:var(--card)] px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
                 {audience.replace('-', ' ')}
               </span>
             ))}
           </div>
           <div className="guide-action-row mt-4">
-            <span className="min-w-0 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--sea-deep)]/68">
+            <span className="min-w-0 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--muted-foreground)]">
               {isSelected ? 'Recommendation active' : 'Open guide detail'}
             </span>
-            <ArrowRight size={14} className="shrink-0 text-[color:var(--coral)]" aria-hidden="true" />
+            <ArrowRight size={14} className="shrink-0 text-[color:var(--accent)]" aria-hidden="true" />
           </div>
         </div>
       </div>
@@ -486,7 +486,7 @@ function DetailPanel({ place }: { place: GuidePlace }) {
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: 8 }}
         transition={{ duration: 0.24 }}
-        className="panel-sheen min-w-0 rounded-[1.55rem] border border-[color:var(--turquoise)]/24 bg-white/82 p-4 shadow-soft sm:p-5"
+        className="panel-sheen min-w-0 rounded-[1.55rem] border border-[color:var(--turquoise)] bg-[color:var(--card)] p-4 shadow-soft sm:p-5"
       >
         <PhotoFrame
           mediaKey={place.photoKey}
@@ -509,13 +509,13 @@ function DetailPanel({ place }: { place: GuidePlace }) {
             `${fitLevelLabels[place.familyFit ?? 'medium']} family`,
             `${fitLevelLabels[place.viewValue ?? 'medium']} view`,
           ].map((item) => (
-            <span key={item} className="rounded-full border border-[color:var(--border)]/72 bg-white/72 px-3 py-1.5 text-[0.7rem] font-bold text-[color:var(--sea-deep)]">
+            <span key={item} className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.7rem] font-bold text-[color:var(--sea-deep)]">
               {item}
             </span>
           ))}
         </div>
 
-        <div className="mt-4 rounded-[1.25rem] border border-[color:var(--turquoise)]/22 bg-[color:var(--foam)]/66 p-4">
+        <div className="mt-4 rounded-[1.25rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-4">
           <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
             <Compass size={14} aria-hidden="true" />
             Local read
@@ -525,8 +525,8 @@ function DetailPanel({ place }: { place: GuidePlace }) {
         </div>
 
         <div className="mt-3 grid gap-3">
-          <div className="route-connection-card rounded-[1.2rem] border border-[color:var(--border)]/72 bg-white/76 p-4">
-            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+          <div className="route-connection-card rounded-[1.2rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4">
+            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
               <Route size={14} aria-hidden="true" />
               Next move
             </p>
@@ -534,32 +534,32 @@ function DetailPanel({ place }: { place: GuidePlace }) {
             <p className="mt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">{place.transportNote}</p>
             <div className="mt-3 flex flex-wrap gap-1.5">
               {(place.nearby ?? [place.area]).map((item) => (
-                <span key={item} className="rounded-full border border-[color:var(--border)] bg-white/72 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
+                <span key={item} className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
                   {item}
                 </span>
               ))}
             </div>
-            <Link to="/routes" className="interactive-control mt-3 inline-flex items-center gap-2 rounded-full border border-[color:var(--turquoise)]/28 bg-white/72 px-3 py-1.5 text-xs font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
+            <Link to="/routes" className="interactive-control mt-3 inline-flex items-center gap-2 rounded-full border border-[color:var(--turquoise)] bg-[color:var(--card)] px-3 py-1.5 text-xs font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
               Open route pairings
               <ArrowRight size={13} aria-hidden="true" />
             </Link>
           </div>
 
-          <div className="rounded-[1.2rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/24 p-4">
-            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+          <div className="rounded-[1.2rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] p-4">
+            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
               <AlertTriangle size={14} aria-hidden="true" />
               Skip if
             </p>
             <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--ink)]">{place.avoidIf}</p>
           </div>
 
-          <div className="rounded-[1.2rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/64 p-4">
-            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+          <div className="rounded-[1.2rem] border border-[color:var(--border)] bg-[color:var(--background)] p-4">
+            <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
               <Sun size={14} aria-hidden="true" />
               Seasonal note
             </p>
             <p className="mt-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">{place.seasonality}</p>
-            <p className="mt-2 border-t border-[color:var(--border)]/70 pt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">{place.sourceNote}</p>
+            <p className="mt-2 border-t border-[color:var(--border)] pt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">{place.sourceNote}</p>
           </div>
         </div>
       </motion.aside>
@@ -569,8 +569,8 @@ function DetailPanel({ place }: { place: GuidePlace }) {
 
 function RailModule({ title, icon: Icon, children }: { title: string; icon: LucideIcon; children: ReactNode }) {
   return (
-    <div className="route-connection-card rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/76 p-4 shadow-soft">
-      <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+    <div className="route-connection-card rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+      <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
         <Icon size={14} aria-hidden="true" />
         {title}
       </p>
@@ -598,34 +598,34 @@ function ScenarioShortcut({
       aria-pressed={isSelected}
       data-active={isSelected}
       className={`interactive-card active-rail min-w-[15.5rem] rounded-[1.15rem] border p-3 text-left shadow-soft sm:min-w-0 ${
-        isSelected ? 'border-[color:var(--turquoise)]/58 bg-white/86 ring-2 ring-[color:var(--turquoise)]/16' : 'border-white/70 bg-white/62 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--turquoise)] bg-[color:var(--card)] ring-2 ring-[color:var(--turquoise)]/16' : 'border-white/70 bg-[color:var(--card)] hover:bg-[color:var(--card)]'
       }`}
     >
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.15em] text-[color:var(--coral)]">Scenario</p>
+          <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.15em] text-[color:var(--accent)]">Scenario</p>
           <h3 className="mt-1.5 font-serif text-xl leading-tight text-[color:var(--ink)]">{scenario.title}</h3>
         </div>
-        <span className={`grid size-8 shrink-0 place-items-center rounded-full border ${isSelected ? 'border-[color:var(--turquoise)] bg-[color:var(--turquoise)] text-[color:var(--night)]' : 'border-white bg-white/66 text-[color:var(--sea-deep)]'}`}>
+        <span className={`grid size-8 shrink-0 place-items-center rounded-full border ${isSelected ? 'border-[color:var(--turquoise)] bg-[color:var(--turquoise)] text-[color:var(--night)]' : 'border-white bg-[color:var(--card)] text-[color:var(--sea-deep)]'}`}>
           {isSelected ? <BadgeCheck size={15} aria-hidden="true" /> : <Route size={15} aria-hidden="true" />}
         </span>
       </div>
 
       <div className="mt-3 flex flex-wrap gap-1.5">
-        <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{scenario.bestArea}</span>
-        <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{scenario.bestTime}</span>
-        <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{scenario.noiseLevel}</span>
+        <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{scenario.bestArea}</span>
+        <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{scenario.bestTime}</span>
+        <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">{scenario.noiseLevel}</span>
         {scenario.recommendedTypes.slice(0, 2).map((type) => (
-          <span key={type} className="rounded-full border border-white/80 bg-white/62 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
+          <span key={type} className="rounded-full border border-white/80 bg-[color:var(--card)] px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
             {typeLabels[type]}
           </span>
         ))}
       </div>
       <p className="mt-3 text-sm font-semibold leading-5 text-[color:var(--sea-deep)]">{scenario.routePairing}</p>
-      <p className="mt-2 rounded-[0.95rem] border border-[color:var(--border)]/70 bg-white/58 px-3 py-2 text-xs font-medium leading-5 text-[color:var(--muted-foreground)]">
+      <p className="mt-2 rounded-[0.95rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-2 text-xs font-medium leading-5 text-[color:var(--muted-foreground)]">
         {scenario.routeFlow.slice(0, 2).join(' / ')}
       </p>
-      <p className="mt-2 rounded-[0.95rem] border border-[color:var(--coral)]/16 bg-[color:var(--coral-soft)]/22 px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">
+      <p className="mt-2 rounded-[0.95rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">
         Skip if {scenario.avoidIf}
       </p>
     </motion.button>
@@ -663,26 +663,26 @@ function ScenarioHelperCard({
       data-active={isActive}
       className={`interactive-card active-rail route-connection-card min-w-[15.5rem] rounded-[1.15rem] border p-3 text-left shadow-soft sm:min-w-0 ${
         isActive
-          ? 'border-[color:var(--turquoise)]/68 bg-white/88 ring-2 ring-[color:var(--turquoise)]/18'
-          : 'border-white/72 bg-white/68 hover:border-[color:var(--turquoise)]/46 hover:bg-white/82'
+          ? 'border-[color:var(--turquoise)] bg-[color:var(--card)] ring-2 ring-[color:var(--turquoise)]/18'
+          : 'border-white/72 bg-[color:var(--card)] hover:border-[color:var(--turquoise)] hover:bg-[color:var(--card)]'
       }`}
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className={`inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.15em] ${isActive ? 'text-[color:var(--coral)]' : 'text-[color:var(--sea-deep)]/62'}`}>
+          <p className={`inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.15em] ${isActive ? 'text-[color:var(--accent)]' : 'text-[color:var(--muted-foreground)]'}`}>
             <Icon size={14} aria-hidden="true" />
             {eyebrow}
           </p>
           <h3 className="mt-1.5 font-serif text-xl leading-tight text-[color:var(--ink)]">{title}</h3>
         </div>
-        <span className={`grid size-8 shrink-0 place-items-center rounded-full border ${isActive ? 'border-[color:var(--turquoise)] bg-[color:var(--turquoise)] text-[color:var(--night)]' : 'border-white bg-white/68 text-[color:var(--sea-deep)]'}`}>
+        <span className={`grid size-8 shrink-0 place-items-center rounded-full border ${isActive ? 'border-[color:var(--turquoise)] bg-[color:var(--turquoise)] text-[color:var(--night)]' : 'border-white bg-[color:var(--card)] text-[color:var(--sea-deep)]'}`}>
           {isActive ? <BadgeCheck size={15} aria-hidden="true" /> : <Compass size={15} aria-hidden="true" />}
         </span>
       </div>
 
       <div className="mt-3 flex flex-wrap gap-1.5">
         {metadata.map((item) => (
-          <span key={item} className="rounded-full border border-[color:var(--border)] bg-white/72 px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">
+          <span key={item} className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">
             {item}
           </span>
         ))}
@@ -691,8 +691,8 @@ function ScenarioHelperCard({
       <div className="mt-3 text-sm font-semibold leading-5 text-[color:var(--sea-deep)]">{children}</div>
 
       <div className="guide-action-row mt-3">
-        <span className="min-w-0 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--sea-deep)]/68">{actionLabel}</span>
-        <ArrowRight size={14} className="shrink-0 text-[color:var(--coral)]" aria-hidden="true" />
+        <span className="min-w-0 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--muted-foreground)]">{actionLabel}</span>
+        <ArrowRight size={14} className="shrink-0 text-[color:var(--accent)]" aria-hidden="true" />
       </div>
     </motion.button>
   )
@@ -718,7 +718,7 @@ function PlannerRail({
         <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{selectedPlace.goodNextMove}</p>
         <div className="mt-3 flex flex-wrap gap-1.5">
           {(selectedPlace.nearby ?? [selectedPlace.area]).map((item) => (
-            <span key={item} className="rounded-full border border-[color:var(--border)] bg-white/72 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
+            <span key={item} className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
               {item}
             </span>
           ))}
@@ -726,19 +726,19 @@ function PlannerRail({
       </RailModule>
 
       <RailModule title="Active mini-plan" icon={Route}>
-        <div className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)]/24 bg-[color:var(--foam)]/62 p-3">
+        <div className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-3">
           <p className="font-serif text-xl leading-tight text-[color:var(--ink)]">{activeScenario.title}</p>
           <p className="mt-1 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{activeScenario.idealAudience}</p>
         </div>
         <ol className="mt-3 grid gap-2">
           {activeScenario.routeFlow.map((step, index) => (
-            <li key={step} className="grid grid-cols-[1.65rem_1fr] gap-2 rounded-[0.9rem] bg-white/58 px-3 py-2 text-sm leading-5 text-[color:var(--muted-foreground)]">
+            <li key={step} className="grid grid-cols-[1.65rem_1fr] gap-2 rounded-[0.9rem] bg-[color:var(--card)] px-3 py-2 text-sm leading-5 text-[color:var(--muted-foreground)]">
               <span className="grid size-6 place-items-center rounded-full bg-[color:var(--sea-deep)] font-mono text-[0.65rem] font-bold text-white">{index + 1}</span>
               <span className="font-semibold text-[color:var(--ink)]">{step}</span>
             </li>
           ))}
         </ol>
-        <p className="mt-3 rounded-[0.9rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/24 px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">
+        <p className="mt-3 rounded-[0.9rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">
           Avoid if {activeScenario.avoidIf}
         </p>
       </RailModule>
@@ -754,7 +754,7 @@ function PlannerRail({
               className={`interactive-control flex items-center justify-between gap-3 rounded-[1rem] border px-3 py-2 text-left ${
                 selectedScenarioId === scenario.id
                   ? 'border-[color:var(--turquoise)] bg-[color:var(--foam)] text-[color:var(--sea-deep)]'
-                  : 'border-[color:var(--border)]/70 bg-white/62 text-[color:var(--ink)] hover:bg-white'
+                  : 'border-[color:var(--border)] bg-[color:var(--card)] text-[color:var(--ink)] hover:bg-white'
               }`}
             >
               <span className="min-w-0">
@@ -845,13 +845,12 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
   }
 
   return (
-    <section id="places" className="section-shell overflow-x-clip bg-[linear-gradient(180deg,#f6fbf8_0%,#fff8e8_48%,#eaf6f2_100%)]">
-      <div className="pointer-events-none absolute inset-0 z-0 bg-[radial-gradient(circle_at_18%_12%,rgba(255,248,226,0.42),transparent_18rem),radial-gradient(circle_at_86%_28%,rgba(223,246,237,0.5),transparent_24rem),linear-gradient(180deg,#f6fbf8_0%,#fff8e8_48%,#eaf6f2_100%)]" aria-hidden="true" />
+    <section id="places" className="section-shell overflow-x-clip bg-[color:var(--background)]">
       <div className="pointer-events-none absolute inset-x-0 top-0 z-0 h-[38rem] overflow-hidden [mask-image:linear-gradient(180deg,#000_0%,#000_58%,rgba(0,0,0,0.58)_78%,transparent_100%)] sm:h-[44rem] lg:h-[50rem]" aria-hidden="true">
         <img src={placesSectionBg} alt="" className="h-full w-full object-cover object-top opacity-55 saturate-[1.1] contrast-[1.05]" />
-        <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(246,251,248,0.12)_0%,rgba(255,248,232,0.28)_52%,rgba(255,248,232,0.78)_82%,rgba(255,248,232,1)_100%),linear-gradient(105deg,rgba(255,255,255,0.4),rgba(255,255,255,0.06)_50%,rgba(242,217,170,0.2)),radial-gradient(circle_at_18%_18%,rgba(255,248,226,0.18),transparent_20rem)]" />
+        <div className="absolute inset-0 bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_12%,transparent)_0%,color-mix(in_srgb,var(--background)_28%,transparent)_52%,color-mix(in_srgb,var(--background)_78%,transparent)_82%,color-mix(in_srgb,var(--background)_100%,transparent)_100%),linear-gradient(105deg,rgba(255,255,255,0.4),rgba(255,255,255,0.06)_50%,color-mix(in_srgb,var(--map-land)_20%,transparent))]" />
       </div>
-      <div className="pointer-events-none absolute inset-x-0 top-[34rem] z-0 h-[26rem] bg-[linear-gradient(180deg,rgba(255,248,232,0),#fff8e8_42%,#f6fbf8_76%,#eaf6f2_100%)] sm:top-[40rem] lg:top-[46rem]" aria-hidden="true" />
+      <div className="pointer-events-none absolute inset-x-0 top-[34rem] z-0 h-[26rem] bg-[linear-gradient(180deg,transparent,var(--background)_42%,var(--background)_76%,var(--muted)_100%)] sm:top-[40rem] lg:top-[46rem]" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.74fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
@@ -870,10 +869,10 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
         <motion.div className="mt-8 grid gap-4" variants={fadeUp}>
           <div>
             <div className="grid gap-4 xl:grid-cols-[minmax(0,0.82fr)_minmax(0,1.18fr)] xl:items-start">
-              <div className="route-connection-card rounded-[1.35rem] border border-[color:var(--border)]/72 bg-white/76 p-4 shadow-soft">
+              <div className="route-connection-card rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                   <div>
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                       <Search size={14} aria-hidden="true" />
                       Current finder
                     </p>
@@ -884,7 +883,7 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
                   </span>
                 </div>
                 <p className="mt-3 text-sm font-medium leading-6 text-[color:var(--muted-foreground)]">{selectedFilterOption.description}</p>
-                <div className="mt-3 rounded-[1rem] border border-[color:var(--coral)]/16 bg-[color:var(--coral-soft)]/24 px-3 py-2 text-xs leading-5 text-[color:var(--ink)]">
+                <div className="mt-3 rounded-[1rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3 py-2 text-xs leading-5 text-[color:var(--ink)]">
                   Starter content uses stable local anchors and editorial guidance. Verify live details locally in season.
                 </div>
               </div>
@@ -906,10 +905,10 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
           <div>
             <div className="flex flex-wrap items-end justify-between gap-3">
               <div>
-                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Scenario shortcuts</p>
+                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">Scenario shortcuts</p>
                 <h3 className="mt-1 font-serif text-2xl leading-tight text-[color:var(--ink)] sm:text-3xl">Pick a plan shape, then refine the place.</h3>
               </div>
-              <span className="rounded-full border border-[color:var(--border)] bg-white/70 px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
+              <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
                 {experienceScenarios.length} planner modes
               </span>
             </div>
@@ -931,7 +930,7 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
                 onSelect={() => chooseScenario(activeScenario)}
               >
                 <p>{activeScenario.routePairing}</p>
-                <p className="mt-2 rounded-[0.9rem] border border-[color:var(--border)]/70 bg-white/58 px-3 py-2 text-xs leading-5 text-[color:var(--muted-foreground)]">
+                <p className="mt-2 rounded-[0.9rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-2 text-xs leading-5 text-[color:var(--muted-foreground)]">
                   Start with {activeScenario.routeFlow[0].toLowerCase()}, then keep the route close enough to finish without a rushed transfer.
                 </p>
               </ScenarioHelperCard>
@@ -945,7 +944,7 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
                 onSelect={() => chooseFilter('all')}
               >
                 <p>Pick the group energy first, then trade off noise, budget and return friction.</p>
-                <p className="mt-2 rounded-[0.9rem] border border-[color:var(--coral)]/16 bg-[color:var(--coral-soft)]/22 px-3 py-2 text-xs leading-5 text-[color:var(--ink)]">
+                <p className="mt-2 rounded-[0.9rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3 py-2 text-xs leading-5 text-[color:var(--ink)]">
                   Tip: avoid stacking far stops just because they look close.
                 </p>
               </ScenarioHelperCard>
@@ -956,12 +955,12 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
             <div className="min-w-0">
               <div className="mb-4 flex flex-wrap items-center justify-between gap-3" aria-live="polite">
                 <div>
-                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Visible guide cards</p>
+                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Visible guide cards</p>
                   <p className="mt-1 text-sm font-semibold text-[color:var(--muted-foreground)]">
                     {filteredPlaces.length > 0 ? `${filteredPlaces.length} useful ${filteredPlaces.length === 1 ? 'match' : 'matches'} for ${selectedFilterOption.label.toLowerCase()}.` : 'No matches for this filter.'}
                   </p>
                 </div>
-                <span className="rounded-full border border-[color:var(--border)] bg-white/70 px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
+                <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
                   Selected: {selectedPlace.name}
                 </span>
               </div>
@@ -970,15 +969,15 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
                 <div className="grid gap-5">
                   {groupedPlaces.map((group) => (
                     <section key={group.id} className="rounded-[1.35rem]">
-                      <div className="mb-4 rounded-[1.15rem] border border-white/72 bg-white/58 p-3 sm:p-4">
+                      <div className="mb-4 rounded-[1.15rem] border border-white/72 bg-[color:var(--card)] p-3 sm:p-4">
                         <div className="flex flex-wrap items-start justify-between gap-3">
                           <div>
-                            <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Guide chapter</p>
+                            <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">Guide chapter</p>
                             <h3 className="mt-1 font-serif text-2xl leading-tight text-[color:var(--ink)]">{group.label}</h3>
                             <p className="mt-1 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{groupGuidance(group.id)}</p>
                             <p className="mt-1 text-sm font-medium leading-6 text-[color:var(--muted-foreground)]">{group.description}</p>
                           </div>
-                          <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
+                          <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">
                         {`${group.places.length} ${group.places.length === 1 ? 'place' : 'places'}`}
                           </span>
                         </div>
@@ -999,7 +998,7 @@ export function PlacesExperiences({ onOpenPlaceDetail }: PlacesExperiencesProps)
                   ))}
                 </div>
               ) : (
-                <div className="rounded-[1.25rem] border border-dashed border-[color:var(--border)] bg-white/66 p-6 shadow-soft">
+                <div className="rounded-[1.25rem] border border-dashed border-[color:var(--border)] bg-[color:var(--card)] p-6 shadow-soft">
                   <p className="font-serif text-2xl text-[color:var(--ink)]">No matches in this starter layer.</p>
                   <p className="mt-2 text-sm leading-6 text-[color:var(--muted-foreground)]">Reset to all places or use a broader audience filter.</p>
                   <button

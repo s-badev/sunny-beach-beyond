@@ -171,14 +171,14 @@ type AreasProps = {
 
 function MetricBar({ metric }: { metric: AreaMetric }) {
   return (
-    <div className="rounded-2xl border border-white/75 bg-white/62 p-3 shadow-[0_14px_34px_rgba(4,47,70,0.06)]">
+    <div className="rounded-2xl border border-white/75 bg-[color:var(--card)] p-3 shadow-[0_14px_34px_rgba(4,47,70,0.06)]">
       <div className="flex items-start justify-between gap-3">
         <p className="text-sm font-bold text-[color:var(--ink)]">{metric.label}</p>
-        <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">{metric.note}</p>
+        <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">{metric.note}</p>
       </div>
-      <div className="mt-3 h-2 overflow-hidden rounded-full bg-[color:var(--sand)]/70" aria-hidden="true">
+      <div className="mt-3 h-2 overflow-hidden rounded-full bg-[color:var(--muted)]" aria-hidden="true">
         <motion.div
-          className="h-full rounded-full bg-gradient-to-r from-[color:var(--turquoise)] to-[color:var(--coral)]"
+          className="h-full rounded-full bg-gradient-to-r from-[color:var(--turquoise)] to-[color:var(--accent)]"
           initial={{ width: 0 }}
           whileInView={{ width: `${metric.value}%` }}
           viewport={{ once: true, amount: 0.5 }}
@@ -194,7 +194,7 @@ function MetricBar({ metric }: { metric: AreaMetric }) {
 
 function SignalCard({ title, value, icon: Icon }: { title: string; value: string; icon: LucideIcon }) {
   return (
-    <div className="rounded-2xl border border-[color:var(--border)]/70 bg-white/64 p-3">
+    <div className="rounded-2xl border border-[color:var(--border)] bg-[color:var(--card)] p-3">
       <div className="flex items-center gap-2 text-[color:var(--sea-deep)]">
         <Icon className="size-4" aria-hidden="true" />
         <span className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em]">{title}</span>
@@ -225,40 +225,40 @@ function AreaSelectorCard({
       aria-pressed={isSelected}
       aria-label={`Select ${area.name} area guide`}
       data-active={isSelected}
-      className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border bg-white/84 text-left shadow-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--coral)] ${
-        isSelected ? 'border-[color:var(--coral)]/65 bg-white ring-2 ring-[color:var(--coral)]/16' : 'border-white/70 hover:border-[color:var(--turquoise)]/45'
+      className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border bg-[color:var(--card)] text-left shadow-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--accent)] ${
+        isSelected ? 'border-[color:var(--accent)] bg-white ring-2 ring-[color:var(--accent)]/16' : 'border-white/70 hover:border-[color:var(--turquoise)]'
       }`}
     >
       <div className={`area-card-strip relative h-24 overflow-hidden ${areaVisuals[area.name]}`}>
         <div className="absolute inset-0 grain opacity-28" aria-hidden="true" />
-        <div className="absolute left-4 top-4 rounded-full bg-white/20 px-3 py-1 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur">
+        <div className="absolute left-4 top-4 rounded-full bg-[color:var(--primary)] px-3 py-1 font-mono text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-white">
           Area {String(index + 1).padStart(2, '0')}
         </div>
         {isSelected && (
-          <div className="absolute right-4 top-4 inline-flex items-center gap-1 rounded-full bg-[color:var(--ink)]/72 px-2.5 py-1 text-xs font-bold text-white backdrop-blur">
+          <div className="absolute right-4 top-4 inline-flex items-center gap-1 rounded-full bg-[color:var(--ink)] px-2.5 py-1 text-xs font-bold text-white">
             <BadgeCheck className="size-3.5" aria-hidden="true" />
             Active
           </div>
         )}
       </div>
       <div className="p-4 sm:p-5">
-        <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">{guide.personality}</p>
+        <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">{guide.personality}</p>
         <h3 className="mt-2 font-serif text-2xl text-[color:var(--ink)]">{area.name}</h3>
         <p className="mt-1 font-semibold text-[color:var(--sea-deep)]">{area.subtitle}</p>
         <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{area.description}</p>
         <div className="mt-4 grid gap-2">
-          <p className="rounded-2xl border border-white/80 bg-white/64 px-3 py-2 text-sm leading-5 text-[color:var(--ink)]">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--sea-deep)]/62">Best for</span>
+          <p className="rounded-2xl border border-white/80 bg-[color:var(--card)] px-3 py-2 text-sm leading-5 text-[color:var(--ink)]">
+            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--muted-foreground)]">Best for</span>
             <span className="mt-1 block font-bold">{guide.bestFor}</span>
           </p>
-          <p className="rounded-2xl border border-[color:var(--sand)]/80 bg-[color:var(--sand)]/28 px-3 py-2 text-sm leading-5 text-[color:var(--ink)]">
-            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--coral)]">Avoid if</span>
+          <p className="rounded-2xl border border-[color:var(--muted)]/80 bg-[color:var(--muted)] px-3 py-2 text-sm leading-5 text-[color:var(--ink)]">
+            <span className="block font-mono text-[0.62rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--accent)]">Avoid if</span>
             <span className="mt-1 block font-semibold">{guide.avoidIf}</span>
           </p>
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
           {area.tags.map((tag) => (
-            <span key={tag} className="rounded-full border border-[color:var(--border)] bg-white/54 px-3 py-1 text-xs font-bold text-[color:var(--sea-deep)]">
+            <span key={tag} className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1 text-xs font-bold text-[color:var(--sea-deep)]">
               {tag}
             </span>
           ))}
@@ -274,15 +274,13 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
   const selectedIndex = areas.findIndex((area) => area.id === selectedAreaItem.id)
 
   return (
-    <MotionSection id="areas" className="section-shell overflow-hidden bg-[color:var(--foam)]/45">
+    <MotionSection id="areas" className="section-shell overflow-hidden bg-[color:var(--foam)]">
       <SectionBackground
         image={vlasMarinaImage}
         position="center 44%"
         imageClassName="opacity-78 saturate-[1.1] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(223,246,237,0.54)_0%,rgba(246,251,248,0.24)_44%,rgba(223,246,237,0.52)_100%),linear-gradient(105deg,rgba(255,255,255,0.56),rgba(255,255,255,0.12)_48%,rgba(255,248,232,0.36)),radial-gradient(circle_at_76%_16%,rgba(255,255,255,0.28),transparent_18rem)]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--accent-soft)_54%,transparent)_0%,color-mix(in_srgb,var(--background)_24%,transparent)_44%,color-mix(in_srgb,var(--accent-soft)_52%,transparent)_100%),linear-gradient(105deg,rgba(255,255,255,0.56),rgba(255,255,255,0.12)_48%,color-mix(in_srgb,var(--background)_36%,transparent))]"
       />
-      <div className="absolute -right-32 top-16 size-96 rounded-full bg-[color:var(--turquoise)]/18 blur-3xl" aria-hidden="true" />
-      <div className="absolute -left-36 bottom-8 size-80 rounded-full bg-[color:var(--sand)]/42 blur-3xl" aria-hidden="true" />
       <div className="section-inner">
         <motion.div className="grid gap-8 lg:grid-cols-[0.78fr_1fr] lg:items-end" variants={fadeUp}>
           <div>
@@ -296,21 +294,21 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-10 overflow-hidden rounded-[2rem] border border-white/76 bg-white/54 p-3 shadow-soft backdrop-blur md:p-4" variants={fadeUp}>
+        <motion.div className="mt-10 overflow-hidden rounded-[2rem] border border-white/76 bg-[color:var(--card)] p-3 shadow-soft md:p-4" variants={fadeUp}>
           <div className="grid gap-4 xl:grid-cols-[1.48fr_0.92fr] xl:items-stretch">
             <div className="grid min-w-0 gap-4 lg:grid-cols-[0.8fr_1fr]">
               <div className="area-zone-map relative min-h-[25rem] overflow-hidden rounded-[1.55rem] border border-white/55 bg-[color:var(--sea-deep)] text-white shadow-[0_24px_60px_rgba(4,47,70,0.18)] sm:min-h-[28rem] lg:min-h-full">
-                <div className="absolute left-5 top-5 z-10 rounded-full border border-white/24 bg-white/18 px-3 py-1.5 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white backdrop-blur">
+                <div className="absolute left-5 top-5 z-10 rounded-full border border-white/24 bg-[color:var(--primary)] px-3 py-1.5 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white">
                   Coastal decision map
                 </div>
-                <div className="absolute bottom-5 left-5 right-5 z-10 rounded-2xl border border-white/20 bg-[color:var(--ink)]/38 p-4 backdrop-blur-md">
+                <div className="absolute bottom-5 left-5 right-5 z-10 rounded-2xl border border-white/20 bg-[color:var(--ink)] p-4">
                   <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white/72">Selected zone</p>
                   <h3 className="mt-1 font-serif text-3xl leading-none text-white">{selectedAreaItem.name}</h3>
                   <p className="mt-2 max-w-[18rem] text-sm font-medium leading-6 text-white/82">{selectedGuide.mapLabel}: {selectedGuide.personality}</p>
                 </div>
-                <div className="absolute inset-y-10 left-[22%] z-[1] w-[38%] rounded-[55%] border-r border-white/32 bg-white/12 blur-[0.2px]" aria-hidden="true" />
+                <div className="absolute inset-y-10 left-[22%] z-[1] w-[38%] rounded-[55%] border-r border-white/32 bg-[color:var(--primary)] " aria-hidden="true" />
                 <div className="absolute left-[38%] top-[12%] z-[2] h-[70%] w-px rotate-[17deg] bg-gradient-to-b from-white/18 via-white/50 to-white/12" aria-hidden="true" />
-                <div className="absolute left-[28%] top-[20%] z-[2] h-[52%] w-px rotate-[31deg] bg-[color:var(--coral)]/58 shadow-[0_0_22px_rgba(240,111,97,0.28)]" aria-hidden="true" />
+                <div className="absolute left-[28%] top-[20%] z-[2] h-[52%] w-px rotate-[31deg] bg-[color:var(--accent-soft)] shadow-[0_0_22px_color-mix(in_srgb,var(--accent)_28%,transparent)]" aria-hidden="true" />
                 {areas.map((area, index) => {
                   const guide = areaGuides[area.id]
                   const isActive = area.id === selectedAreaItem.id
@@ -322,11 +320,11 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                       onClick={() => onSelectArea(area.id)}
                       aria-label={`Show ${area.name} on the area map`}
                       data-active={isActive}
-                      className="area-map-marker absolute z-20 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/55 bg-white/82 p-1.5 text-[color:var(--sea-deep)] shadow-[0_12px_28px_rgba(4,47,70,0.24)] transition hover:-translate-y-[55%] hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white data-[active=true]:border-[color:var(--coral)] data-[active=true]:bg-[color:var(--coral)] data-[active=true]:text-white data-[active=true]:shadow-[0_0_0_8px_rgba(255,255,255,0.18),0_18px_36px_rgba(4,47,70,0.3)]"
+                      className="area-map-marker absolute z-20 -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/55 bg-[color:var(--card)] p-1.5 text-[color:var(--sea-deep)] shadow-[0_12px_28px_rgba(4,47,70,0.24)] transition hover:-translate-y-[55%] hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white data-[active=true]:border-[color:var(--accent)] data-[active=true]:bg-[color:var(--accent)] data-[active=true]:text-white data-[active=true]:shadow-[0_0_0_8px_rgba(255,255,255,0.18),0_18px_36px_rgba(4,47,70,0.3)]"
                       style={{ left: guide.marker.x, top: guide.marker.y }}
                     >
                       <MapPinned className="size-4" aria-hidden="true" />
-                      <span className="pointer-events-none absolute left-1/2 top-[calc(100%+0.45rem)] min-w-max -translate-x-1/2 rounded-full bg-[color:var(--ink)]/78 px-2.5 py-1 text-[0.68rem] font-bold text-white opacity-90 backdrop-blur">
+                      <span className="pointer-events-none absolute left-1/2 top-[calc(100%+0.45rem)] min-w-max -translate-x-1/2 rounded-full bg-[color:var(--ink)] px-2.5 py-1 text-[0.68rem] font-bold text-white opacity-90">
                         {index + 1}. {area.name}
                       </span>
                     </button>
@@ -341,28 +339,28 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -8 }}
                   transition={{ duration: 0.25, ease: 'easeOut' }}
-                  className="panel-sheen min-w-0 rounded-[1.55rem] border border-[color:var(--turquoise)]/28 bg-white/78 p-5 shadow-[0_22px_54px_rgba(4,47,70,0.1)] sm:p-6"
+                  className="panel-sheen min-w-0 rounded-[1.55rem] border border-[color:var(--turquoise)] bg-[color:var(--card)] p-5 shadow-[0_22px_54px_rgba(4,47,70,0.1)] sm:p-6"
                 >
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-[color:var(--turquoise)]/13 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
+                    <span className="rounded-full bg-[color:var(--accent-soft)] px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
                       Area {String(selectedIndex + 1).padStart(2, '0')}
                     </span>
-                    <span className="rounded-full bg-[color:var(--coral)]/12 px-3 py-1 text-xs font-bold text-[color:var(--coral)]">{selectedGuide.personality}</span>
+                    <span className="rounded-full bg-[color:var(--accent-soft)] px-3 py-1 text-xs font-bold text-[color:var(--accent)]">{selectedGuide.personality}</span>
                   </div>
                   <h3 className="mt-4 font-serif text-4xl leading-tight text-[color:var(--ink)]">{selectedAreaItem.name}</h3>
                   <p className="mt-2 text-lg font-semibold text-[color:var(--sea-deep)]">{selectedAreaItem.subtitle}</p>
                   <p className="mt-4 leading-7 text-[color:var(--muted-foreground)]">{selectedAreaItem.description}</p>
 
                   <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                    <div className="rounded-2xl border border-white/80 bg-white/66 p-4">
-                      <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/68">
+                    <div className="rounded-2xl border border-white/80 bg-[color:var(--card)] p-4">
+                      <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                         <BadgeCheck className="size-4" aria-hidden="true" />
                         Best use
                       </div>
                       <p className="mt-2 text-sm font-bold leading-6 text-[color:var(--ink)]">{selectedGuide.bestUse}</p>
                     </div>
-                    <div className="rounded-2xl border border-[color:var(--sand)]/80 bg-[color:var(--sand)]/28 p-4">
-                      <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+                    <div className="rounded-2xl border border-[color:var(--muted)]/80 bg-[color:var(--muted)] p-4">
+                      <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                         <AlertTriangle className="size-4" aria-hidden="true" />
                         Avoid if
                       </div>
@@ -370,7 +368,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                     </div>
                   </div>
 
-                  <div className="mt-4 rounded-[1.25rem] border border-[color:var(--border)]/70 bg-[color:var(--foam)]/70 p-4">
+                  <div className="mt-4 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--foam)] p-4">
                     <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
                       <Compass className="size-4" aria-hidden="true" />
                       First move
@@ -379,8 +377,8 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                     <p className="mt-3 border-t border-white/70 pt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{selectedGuide.route}</p>
                   </div>
 
-                  <div className="mt-4 rounded-[1.25rem] border border-[color:var(--turquoise)]/22 bg-white/58 p-4">
-                    <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+                  <div className="mt-4 rounded-[1.25rem] border border-[color:var(--turquoise)] bg-[color:var(--card)] p-4">
+                    <div className="flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                       <Sun className="size-4" aria-hidden="true" />
                       Local takeaway
                     </div>
@@ -391,13 +389,13 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
               </AnimatePresence>
             </div>
 
-            <aside className="min-w-0 rounded-[1.55rem] border border-white/78 bg-[color:var(--foam)]/76 p-5 shadow-[0_18px_44px_rgba(4,47,70,0.08)] sm:p-6">
+            <aside className="min-w-0 rounded-[1.55rem] border border-white/78 bg-[color:var(--foam)] p-5 shadow-[0_18px_44px_rgba(4,47,70,0.08)] sm:p-6">
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--coral)]">Decision indicators</p>
+                  <p className="font-mono text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-[color:var(--accent)]">Decision indicators</p>
                   <h3 className="mt-2 font-serif text-3xl text-[color:var(--ink)]">What this area is good at</h3>
                 </div>
-                <div className="rounded-2xl border border-white/70 bg-white/62 p-3 text-[color:var(--sea-deep)]">
+                <div className="rounded-2xl border border-white/70 bg-[color:var(--card)] p-3 text-[color:var(--sea-deep)]">
                   <Footprints className="size-5" aria-hidden="true" />
                 </div>
               </div>
@@ -414,7 +412,7 @@ export function Areas({ selectedArea, onSelectArea }: AreasProps) {
                 ))}
               </div>
 
-              <div className="mt-4 rounded-[1.35rem] border border-[color:var(--sea-deep)]/10 bg-white/66 p-4">
+              <div className="mt-4 rounded-[1.35rem] border border-[color:var(--sea-deep)] bg-[color:var(--card)] p-4">
                 <div className="flex items-center gap-2 text-[color:var(--sea-deep)]">
                   <Camera className="size-4" aria-hidden="true" />
                   <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em]">Decision rule</p>

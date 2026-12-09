@@ -192,11 +192,11 @@ function MetricBar({ metric }: { metric: RouteMetric }) {
     <div>
       <div className="flex items-center justify-between gap-3">
         <p className="text-[0.82rem] font-bold text-[color:var(--ink)]">{metric.label}</p>
-        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--sea-deep)]/62">{metric.value}/100</span>
+        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--muted-foreground)]">{metric.value}/100</span>
       </div>
       <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-[color:var(--muted)]">
         <motion.span
-          className="block h-full rounded-full bg-[linear-gradient(90deg,var(--turquoise),var(--coral))]"
+          className="block h-full rounded-full bg-[color:var(--accent)]"
           initial={{ width: 0 }}
           animate={{ width: `${metric.value}%` }}
           transition={{ duration: 0.42, ease: 'easeOut' }}
@@ -209,8 +209,8 @@ function MetricBar({ metric }: { metric: RouteMetric }) {
 
 function MetaChip({ icon: Icon, label, value }: { icon: LucideIcon; label: string; value: string }) {
   return (
-    <div className="rounded-[1rem] border border-[color:var(--border)]/72 bg-white/72 px-3.5 py-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.68)]">
-      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">
+    <div className="rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3.5 py-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.68)]">
+      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
         <Icon size={14} aria-hidden="true" />
         {label}
       </span>
@@ -228,14 +228,14 @@ function StoryboardStep({ stop, note, index, total }: { stop: string; note: stri
       initial={{ opacity: 0, x: -8 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.24, delay: index * 0.035 }}
-      className="relative grid gap-3 rounded-[1.1rem] border border-[color:var(--border)]/68 bg-white/72 px-3.5 py-3 sm:grid-cols-[2.25rem_1fr]"
+      className="relative grid gap-3 rounded-[1.1rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3.5 py-3 sm:grid-cols-[2.25rem_1fr]"
     >
-      {!isLast && <span className="absolute left-[1.56rem] top-11 hidden h-[calc(100%+0.85rem)] w-px bg-[linear-gradient(180deg,var(--coral),rgba(32,199,189,0.42))] sm:block" aria-hidden="true" />}
+      {!isLast && <span className="absolute left-[1.56rem] top-11 hidden h-[calc(100%+0.85rem)] w-px bg-[color:var(--border)] sm:block" aria-hidden="true" />}
       <span className={`relative z-10 grid size-9 place-items-center rounded-full border font-mono text-[0.72rem] font-bold ${
         isFirst
           ? 'border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white'
           : isLast
-            ? 'border-[color:var(--coral)] bg-[color:var(--coral)] text-white'
+            ? 'border-[color:var(--accent)] bg-[color:var(--accent)] text-white'
             : 'border-white bg-[color:var(--foam)] text-[color:var(--sea-deep)]'
       }`}>
         {String(index + 1).padStart(2, '0')}
@@ -267,16 +267,16 @@ function RouteSelectorCard({ routeItem, index, isSelected, onSelect }: { routeIt
       aria-pressed={isSelected}
       aria-label={`Select ${routeItem.title}`}
       className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border p-0 text-left shadow-soft ${
-        isSelected ? 'border-[color:var(--coral)]/56 bg-white/88 ring-2 ring-[color:var(--coral)]/14' : 'border-white/72 bg-white/64 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--accent)] bg-[color:var(--card)] ring-2 ring-[color:var(--accent)]/14' : 'border-white/72 bg-[color:var(--card)] hover:bg-[color:var(--card)]'
       }`}
     >
       <div className="route-cinema-strip border-b border-white/64 p-4">
         <div className="relative z-10 flex items-start justify-between gap-3">
-          <span className="rounded-full bg-white/78 px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
+          <span className="rounded-full bg-[color:var(--card)] px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
             Route / {String(index + 1).padStart(2, '0')}
           </span>
           <span className={`grid size-10 shrink-0 place-items-center rounded-full border border-white/72 transition ${
-            isSelected ? 'bg-[color:var(--coral)] text-white shadow-coral' : 'bg-white/62 text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
+            isSelected ? 'bg-[color:var(--accent)] text-white shadow-accent' : 'bg-[color:var(--card)] text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
           }`}>
             {isSelected ? <BadgeCheck size={18} aria-hidden="true" /> : <RouteIcon size={18} aria-hidden="true" />}
           </span>
@@ -286,13 +286,13 @@ function RouteSelectorCard({ routeItem, index, isSelected, onSelect }: { routeIt
       <div className="p-5">
         <div className="flex flex-wrap gap-2">
           <span className="rounded-full bg-[color:var(--sea-deep)] px-3 py-1.5 text-[0.7rem] font-bold leading-none text-white">{routeItem.duration}</span>
-          <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.7rem] font-bold leading-none text-[color:var(--sea-deep)]">{routeItem.bestTime}</span>
+          <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.7rem] font-bold leading-none text-[color:var(--sea-deep)]">{routeItem.bestTime}</span>
         </div>
         <h3 className="mt-4 font-serif text-[1.7rem] leading-tight text-[color:var(--ink)]">{routeItem.title}</h3>
         <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--sea-deep)]">{guide.mood} / {routeItem.area}</p>
         <p className="mt-3 leading-7 text-[color:var(--muted-foreground)]">{guide.cardHint}</p>
-        <div className="mt-4 rounded-[1rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/66 px-3 py-2.5">
-          <p className="font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--sea-deep)]/62">Preview</p>
+        <div className="mt-4 rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--background)] px-3 py-2.5">
+          <p className="font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--muted-foreground)]">Preview</p>
           <p className="mt-1.5 text-sm font-bold leading-6 text-[color:var(--ink)]">
             {routeItem.stops[0]} {'->'} {routeItem.stops[routeItem.stops.length - 1]}
           </p>
@@ -308,12 +308,12 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
   const selectedIndex = routes.findIndex((routeItem) => routeItem.id === selectedRouteItem.id)
 
   return (
-    <MotionSection id="routes" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#eaf6f2_0%,#fff8e8_46%,#f6fbf8_100%)]">
+    <MotionSection id="routes" className="section-shell overflow-hidden bg-[color:var(--background)]">
       <SectionBackground
         image={vlasMarinaImage}
         position="center 50%"
         imageClassName="opacity-80 saturate-[1.12] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(234,246,242,0.54)_0%,rgba(255,248,232,0.24)_46%,rgba(246,251,248,0.56)_100%),radial-gradient(circle_at_18%_18%,rgba(255,255,255,0.34),transparent_21rem),linear-gradient(100deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_52%,rgba(223,246,237,0.38))]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--muted)_54%,transparent)_0%,color-mix(in_srgb,var(--background)_24%,transparent)_46%,color-mix(in_srgb,var(--background)_56%,transparent)_100%),linear-gradient(100deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_52%,color-mix(in_srgb,var(--accent-soft)_38%,transparent))]"
       />
       <div className="grain absolute inset-0 opacity-25" aria-hidden="true" />
       <div className="section-inner">
@@ -329,7 +329,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-white/58 shadow-[0_32px_90px_rgba(9,58,82,0.13)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-[color:var(--card)] shadow-[0_32px_90px_rgba(9,58,82,0.13)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,1.12fr)_minmax(20rem,0.88fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -338,33 +338,33 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 10 }}
                 transition={{ duration: 0.24 }}
-                className="min-w-0 border-b border-[color:var(--border)]/70 bg-white/52 p-4 xl:border-b-0 xl:border-r"
+                className="min-w-0 border-b border-[color:var(--border)] bg-[color:var(--card)] p-4 xl:border-b-0 xl:border-r"
               >
                 <div className="route-cinema-hero rounded-[1.35rem] border border-white/68 p-4 text-white shadow-soft sm:p-5">
                   <div className="relative z-10 grid gap-5 lg:grid-cols-[0.76fr_1.24fr] lg:items-end">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-full bg-white/18 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
+                        <span className="rounded-full bg-[color:var(--primary)] px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white">
                           Route / {String(selectedIndex + 1).padStart(2, '0')}
                         </span>
-                        <span className="rounded-full bg-[color:var(--coral)] px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.11em] text-white shadow-coral">
+                        <span className="rounded-full bg-[color:var(--accent)] px-3 py-1 text-[0.68rem] font-bold uppercase tracking-[0.11em] text-white shadow-accent">
                           {selectedGuide.mood}
                         </span>
                       </div>
                       <h3 className="mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedRouteItem.title}</h3>
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/76">{selectedGuide.style} / start at {selectedGuide.start}</p>
                     </div>
-                    <div className="rounded-[1.15rem] border border-white/20 bg-white/16 p-4 backdrop-blur">
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Why this route works</p>
+                    <div className="rounded-[1.15rem] border border-white/20 bg-[color:var(--primary)] p-4">
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted)]">Why this route works</p>
                       <p className="mt-2 text-sm font-medium leading-6 text-white/86">{selectedGuide.whyWorks}</p>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-4 rounded-[1.35rem] border border-[color:var(--border)]/72 bg-white/82 p-4 shadow-soft sm:p-5">
+                <div className="mt-4 rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft sm:p-5">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Route storyboard</p>
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">Route storyboard</p>
                       <p className="mt-1 text-sm leading-6 text-[color:var(--muted-foreground)]">{selectedGuide.flowNote}</p>
                     </div>
                     <span className="rounded-full bg-[color:var(--foam)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">{selectedRouteItem.stops.length} stops</span>
@@ -378,7 +378,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.58),rgba(255,255,255,0.62))] p-4">
+            <aside className="min-w-0 bg-[color:var(--muted)] p-4">
               <div className="grid gap-2.5 sm:grid-cols-2">
                 {([
                   ['Duration', selectedRouteItem.duration, Timer],
@@ -390,17 +390,17 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                 ))}
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
-                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                   <AlertTriangle size={14} aria-hidden="true" />
                   Local warning
                 </span>
                 <p className="mt-2 text-sm font-medium leading-6 text-[color:var(--ink)]">{selectedGuide.warning}</p>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Route indicators</p>
+                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Route indicators</p>
                   <span className="rounded-full bg-[color:var(--foam)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">Decision layer</span>
                 </div>
                 <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -411,8 +411,8 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                 </div>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
-                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Practical read</p>
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Practical read</p>
                 <div className="mt-2.5 grid gap-2">
                   {([
                     [Footprints, 'Walkability', selectedGuide.metrics.walkability.note],
@@ -420,7 +420,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
                     [Camera, 'Photo value', selectedGuide.metrics.photo.note],
                     [Users, 'Family fit', selectedGuide.metrics.family.note],
                   ] satisfies [LucideIcon, string, string][]).map(([Icon, label, note]) => (
-                    <div key={label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)]/62 px-3 py-2">
+                    <div key={label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
                       <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-white text-[color:var(--sea-deep)] shadow-sm">
                         <Icon size={14} aria-hidden="true" />
                       </span>
@@ -433,7 +433,7 @@ export function LocalRoutes({ selectedRoute, selectedStops, onSelectRoute }: Loc
               </div>
 
               {selectedStops.length > 0 && (
-                <div className="mt-3 rounded-[1.25rem] border border-[color:var(--turquoise)]/24 bg-[color:var(--foam)]/58 p-4 text-sm leading-6 text-[color:var(--muted-foreground)]">
+                <div className="mt-3 rounded-[1.25rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-4 text-sm leading-6 text-[color:var(--muted-foreground)]">
                   <span className="font-bold text-[color:var(--ink)]">Map variation ready:</span> {selectedStops.length} custom stop{selectedStops.length === 1 ? '' : 's'} from Map Preview can shape this into a lighter personal route.
                 </div>
               )}

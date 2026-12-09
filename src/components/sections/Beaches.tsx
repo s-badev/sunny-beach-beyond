@@ -175,11 +175,11 @@ function MetricBar({ metric }: { metric: BeachMetric }) {
     <div>
       <div className="flex items-center justify-between gap-3">
         <p className="text-[0.82rem] font-bold text-[color:var(--ink)]">{metric.label}</p>
-        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--sea-deep)]/62">{metric.value}/100</span>
+        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--muted-foreground)]">{metric.value}/100</span>
       </div>
       <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-[color:var(--muted)]">
         <motion.span
-          className="block h-full rounded-full bg-[linear-gradient(90deg,var(--turquoise),var(--coral))]"
+          className="block h-full rounded-full bg-[color:var(--accent)]"
           initial={{ width: 0 }}
           animate={{ width: `${metric.value}%` }}
           transition={{ duration: 0.42, ease: 'easeOut' }}
@@ -192,8 +192,8 @@ function MetricBar({ metric }: { metric: BeachMetric }) {
 
 function DetailChip({ icon: Icon, label, value }: { icon: LucideIcon; label: string; value: string }) {
   return (
-    <div className="rounded-[1rem] border border-[color:var(--border)]/72 bg-white/72 px-3.5 py-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.68)]">
-      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">
+    <div className="rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3.5 py-2.5 shadow-[inset_0_1px_0_rgba(255,255,255,0.68)]">
+      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
         <Icon size={14} aria-hidden="true" />
         {label}
       </span>
@@ -209,12 +209,12 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
   const selectedMetrics = selectedBeachDetails.metrics
 
   return (
-    <MotionSection id="beaches" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#fff8e8_0%,#f3fbf8_46%,#eaf6f2_100%)]">
+    <MotionSection id="beaches" className="section-shell overflow-hidden bg-[color:var(--background)]">
       <SectionBackground
         image={beachfrontImage}
         position="center 48%"
         imageClassName="opacity-88 saturate-[1.16] contrast-[1.04]"
-        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.5)_0%,rgba(243,251,248,0.2)_42%,rgba(234,246,242,0.52)_100%),linear-gradient(90deg,rgba(255,255,255,0.6),rgba(255,255,255,0.14)_46%,rgba(255,255,255,0.34)),radial-gradient(circle_at_18%_14%,rgba(255,248,226,0.3),transparent_18rem)]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_50%,transparent)_0%,color-mix(in_srgb,var(--background)_20%,transparent)_42%,color-mix(in_srgb,var(--muted)_52%,transparent)_100%),linear-gradient(90deg,rgba(255,255,255,0.6),rgba(255,255,255,0.14)_46%,rgba(255,255,255,0.34))]"
       />
       <div className="grain absolute inset-0 opacity-25" aria-hidden="true" />
       <div className="section-inner">
@@ -230,7 +230,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-7 overflow-hidden rounded-[1.75rem] border border-white/72 bg-white/58 shadow-[0_32px_90px_rgba(9,58,82,0.13)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-7 overflow-hidden rounded-[1.75rem] border border-white/72 bg-[color:var(--card)] shadow-[0_32px_90px_rgba(9,58,82,0.13)]" variants={fadeUp}>
           <div className="grid gap-0 lg:grid-cols-[minmax(0,1.12fr)_minmax(20rem,0.88fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -239,7 +239,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 10 }}
                 transition={{ duration: 0.24 }}
-                className="min-w-0 border-b border-[color:var(--border)]/70 bg-white/52 p-3 sm:p-4 lg:border-b-0 lg:border-r"
+                className="min-w-0 border-b border-[color:var(--border)] bg-[color:var(--card)] p-3 sm:p-4 lg:border-b-0 lg:border-r"
               >
                 <div className="grid min-h-full gap-3 xl:grid-cols-[0.78fr_1.22fr]">
                   <div className="beach-atlas-visual min-h-[15rem] rounded-[1.25rem] border border-white/68 p-4 text-white shadow-soft sm:min-h-[17rem]">
@@ -247,16 +247,16 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                       <div className="flex items-start justify-between gap-3">
                         <div>
                           <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-white/72">Selected shoreline</p>
-                          <p className="mt-2 w-fit rounded-full bg-white/18 px-3 py-1 text-xs font-bold text-white backdrop-blur">
+                          <p className="mt-2 w-fit rounded-full bg-[color:var(--primary)] px-3 py-1 text-xs font-bold text-white">
                             Beach / {String(selectedIndex + 1).padStart(2, '0')}
                           </p>
                         </div>
-                        <span className="grid size-11 shrink-0 place-items-center rounded-full border border-white/32 bg-white/20 backdrop-blur">
+                        <span className="grid size-11 shrink-0 place-items-center rounded-full border border-white/32 bg-[color:var(--primary)]">
                           <Waves size={20} aria-hidden="true" />
                         </span>
                       </div>
                       <div>
-                        <p className="w-fit rounded-full bg-[color:var(--coral)] px-3 py-1.5 text-[0.7rem] font-bold uppercase tracking-[0.11em] text-white shadow-coral">
+                        <p className="w-fit rounded-full bg-[color:var(--accent)] px-3 py-1.5 text-[0.7rem] font-bold uppercase tracking-[0.11em] text-white shadow-accent">
                           {selectedBeachDetails.atlasLabel}
                         </p>
                         <h3 className="mt-3 max-w-md font-serif text-3xl font-semibold leading-[0.98] text-white sm:text-4xl">{selectedBeachItem.name}</h3>
@@ -265,31 +265,31 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                     </div>
                   </div>
 
-                  <div className="rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
-                    <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Recommendation</p>
+                  <div className="rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                    <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">Recommendation</p>
                     <p className="mt-2 font-serif text-[1.55rem] leading-tight text-[color:var(--ink)]">{selectedBeachDetails.verdict}</p>
                     <p className="mt-2 text-sm leading-6 text-[color:var(--muted-foreground)]">{selectedBeachDetails.localNote}</p>
 
                     <div className="mt-4 grid gap-2.5 sm:grid-cols-2">
-                      <div className="rounded-[1rem] border border-[color:var(--border)]/72 bg-[color:var(--foam)]/58 px-3.5 py-2.5">
-                        <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">Best for</p>
+                      <div className="rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--foam)] px-3.5 py-2.5">
+                        <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">Best for</p>
                         <p className="mt-1.5 text-sm font-bold leading-6 text-[color:var(--ink)]">{selectedBeachItem.bestFor}</p>
                       </div>
-                      <div className="rounded-[1rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/30 px-3.5 py-2.5">
-                        <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--coral)]">Avoid if</p>
+                      <div className="rounded-[1rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3.5 py-2.5">
+                        <p className="font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--accent)]">Avoid if</p>
                         <p className="mt-1.5 text-sm font-bold leading-6 text-[color:var(--ink)]">{selectedBeachDetails.avoidIf}</p>
                       </div>
                     </div>
 
-                    <div className="mt-4 rounded-[1rem] border border-[color:var(--border)]/72 bg-[color:var(--background)]/68 p-3.5">
-                      <span className="inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">
+                    <div className="mt-4 rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--background)] p-3.5">
+                      <span className="inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
                         <ShieldCheck size={14} aria-hidden="true" />
                         How to use it
                       </span>
                       <p className="mt-1.5 text-sm font-medium leading-6 text-[color:var(--ink)]">{selectedBeachDetails.dayPlan}</p>
                     </div>
 
-                    <div className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)]/24 bg-[color:var(--foam)]/62 p-3.5">
+                    <div className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-3.5">
                       <span className="inline-flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]">
                         <Compass size={14} aria-hidden="true" />
                         Good next move
@@ -301,7 +301,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.58),rgba(255,255,255,0.62))] p-3 sm:p-4">
+            <aside className="min-w-0 bg-[color:var(--muted)] p-3 sm:p-4">
               <div className="grid gap-2.5 sm:grid-cols-2">
                 {([
                   ['Best time', selectedBeachDetails.bestTime, Clock3],
@@ -313,9 +313,9 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 ))}
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/78 p-3.5 shadow-soft sm:p-4">
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-3.5 shadow-soft sm:p-4">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Decision metrics</p>
+                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Decision metrics</p>
                   <span className="rounded-full bg-[color:var(--foam)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">Beach fit</span>
                 </div>
                 <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -326,15 +326,15 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 </div>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/78 p-3.5 shadow-soft sm:p-4">
-                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Practical read</p>
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-3.5 shadow-soft sm:p-4">
+                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Practical read</p>
                 <div className="mt-2.5 grid gap-2">
                   {([
                     [Footprints, 'Walkability', selectedMetrics.walkability.note],
                     [Sun, 'Calm factor', selectedMetrics.calm.note],
                     [Compass, 'After-beach plan', selectedMetrics.nightlife.note],
                   ] satisfies [LucideIcon, string, string][]).map(([Icon, label, note]) => (
-                    <div key={label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)]/62 px-3 py-2">
+                    <div key={label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
                       <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-white text-[color:var(--sea-deep)] shadow-sm">
                         <Icon size={14} aria-hidden="true" />
                       </span>
@@ -367,17 +367,17 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 aria-label={`Select ${beach.name}`}
                 className={`interactive-card active-rail group min-w-0 overflow-hidden rounded-[1.35rem] border p-0 text-left shadow-soft ${
                   isSelected
-                    ? 'border-[color:var(--turquoise)]/70 bg-white/88 ring-2 ring-[color:var(--turquoise)]/18'
-                    : 'border-white/72 bg-white/64 hover:bg-white/78'
+                    ? 'border-[color:var(--turquoise)] bg-[color:var(--card)] ring-2 ring-[color:var(--turquoise)]/18'
+                    : 'border-white/72 bg-[color:var(--card)] hover:bg-[color:var(--card)]'
                 }`}
               >
                 <div className="beach-card-shore h-24 border-b border-white/66 p-4">
                   <div className="relative z-10 flex items-start justify-between gap-3">
-                    <span className="rounded-full bg-white/76 px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
+                    <span className="rounded-full bg-[color:var(--card)] px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
                       Beach / {String(index + 1).padStart(2, '0')}
                     </span>
                     <span className={`grid size-10 shrink-0 place-items-center rounded-full border border-white/72 transition ${
-                      isSelected ? 'bg-[color:var(--turquoise)] text-[color:var(--night)] shadow-glow' : 'bg-white/62 text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
+                      isSelected ? 'bg-[color:var(--turquoise)] text-[color:var(--night)] shadow-glow' : 'bg-[color:var(--card)] text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
                     }`}>
                       {isSelected ? <BadgeCheck size={18} aria-hidden="true" /> : <Waves size={18} aria-hidden="true" />}
                     </span>
@@ -387,7 +387,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                 <div className="p-5 sm:p-6">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-[color:var(--sea-deep)] px-3 py-1.5 text-[0.7rem] font-bold leading-none text-white">{detail.atlasLabel}</span>
-                    <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.7rem] font-bold leading-none text-[color:var(--sea-deep)]">{beach.area}</span>
+                    <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.7rem] font-bold leading-none text-[color:var(--sea-deep)]">{beach.area}</span>
                   </div>
 
                   <h3 className="mt-4 font-serif text-[1.8rem] leading-tight text-[color:var(--ink)]">{beach.name}</h3>
@@ -395,18 +395,18 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
                   <p className="mt-3 leading-7 text-[color:var(--muted-foreground)]">{beach.description}</p>
 
                   <div className="mt-4 grid grid-cols-2 gap-2">
-                    <div className="rounded-[1rem] bg-[color:var(--foam)]/68 px-3 py-2">
-                      <p className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Energy</p>
+                    <div className="rounded-[1rem] bg-[color:var(--foam)] px-3 py-2">
+                      <p className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">Energy</p>
                       <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{detail.energy}</p>
                     </div>
-                    <div className="rounded-[1rem] bg-[color:var(--background)]/76 px-3 py-2">
-                      <p className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Calm</p>
+                    <div className="rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
+                      <p className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">Calm</p>
                       <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{detail.metrics.calm.value}/100</p>
                     </div>
                   </div>
 
-                  <div className="mt-4 rounded-[1rem] border border-[color:var(--coral)]/16 bg-[color:var(--coral-soft)]/24 px-3 py-2.5">
-                    <span className="flex items-center gap-2 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--coral)]">
+                  <div className="mt-4 rounded-[1rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] px-3 py-2.5">
+                    <span className="flex items-center gap-2 font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--accent)]">
                       <AlertTriangle size={13} aria-hidden="true" />
                       Avoid if
                     </span>
@@ -415,7 +415,7 @@ export function Beaches({ selectedBeach, onSelectBeach }: BeachesProps) {
 
                   <div className="mt-4 flex flex-wrap gap-1.5">
                     {beach.tags.map((tag) => (
-                      <span key={tag} className="rounded-full border border-white/80 bg-white/62 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
+                      <span key={tag} className="rounded-full border border-white/80 bg-[color:var(--card)] px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
                         {tag}
                       </span>
                     ))}

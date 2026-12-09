@@ -239,11 +239,11 @@ function MetricBar({ metric }: { metric: MoodMetric }) {
     <div>
       <div className="flex items-center justify-between gap-3">
         <p className="text-[0.82rem] font-bold text-[color:var(--ink)]">{metric.label}</p>
-        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--sea-deep)]/62">{metric.value}/100</span>
+        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--muted-foreground)]">{metric.value}/100</span>
       </div>
       <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-[color:var(--muted)]">
         <motion.span
-          className="block h-full rounded-full bg-[linear-gradient(90deg,var(--turquoise),var(--coral))]"
+          className="block h-full rounded-full bg-[color:var(--accent)]"
           initial={{ width: 0 }}
           animate={{ width: `${metric.value}%` }}
           transition={{ duration: 0.42, ease: 'easeOut' }}
@@ -256,8 +256,8 @@ function MetricBar({ metric }: { metric: MoodMetric }) {
 
 function FlowTile({ icon: Icon, label, value }: { icon: LucideIcon; label: string; value: string }) {
   return (
-    <div className="rounded-[1.05rem] border border-[color:var(--border)]/72 bg-white/72 px-3.5 py-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.68)]">
-      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/62">
+    <div className="rounded-[1.05rem] border border-[color:var(--border)] bg-[color:var(--card)] px-3.5 py-3 shadow-[inset_0_1px_0_rgba(255,255,255,0.68)]">
+      <span className="flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
         <Icon size={14} aria-hidden="true" />
         {label}
       </span>
@@ -282,16 +282,16 @@ function VibeCard({ vibe, index, isSelected, onSelect }: { vibe: Vibe; index: nu
       aria-pressed={isSelected}
       aria-label={`Select ${vibe.title}`}
       className={`interactive-card active-rail mood-card group min-w-0 overflow-hidden rounded-[1.25rem] border p-0 text-left shadow-soft ${
-        isSelected ? 'border-[color:var(--coral)]/60 bg-white/86 ring-2 ring-[color:var(--coral)]/16' : 'border-white/72 bg-white/62 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--accent)] bg-[color:var(--card)] ring-2 ring-[color:var(--accent)]/16' : 'border-white/72 bg-[color:var(--card)] hover:bg-[color:var(--card)]'
       }`}
     >
       <div className="mood-card-strip border-b border-white/64 p-4">
         <div className="relative z-10 flex items-start justify-between gap-3">
-          <span className="rounded-full bg-white/74 px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
+          <span className="rounded-full bg-[color:var(--card)] px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
             Mood / {String(index + 1).padStart(2, '0')}
           </span>
           <span className={`grid size-10 shrink-0 place-items-center rounded-full border border-white/72 transition ${
-            isSelected ? 'bg-[color:var(--coral)] text-white shadow-coral' : 'bg-white/62 text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
+            isSelected ? 'bg-[color:var(--accent)] text-white shadow-accent' : 'bg-[color:var(--card)] text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
           }`}>
             {isSelected ? <BadgeCheck size={18} aria-hidden="true" /> : <Icon size={18} aria-hidden="true" />}
           </span>
@@ -300,13 +300,13 @@ function VibeCard({ vibe, index, isSelected, onSelect }: { vibe: Vibe; index: nu
       <div className="p-5">
         <div className="flex flex-wrap gap-2">
           <span className="rounded-full bg-[color:var(--sea-deep)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-white">{recommendation.area}</span>
-          <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)]">{recommendation.bestTime}</span>
+          <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)]">{recommendation.bestTime}</span>
         </div>
         <h3 className="mt-4 font-serif text-2xl leading-tight text-[color:var(--ink)]">{vibe.title}</h3>
         <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{vibe.description}</p>
         <div className="mt-4 flex flex-wrap gap-1.5">
           {vibe.tags.map((tag) => (
-            <span key={tag} className="rounded-full border border-white/80 bg-white/62 px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
+            <span key={tag} className="rounded-full border border-white/80 bg-[color:var(--card)] px-2.5 py-1 text-[0.72rem] font-semibold text-[color:var(--sea-deep)]">
               {tag}
             </span>
           ))}
@@ -322,12 +322,12 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
   const SelectedIcon = iconMap[selectedVibeItem.iconName] ?? Compass
 
   return (
-    <MotionSection id="vibes" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#f6fbf8_0%,#fff8e8_48%,#eaf6f2_100%)]">
+    <MotionSection id="vibes" className="section-shell overflow-hidden bg-[color:var(--background)]">
       <SectionBackground
         image={sunnyBeachPanorama}
         position="center 42%"
         imageClassName="opacity-85 saturate-[1.12] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(246,251,248,0.54)_0%,rgba(255,248,232,0.28)_38%,rgba(234,246,242,0.56)_100%),linear-gradient(105deg,rgba(255,255,255,0.58),rgba(255,255,255,0.16)_48%,rgba(223,246,237,0.44)),radial-gradient(circle_at_82%_22%,rgba(255,255,255,0.26),transparent_22rem)]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_54%,transparent)_0%,color-mix(in_srgb,var(--background)_28%,transparent)_38%,color-mix(in_srgb,var(--muted)_56%,transparent)_100%),linear-gradient(105deg,rgba(255,255,255,0.58),rgba(255,255,255,0.16)_48%,color-mix(in_srgb,var(--accent-soft)_44%,transparent))]"
       />
       <div className="grain absolute inset-0 opacity-25" aria-hidden="true" />
       <div className="section-inner">
@@ -343,7 +343,7 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-white/58 shadow-[0_32px_90px_rgba(9,58,82,0.13)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-[color:var(--card)] shadow-[0_32px_90px_rgba(9,58,82,0.13)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,1.05fr)_minmax(20rem,0.95fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -352,33 +352,33 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 8 }}
                 transition={{ duration: 0.24 }}
-                className="min-w-0 border-b border-[color:var(--border)]/70 bg-white/50 p-4 sm:p-5 xl:border-b-0 xl:border-r"
+                className="min-w-0 border-b border-[color:var(--border)] bg-[color:var(--card)] p-4 sm:p-5 xl:border-b-0 xl:border-r"
               >
                 <div className="mood-compass-visual rounded-[1.35rem] border border-white/68 p-4 text-white shadow-soft sm:p-5">
                   <div className="relative z-10 grid gap-5 lg:grid-cols-[0.76fr_1.24fr] lg:items-end">
                     <div>
                       <div className="flex flex-wrap items-center gap-2">
-                        <span className="rounded-full bg-white/18 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white backdrop-blur">
+                        <span className="rounded-full bg-[color:var(--primary)] px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white">
                           Selected mood
                         </span>
-                        <span className="grid size-10 place-items-center rounded-full border border-white/24 bg-white/18 text-white backdrop-blur">
+                        <span className="grid size-10 place-items-center rounded-full border border-white/24 bg-[color:var(--primary)] text-white">
                           <SelectedIcon size={18} aria-hidden="true" />
                         </span>
                       </div>
                       <h3 className="mt-4 max-w-xl font-serif text-4xl font-semibold leading-[0.98] text-white sm:text-5xl">{selectedVibeItem.title}</h3>
                       <p className="mt-3 max-w-xl text-sm font-semibold leading-6 text-white/76">{selectedRecommendation.bestTime} / {selectedRecommendation.area}</p>
                     </div>
-                    <div className="rounded-[1.15rem] border border-white/20 bg-white/16 p-4 backdrop-blur">
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sand)]">Why this works</p>
+                    <div className="rounded-[1.15rem] border border-white/20 bg-[color:var(--primary)] p-4">
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted)]">Why this works</p>
                       <p className="mt-2 text-sm font-medium leading-6 text-white/86">{selectedRecommendation.whyWorks}</p>
                     </div>
                   </div>
                 </div>
 
-                <div className="mt-3 rounded-[1.35rem] border border-[color:var(--border)]/72 bg-white/82 p-4 shadow-soft">
+                <div className="mt-3 rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                   <div className="flex flex-wrap items-center justify-between gap-3">
                     <div>
-                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">Recommendation flow</p>
+                      <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">Recommendation flow</p>
                       <p className="mt-1 text-sm leading-6 text-[color:var(--muted-foreground)]">{selectedRecommendation.guideShift}</p>
                     </div>
                     <span className="rounded-full bg-[color:var(--foam)] px-3 py-1.5 text-[0.72rem] font-bold text-[color:var(--sea-deep)]">Day compass</span>
@@ -391,8 +391,8 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
                   </div>
                   <div className="mt-3 grid gap-2 sm:grid-cols-4">
                     {selectedRecommendation.flow.map((step, index) => (
-                      <div key={step} className="rounded-[1rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/66 px-3 py-2.5">
-                        <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">Step {index + 1}</span>
+                      <div key={step} className="rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--background)] px-3 py-2.5">
+                        <span className="font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">Step {index + 1}</span>
                         <p className="mt-1 text-sm font-bold leading-5 text-[color:var(--ink)]">{step}</p>
                       </div>
                     ))}
@@ -401,10 +401,10 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.58),rgba(255,255,255,0.62))] p-4 sm:p-5">
-              <div className="rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
+            <aside className="min-w-0 bg-[color:var(--muted)] p-4 sm:p-5">
+              <div className="rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Mood indicators</p>
+                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Mood indicators</p>
                   <span className="rounded-full bg-[color:var(--foam)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">Fit read</span>
                 </div>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -415,27 +415,27 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
                 </div>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/26 p-4 shadow-soft">
-                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] p-4 shadow-soft">
+                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                   <AlertTriangle size={14} aria-hidden="true" />
                   Avoid if
                 </span>
                 <p className="mt-2 text-sm font-medium leading-6 text-[color:var(--ink)]">{selectedRecommendation.avoidIf}</p>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
-                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Field note</p>
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Field note</p>
                 <p className="mt-2 text-sm font-medium leading-6 text-[color:var(--muted-foreground)]">{selectedRecommendation.note}</p>
                 <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                  <div className="rounded-[1rem] bg-[color:var(--background)]/68 px-3 py-2">
-                    <span className="flex items-center gap-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">
+                  <div className="rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
+                    <span className="flex items-center gap-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">
                       <Footprints size={13} aria-hidden="true" />
                       Transport
                     </span>
                     <p className="mt-1 text-sm font-bold text-[color:var(--ink)]">{selectedRecommendation.metrics.transport.value}/100 friction</p>
                   </div>
-                  <div className="rounded-[1rem] bg-[color:var(--background)]/68 px-3 py-2">
-                    <span className="flex items-center gap-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">
+                  <div className="rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
+                    <span className="flex items-center gap-2 font-mono text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">
                       <Sparkles size={13} aria-hidden="true" />
                       Photo
                     </span>
@@ -444,8 +444,8 @@ export function Vibes({ selectedVibe, onSelectVibe }: VibesProps) {
                 </div>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
-                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                   <Clock3 size={14} aria-hidden="true" />
                   Day timing
                 </span>

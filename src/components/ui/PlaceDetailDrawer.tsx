@@ -89,7 +89,7 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
         <div className="fixed inset-0 z-50">
           <motion.button
             type="button"
-            className="absolute inset-0 bg-[color:var(--night)]/42 backdrop-blur-[2px]"
+            className="absolute inset-0 bg-[color:var(--night)]/42"
             aria-label={t('Close place detail')}
             onClick={onClose}
             initial={{ opacity: 0 }}
@@ -104,9 +104,9 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
             animate={{ opacity: 1, x: 0, y: 0 }}
             exit={{ opacity: 0, x: 28, y: 18 }}
             transition={{ duration: 0.24, ease: 'easeOut' }}
-            className="drawer-product-sheet absolute inset-x-2 bottom-2 max-h-[88vh] overflow-y-auto rounded-[1.65rem] border border-white/72 bg-[color:var(--background)] p-3 shadow-[0_28px_90px_rgba(7,26,45,0.32)] sm:inset-x-auto sm:bottom-4 sm:right-4 sm:top-4 sm:w-[min(34rem,calc(100vw-2rem))] sm:p-4"
+            className="drawer-product-sheet absolute inset-x-2 bottom-2 max-h-[88vh] overflow-y-auto rounded-[1.65rem] border border-white/72 bg-[color:var(--background)] p-3 shadow-[0_28px_90px_color-mix(in_srgb,var(--night)_32%,transparent)] sm:inset-x-auto sm:bottom-4 sm:right-4 sm:top-4 sm:w-[min(34rem,calc(100vw-2rem))] sm:p-4"
           >
-            <div className="overflow-hidden rounded-[1.35rem] border border-white/72 bg-white/76 shadow-soft">
+            <div className="overflow-hidden rounded-[1.35rem] border border-white/72 bg-[color:var(--card)] shadow-soft">
               <PhotoFrame
                 mediaKey={place.photoKey}
                 tone={toneForPlace(place)}
@@ -122,22 +122,22 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
               <div className="p-4 sm:p-5">
                 <div className="flex items-start justify-between gap-3">
                   <div>
-                    <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">{t('Guide detail')}</p>
+                    <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">{t('Guide detail')}</p>
                     <h2 className="mt-2 font-serif text-3xl leading-tight text-[color:var(--ink)]">{t(place.name)}</h2>
                   </div>
-                  <button ref={closeButtonRef} type="button" onClick={onClose} className="interactive-control shrink-0 rounded-full border border-[color:var(--border)] bg-white p-2 text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]" aria-label={t('Close guide detail')}>
+                  <button ref={closeButtonRef} type="button" onClick={onClose} className="interactive-control shrink-0 rounded-full border border-[color:var(--control-border)] bg-white p-2 text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]" aria-label={t('Close guide detail')}>
                     <X size={18} aria-hidden="true" />
                   </button>
                 </div>
 
-                <div className="mt-4 grid gap-2 rounded-[1.1rem] border border-[color:var(--turquoise)]/24 bg-[color:var(--foam)]/54 p-3 sm:grid-cols-3">
+                <div className="mt-4 grid gap-2 rounded-[1.1rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-3 sm:grid-cols-3">
                   {[
                     { label: 'Route list', value: `${selectedStops.length}/4 ${selectedStops.length === 1 ? t('stop') : t('stops')}` },
                     { label: 'Status', value: isInRoute ? t('Added') : t('Ready') },
                     { label: 'Next', value: place.type === 'club' || place.type === 'bar' ? t('Night route') : t('Day route') },
                   ].map((item) => (
                     <div key={item.label}>
-                      <p className="font-mono text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--sea-deep)]/62">{t(item.label)}</p>
+                      <p className="font-mono text-[0.58rem] font-semibold uppercase tracking-[0.12em] text-[color:var(--muted-foreground)]">{t(item.label)}</p>
                       <p className="mt-1 text-sm font-bold leading-5 text-[color:var(--ink)]">{item.value}</p>
                     </div>
                   ))}
@@ -145,7 +145,7 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
 
                 <div className="mt-4 flex flex-wrap gap-2">
                   {[place.area, typeLabels[place.type], budgetLabels[place.budget], noiseLabels[place.noise], timeLabels[place.bestTime]].map((item) => (
-                    <span key={item} className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.7rem] font-bold text-[color:var(--sea-deep)]">
+                    <span key={item} className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.7rem] font-bold text-[color:var(--sea-deep)]">
                       {t(item)}
                     </span>
                   ))}
@@ -155,7 +155,7 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
                 <p className="mt-2 text-sm leading-6 text-[color:var(--muted-foreground)]">{t(place.description)}</p>
 
                 <div className="mt-4 grid gap-3">
-                  <div className="rounded-[1.15rem] border border-[color:var(--turquoise)]/24 bg-[color:var(--foam)]/62 p-4">
+                  <div className="rounded-[1.15rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] p-4">
                     <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]">
                       <Compass size={14} aria-hidden="true" />
                       {t('Local tip')}
@@ -163,16 +163,16 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
                     <p className="mt-2 text-sm font-bold leading-6 text-[color:var(--ink)]">{t(place.localTip)}</p>
                   </div>
 
-                  <div className="rounded-[1.15rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/24 p-4">
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+                  <div className="rounded-[1.15rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] p-4">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                       <AlertTriangle size={14} aria-hidden="true" />
                       {t('Avoid if')}
                     </p>
                     <p className="mt-2 text-sm font-semibold leading-6 text-[color:var(--ink)]">{t(place.avoidIf)}</p>
                   </div>
 
-                  <div className="rounded-[1.15rem] border border-[color:var(--border)]/72 bg-white/70 p-4">
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+                  <div className="rounded-[1.15rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                       <Route size={14} aria-hidden="true" />
                       {t('Route pairing')}
                     </p>
@@ -180,24 +180,24 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
                     <p className="mt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">{t(place.goodNextMove)}</p>
                   </div>
 
-                  <div className="rounded-[1.15rem] border border-[color:var(--border)]/72 bg-[color:var(--background)]/70 p-4">
-                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">
+                  <div className="rounded-[1.15rem] border border-[color:var(--border)] bg-[color:var(--background)] p-4">
+                    <p className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">
                       <Navigation size={14} aria-hidden="true" />
                       {t('Seasonal source note')}
                     </p>
                     <p className="mt-2 text-xs font-semibold leading-5 text-[color:var(--ink)]">{t(place.seasonality ?? '')}</p>
-                    <p className="mt-2 border-t border-[color:var(--border)]/70 pt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">{t(place.sourceNote ?? '')}</p>
+                    <p className="mt-2 border-t border-[color:var(--border)] pt-2 text-xs leading-5 text-[color:var(--muted-foreground)]">{t(place.sourceNote ?? '')}</p>
                   </div>
                 </div>
 
-                <div className="sticky bottom-0 -mx-4 -mb-4 mt-4 border-t border-[color:var(--border)]/70 bg-white/88 p-4 backdrop-blur sm:-mx-5 sm:-mb-5 sm:p-5">
+                <div className="sticky bottom-0 -mx-4 -mb-4 mt-4 border-t border-[color:var(--border)] bg-[color:var(--card)] p-4 sm:-mx-5 sm:-mb-5 sm:p-5">
                   <div className="grid gap-2 sm:grid-cols-2">
                     <button
                       type="button"
                       onClick={() => onAddToRoute(place)}
                       aria-pressed={isInRoute}
                       className={`interactive-control inline-flex items-center justify-center gap-2 rounded-full px-3.5 py-2.5 text-sm font-bold ${
-                        isInRoute ? 'bg-[color:var(--turquoise)]/24 text-[color:var(--sea-deep)]' : 'bg-[color:var(--coral)] text-white shadow-coral'
+                        isInRoute ? 'bg-[color:var(--accent-soft)] text-[color:var(--sea-deep)]' : 'bg-[color:var(--accent)] text-white shadow-accent'
                       }`}
                     >
                       {isInRoute ? <Check size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />}
@@ -207,22 +207,22 @@ export function PlaceDetailDrawer({ place, isOpen, selectedStops, routeStatus, o
                       <MapPinned size={15} aria-hidden="true" />
                       {t('View on Map')}
                     </Link>
-                    <Link to="/routes" onClick={onClose} className="interactive-control inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--border)] bg-white px-3.5 py-2.5 text-sm font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
+                    <Link to="/routes" onClick={onClose} className="interactive-control inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--control-border)] bg-white px-3.5 py-2.5 text-sm font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
                       <Route size={15} aria-hidden="true" />
                       {t('Pair with Routes')}
                     </Link>
-                    <Link to="/areas" onClick={onClose} className="interactive-control inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--border)] bg-white px-3.5 py-2.5 text-sm font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
+                    <Link to="/areas" onClick={onClose} className="interactive-control inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--control-border)] bg-white px-3.5 py-2.5 text-sm font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)]">
                       <Compass size={15} aria-hidden="true" />
                       {t('Compare area')}
                     </Link>
-                    <Link to={place.type === 'club' || place.type === 'bar' ? '/nightlife' : '/beaches'} onClick={onClose} className="interactive-control inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--border)] bg-white px-3.5 py-2.5 text-sm font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)] sm:col-span-2">
+                    <Link to={place.type === 'club' || place.type === 'bar' ? '/nightlife' : '/beaches'} onClick={onClose} className="interactive-control inline-flex items-center justify-center gap-2 rounded-full border border-[color:var(--control-border)] bg-white px-3.5 py-2.5 text-sm font-bold text-[color:var(--sea-deep)] hover:bg-[color:var(--foam)] sm:col-span-2">
                       <Sun size={15} aria-hidden="true" />
                       {place.type === 'club' || place.type === 'bar' ? t('Check nightlife style') : t('Use this as a beach day')}
                       <ArrowRight size={14} aria-hidden="true" />
                     </Link>
                   </div>
 
-                  {routeStatus && <p className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)]/22 bg-[color:var(--foam)]/72 px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--sea-deep)]">{t(routeStatus)}</p>}
+                  {routeStatus && <p className="mt-3 rounded-[1rem] border border-[color:var(--turquoise)] bg-[color:var(--foam)] px-3 py-2 text-xs font-semibold leading-5 text-[color:var(--sea-deep)]">{t(routeStatus)}</p>}
                 </div>
               </div>
             </div>

@@ -188,16 +188,16 @@ export function HomePage() {
   return (
     <>
       <Hero />
-      <MotionSection data-no-translate className="section-shell overflow-hidden bg-[linear-gradient(180deg,#eef8f5_0%,#fff8e8_46%,#f5ecda_100%)] py-12 sm:py-16 lg:py-20">
+      <MotionSection data-no-translate className="section-shell overflow-hidden bg-[color:var(--background)] py-12 sm:py-16 lg:py-20">
         <div
           className="pointer-events-none absolute -inset-x-12 -top-24 h-[28rem] z-0 bg-cover bg-center opacity-[0.18] saturate-[0.95] contrast-[0.96]"
           style={{ backgroundImage: `url(${heroImage})` }}
           aria-hidden="true"
         />
-        <div className="pointer-events-none absolute inset-0 z-0 bg-[linear-gradient(180deg,rgba(238,248,245,0.74)_0%,rgba(255,248,232,0.86)_38%,rgba(245,236,218,0.94)_100%),linear-gradient(90deg,rgba(6,59,91,0.055)_0_1px,transparent_1px),linear-gradient(rgba(114,88,61,0.05)_0_1px,transparent_1px)] bg-[length:auto,34px_100%,100%_30px]" aria-hidden="true" />
+        <div className="field-guide-grid pointer-events-none absolute inset-0 z-0" aria-hidden="true" />
         <div className="grain absolute inset-0 opacity-14" aria-hidden="true" />
         <div className="section-inner">
-          <motion.div className="grid gap-7 border-b border-[color:var(--sea-deep)]/16 pb-9 lg:grid-cols-[0.9fr_0.75fr] lg:items-end lg:pb-12" variants={fadeUp}>
+          <motion.div className="grid gap-7 border-b border-[color:var(--sea-deep)] pb-9 lg:grid-cols-[0.9fr_0.75fr] lg:items-end lg:pb-12" variants={fadeUp}>
             <div className="max-w-4xl">
               <SectionLabel>{language === 'bg' ? 'Начало' : 'Start Here'}</SectionLabel>
               <h2 className="mt-4 text-balance font-serif text-4xl font-semibold leading-[1.03] text-[color:var(--ink)] sm:text-5xl lg:text-6xl">
@@ -225,7 +225,7 @@ export function HomePage() {
                 <motion.div key={card.to} variants={fadeUp}>
                   <Link
                     to={card.to}
-                    className="interactive-card group flex min-h-full flex-col overflow-hidden rounded-lg border border-[color:var(--sea-deep)]/14 bg-[color:var(--paper-soft)] shadow-[0_16px_38px_rgba(73,52,31,0.08)] hover:border-[color:var(--sea-deep)]/28"
+                    className="interactive-card group flex min-h-full flex-col overflow-hidden rounded-lg border border-[color:var(--sea-deep)] bg-[color:var(--card)] shadow-[0_16px_38px_color-mix(in_srgb,var(--night)_8%,transparent)] hover:border-[color:var(--sea-deep)]"
                   >
                     <span className="relative block aspect-[16/9] w-full overflow-hidden bg-[color:var(--sea-deep)]">
                       {image ? (
@@ -236,10 +236,10 @@ export function HomePage() {
                           loading="lazy"
                         />
                       ) : null}
-                      <span className="absolute inset-0 bg-[linear-gradient(180deg,rgba(7,26,45,0.08),rgba(7,26,45,0.58))]" aria-hidden="true" />
+                      <span className="absolute inset-0 bg-[linear-gradient(180deg,color-mix(in_srgb,var(--night)_8%,transparent),color-mix(in_srgb,var(--night)_58%,transparent))]" aria-hidden="true" />
                       <span className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-4 text-white">
                         <span className="font-mono text-[0.66rem] font-bold uppercase tracking-[0.14em] text-white/74">{card.meta[language]}</span>
-                        <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/28 bg-white/12 text-white backdrop-blur-sm">
+                        <span className="grid size-9 shrink-0 place-items-center rounded-full border border-white/28 bg-[color:var(--primary)] text-white">
                           <Icon size={17} aria-hidden="true" />
                         </span>
                       </span>
@@ -267,9 +267,9 @@ export function HomePage() {
                 <motion.div key={card.to} variants={fadeUp}>
                   <Link
                     to={card.to}
-                    className="interactive-card group grid min-h-full gap-4 rounded-lg border border-[color:var(--sea-deep)]/12 bg-[color:var(--paper-soft)]/90 p-4 shadow-[0_12px_28px_rgba(73,52,31,0.06)] hover:border-[color:var(--sea-deep)]/26 sm:grid-cols-[5.5rem_1fr] sm:p-5"
+                    className="interactive-card group grid min-h-full gap-4 rounded-lg border border-[color:var(--sea-deep)] bg-[color:var(--card)] p-4 shadow-[0_12px_28px_color-mix(in_srgb,var(--night)_6%,transparent)] hover:border-[color:var(--sea-deep)] sm:grid-cols-[5.5rem_1fr] sm:p-5"
                   >
-                    <span className="relative block h-24 overflow-hidden rounded-md border border-[color:var(--sea-deep)]/10 bg-[color:var(--foam)] sm:h-full">
+                    <span className="relative block h-24 overflow-hidden rounded-md border border-[color:var(--sea-deep)] bg-[color:var(--foam)] sm:h-full">
                       {image ? (
                         <span
                           className="absolute inset-0 bg-cover bg-center opacity-76 saturate-[0.88] transition duration-500 group-hover:scale-[1.04]"
@@ -277,15 +277,14 @@ export function HomePage() {
                           aria-hidden="true"
                         />
                       ) : (
-                        <span className="absolute inset-0 bg-[linear-gradient(135deg,var(--foam),var(--paper),var(--sand))]" aria-hidden="true" />
+                        <span className="absolute inset-0 bg-[color:var(--map-land)]" aria-hidden="true" />
                       )}
-                      <span className="absolute inset-0 bg-[linear-gradient(135deg,rgba(6,59,91,0.14),rgba(255,248,232,0.2))]" aria-hidden="true" />
-                      <span className="absolute left-3 top-3 grid size-8 place-items-center rounded-full bg-white/78 text-[color:var(--sea-deep)]">
+                      <span className="absolute left-3 top-3 grid size-8 place-items-center rounded-full bg-[color:var(--card)] text-[color:var(--sea-deep)]">
                         <Icon size={16} aria-hidden="true" />
                       </span>
                     </span>
                     <span className="min-w-0">
-                      <span className="font-mono text-[0.64rem] font-bold uppercase tracking-[0.13em] text-[color:var(--sand-deep)]">{card.meta[language]}</span>
+                      <span className="font-mono text-[0.64rem] font-bold uppercase tracking-[0.13em] text-[color:var(--border)]">{card.meta[language]}</span>
                       <span className="mt-1 block font-serif text-2xl leading-tight text-[color:var(--ink)]">{card.title[language]}</span>
                       <span className="mt-2 block text-sm font-medium leading-6 text-[color:var(--muted-foreground)]">{card.description[language]}</span>
                     </span>
@@ -295,7 +294,7 @@ export function HomePage() {
             })}
           </motion.div>
 
-          <motion.div className="mt-9 overflow-hidden rounded-lg border border-[color:var(--sea-deep)]/14 bg-[color:var(--sea-deep)] text-white shadow-[0_18px_44px_rgba(7,26,45,0.16)]" variants={fadeUp}>
+          <motion.div className="mt-9 overflow-hidden rounded-lg border border-[color:var(--sea-deep)] bg-[color:var(--sea-deep)] text-white shadow-[0_18px_44px_color-mix(in_srgb,var(--night)_16%,transparent)]" variants={fadeUp}>
             <div className="grid lg:grid-cols-[0.78fr_1fr]">
               <div className="relative min-h-64 overflow-hidden">
                 <div
@@ -303,9 +302,9 @@ export function HomePage() {
                   style={{ backgroundImage: `url(${dayPanoramaImage})` }}
                   aria-hidden="true"
                 />
-                <div className="absolute inset-0 bg-[linear-gradient(120deg,rgba(3,17,31,0.72),rgba(3,17,31,0.16))]" aria-hidden="true" />
+                <div className="absolute inset-0 bg-[linear-gradient(120deg,color-mix(in_srgb,var(--night)_72%,transparent),color-mix(in_srgb,var(--night)_16%,transparent))]" aria-hidden="true" />
                 <div className="absolute inset-x-5 bottom-5">
-                  <p className="font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--coral-soft)]">
+                  <p className="font-mono text-[0.68rem] font-bold uppercase tracking-[0.16em] text-[color:var(--accent-on-dark)]">
                     {language === 'bg' ? 'Започни оттук' : 'Start with these'}
                   </p>
                   <h3 className="mt-3 max-w-md font-serif text-3xl leading-tight text-white sm:text-4xl">
@@ -313,7 +312,7 @@ export function HomePage() {
                   </h3>
                 </div>
               </div>
-              <div className="grid gap-px bg-white/10 p-px sm:grid-cols-2">
+              <div className="grid gap-px bg-[color:var(--primary)] p-px sm:grid-cols-2">
                 {quickStarts.map((item) => {
                   const Icon = item.icon
 
@@ -321,10 +320,10 @@ export function HomePage() {
                     <Link
                       key={item.to}
                       to={item.to}
-                      className="group bg-[#082b42] p-5 transition-colors hover:bg-[#0a354e]"
+                      className="group bg-[color:var(--primary)] p-5 transition-colors hover:bg-[color:var(--primary-hover)]"
                     >
                       <span className="flex items-center justify-between gap-4">
-                        <span className="grid size-10 place-items-center rounded-full border border-white/14 bg-white/8 text-[color:var(--turquoise)]">
+                        <span className="grid size-10 place-items-center rounded-full border border-white/14 bg-[color:var(--primary)] text-[color:var(--turquoise)]">
                           <Icon size={18} aria-hidden="true" />
                         </span>
                         <ArrowRight size={16} className="text-white/58 transition group-hover:translate-x-1 group-hover:text-white" aria-hidden="true" />

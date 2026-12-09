@@ -68,9 +68,9 @@ export function Nav() {
       : 'Отвори навигационното меню'
 
   return (
-    <header ref={headerRef} className="sticky top-0 z-30 bg-[linear-gradient(180deg,rgba(246,251,248,0.94),rgba(246,251,248,0.76)_72%,rgba(246,251,248,0))] px-2 pb-2 pt-2 backdrop-blur-sm sm:px-5 lg:pb-3">
-      <nav className="glass mx-auto flex min-w-0 max-w-7xl items-center justify-between gap-2 rounded-full px-2.5 py-2 shadow-soft ring-1 ring-white/35 sm:gap-3 lg:px-3 lg:py-1.5" aria-label={language === 'en' ? 'Primary navigation' : 'Основна навигация'}>
-        <Link to="/" className="interactive-control group flex min-w-0 flex-1 items-center gap-2.5 rounded-full pr-1 text-[color:var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--turquoise)] lg:flex-none lg:pr-2">
+    <header ref={headerRef} className="sticky top-0 z-30 bg-[color:var(--card)] px-2 pb-2 pt-2 sm:px-5 lg:pb-3">
+      <nav className="border border-[color:var(--control-border)] bg-[color:var(--card)] mx-auto flex min-w-0 max-w-7xl items-center justify-between gap-2 rounded-full px-2.5 py-2 shadow-soft sm:gap-3 lg:px-3 lg:py-1.5" aria-label={language === 'en' ? 'Primary navigation' : 'Основна навигация'}>
+        <Link to="/" className="interactive-control group flex min-w-0 flex-1 items-center gap-2.5 rounded-full pr-1 text-[color:var(--ink)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--focus-ring)] lg:flex-none lg:pr-2">
           <span className="relative grid size-9 shrink-0 place-items-center rounded-full bg-[color:var(--sea-deep)] text-white shadow-glow transition group-hover:bg-[color:var(--sea)]">
             <Compass size={16} strokeWidth={2.2} aria-hidden="true" />
             <Waves className="absolute -bottom-0.5 -right-0.5 rounded-full bg-[color:var(--turquoise)] p-0.5 text-[color:var(--sea-deep)]" size={14} aria-hidden="true" />
@@ -84,7 +84,7 @@ export function Nav() {
               key={item.to}
               to={item.to}
               className={({ isActive }) =>
-                `interactive-control shrink-0 rounded-full px-2.5 py-1.5 transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--turquoise)] xl:px-3 ${
+                `interactive-control shrink-0 rounded-full px-2.5 py-1.5 transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--focus-ring)] xl:px-3 ${
                   isActive
                     ? 'bg-[color:var(--sea-deep)] !text-white shadow-glow hover:!text-white focus-visible:!text-white active:!text-white'
                     : 'hover:!translate-y-[-1px] hover:!scale-105 hover:bg-[color:var(--sea-deep)] hover:!text-white hover:shadow-[0_8px_22px_rgba(9,58,82,0.14)]'
@@ -94,14 +94,14 @@ export function Nav() {
               <span data-no-translate>{item.label[language]}</span>
             </NavLink>
           ))}
-          <div className="ml-1 flex rounded-full border border-[color:var(--border)]/80 bg-white/70 p-0.5" aria-label={languageLabel}>
+          <div className="ml-1 flex rounded-full border border-[color:var(--control-border)] bg-[color:var(--muted)] p-0.5" aria-label={languageLabel}>
             {(['bg', 'en'] as const).map((option) => (
               <button
                 key={option}
                 type="button"
                 onClick={() => setLanguage(option)}
                 aria-pressed={language === option}
-                className={`interactive-control rounded-full px-2 py-1.5 font-mono text-[0.64rem] font-extrabold uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--turquoise)] xl:px-2.5 xl:text-[0.68rem] ${
+                className={`interactive-control rounded-full px-2 py-1.5 font-mono text-[0.64rem] font-extrabold uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--focus-ring)] xl:px-2.5 xl:text-[0.68rem] ${
                   language === option ? 'bg-[color:var(--sea-deep)] text-white shadow-glow' : 'text-[color:var(--sea-deep)] hover:bg-white'
                 }`}
               >
@@ -117,7 +117,7 @@ export function Nav() {
           aria-label={hamburgerLabel}
           aria-expanded={isMenuOpen}
           aria-controls={menuId}
-          className="interactive-control grid size-10 shrink-0 place-items-center rounded-full border border-[color:var(--border)]/80 bg-white/80 text-[color:var(--sea-deep)] shadow-soft hover:bg-[color:var(--foam)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--turquoise)] lg:hidden"
+          className="interactive-control grid size-10 shrink-0 place-items-center rounded-full border border-[color:var(--control-border)] bg-[color:var(--card)] text-[color:var(--sea-deep)] shadow-soft hover:bg-[color:var(--foam)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--focus-ring)] lg:hidden"
         >
           {isMenuOpen ? <X size={19} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}
         </button>
@@ -131,7 +131,7 @@ export function Nav() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -8, scale: 0.98 }}
             transition={{ duration: 0.18, ease: 'easeOut' }}
-            className="glass mx-auto mt-2 max-w-7xl overflow-hidden rounded-[1.35rem] p-2 shadow-soft ring-1 ring-white/35 lg:hidden"
+            className="border border-[color:var(--control-border)] bg-[color:var(--card)] mx-auto mt-2 max-w-7xl overflow-hidden rounded-[1.35rem] p-2 shadow-soft lg:hidden"
           >
             <div className="grid gap-1">
               {navItems.map((item) => (
@@ -140,7 +140,7 @@ export function Nav() {
                   to={item.to}
                   onClick={() => setIsMenuOpen(false)}
                   className={({ isActive }) =>
-                    `interactive-control rounded-[1rem] px-3.5 py-3 text-sm font-bold transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--turquoise)] ${
+                    `interactive-control rounded-[1rem] px-3.5 py-3 text-sm font-bold transition-all duration-200 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--focus-ring)] ${
                       isActive ? 'bg-[color:var(--sea-deep)] text-white shadow-glow' : 'text-[color:var(--sea-deep)] hover:!translate-y-[-1px] hover:!scale-[1.015] hover:bg-[color:var(--sea-deep)] hover:!text-white hover:shadow-sm'
                     }`
                   }
@@ -150,16 +150,16 @@ export function Nav() {
               ))}
             </div>
 
-            <div className="mt-2 flex items-center justify-between gap-3 rounded-[1rem] border border-[color:var(--border)]/72 bg-white/66 px-3 py-2">
+            <div className="mt-2 flex items-center justify-between gap-3 rounded-[1rem] border border-[color:var(--control-border)] bg-[color:var(--card)] px-3 py-2">
               <span className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">{languageLabel}</span>
-              <div className="flex rounded-full border border-[color:var(--border)]/80 bg-white/76 p-0.5" aria-label={languageLabel}>
+              <div className="flex rounded-full border border-[color:var(--control-border)] bg-[color:var(--muted)] p-0.5" aria-label={languageLabel}>
                 {(['bg', 'en'] as const).map((option) => (
                   <button
                     key={option}
                     type="button"
                     onClick={() => setLanguage(option)}
                     aria-pressed={language === option}
-                    className={`interactive-control rounded-full px-3 py-2 font-mono text-[0.68rem] font-extrabold uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--turquoise)] ${
+                    className={`interactive-control rounded-full px-3 py-2 font-mono text-[0.68rem] font-extrabold uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[color:var(--focus-ring)] ${
                       language === option ? 'bg-[color:var(--sea-deep)] text-white shadow-glow' : 'text-[color:var(--sea-deep)] hover:bg-white'
                     }`}
                   >

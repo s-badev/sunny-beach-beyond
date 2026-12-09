@@ -151,11 +151,11 @@ function MetricBar({ metric }: { metric: NoteMetric }) {
     <div>
       <div className="flex items-center justify-between gap-3">
         <p className="text-[0.82rem] font-bold text-[color:var(--ink)]">{metric.label}</p>
-        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--sea-deep)]/62">{metric.value}/100</span>
+        <span className="font-mono text-[0.68rem] font-semibold text-[color:var(--muted-foreground)]">{metric.value}/100</span>
       </div>
       <div className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-[color:var(--muted)]">
         <motion.span
-          className="block h-full rounded-full bg-[linear-gradient(90deg,var(--turquoise),var(--coral))]"
+          className="block h-full rounded-full bg-[color:var(--accent)]"
           initial={{ width: 0 }}
           animate={{ width: `${metric.value}%` }}
           transition={{ duration: 0.42, ease: 'easeOut' }}
@@ -169,14 +169,14 @@ function MetricBar({ metric }: { metric: NoteMetric }) {
 function InsightTile({ icon: Icon, label, value, tone = 'neutral' }: { icon: LucideIcon; label: string; value: string; tone?: 'neutral' | 'warning' | 'foam' }) {
   const toneClass =
     tone === 'warning'
-      ? 'border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/30'
+      ? 'border-[color:var(--accent)] bg-[color:var(--accent-soft)]'
       : tone === 'foam'
-        ? 'border-[color:var(--border)]/72 bg-[color:var(--foam)]/58'
-        : 'border-[color:var(--border)]/72 bg-white/68'
+        ? 'border-[color:var(--border)] bg-[color:var(--foam)]'
+        : 'border-[color:var(--border)] bg-[color:var(--card)]'
 
   return (
     <div className={`rounded-[1.1rem] border px-4 py-3 ${toneClass}`}>
-      <span className={`flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] ${tone === 'warning' ? 'text-[color:var(--coral)]' : 'text-[color:var(--sea-deep)]/62'}`}>
+      <span className={`flex items-center gap-2 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] ${tone === 'warning' ? 'text-[color:var(--accent)]' : 'text-[color:var(--muted-foreground)]'}`}>
         <Icon size={14} aria-hidden="true" />
         {label}
       </span>
@@ -199,16 +199,16 @@ function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
       aria-pressed={isSelected}
       aria-label={`Select local note ${note.title}`}
       className={`interactive-card active-rail field-note-card group min-w-0 overflow-hidden rounded-[1.25rem] border p-0 text-left shadow-soft ${
-        isSelected ? 'border-[color:var(--coral)]/48 bg-white/86 ring-2 ring-[color:var(--coral)]/14' : 'border-white/72 bg-white/62 hover:bg-white/78'
+        isSelected ? 'border-[color:var(--accent)] bg-[color:var(--card)] ring-2 ring-[color:var(--accent)]/14' : 'border-white/72 bg-[color:var(--card)] hover:bg-[color:var(--card)]'
       }`}
     >
       <div className="field-note-strip border-b border-white/64 p-4">
         <div className="relative z-10 flex items-start justify-between gap-3">
-          <span className="rounded-full bg-white/72 px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
+          <span className="rounded-full bg-[color:var(--card)] px-3 py-1 font-mono text-[0.66rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)] shadow-sm">
             {guide.category}
           </span>
           <span className={`grid size-10 shrink-0 place-items-center rounded-full border border-white/72 transition ${
-            isSelected ? 'bg-[color:var(--coral)] text-white shadow-coral' : 'bg-white/62 text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
+            isSelected ? 'bg-[color:var(--accent)] text-white shadow-accent' : 'bg-[color:var(--card)] text-[color:var(--sea-deep)] group-hover:bg-[color:var(--turquoise)] group-hover:text-[color:var(--night)]'
           }`}>
             {isSelected ? <BadgeCheck size={18} aria-hidden="true" /> : <Pin size={18} aria-hidden="true" />}
           </span>
@@ -218,12 +218,12 @@ function NoteCard({ note, isSelected, onSelect }: NoteCardProps) {
       <div className="p-5">
         <div className="flex flex-wrap gap-2">
           <span className="rounded-full bg-[color:var(--sea-deep)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-white">{guide.context}</span>
-          <span className="rounded-full border border-[color:var(--border)] bg-white/72 px-3 py-1.5 text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)]">{note.label}</span>
+          <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1.5 text-[0.68rem] font-bold leading-none text-[color:var(--sea-deep)]">{note.label}</span>
         </div>
         <h3 className="mt-4 font-serif text-2xl leading-tight text-[color:var(--ink)]">{note.title}</h3>
         <p className="mt-3 text-sm leading-6 text-[color:var(--muted-foreground)]">{note.description}</p>
-        <div className="mt-4 rounded-[1rem] border border-[color:var(--border)]/70 bg-[color:var(--background)]/62 px-3 py-2.5">
-          <p className="font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--sea-deep)]/62">Rule</p>
+        <div className="mt-4 rounded-[1rem] border border-[color:var(--border)] bg-[color:var(--background)] px-3 py-2.5">
+          <p className="font-mono text-[0.64rem] font-semibold uppercase tracking-[0.13em] text-[color:var(--muted-foreground)]">Rule</p>
           <p className="mt-1.5 text-sm font-bold leading-6 text-[color:var(--ink)]">{guide.rule}</p>
         </div>
       </div>
@@ -238,12 +238,12 @@ export function LocalNotes() {
   const selectedMetrics = selectedGuide.metrics
 
   return (
-    <MotionSection id="notes" className="section-shell overflow-hidden bg-[linear-gradient(180deg,#fff8e8_0%,#f6fbf8_52%,#eaf6f2_100%)]">
+    <MotionSection id="notes" className="section-shell overflow-hidden bg-[color:var(--background)]">
       <SectionBackground
         image={sunnyBeachPanorama}
         position="center 48%"
         imageClassName="opacity-76 saturate-[1.12] contrast-[1.03]"
-        overlay="bg-[linear-gradient(180deg,rgba(255,248,232,0.48)_0%,rgba(246,251,248,0.22)_52%,rgba(234,246,242,0.5)_100%),linear-gradient(102deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_48%,rgba(223,246,237,0.36)),radial-gradient(circle_at_18%_18%,rgba(255,248,226,0.32),transparent_20rem)]"
+        overlay="bg-[linear-gradient(180deg,color-mix(in_srgb,var(--background)_48%,transparent)_0%,color-mix(in_srgb,var(--background)_22%,transparent)_52%,color-mix(in_srgb,var(--muted)_50%,transparent)_100%),linear-gradient(102deg,rgba(255,255,255,0.58),rgba(255,255,255,0.12)_48%,color-mix(in_srgb,var(--accent-soft)_36%,transparent))]"
       />
       <div className="grain absolute inset-0 opacity-25" aria-hidden="true" />
       <div className="section-inner">
@@ -259,7 +259,7 @@ export function LocalNotes() {
           </SectionIntro>
         </motion.div>
 
-        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-white/58 shadow-[0_32px_90px_rgba(9,58,82,0.13)] backdrop-blur" variants={fadeUp}>
+        <motion.div className="mt-8 overflow-hidden rounded-[1.75rem] border border-white/72 bg-[color:var(--card)] shadow-[0_32px_90px_rgba(9,58,82,0.13)]" variants={fadeUp}>
           <div className="grid gap-0 xl:grid-cols-[minmax(0,1.05fr)_minmax(20rem,0.95fr)]">
             <AnimatePresence mode="wait">
               <motion.article
@@ -268,15 +268,15 @@ export function LocalNotes() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 8 }}
                 transition={{ duration: 0.24 }}
-                className="field-guide-paper min-w-0 border-b border-[color:var(--border)]/70 p-4 sm:p-5 xl:border-b-0 xl:border-r"
+                className="field-guide-grid min-w-0 border-b border-[color:var(--border)] p-4 sm:p-5 xl:border-b-0 xl:border-r"
               >
-                <div className="relative overflow-hidden rounded-[1.35rem] border border-[color:var(--sand-deep)]/20 bg-white/72 p-4 shadow-soft sm:p-5">
+                <div className="relative overflow-hidden rounded-[1.35rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft sm:p-5">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="inline-flex items-center gap-2 rounded-full bg-[color:var(--coral)]/10 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+                    <span className="inline-flex items-center gap-2 rounded-full bg-[color:var(--accent-soft)] px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                       <MapPinned size={13} aria-hidden="true" />
                       {selectedGuide.category}
                     </span>
-                    <span className="rounded-full border border-[color:var(--border)] bg-white/68 px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--sea-deep)]/68">
+                    <span className="rounded-full border border-[color:var(--border)] bg-[color:var(--card)] px-3 py-1 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-[color:var(--muted-foreground)]">
                       {selectedGuide.context}
                     </span>
                   </div>
@@ -299,10 +299,10 @@ export function LocalNotes() {
               </motion.article>
             </AnimatePresence>
 
-            <aside className="min-w-0 bg-[linear-gradient(180deg,rgba(223,246,237,0.58),rgba(255,255,255,0.62))] p-4 sm:p-5">
-              <div className="rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
+            <aside className="min-w-0 bg-[color:var(--muted)] p-4 sm:p-5">
+              <div className="rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
                 <div className="flex items-center justify-between gap-3">
-                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Decision layer</p>
+                  <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Decision layer</p>
                   <span className="rounded-full bg-[color:var(--foam)] px-2.5 py-1 text-[0.68rem] font-bold text-[color:var(--sea-deep)]">Local usefulness</span>
                 </div>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -313,8 +313,8 @@ export function LocalNotes() {
                 </div>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)]/72 bg-white/80 p-4 shadow-soft">
-                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--sea-deep)]/62">Field read</p>
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--border)] bg-[color:var(--card)] p-4 shadow-soft">
+                <p className="font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--muted-foreground)]">Field read</p>
                 <div className="mt-3 grid gap-2">
                   {([
                     [Footprints, 'Walkability', selectedMetrics.walkability.note],
@@ -322,7 +322,7 @@ export function LocalNotes() {
                     [Users, 'Crowd impact', selectedMetrics.crowd.note],
                     [Moon, 'Night risk', selectedMetrics.noise.note],
                   ] satisfies [LucideIcon, string, string][]).map(([Icon, label, value]) => (
-                    <div key={label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)]/62 px-3 py-2">
+                    <div key={label} className="flex gap-3 rounded-[1rem] bg-[color:var(--background)] px-3 py-2">
                       <span className="mt-0.5 grid size-7 shrink-0 place-items-center rounded-full bg-white text-[color:var(--sea-deep)] shadow-sm">
                         <Icon size={14} aria-hidden="true" />
                       </span>
@@ -334,8 +334,8 @@ export function LocalNotes() {
                 </div>
               </div>
 
-              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--coral)]/18 bg-[color:var(--coral-soft)]/26 p-4 text-sm leading-6 text-[color:var(--ink)] shadow-soft">
-                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--coral)]">
+              <div className="mt-3 rounded-[1.25rem] border border-[color:var(--accent)] bg-[color:var(--accent-soft)] p-4 text-sm leading-6 text-[color:var(--ink)] shadow-soft">
+                <span className="inline-flex items-center gap-2 font-mono text-[0.68rem] font-semibold uppercase tracking-[0.16em] text-[color:var(--accent)]">
                   <ArrowRight size={14} aria-hidden="true" />
                   Practical use
                 </span>
