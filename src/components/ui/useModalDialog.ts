@@ -1,4 +1,4 @@
-import { useEffect, useRef, type KeyboardEvent, type RefObject, type SyntheticEvent } from 'react'
+import { useEffect, useLayoutEffect, useRef, type KeyboardEvent, type RefObject, type SyntheticEvent } from 'react'
 
 type DialogHandlers = {
   onCancel: (event: SyntheticEvent<HTMLDialogElement>) => void
@@ -23,7 +23,9 @@ export function useModalDialog(onClose: () => void, restoreFocus?: () => HTMLEle
   const latest = useRef({ onClose, restoreFocus })
   useEffect(() => { latest.current = { onClose, restoreFocus } })
 
-  useEffect(() => {
+  // A layout effect, so on unmount the scroll lock is released before any page that mounts next (a dialog of
+  // its own, say) reads the body's style.
+  useLayoutEffect(() => {
     const dialog = ref.current
     if (!dialog) return
     const previous = document.activeElement instanceof HTMLElement ? document.activeElement : null

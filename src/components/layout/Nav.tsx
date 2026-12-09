@@ -54,6 +54,7 @@ export function Nav() {
   const navigation = [
     { to: '/discover', label: text('nav.discover') },
     { to: '/plan', label: text('nav.plan') },
+    { to: '/guess', label: text('nav.guess') },
   ]
 
   return (

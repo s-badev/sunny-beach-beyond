@@ -13,6 +13,7 @@ import { SavedPlacesProvider } from './saved/SavedPlacesProvider'
 const HomePage = lazy(() => import('./pages/HomePage').then((module) => ({ default: module.HomePage })))
 const DiscoverPage = lazy(() => import('./pages/DiscoverPage').then((module) => ({ default: module.DiscoverPage })))
 const PlanPage = lazy(() => import('./pages/PlanPage').then((module) => ({ default: module.PlanPage })))
+const GuessPage = lazy(() => import('./pages/GuessPage').then((module) => ({ default: module.GuessPage })))
 
 function LegacyRedirect({ destination }: { destination: string }) {
   const { search } = useLocation()
@@ -46,6 +47,7 @@ function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/discover" element={<DiscoverPage />} />
               <Route path="/plan" element={<PlanPage />} />
+              <Route path="/guess" element={<GuessPage />} />
               {Object.entries(legacyRouteDestinations).map(([path, destination]) => <Route key={path} path={path} element={<LegacyRedirect destination={destination} />} />)}
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>

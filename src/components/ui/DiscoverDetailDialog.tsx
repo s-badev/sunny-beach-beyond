@@ -11,6 +11,7 @@ import { useCopy } from '../../i18n/useCopy'
 import { SavedLiveRegion } from '../../saved/SavedLiveRegion'
 import { SaveButton } from '../../saved/SaveButton'
 import { useLanguage } from '../../i18n/useLanguage'
+import { characterInitial, charactersForEntry, characterUrl } from '../../lib/meet'
 import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpening'
 import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetailMotion'
@@ -126,6 +127,8 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
   }, [entry, reducedMotion, animate, scope, trigger, photoOriginRef, visibleEntry, language])
 
   const media = visibleEntry ? presentationMedia(visibleEntry) : null
+  // Up to three characters are tied to a place; each opens their card.
+  const characters = visibleEntry && !visibleEntry.areaStory ? charactersForEntry(visibleEntry.id).slice(0, 3) : []
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
   // Two depths: an area opens a 900 px reading surface with its photograph first, at most its native width
   // on a 2x screen (never stretched or cropped tall); compact details use a responsive desktop panel.
@@ -189,6 +192,10 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
           {visibleEntry?.areaStory ? <AreaStoryDetails key={visibleEntry.id} story={visibleEntry.areaStory} active={!!entry} /> : visibleEntry && <>
             {visibleEntry.id !== 'night-late-food' && <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>}
             <p>{localize(visibleEntry.detail, language)}</p>
+            {characters.length > 0 && <div className="discover-dialog__meet">
+              <span>{text('meet.talkTo')}</span>
+              {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><i aria-hidden="true">{characterInitial(character, language)}</i>{character.name[language]}</Link>)}
+            </div>}
           </>}
         </div>
         </div>

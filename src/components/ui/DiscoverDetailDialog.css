@@ -26,6 +26,11 @@
 .discover-dialog__copy ul { margin: 0; padding-left: 20px; }
 .discover-dialog__copy li { margin: 6px 0; }
 .discover-dialog__copy p:last-child { margin-bottom: 0; }
+.discover-dialog__meet { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; padding-top: 14px; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
+.discover-dialog__meet > span { color: inherit; font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; opacity: .78; }
+.discover-dialog__meet a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 8px; border: 1px solid currentColor; border-radius: 999px; color: inherit; font-size: .90625rem; font-weight: 600; text-decoration: none; }
+.discover-dialog__meet a:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
+.discover-dialog__meet i { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; background: var(--navy-950); color: var(--gold-500); font: normal 1.125rem/1 "Cormorant Garamond", Georgia, serif; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--gold-500) 45%, transparent); }
 .discover-dialog__lead { font-size: 1.0625rem !important; }
 .discover-dialog__footer { position: relative; z-index: 3; display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 12px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; }
 .discover-dialog__plan { display: flex; flex: 1 1 200px; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: .9375rem; font-weight: 600; }

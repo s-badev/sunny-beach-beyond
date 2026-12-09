@@ -335,6 +335,7 @@ export function DiscoverPage() {
             <div className="discover-examples">
               {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} replace to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
             </div>
+            <Link className="discover-meet" to="/guess">{text('nav.guess')} <ArrowRight size={14} aria-hidden="true" /></Link>
           </div>
         </div>
       </header>

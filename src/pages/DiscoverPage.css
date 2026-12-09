@@ -39,6 +39,8 @@
 .discover-search button { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; border: 0; background: transparent; color: var(--cream-50); cursor: pointer; }
 .discover-examples { display: flex; gap: 0 18px; margin-top: 2px; overflow-x: auto; scrollbar-width: none; }
 .discover-examples a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; color: var(--cream-100); font-size: .8125rem; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--gold-500) 70%, transparent); text-underline-offset: 5px; }
+.discover-meet { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--cream-50); font-size: .8125rem; font-weight: 600; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--gold-500) 70%, transparent); text-underline-offset: 5px; }
+.discover-meet:hover { text-decoration-color: var(--gold-500); }
 .discover-examples a:hover { color: var(--cream-50); text-decoration-color: var(--gold-500); }
 
 /* ---------- View controls (alternative A, text-led) ---------- */
