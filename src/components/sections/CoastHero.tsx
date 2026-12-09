@@ -94,9 +94,6 @@ export function CoastHero() {
             <Link className="coast-focus coast-hero__action coast-hero__action--secondary" to="/plan">
               {text('hero.plan')} <ArrowRight size={19} aria-hidden="true" />
             </Link>
-            <Link className="coast-focus coast-hero__action coast-hero__action--secondary" to="/guess">
-              {text('nav.guess')} <ArrowRight size={19} aria-hidden="true" />
-            </Link>
           </div>
           {/* Static form of the four destinations: reduced motion, unsupported setup or failure. */}
           <nav className="coast-hero__destinations" aria-label={text('hero.compassLabel')}>
