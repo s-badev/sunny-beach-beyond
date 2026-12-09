@@ -73,7 +73,7 @@
 .meet-character .meet-portrait .meet-portrait__initial { font-size: clamp(3.5rem, 9vw, 5.75rem); }
 .meet-character__kicker { margin: 0; color: var(--gold-700); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .meet-where { margin: 0 0 6px; line-height: 1.5; }
-.meet-where .meet-link { min-height: 36px; font-size: .9375rem; }
+.meet-where .meet-link { font-size: .9375rem; }
 .meet-truth { margin: 4px 0 18px; padding: 4px 0 4px 16px; border-left: 3px solid var(--gold-700); font: 400 1.5rem/1.25 "Cormorant Garamond", Georgia, serif; }
 .meet-questions { margin: 0; padding: 0; list-style: none; }
 .meet-question { display: flex; width: 100%; min-height: 52px; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; padding: 8px 16px; border: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: var(--white); color: var(--navy-950); font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
