@@ -1,0 +1,7633 @@
+{
+  "date": "2026-10-02T16:41:14.373Z",
+  "url": "http://127.0.0.1:4173",
+  "mode": "real data",
+  "checks": [
+    {
+      "name": "bg/360/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "bg/360/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/360/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/360/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/360/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/360/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/360/beach: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1598,
+          2074
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/360/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/360/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "bg/360/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/360/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/360/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/360/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/360/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/360/old-town: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1653,
+          2168,
+          2611
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/360/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/360/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Стария Несебър",
+        "Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/360/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "Гастро бар в Стария Несебър.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/360/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "bg/360/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+      ]
+    },
+    {
+      "name": "bg/360/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/360/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/360/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/360/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/360/sunset: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1605,
+          2049
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/360/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/360/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "bg/360/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/360/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/360/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/360/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "bg/360/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/360/night: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1616,
+          2059
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/360/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/360/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "bg/360: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 6,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/360: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 6,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/360: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 6
+    },
+    {
+      "name": "bg/360: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "bg/360: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "bg/360: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "bg/360: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/360: fallback 1 = one full-width row",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1598,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "bg/360: fallback 4 = stacked, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1598,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2074,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2549,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 3025,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "bg/390/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "bg/390/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/390/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/390/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/390/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/390/beach: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1553,
+          2016
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/390/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/390/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "bg/390/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/390/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/390/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/390/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/390/old-town: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1579,
+          2093,
+          2556
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/390/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/390/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Стария Несебър",
+        "Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/390/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "Гастро бар в Стария Несебър.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/390/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "bg/390/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+      ]
+    },
+    {
+      "name": "bg/390/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/390/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/390/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/390/sunset: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1524,
+          1986
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/390/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/390/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "bg/390/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/390/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/390/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "bg/390/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/390/night: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1545,
+          2008
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "bg/390/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/390/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "bg/390: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 11,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/390: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 11,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/390: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 11
+    },
+    {
+      "name": "bg/390: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "bg/390: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "bg/390: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "bg/390: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/390: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка; точното място не е потвърдено."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
+    },
+    {
+      "name": "bg/390: fallback 1 = one full-width row",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1553,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "bg/390: fallback 4 = stacked, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1553,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2016,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2478,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2941,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "bg/768/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "bg/768/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/768/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/768/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/768/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/768/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/768/beach: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          305,
+          460
+        ],
+        [
+          386,
+          305,
+          460
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/768/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "bg/768/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/768/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/768/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/768/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/768/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/768/old-town: two columns plus full-width horizontal third",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          1585,
+          305,
+          false
+        ],
+        [
+          386,
+          1585,
+          305,
+          false
+        ],
+        [
+          61,
+          2104,
+          630,
+          true
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        0.99
+      ]
+    },
+    {
+      "name": "bg/768/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Стария Несебър",
+        "Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/768/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "Гастро бар в Стария Несебър.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/768/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "bg/768/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+      ]
+    },
+    {
+      "name": "bg/768/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/768/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/768/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/768/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/768/sunset: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          305,
+          428
+        ],
+        [
+          386,
+          305,
+          428
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/768/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "bg/768/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/768/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/768/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/768/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "bg/768/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/768/night: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          305,
+          428
+        ],
+        [
+          386,
+          305,
+          428
+        ]
+      ]
+    },
+    {
+      "name": "bg/768/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/768/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "bg/768: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 20,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/768: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 20,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/768: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 20
+    },
+    {
+      "name": "bg/768: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "bg/768: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "bg/768: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "bg/768: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/768: fallback 1 = one full-width row, horizontal",
+      "pass": true,
+      "actual": [
+        {
+          "left": 61,
+          "top": 1585,
+          "width": 630,
+          "list": 630,
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "name": "bg/768: fallback 4 = 2×2, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 61,
+          "top": 1585,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        },
+        {
+          "left": 386,
+          "top": 1585,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        },
+        {
+          "left": 61,
+          "top": 2066,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        },
+        {
+          "left": 386,
+          "top": 2066,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "bg/1440/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/1440/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1440/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/1440/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1440/beach: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          582,
+          607
+        ],
+        [
+          723,
+          582,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/1440/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1440/old-town: three equal columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          381
+        ],
+        [
+          522,
+          381
+        ],
+        [
+          923,
+          381
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Стария Несебър",
+        "Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "Гастро бар в Стария Несебър.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/1440/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/1440/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1440/sunset: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          582,
+          607
+        ],
+        [
+          723,
+          582,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1440/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "bg/1440/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/1440/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1440/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "bg/1440/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1440/night: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          582,
+          607
+        ],
+        [
+          723,
+          582,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1440/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "bg/1440: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 25,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/1440: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 25,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/1440: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 25
+    },
+    {
+      "name": "bg/1440: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1440: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "bg/1440: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "bg/1440: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/1440: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Регионална крайбрежна снимка; точното място не е потвърдено."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
+    },
+    {
+      "name": "bg/1440: fallback 1 = one full-width row, horizontal",
+      "pass": true,
+      "actual": [
+        {
+          "left": 121,
+          "top": 1212,
+          "width": 1184,
+          "list": 1184,
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "name": "bg/1440: fallback 4 = 2×2, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 121,
+          "top": 1212,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 723,
+          "top": 1212,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 121,
+          "top": 1839,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 723,
+          "top": 1839,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "bg/1920/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "bg/1920/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/1920/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1920/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/1920/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1920/beach: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          582,
+          611
+        ],
+        [
+          963,
+          582,
+          611
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър",
+        "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/1920/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1920/old-town: three equal columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          381
+        ],
+        [
+          762,
+          381
+        ],
+        [
+          1163,
+          381
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Стария Несебър",
+        "Стария Несебър"
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "Гастро бар в Стария Несебър.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ],
+        [
+          "Ресторант в Стария Несебър.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/1920/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "bg/1920/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1920/sunset: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          582,
+          611
+        ],
+        [
+          963,
+          582,
+          611
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1920/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "bg/1920/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+      ]
+    },
+    {
+      "name": "bg/1920/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "За по питие в района",
+        "Заведенията работят сезонно — провери на място работното време, цените и начина на плащане."
+      ]
+    },
+    {
+      "name": "bg/1920/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "bg/1920/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "bg/1920/night: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          582,
+          611
+        ],
+        [
+          963,
+          582,
+          611
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "bg/1920/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "bg/1920: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 34,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/1920: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 34,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "bg/1920: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 34
+    },
+    {
+      "name": "bg/1920: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "bg/1920: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "bg/1920: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "bg/1920: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "bg/1920: fallback 1 = one full-width row, horizontal",
+      "pass": true,
+      "actual": [
+        {
+          "left": 361,
+          "top": 1222,
+          "width": 1184,
+          "list": 1184,
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "name": "bg/1920: fallback 4 = 2×2, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 361,
+          "top": 1222,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 963,
+          "top": 1222,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 361,
+          "top": 1852,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 963,
+          "top": 1852,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/360/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "en/360/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/360/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/360/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/360/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/360/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/360/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/360/beach: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1569,
+          2044
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/360/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/360/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "en/360/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "Open in Google Maps — opens the place: Vega, Old Nessebar",
+        "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/360/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/360/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/360/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/360/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/360/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/360/old-town: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1543,
+          2057,
+          2501
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/360/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/360/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Old Nessebar",
+        "Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/360/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "A gastro bar in Old Nessebar.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/360/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/360/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "en/360/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+      ]
+    },
+    {
+      "name": "en/360/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/360/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/360/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/360/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/360/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/360/sunset: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1565,
+          2008
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/360/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/360/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "en/360/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/360/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/360/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/360/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/360/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "en/360/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/360/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/360/night: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1590,
+          2034
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/360/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/360/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "en/360: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 39,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/360: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 39,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/360: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/360: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 39
+    },
+    {
+      "name": "en/360: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "en/360: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "en/360: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "en/360: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/360: fallback 1 = one full-width row",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1569,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/360: fallback 4 = stacked, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1569,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2044,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2520,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2995,
+          "width": 304,
+          "list": 304,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/390/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "en/390/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/390/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/390/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/390/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/390/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/390/beach: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1543,
+          2005
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/390/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/390/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "en/390/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "Open in Google Maps — opens the place: Vega, Old Nessebar",
+        "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/390/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/390/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/390/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/390/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/390/old-town: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1543,
+          2057,
+          2520
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/390/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/390/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Old Nessebar",
+        "Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/390/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "A gastro bar in Old Nessebar.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/390/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/390/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "en/390/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+      ]
+    },
+    {
+      "name": "en/390/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/390/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/390/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/390/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/390/sunset: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1543,
+          2005
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/390/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/390/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "en/390/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/390/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/390/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/390/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "en/390/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/390/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/390/night: stacked on mobile",
+      "pass": true,
+      "actual": {
+        "tops": [
+          1543,
+          2005
+        ],
+        "lefts": [
+          28
+        ]
+      }
+    },
+    {
+      "name": "en/390/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/390/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "en/390: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 44,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/390: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 44,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/390: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/390: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 44
+    },
+    {
+      "name": "en/390: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "en/390: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "en/390: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "en/390: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/390: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Regional coastal photograph; the exact location is unverified."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
+    },
+    {
+      "name": "en/390: fallback 1 = one full-width row",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1543,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/390: fallback 4 = stacked, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 28,
+          "top": 1543,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2005,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2468,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        },
+        {
+          "left": 28,
+          "top": 2930,
+          "width": 334,
+          "list": 334,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/768/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "en/768/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/768/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/768/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/768/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/768/beach: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          305,
+          460
+        ],
+        [
+          386,
+          305,
+          460
+        ]
+      ]
+    },
+    {
+      "name": "en/768/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/768/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "en/768/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "Open in Google Maps — opens the place: Vega, Old Nessebar",
+        "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/768/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/768/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/768/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/768/old-town: two columns plus full-width horizontal third",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          1585,
+          305,
+          false
+        ],
+        [
+          386,
+          1585,
+          305,
+          false
+        ],
+        [
+          61,
+          2104,
+          630,
+          true
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        0.99
+      ]
+    },
+    {
+      "name": "en/768/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Old Nessebar",
+        "Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/768/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "A gastro bar in Old Nessebar.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/768/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "en/768/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+      ]
+    },
+    {
+      "name": "en/768/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/768/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/768/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/768/sunset: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          305,
+          428
+        ],
+        [
+          386,
+          305,
+          428
+        ]
+      ]
+    },
+    {
+      "name": "en/768/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/768/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "en/768/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/768/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/768/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/768/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "en/768/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/768/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/768/night: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          61,
+          305,
+          428
+        ],
+        [
+          386,
+          305,
+          428
+        ]
+      ]
+    },
+    {
+      "name": "en/768/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/768/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "en/768: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 50,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/768: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 50,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/768: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/768: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "name": "en/768: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "en/768: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "en/768: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "en/768: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/768: fallback 1 = one full-width row, horizontal",
+      "pass": true,
+      "actual": [
+        {
+          "left": 61,
+          "top": 1585,
+          "width": 630,
+          "list": 630,
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "name": "en/768: fallback 4 = 2×2, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 61,
+          "top": 1585,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        },
+        {
+          "left": 386,
+          "top": 1585,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        },
+        {
+          "left": 61,
+          "top": 2066,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        },
+        {
+          "left": 386,
+          "top": 2066,
+          "width": 305,
+          "list": 630,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/1440/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "en/1440/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/1440/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1440/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/1440/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1440/beach: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          582,
+          607
+        ],
+        [
+          723,
+          582,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1440/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "en/1440/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "Open in Google Maps — opens the place: Vega, Old Nessebar",
+        "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/1440/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1440/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/1440/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1440/old-town: three equal columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          381
+        ],
+        [
+          522,
+          381
+        ],
+        [
+          923,
+          381
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1440/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Old Nessebar",
+        "Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/1440/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "A gastro bar in Old Nessebar.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/1440/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "en/1440/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+      ]
+    },
+    {
+      "name": "en/1440/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1440/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/1440/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1440/sunset: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          582,
+          607
+        ],
+        [
+          723,
+          582,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1440/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "en/1440/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/1440/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1440/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "en/1440/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1440/night: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          121,
+          582,
+          607
+        ],
+        [
+          723,
+          582,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "en/1440/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1440/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "en/1440: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 50,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/1440: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 50,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/1440: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "name": "en/1440: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "en/1440: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "en/1440: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "en/1440: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/1440: unrelated shared placeholders retain their default icons and decorative semantics",
+      "pass": true,
+      "actual": [
+        {
+          "expected": "lucide-waves-horizontal",
+          "actual": "lucide-waves-horizontal",
+          "decorative": "true",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified."
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": null
+        },
+        {
+          "expected": "lucide-landmark",
+          "actual": "lucide-landmark",
+          "decorative": "true",
+          "alt": "Regional coastal photograph; the exact location is unverified."
+        },
+        {
+          "expected": "lucide-moon",
+          "actual": "lucide-moon",
+          "decorative": "true",
+          "alt": null
+        }
+      ]
+    },
+    {
+      "name": "en/1440: fallback 1 = one full-width row, horizontal",
+      "pass": true,
+      "actual": [
+        {
+          "left": 121,
+          "top": 1212,
+          "width": 1184,
+          "list": 1184,
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "name": "en/1440: fallback 4 = 2×2, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 121,
+          "top": 1212,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 723,
+          "top": 1212,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 121,
+          "top": 1839,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 723,
+          "top": 1839,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        }
+      ]
+    },
+    {
+      "name": "en/1920/beach: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "en/1920/beach: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/beach: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/1920/beach: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1920/beach: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1920/beach: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/beach: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Palm Beach Bar & Grill",
+          "lucide-martini",
+          "lucide-martini"
+        ],
+        [
+          "Beach Bar KIMBO",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/beach: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/1920/beach: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/beach: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1920/beach: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          582,
+          611
+        ],
+        [
+          963,
+          582,
+          611
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/beach: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1920/old-town: exact venues in order",
+      "pass": true,
+      "actual": [
+        "Sale Marino",
+        "Vega",
+        "Dionis"
+      ]
+    },
+    {
+      "name": "en/1920/old-town: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+          "place"
+        ],
+        [
+          "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+          "place"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "Open in Google Maps — opens the place: Vega, Old Nessebar",
+        "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/1920/old-town: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1920/old-town: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1920/old-town: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-gastro-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-restaurant-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "Sale Marino",
+          "lucide-wine",
+          "lucide-wine"
+        ],
+        [
+          "Vega",
+          "lucide-utensils",
+          "lucide-utensils"
+        ],
+        [
+          "Dionis",
+          "lucide-utensils",
+          "lucide-utensils"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/1920/old-town: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1920/old-town: three equal columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          381
+        ],
+        [
+          762,
+          381
+        ],
+        [
+          1163,
+          381
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1920/old-town: Sale Marino keeps operator address; Vega and Dionis locality only",
+      "pass": true,
+      "actual": [
+        "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "Old Nessebar",
+        "Old Nessebar"
+      ]
+    },
+    {
+      "name": "en/1920/old-town: Vega and Dionis neutral sentence, no operator link",
+      "pass": true,
+      "actual": [
+        [
+          "A gastro bar in Old Nessebar.",
+          "https://sale-marino.com/"
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ],
+        [
+          "A restaurant in Old Nessebar.",
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/old-town: no address, coordinates, rating, hours or price in Vega/Dionis text",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/1920/sunset: exact venues in order",
+      "pass": true,
+      "actual": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "en/1920/sunset: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/sunset: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+      ]
+    },
+    {
+      "name": "en/1920/sunset: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1920/sunset: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1920/sunset: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-piano-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-bar-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/sunset: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "NOTI Piano Bar",
+          "lucide-music",
+          "lucide-music"
+        ],
+        [
+          "Soul Beach",
+          "lucide-martini",
+          "lucide-martini"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/sunset: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 5.93
+      }
+    },
+    {
+      "name": "en/1920/sunset: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/sunset: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1920/sunset: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          582,
+          611
+        ],
+        [
+          963,
+          582,
+          611
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/sunset: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1920/night: exact venues in order",
+      "pass": true,
+      "actual": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "en/1920/night: exact Maps URL and kind",
+      "pass": true,
+      "actual": [
+        [
+          "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ],
+        [
+          "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "search"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/night: Maps label starts with visible text and states search/place",
+      "pass": true,
+      "actual": [
+        "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+      ]
+    },
+    {
+      "name": "en/1920/night: title, eyebrow icon and shared note",
+      "pass": true,
+      "actual": [
+        "A drink in the area",
+        "Venues are seasonal — check opening hours, prices and payment methods on site."
+      ]
+    },
+    {
+      "name": "en/1920/night: no index numbers",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1920/night: placeholders only, 56px medallion, no image or tag",
+      "pass": true,
+      "actual": [
+        [
+          "venue-type-pub-1",
+          [
+            56,
+            56
+          ],
+          null
+        ],
+        [
+          "venue-type-beach-club-1",
+          [
+            56,
+            56
+          ],
+          null
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/night: placeholder and chip use the same exact venue-type icon",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "lucide-beer",
+          "lucide-beer"
+        ],
+        [
+          "Bedroom Beach Club",
+          "lucide-umbrella",
+          "lucide-umbrella"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/night: text >= 12px and contrast >= 4.5",
+      "pass": true,
+      "actual": {
+        "minSize": 12,
+        "minContrast": 6.15
+      }
+    },
+    {
+      "name": "en/1920/night: Maps action >= 44px, 12px radius, card not nested, visible",
+      "pass": true,
+      "actual": [
+        [
+          44,
+          "12px",
+          "1"
+        ],
+        [
+          44,
+          "12px",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/night: no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "en/1920/night: two balanced columns",
+      "pass": true,
+      "actual": [
+        [
+          361,
+          582,
+          611
+        ],
+        [
+          963,
+          582,
+          611
+        ]
+      ]
+    },
+    {
+      "name": "en/1920/night: vertical media about 16:10",
+      "pass": true,
+      "actual": [
+        1.6,
+        1.6
+      ]
+    },
+    {
+      "name": "en/1920/night: darker evening band with quieter pattern",
+      "pass": true,
+      "actual": [
+        "rgb(8, 42, 60)",
+        "color(srgb 0.0368627 0.176235 0.248471)",
+        "0.035",
+        "0.07"
+      ]
+    },
+    {
+      "name": "en/1920: rise utility with 60ms stagger",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 50,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/1920: itinerary not remounted, no whole-page fade, replace history",
+      "pass": true,
+      "actual": {
+        "names": [
+          "coast-rise",
+          "coast-rise",
+          "coast-rise"
+        ],
+        "delays": [
+          "0s",
+          "0.06s",
+          "0.12s"
+        ],
+        "sameItinerary": true,
+        "sameSection": true,
+        "page": "1",
+        "history": 50,
+        "url": "?rhythm=old-town"
+      }
+    },
+    {
+      "name": "en/1920: rapid changes leave only the latest rhythm's venues",
+      "pass": true,
+      "actual": [
+        [
+          "The Funny Pub",
+          "1"
+        ],
+        [
+          "Bedroom Beach Club",
+          "1"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920: history length unchanged after rapid changes",
+      "pass": true,
+      "actual": 50
+    },
+    {
+      "name": "en/1920: reduced motion shows latest cards immediately",
+      "pass": true,
+      "actual": [
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ],
+        [
+          "none",
+          "1",
+          "none"
+        ]
+      ]
+    },
+    {
+      "name": "en/1920: arrow key moves rhythm tab and focus",
+      "pass": true,
+      "actual": "plan-rhythm-sunset"
+    },
+    {
+      "name": "en/1920: keyboard reaches Maps action with visible ring and lifted card",
+      "pass": true,
+      "actual": {
+        "cls": "venue-card__maps",
+        "visible": true,
+        "outline": "solid 3px",
+        "lift": "matrix(1, 0, 0, 1, 0, -4)"
+      }
+    },
+    {
+      "name": "en/1920: back link present and 44px",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "en/1920: fallback 1 = one full-width row, horizontal",
+      "pass": true,
+      "actual": [
+        {
+          "left": 361,
+          "top": 1222,
+          "width": 1184,
+          "list": 1184,
+          "horizontal": true
+        }
+      ]
+    },
+    {
+      "name": "en/1920: fallback 4 = 2×2, no empty slot",
+      "pass": true,
+      "actual": [
+        {
+          "left": 361,
+          "top": 1222,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 963,
+          "top": 1222,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 361,
+          "top": 1852,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        },
+        {
+          "left": 963,
+          "top": 1852,
+          "width": 582,
+          "list": 1184,
+          "horizontal": false
+        }
+      ]
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "contextualNote": "Full focus/scroll restoration is covered by the reused verify-discover-primary-views.mjs suite; see baseline.",
+  "summary": {
+    "total": 624,
+    "passed": 624
+  }
+}

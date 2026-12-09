@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-04T16:35:54.227Z",
+  "url": "http://127.0.0.1:4173/",
+  "sheets": [
+    {
+      "file": "docs/storyboard/current/current-home-1440-en.jpg",
+      "width": 1440,
+      "height": 900,
+      "language": "en",
+      "pageHeight": 6687,
+      "frames": [
+        "1/8 · y=0 of 5787 · coast-hero",
+        "2/8 · y=827 of 5787 · rhythm-picker",
+        "3/8 · y=1653 of 5787 · coast-route",
+        "4/8 · y=2480 of 5787 · coast-route",
+        "5/8 · y=3307 of 5787 · coast-route",
+        "6/8 · y=4134 of 5787 · coast-route",
+        "7/8 · y=4960 of 5787 · place-story",
+        "8/8 · y=5787 of 5787 · plan-teaser"
+      ]
+    },
+    {
+      "file": "docs/storyboard/current/current-home-390-bg.jpg",
+      "width": 390,
+      "height": 844,
+      "language": "bg",
+      "pageHeight": 6497,
+      "frames": [
+        "1/8 · y=0 of 5653 · coast-hero",
+        "2/8 · y=808 of 5653 · rhythm-picker",
+        "3/8 · y=1615 of 5653 · coast-route",
+        "4/8 · y=2423 of 5653 · coast-route",
+        "5/8 · y=3230 of 5653 · coast-route",
+        "6/8 · y=4038 of 5653 · coast-route",
+        "7/8 · y=4845 of 5653 · place-story",
+        "8/8 · y=5653 of 5653 · plan-teaser"
+      ]
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93"
+}

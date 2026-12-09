@@ -1,0 +1,392 @@
+{
+  "date": "2026-10-01T19:03:43.253Z",
+  "stage": "before",
+  "url": "http://127.0.0.1:4173",
+  "content": {
+    "bg-beach": {
+      "title": "Семеен плажен ден",
+      "label": "Примерен маршрут",
+      "summary": "Остани около една плажна зона и предвиди сянка и храна.",
+      "stops": [
+        "01Северен плаж",
+        "02Пауза за обяд на сянка",
+        "03Централен плаж, Слънчев бряг",
+        "04Ранна вечерна разходка по алеята"
+      ],
+      "return": "Връщане: Избери плаж близо до мястото, където отсядаш, вместо да прекосяваш курорта многократно.",
+      "venues": [
+        {
+          "name": "Palm Beach Bar & Grill",
+          "area": "Слънчев бряг",
+          "description": "Бар и грил в Слънчев бряг.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг"
+        },
+        {
+          "name": "Beach Bar KIMBO",
+          "area": "Слънчев бряг",
+          "description": "Плажен бар в Слънчев бряг.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+        }
+      ],
+      "footer": {
+        "signoff": "Черно море, отблизо.",
+        "areas": "Слънчев бряг · Несебър · Свети Влас · Елените",
+        "brand": "Слънчев бряг и отвъд",
+        "coast": "Черно море, отблизо.",
+        "copyright": "© 2026 Слънчев бряг и отвъд",
+        "links": [
+          {
+            "text": "Слънчев бряг и отвъд",
+            "href": "/"
+          },
+          {
+            "text": "Открий",
+            "href": "/discover"
+          },
+          {
+            "text": "Планирай",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "bg-old-town": {
+      "title": "Историческа разходка в Несебър",
+      "label": "Примерен маршрут",
+      "summary": "Разходка от подхода към стария град през пристана и улиците до морския бряг.",
+      "stops": [
+        "01Подход към паркирането в Несебър",
+        "02Пристанът на стария Несебър",
+        "03Улиците на стария Несебър",
+        "04Гледка край морската стена"
+      ],
+      "return": "Връщане: Остави повече време за пристигане и връщане, когато районът е натоварен.",
+      "venues": [
+        {
+          "name": "Sale Marino",
+          "area": "ул. „Жана Чимбулева“ 6, Стария Несебър",
+          "description": "Гастро бар в Стария Несебър.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър"
+        }
+      ],
+      "footer": {
+        "signoff": "Черно море, отблизо.",
+        "areas": "Слънчев бряг · Несебър · Свети Влас · Елените",
+        "brand": "Слънчев бряг и отвъд",
+        "coast": "Черно море, отблизо.",
+        "copyright": "© 2026 Слънчев бряг и отвъд",
+        "links": [
+          {
+            "text": "Слънчев бряг и отвъд",
+            "href": "/"
+          },
+          {
+            "text": "Открий",
+            "href": "/discover"
+          },
+          {
+            "text": "Планирай",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "bg-sunset": {
+      "title": "Залез и вечеря",
+      "label": "Примерен маршрут",
+      "summary": "Започни с гледка, после остани край марината за по-бавна вечер.",
+      "stops": [
+        "01Гледка край Свети Влас",
+        "02Марина Диневи",
+        "03Вечеря край водата",
+        "04Спокойно място за напитка"
+      ],
+      "return": "Връщане: Този пример пресича райони. Провери връщането, преди да останеш за вечеря далеч от нощувката си.",
+      "venues": [
+        {
+          "name": "NOTI Piano Bar",
+          "area": "Свети Влас",
+          "description": "Пиано бар в Свети Влас.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас"
+        },
+        {
+          "name": "Soul Beach",
+          "area": "Свети Влас",
+          "description": "Плажен бар в Свети Влас.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+        }
+      ],
+      "footer": {
+        "signoff": "Черно море, отблизо.",
+        "areas": "Слънчев бряг · Несебър · Свети Влас · Елените",
+        "brand": "Слънчев бряг и отвъд",
+        "coast": "Черно море, отблизо.",
+        "copyright": "© 2026 Слънчев бряг и отвъд",
+        "links": [
+          {
+            "text": "Слънчев бряг и отвъд",
+            "href": "/"
+          },
+          {
+            "text": "Открий",
+            "href": "/discover"
+          },
+          {
+            "text": "Планирай",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "bg-night": {
+      "title": "Вечерен маршрут",
+      "label": "Примерен маршрут",
+      "summary": "Хапни първо, избери по-шумната южна част и после се върни направо.",
+      "stops": [
+        "01Вечеря близо до центъра",
+        "02Плажни барове",
+        "03Зона Какао Бийч",
+        "04Храна късно вечер"
+      ],
+      "return": "Връщане: Уговорете място за среща и начин за връщане преди първата спирка, особено ако нощувате извън Слънчев бряг.",
+      "venues": [
+        {
+          "name": "The Funny Pub",
+          "area": "Слънчев бряг",
+          "description": "Пъб-ресторант в Слънчев бряг.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг"
+        },
+        {
+          "name": "Bedroom Beach Club",
+          "area": "Слънчев бряг",
+          "description": "Плажен клуб в Слънчев бряг.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "label": "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+        }
+      ],
+      "footer": {
+        "signoff": "Черно море, отблизо.",
+        "areas": "Слънчев бряг · Несебър · Свети Влас · Елените",
+        "brand": "Слънчев бряг и отвъд",
+        "coast": "Черно море, отблизо.",
+        "copyright": "© 2026 Слънчев бряг и отвъд",
+        "links": [
+          {
+            "text": "Слънчев бряг и отвъд",
+            "href": "/"
+          },
+          {
+            "text": "Открий",
+            "href": "/discover"
+          },
+          {
+            "text": "Планирай",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "en-beach": {
+      "title": "Family Beach Day",
+      "label": "Example route",
+      "summary": "Keep the day around one beach area and leave space for shade and food.",
+      "stops": [
+        "01North Beach",
+        "02Shaded lunch stop",
+        "03Central Sunny Beach",
+        "04Early evening promenade"
+      ],
+      "return": "Return consideration: Choose a beach base near your stay instead of crossing the resort repeatedly.",
+      "venues": [
+        {
+          "name": "Palm Beach Bar & Grill",
+          "area": "Sunny Beach",
+          "description": "A bar and grill in Sunny Beach.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+          "label": "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach"
+        },
+        {
+          "name": "Beach Bar KIMBO",
+          "area": "Sunny Beach",
+          "description": "A beach bar in Sunny Beach.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+          "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+        }
+      ],
+      "footer": {
+        "signoff": "The Black Sea, up close.",
+        "areas": "Sunny Beach · Nessebar · Sveti Vlas · Elenite",
+        "brand": "Sunny Beach & Beyond",
+        "coast": "The Black Sea, up close.",
+        "copyright": "© 2026 Sunny Beach & Beyond",
+        "links": [
+          {
+            "text": "Sunny Beach & Beyond",
+            "href": "/"
+          },
+          {
+            "text": "Discover",
+            "href": "/discover"
+          },
+          {
+            "text": "Plan",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "en-old-town": {
+      "title": "History Walk in Nessebar",
+      "label": "Example route",
+      "summary": "A walk from the old-town approach to the pier, lanes, and sea edge.",
+      "stops": [
+        "01Road to Nessebar Parking",
+        "02Nessebar Old Town Pier",
+        "03Old Nessebar lanes",
+        "04Sea wall viewpoint"
+      ],
+      "return": "Return consideration: Allow extra time for the approach and the return when the area is busy.",
+      "venues": [
+        {
+          "name": "Sale Marino",
+          "area": "ул. „Жана Чимбулева“ 6, Стария Несебър",
+          "description": "A gastro bar in Old Nessebar.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+          "label": "Open in Google Maps — search: Sale Marino, Old Nessebar"
+        }
+      ],
+      "footer": {
+        "signoff": "The Black Sea, up close.",
+        "areas": "Sunny Beach · Nessebar · Sveti Vlas · Elenite",
+        "brand": "Sunny Beach & Beyond",
+        "coast": "The Black Sea, up close.",
+        "copyright": "© 2026 Sunny Beach & Beyond",
+        "links": [
+          {
+            "text": "Sunny Beach & Beyond",
+            "href": "/"
+          },
+          {
+            "text": "Discover",
+            "href": "/discover"
+          },
+          {
+            "text": "Plan",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "en-sunset": {
+      "title": "Sunset & Dinner Route",
+      "label": "Example route",
+      "summary": "Start with a view, then stay near the marina for a slower evening.",
+      "stops": [
+        "01Sveti Vlas Viewpoint",
+        "02Marina Dinevi",
+        "03Waterfront dinner",
+        "04Quiet cocktail bar"
+      ],
+      "return": "Return consideration: This example crosses areas. Check your return before committing to dinner away from your stay.",
+      "venues": [
+        {
+          "name": "NOTI Piano Bar",
+          "area": "Sveti Vlas",
+          "description": "A piano bar in Sveti Vlas.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+          "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas"
+        },
+        {
+          "name": "Soul Beach",
+          "area": "Sveti Vlas",
+          "description": "A beach bar in Sveti Vlas.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+          "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+        }
+      ],
+      "footer": {
+        "signoff": "The Black Sea, up close.",
+        "areas": "Sunny Beach · Nessebar · Sveti Vlas · Elenite",
+        "brand": "Sunny Beach & Beyond",
+        "coast": "The Black Sea, up close.",
+        "copyright": "© 2026 Sunny Beach & Beyond",
+        "links": [
+          {
+            "text": "Sunny Beach & Beyond",
+            "href": "/"
+          },
+          {
+            "text": "Discover",
+            "href": "/discover"
+          },
+          {
+            "text": "Plan",
+            "href": "/plan"
+          }
+        ]
+      }
+    },
+    "en-night": {
+      "title": "Party Night Route",
+      "label": "Example route",
+      "summary": "Eat first, choose the louder south-side stretch, then head back directly.",
+      "stops": [
+        "01Dinner near the center",
+        "02Beach Bars",
+        "03Cacao Beach Area",
+        "04Late Night Food"
+      ],
+      "return": "Return consideration: Agree on a meeting point and return option before the first stop, especially if staying outside Sunny Beach.",
+      "venues": [
+        {
+          "name": "The Funny Pub",
+          "area": "Sunny Beach",
+          "description": "A pub-restaurant in Sunny Beach.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+          "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach"
+        },
+        {
+          "name": "Bedroom Beach Club",
+          "area": "Sunny Beach",
+          "description": "A beach club in Sunny Beach.",
+          "maps": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+          "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+        }
+      ],
+      "footer": {
+        "signoff": "The Black Sea, up close.",
+        "areas": "Sunny Beach · Nessebar · Sveti Vlas · Elenite",
+        "brand": "Sunny Beach & Beyond",
+        "coast": "The Black Sea, up close.",
+        "copyright": "© 2026 Sunny Beach & Beyond",
+        "links": [
+          {
+            "text": "Sunny Beach & Beyond",
+            "href": "/"
+          },
+          {
+            "text": "Discover",
+            "href": "/discover"
+          },
+          {
+            "text": "Plan",
+            "href": "/plan"
+          }
+        ]
+      }
+    }
+  },
+  "captures": [
+    "plan-composition-before-plan-bg-390.jpg",
+    "plan-composition-before-footer-bg-390.jpg",
+    "plan-composition-before-plan-en-1440.jpg",
+    "plan-composition-before-footer-en-1440.jpg"
+  ],
+  "checks": []
+}

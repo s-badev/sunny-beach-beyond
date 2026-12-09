@@ -1,0 +1,2046 @@
+{
+  "checkedAt": "2026-10-01T09:54:05.283Z",
+  "checks": [
+    {
+      "name": "bg/360 legacy /vibes",
+      "pass": true,
+      "evidence": {
+        "url": "/#rhythm",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /areas",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /beaches",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=beaches",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /nightlife",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=night",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /notes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#tips",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /places",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=places",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 legacy /archive",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas&area=nessebar",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 core task beach",
+      "pass": true
+    },
+    {
+      "name": "bg/360 core task old-town",
+      "pass": true
+    },
+    {
+      "name": "bg/360 core task night",
+      "pass": true
+    },
+    {
+      "name": "bg/360 delivered image ratio",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 180,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.4000000059604645,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.699999988079071,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 213,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 85916,
+          "encodedBodySize": 85616,
+          "duration": 2.7000000178813934,
+          "caption": "Южен плаж, Несебър"
+        },
+        {
+          "src": "",
+          "naturalWidth": 0,
+          "naturalHeight": 0,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "caption": "Плаж в Свети Влас"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5999999940395355,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        }
+      ]
+    },
+    {
+      "name": "bg/1440 legacy /vibes",
+      "pass": true,
+      "evidence": {
+        "url": "/#rhythm",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /areas",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /beaches",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=beaches",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /nightlife",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=night",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /notes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#tips",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /places",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=places",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 legacy /archive",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas&area=nessebar",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 core task beach",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 core task old-town",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 core task night",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 delivered image ratio",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 230,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.699999988079071,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.800000011920929,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.0999999940395355,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 85616,
+          "duration": 2.5,
+          "caption": "Южен плаж, Несебър"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 23688,
+          "duration": 2.5,
+          "caption": "Плаж в Свети Влас"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.0999999940395355,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        }
+      ]
+    },
+    {
+      "name": "en/360 legacy /vibes",
+      "pass": true,
+      "evidence": {
+        "url": "/#rhythm",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /areas",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /beaches",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=beaches",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /nightlife",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=night",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /notes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#tips",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /places",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=places",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 legacy /archive",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas&area=nessebar",
+        "anchor": true,
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 core task beach",
+      "pass": true
+    },
+    {
+      "name": "en/360 core task old-town",
+      "pass": true
+    },
+    {
+      "name": "en/360 core task night",
+      "pass": true
+    },
+    {
+      "name": "en/360 delivered image ratio",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 180,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.4000000059604645,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.300000011920929,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 213,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 85616,
+          "duration": 1.9000000059604645,
+          "caption": "South Beach, Nessebar"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 213,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 23688,
+          "duration": 1.7000000178813934,
+          "caption": "A beach in Sveti Vlas"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.699999988079071,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        }
+      ]
+    },
+    {
+      "name": "en/1440 legacy /vibes",
+      "pass": true,
+      "evidence": {
+        "url": "/#rhythm",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /areas",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /beaches",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=beaches",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /nightlife",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=night",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /notes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#tips",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /map",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#map",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /places",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=places",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /routes",
+      "pass": true,
+      "evidence": {
+        "url": "/plan#routes",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 legacy /archive",
+      "pass": true,
+      "evidence": {
+        "url": "/discover?view=areas&area=nessebar",
+        "anchor": true,
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 core task beach",
+      "pass": true
+    },
+    {
+      "name": "en/1440 core task old-town",
+      "pass": true
+    },
+    {
+      "name": "en/1440 core task night",
+      "pass": true
+    },
+    {
+      "name": "en/1440 delivered image ratio",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 230,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.4000000059604645,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.300000011920929,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5999999940395355,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.9000000059604645,
+          "caption": "South Beach, Nessebar"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.0999999940395355,
+          "caption": "A beach in Sveti Vlas"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.199999988079071,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        }
+      ]
+    },
+    {
+      "name": "bg/360 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 227.484375,
+          "height": 44
+        },
+        {
+          "name": "Търси ",
+          "width": 64.515625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Виж примерните дни ",
+          "width": 159.953125,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 156,
+          "height": 76
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 156,
+          "height": 76
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 156,
+          "height": 76
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 156,
+          "height": 76
+        }
+      ]
+    },
+    {
+      "name": "bg/360 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 180,
+          "y": 450.171875,
+          "scroll": 945
+        },
+        "before": {
+          "scroll": 945,
+          "height": 900,
+          "content": 1248,
+          "close": 8
+        },
+        "after": {
+          "scroll": 945,
+          "panelScroll": 348,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/360 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 945,
+          "height": 900,
+          "content": 1248,
+          "close": 8
+        },
+        "after": {
+          "scroll": 945,
+          "panelScroll": 348,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/360 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "bg/390 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 257.484375,
+          "height": 44
+        },
+        {
+          "name": "Търси ",
+          "width": 64.515625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Виж примерните дни ",
+          "width": 159.953125,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 171,
+          "height": 76
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 171,
+          "height": 76
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 171,
+          "height": 76
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 171,
+          "height": 76
+        }
+      ]
+    },
+    {
+      "name": "bg/390 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 195,
+          "y": 450.171875,
+          "scroll": 948
+        },
+        "before": {
+          "scroll": 948,
+          "height": 900,
+          "content": 1216,
+          "close": 8
+        },
+        "after": {
+          "scroll": 948,
+          "panelScroll": 316,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/390 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 948,
+          "height": 900,
+          "content": 1216,
+          "close": 8
+        },
+        "after": {
+          "scroll": 948,
+          "panelScroll": 316,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/390 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "bg/768 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 470.609375,
+          "height": 44
+        },
+        {
+          "name": "Търси ",
+          "width": 109.390625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Виж примерните дни ",
+          "width": 170.328125,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 341.765625,
+          "height": 84
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 341.78125,
+          "height": 84
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 341.765625,
+          "height": 84
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 341.78125,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "name": "bg/768 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 555.375,
+          "y": 450.296875,
+          "scroll": 474
+        },
+        "before": {
+          "scroll": 474,
+          "height": 900,
+          "content": 1195,
+          "close": 8
+        },
+        "after": {
+          "scroll": 474,
+          "panelScroll": 295,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/768 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 474,
+          "height": 900,
+          "content": 1195,
+          "close": 8
+        },
+        "after": {
+          "scroll": 474,
+          "panelScroll": 295,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/768 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 470.609375,
+          "height": 44
+        },
+        {
+          "name": "Търси ",
+          "width": 109.390625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Виж примерните дни ",
+          "width": 170.328125,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 311,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "name": "bg/1440 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 1038.5,
+          "y": 450.125,
+          "scroll": 494
+        },
+        "before": {
+          "scroll": 494,
+          "height": 900,
+          "content": 1186,
+          "close": 8
+        },
+        "after": {
+          "scroll": 494,
+          "panelScroll": 286,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/1440 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 494,
+          "height": 900,
+          "content": 1186,
+          "close": 8
+        },
+        "after": {
+          "scroll": 494,
+          "panelScroll": 286,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/1440 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 470.609375,
+          "height": 44
+        },
+        {
+          "name": "Търси ",
+          "width": 109.390625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Виж примерните дни ",
+          "width": 170.328125,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 311,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "name": "bg/1920 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 1278.5,
+          "y": 450.09375,
+          "scroll": 503
+        },
+        "before": {
+          "scroll": 503,
+          "height": 900,
+          "content": 1186,
+          "close": 8
+        },
+        "after": {
+          "scroll": 503,
+          "panelScroll": 286,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/1920 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 503,
+          "height": 900,
+          "content": 1186,
+          "close": 8
+        },
+        "after": {
+          "scroll": 503,
+          "panelScroll": 286,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 176.65625
+        }
+      }
+    },
+    {
+      "name": "bg/1920 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "en/360 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 222.859375,
+          "height": 44
+        },
+        {
+          "name": "Search ",
+          "width": 69.140625,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "See example days ",
+          "width": 136.8125,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 156,
+          "height": 76
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 156,
+          "height": 76
+        },
+        {
+          "name": "Places7 results",
+          "width": 156,
+          "height": 76
+        },
+        {
+          "name": "Night4 results",
+          "width": 156,
+          "height": 76
+        }
+      ]
+    },
+    {
+      "name": "en/360 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 180,
+          "y": 449.75,
+          "scroll": 969
+        },
+        "before": {
+          "scroll": 969,
+          "height": 900,
+          "content": 1196,
+          "close": 8
+        },
+        "after": {
+          "scroll": 969,
+          "panelScroll": 296,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/360 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 969,
+          "height": 900,
+          "content": 1196,
+          "close": 8
+        },
+        "after": {
+          "scroll": 969,
+          "panelScroll": 296,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/360 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "en/390 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 252.859375,
+          "height": 44
+        },
+        {
+          "name": "Search ",
+          "width": 69.140625,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "See example days ",
+          "width": 136.8125,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 171,
+          "height": 76
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 171,
+          "height": 76
+        },
+        {
+          "name": "Places7 results",
+          "width": 171,
+          "height": 76
+        },
+        {
+          "name": "Night4 results",
+          "width": 171,
+          "height": 76
+        }
+      ]
+    },
+    {
+      "name": "en/390 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 195,
+          "y": 450.171875,
+          "scroll": 948
+        },
+        "before": {
+          "scroll": 948,
+          "height": 900,
+          "content": 1163,
+          "close": 8
+        },
+        "after": {
+          "scroll": 948,
+          "panelScroll": 263,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/390 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 948,
+          "height": 900,
+          "content": 1163,
+          "close": 8
+        },
+        "after": {
+          "scroll": 948,
+          "panelScroll": 263,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/390 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "en/768 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 464.90625,
+          "height": 44
+        },
+        {
+          "name": "Search ",
+          "width": 115.09375,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "See example days ",
+          "width": 145.421875,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 341.765625,
+          "height": 84
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 341.78125,
+          "height": 84
+        },
+        {
+          "name": "Places7 results",
+          "width": 341.765625,
+          "height": 84
+        },
+        {
+          "name": "Night4 results",
+          "width": 341.78125,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "name": "en/768 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 555.375,
+          "y": 450.296875,
+          "scroll": 465
+        },
+        "before": {
+          "scroll": 465,
+          "height": 900,
+          "content": 1169,
+          "close": 8
+        },
+        "after": {
+          "scroll": 465,
+          "panelScroll": 269,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/768 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 465,
+          "height": 900,
+          "content": 1169,
+          "close": 8
+        },
+        "after": {
+          "scroll": 465,
+          "panelScroll": 269,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/768 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "en/1440 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 464.90625,
+          "height": 44
+        },
+        {
+          "name": "Search ",
+          "width": 115.09375,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "See example days ",
+          "width": 145.421875,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Places7 results",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Night4 results",
+          "width": 311,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "name": "en/1440 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 1038.5,
+          "y": 450.125,
+          "scroll": 494
+        },
+        "before": {
+          "scroll": 494,
+          "height": 900,
+          "content": 1133,
+          "close": 8
+        },
+        "after": {
+          "scroll": 494,
+          "panelScroll": 233,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/1440 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 494,
+          "height": 900,
+          "content": 1133,
+          "close": 8
+        },
+        "after": {
+          "scroll": 494,
+          "panelScroll": 233,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/1440 pointer trigger exact return",
+      "pass": true
+    },
+    {
+      "name": "en/1920 new control 44px targets",
+      "pass": true,
+      "evidence": [
+        {
+          "name": "q",
+          "width": 464.90625,
+          "height": 44
+        },
+        {
+          "name": "Search ",
+          "width": 115.09375,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "See example days ",
+          "width": 145.421875,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Places7 results",
+          "width": 311,
+          "height": 84
+        },
+        {
+          "name": "Night4 results",
+          "width": 311,
+          "height": 84
+        }
+      ]
+    },
+    {
+      "name": "en/1920 pointer opens and background stays",
+      "pass": true,
+      "evidence": {
+        "trigger": {
+          "x": 1278.5,
+          "y": 450.09375,
+          "scroll": 503
+        },
+        "before": {
+          "scroll": 503,
+          "height": 900,
+          "content": 1133,
+          "close": 8
+        },
+        "after": {
+          "scroll": 503,
+          "panelScroll": 233,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/1920 long dialog own scroll/sticky close",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 503,
+          "height": 900,
+          "content": 1133,
+          "close": 8
+        },
+        "after": {
+          "scroll": 503,
+          "panelScroll": 233,
+          "closeTop": 8,
+          "closeBottom": 52,
+          "closeHeight": 44,
+          "closeWidth": 114.859375
+        }
+      }
+    },
+    {
+      "name": "en/1920 pointer trigger exact return",
+      "pass": true
+    }
+  ],
+  "metrics": [
+    {
+      "browser": "Chrome/154.0.8037.92"
+    },
+    {
+      "language": "bg",
+      "width": 360,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-960-ClT_T2M6.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 180,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.4000000059604645,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.699999988079071,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 213,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 85916,
+          "encodedBodySize": 85616,
+          "duration": 2.7000000178813934,
+          "caption": "Южен плаж, Несебър"
+        },
+        {
+          "src": "",
+          "naturalWidth": 0,
+          "naturalHeight": 0,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "caption": "Плаж в Свети Влас"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5999999940395355,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        }
+      ]
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 230,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.699999988079071,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.800000011920929,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.0999999940395355,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 85616,
+          "duration": 2.5,
+          "caption": "Южен плаж, Несебър"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 23688,
+          "duration": 2.5,
+          "caption": "Плаж в Свети Влас"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.0999999940395355,
+          "caption": "Регионален крайбрежен кадър · точният плажен участък не е потвърден"
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "width": 360,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 180,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.4000000059604645,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.300000011920929,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 213,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 85616,
+          "duration": 1.9000000059604645,
+          "caption": "South Beach, Nessebar"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 213,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 23688,
+          "duration": 1.7000000178813934,
+          "caption": "A beach in Sveti Vlas"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 320,
+          "naturalHeight": 240,
+          "renderedWidth": 318,
+          "renderedHeight": 212,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.699999988079071,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        }
+      ]
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "images": [
+        {
+          "src": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 230,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.4000000059604645,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-day-700-DzHAKNVW.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.300000011920929,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.5999999940395355,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 1.9000000059604645,
+          "caption": "South Beach, Nessebar"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 273,
+          "renderedWidth": 408.671875,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.0999999940395355,
+          "caption": "A beach in Sveti Vlas"
+        },
+        {
+          "src": "http://127.0.0.1:4173/assets/coast-elenite-640-iRtXrSen.webp",
+          "naturalWidth": 410,
+          "naturalHeight": 307,
+          "renderedWidth": 408.65625,
+          "renderedHeight": 272.4375,
+          "transferSize": 300,
+          "encodedBodySize": 0,
+          "duration": 2.199999988079071,
+          "caption": "Regional coastal image · exact beach stretch unverified"
+        }
+      ]
+    }
+  ],
+  "passed": 92,
+  "failed": 0,
+  "unmeasured": [
+    "deployed HTTP redirects",
+    "field performance",
+    "screen reader",
+    "physical devices"
+  ]
+}

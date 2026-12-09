@@ -1,0 +1,2010 @@
+[
+  {
+    "requested": "/",
+    "width": 360,
+    "route": "/",
+    "language": "en",
+    "viewport": 360,
+    "scrollWidth": 360,
+    "h1": [
+      "Sunny Beach is a starting point."
+    ],
+    "headings": [
+      "H1:Sunny Beach is a starting point.",
+      "H2:Choose your rhythm.",
+      "H2:Four ways along the coast.",
+      "H3:Sunny Beach",
+      "H3:Nessebar",
+      "H3:Sveti Vlas",
+      "H3:Elenite",
+      "H2:Nessebar, on foot.",
+      "H2:Give the day a shape."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-mobile-640-BmxmSQ5s.webp",
+        "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+        "loading": "eager",
+        "priority": "high",
+        "width": 360,
+        "height": 824,
+        "naturalWidth": 640,
+        "naturalHeight": 900
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 240
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 137
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 320,
+        "naturalHeight": 137
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 607,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 137
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/",
+    "width": 360,
+    "route": "/",
+    "language": "bg",
+    "viewport": 360,
+    "scrollWidth": 360,
+    "h1": [
+      "Слънчев бряг е начало."
+    ],
+    "headings": [
+      "H1:Слънчев бряг е начало.",
+      "H2:Избери своя ритъм.",
+      "H2:Четири посоки по брега.",
+      "H3:Слънчев бряг",
+      "H3:Несебър",
+      "H3:Свети Влас",
+      "H3:Елените",
+      "H2:Несебър пеша.",
+      "H2:Подреди деня."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-mobile-640-BmxmSQ5s.webp",
+        "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+        "loading": "eager",
+        "priority": "high",
+        "width": 360,
+        "height": 824,
+        "naturalWidth": 640,
+        "naturalHeight": 900
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 240
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 137
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 320,
+        "naturalHeight": 137
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 607,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 137
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 320,
+        "naturalHeight": 180
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 320,
+        "height": 240,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/discover",
+    "width": 360,
+    "route": "/discover",
+    "language": "en",
+    "viewport": 360,
+    "scrollWidth": 360,
+    "h1": [
+      "Discover the coast."
+    ],
+    "headings": [
+      "H1:Discover the coast.",
+      "H2:Sunny Beach",
+      "H2:Nessebar",
+      "H2:Sveti Vlas",
+      "H2:Elenite"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/discover",
+    "width": 360,
+    "route": "/discover",
+    "language": "bg",
+    "viewport": 360,
+    "scrollWidth": 360,
+    "h1": [
+      "Открий брега."
+    ],
+    "headings": [
+      "H1:Открий брега.",
+      "H2:Слънчев бряг",
+      "H2:Несебър",
+      "H2:Свети Влас",
+      "H2:Елените"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 360,
+    "route": "/plan",
+    "language": "en",
+    "viewport": 360,
+    "scrollWidth": 360,
+    "h1": [
+      "Make a day of it."
+    ],
+    "headings": [
+      "H1:Make a day of it.",
+      "H2:Family Beach Day",
+      "H3:Suggested order",
+      "H2:Your saved stops",
+      "H2:Across the coast",
+      "H2:Practical checks"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 360,
+    "route": "/plan",
+    "language": "bg",
+    "viewport": 360,
+    "scrollWidth": 360,
+    "h1": [
+      "Подреди деня си."
+    ],
+    "headings": [
+      "H1:Подреди деня си.",
+      "H2:Семеен плажен ден",
+      "H3:Предложен ред",
+      "H2:Твоите запазени спирки",
+      "H2:По крайбрежието",
+      "H2:Практични проверки"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/",
+    "width": 390,
+    "route": "/",
+    "language": "en",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "h1": [
+      "Sunny Beach is a starting point."
+    ],
+    "headings": [
+      "H1:Sunny Beach is a starting point.",
+      "H2:Choose your rhythm.",
+      "H2:Four ways along the coast.",
+      "H3:Sunny Beach",
+      "H3:Nessebar",
+      "H3:Sveti Vlas",
+      "H3:Elenite",
+      "H2:Nessebar, on foot.",
+      "H2:Give the day a shape."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-mobile-640-BmxmSQ5s.webp",
+        "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+        "loading": "eager",
+        "priority": "high",
+        "width": 390,
+        "height": 824,
+        "naturalWidth": 640,
+        "naturalHeight": 900
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 262
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 150
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 350,
+        "naturalHeight": 150
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 607,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 150
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/",
+    "width": 390,
+    "route": "/",
+    "language": "bg",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "h1": [
+      "Слънчев бряг е начало."
+    ],
+    "headings": [
+      "H1:Слънчев бряг е начало.",
+      "H2:Избери своя ритъм.",
+      "H2:Четири посоки по брега.",
+      "H3:Слънчев бряг",
+      "H3:Несебър",
+      "H3:Свети Влас",
+      "H3:Елените",
+      "H2:Несебър пеша.",
+      "H2:Подреди деня."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-mobile-640-BmxmSQ5s.webp",
+        "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+        "loading": "eager",
+        "priority": "high",
+        "width": 390,
+        "height": 824,
+        "naturalWidth": 640,
+        "naturalHeight": 900
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 262
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 150
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 350,
+        "naturalHeight": 150
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 607,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 150
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 350,
+        "naturalHeight": 197
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 350,
+        "height": 263,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/discover",
+    "width": 390,
+    "route": "/discover",
+    "language": "en",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "h1": [
+      "Discover the coast."
+    ],
+    "headings": [
+      "H1:Discover the coast.",
+      "H2:Sunny Beach",
+      "H2:Nessebar",
+      "H2:Sveti Vlas",
+      "H2:Elenite"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/discover",
+    "width": 390,
+    "route": "/discover",
+    "language": "bg",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "h1": [
+      "Открий брега."
+    ],
+    "headings": [
+      "H1:Открий брега.",
+      "H2:Слънчев бряг",
+      "H2:Несебър",
+      "H2:Свети Влас",
+      "H2:Елените"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 390,
+    "route": "/plan",
+    "language": "en",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "h1": [
+      "Make a day of it."
+    ],
+    "headings": [
+      "H1:Make a day of it.",
+      "H2:Family Beach Day",
+      "H3:Suggested order",
+      "H2:Your saved stops",
+      "H2:Across the coast",
+      "H2:Practical checks"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 390,
+    "route": "/plan",
+    "language": "bg",
+    "viewport": 390,
+    "scrollWidth": 390,
+    "h1": [
+      "Подреди деня си."
+    ],
+    "headings": [
+      "H1:Подреди деня си.",
+      "H2:Семеен плажен ден",
+      "H3:Предложен ред",
+      "H2:Твоите запазени спирки",
+      "H2:По крайбрежието",
+      "H2:Практични проверки"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/",
+    "width": 768,
+    "route": "/",
+    "language": "en",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "h1": [
+      "Sunny Beach is a starting point."
+    ],
+    "headings": [
+      "H1:Sunny Beach is a starting point.",
+      "H2:Choose your rhythm.",
+      "H2:Four ways along the coast.",
+      "H3:Sunny Beach",
+      "H3:Nessebar",
+      "H3:Sveti Vlas",
+      "H3:Elenite",
+      "H2:Nessebar, on foot.",
+      "H2:Give the day a shape."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-desktop-960-ClT_T2M6.webp",
+        "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+        "loading": "eager",
+        "priority": "high",
+        "width": 753,
+        "height": 824,
+        "naturalWidth": 768,
+        "naturalHeight": 432
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 276
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 157
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 207
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 207
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 345,
+        "naturalHeight": 148
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 345,
+        "naturalHeight": 194
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 640,
+        "height": 480,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/",
+    "width": 768,
+    "route": "/",
+    "language": "bg",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "h1": [
+      "Слънчев бряг е начало."
+    ],
+    "headings": [
+      "H1:Слънчев бряг е начало.",
+      "H2:Избери своя ритъм.",
+      "H2:Четири посоки по брега.",
+      "H3:Слънчев бряг",
+      "H3:Несебър",
+      "H3:Свети Влас",
+      "H3:Елените",
+      "H2:Несебър пеша.",
+      "H2:Подреди деня."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-desktop-960-ClT_T2M6.webp",
+        "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+        "loading": "eager",
+        "priority": "high",
+        "width": 753,
+        "height": 824,
+        "naturalWidth": 768,
+        "naturalHeight": 432
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 276
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 157
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 207
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 692,
+        "height": 519,
+        "naturalWidth": 368,
+        "naturalHeight": 207
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 345,
+        "naturalHeight": 148
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 345,
+        "naturalHeight": 194
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 339,
+        "height": 680,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 640,
+        "height": 480,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/discover",
+    "width": 768,
+    "route": "/discover",
+    "language": "en",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "h1": [
+      "Discover the coast."
+    ],
+    "headings": [
+      "H1:Discover the coast.",
+      "H2:Sunny Beach",
+      "H2:Nessebar",
+      "H2:Sveti Vlas",
+      "H2:Elenite"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/discover",
+    "width": 768,
+    "route": "/discover",
+    "language": "bg",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "h1": [
+      "Открий брега."
+    ],
+    "headings": [
+      "H1:Открий брега.",
+      "H2:Слънчев бряг",
+      "H2:Несебър",
+      "H2:Свети Влас",
+      "H2:Елените"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 768,
+    "route": "/plan",
+    "language": "en",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "h1": [
+      "Make a day of it."
+    ],
+    "headings": [
+      "H1:Make a day of it.",
+      "H2:Family Beach Day",
+      "H3:Suggested order",
+      "H2:Your saved stops",
+      "H2:Across the coast",
+      "H2:Practical checks"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 768,
+    "route": "/plan",
+    "language": "bg",
+    "viewport": 768,
+    "scrollWidth": 753,
+    "h1": [
+      "Подреди деня си."
+    ],
+    "headings": [
+      "H1:Подреди деня си.",
+      "H2:Семеен плажен ден",
+      "H3:Предложен ред",
+      "H2:Твоите запазени спирки",
+      "H2:По крайбрежието",
+      "H2:Практични проверки"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/",
+    "width": 1024,
+    "route": "/",
+    "language": "en",
+    "viewport": 1024,
+    "scrollWidth": 1009,
+    "h1": [
+      "Sunny Beach is a starting point."
+    ],
+    "headings": [
+      "H1:Sunny Beach is a starting point.",
+      "H2:Choose your rhythm.",
+      "H2:Four ways along the coast.",
+      "H3:Sunny Beach",
+      "H3:Nessebar",
+      "H3:Sveti Vlas",
+      "H3:Elenite",
+      "H2:Nessebar, on foot.",
+      "H2:Give the day a shape."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-desktop-1440-1j99niVV.webp",
+        "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+        "loading": "eager",
+        "priority": "high",
+        "width": 1009,
+        "height": 824,
+        "naturalWidth": 1024,
+        "naturalHeight": 576
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 368
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 210
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 276
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 276
+      },
+      {
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 460,
+        "naturalHeight": 345
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 460,
+        "naturalHeight": 197
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 460,
+        "naturalHeight": 259
+      },
+      {
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 1200,
+        "naturalHeight": 607
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 640,
+        "height": 480,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/",
+    "width": 1024,
+    "route": "/",
+    "language": "bg",
+    "viewport": 1024,
+    "scrollWidth": 1009,
+    "h1": [
+      "Слънчев бряг е начало."
+    ],
+    "headings": [
+      "H1:Слънчев бряг е начало.",
+      "H2:Избери своя ритъм.",
+      "H2:Четири посоки по брега.",
+      "H3:Слънчев бряг",
+      "H3:Несебър",
+      "H3:Свети Влас",
+      "H3:Елените",
+      "H2:Несебър пеша.",
+      "H2:Подреди деня."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-desktop-1440-1j99niVV.webp",
+        "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+        "loading": "eager",
+        "priority": "high",
+        "width": 1009,
+        "height": 824,
+        "naturalWidth": 1024,
+        "naturalHeight": 576
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 368
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 210
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 276
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 491,
+        "height": 580,
+        "naturalWidth": 491,
+        "naturalHeight": 276
+      },
+      {
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 460,
+        "naturalHeight": 345
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 460,
+        "naturalHeight": 197
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 460,
+        "naturalHeight": 259
+      },
+      {
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 454,
+        "height": 680,
+        "naturalWidth": 1200,
+        "naturalHeight": 607
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 640,
+        "height": 480,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/discover",
+    "width": 1024,
+    "route": "/discover",
+    "language": "en",
+    "viewport": 1024,
+    "scrollWidth": 1009,
+    "h1": [
+      "Discover the coast."
+    ],
+    "headings": [
+      "H1:Discover the coast.",
+      "H2:Sunny Beach",
+      "H2:Nessebar",
+      "H2:Sveti Vlas",
+      "H2:Elenite"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/discover",
+    "width": 1024,
+    "route": "/discover",
+    "language": "bg",
+    "viewport": 1024,
+    "scrollWidth": 1009,
+    "h1": [
+      "Открий брега."
+    ],
+    "headings": [
+      "H1:Открий брега.",
+      "H2:Слънчев бряг",
+      "H2:Несебър",
+      "H2:Свети Влас",
+      "H2:Елените"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 1024,
+    "route": "/plan",
+    "language": "en",
+    "viewport": 1024,
+    "scrollWidth": 1009,
+    "h1": [
+      "Make a day of it."
+    ],
+    "headings": [
+      "H1:Make a day of it.",
+      "H2:Family Beach Day",
+      "H3:Suggested order",
+      "H2:Your saved stops",
+      "H2:Across the coast",
+      "H2:Practical checks"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 1024,
+    "route": "/plan",
+    "language": "bg",
+    "viewport": 1024,
+    "scrollWidth": 1009,
+    "h1": [
+      "Подреди деня си."
+    ],
+    "headings": [
+      "H1:Подреди деня си.",
+      "H2:Семеен плажен ден",
+      "H3:Предложен ред",
+      "H2:Твоите запазени спирки",
+      "H2:По крайбрежието",
+      "H2:Практични проверки"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/",
+    "width": 1440,
+    "route": "/",
+    "language": "en",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "h1": [
+      "Sunny Beach is a starting point."
+    ],
+    "headings": [
+      "H1:Sunny Beach is a starting point.",
+      "H2:Choose your rhythm.",
+      "H2:Four ways along the coast.",
+      "H3:Sunny Beach",
+      "H3:Nessebar",
+      "H3:Sveti Vlas",
+      "H3:Elenite",
+      "H2:Nessebar, on foot.",
+      "H2:Give the day a shape."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-desktop-1440-1j99niVV.webp",
+        "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+        "loading": "eager",
+        "priority": "high",
+        "width": 1425,
+        "height": 824,
+        "naturalWidth": 1440,
+        "naturalHeight": 810
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 518
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 296
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 389
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 389
+      },
+      {
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 648,
+        "naturalHeight": 485
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 648,
+        "naturalHeight": 277
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 648,
+        "naturalHeight": 364
+      },
+      {
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 1200,
+        "naturalHeight": 607
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 640,
+        "height": 480,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/",
+    "width": 1440,
+    "route": "/",
+    "language": "bg",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "h1": [
+      "Слънчев бряг е начало."
+    ],
+    "headings": [
+      "H1:Слънчев бряг е начало.",
+      "H2:Избери своя ритъм.",
+      "H2:Четири посоки по брега.",
+      "H3:Слънчев бряг",
+      "H3:Несебър",
+      "H3:Свети Влас",
+      "H3:Елените",
+      "H2:Несебър пеша.",
+      "H2:Подреди деня."
+    ],
+    "skip": true,
+    "main": 1,
+    "images": [
+      {
+        "src": "hero-desktop-1440-1j99niVV.webp",
+        "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+        "loading": "eager",
+        "priority": "high",
+        "width": 1425,
+        "height": 824,
+        "naturalWidth": 1440,
+        "naturalHeight": 810
+      },
+      {
+        "src": "coast-beach-700-9j1p07LA.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 518
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 296
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 389
+      },
+      {
+        "src": "coast-night-700-CrS2KoWr.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 676,
+        "height": 580,
+        "naturalWidth": 691,
+        "naturalHeight": 389
+      },
+      {
+        "src": "coast-day-700-DzHAKNVW.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 648,
+        "naturalHeight": 485
+      },
+      {
+        "src": "coast-nessebar-700-BzFcor_u.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 648,
+        "naturalHeight": 277
+      },
+      {
+        "src": "coast-marina-700-BSd0OzfG.webp",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 648,
+        "naturalHeight": 364
+      },
+      {
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 627,
+        "height": 680,
+        "naturalWidth": 1200,
+        "naturalHeight": 607
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1200,
+        "height": 900,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1500,
+        "height": 643,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 1300,
+        "height": 732,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      },
+      {
+        "src": "",
+        "alt": "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд.",
+        "loading": "lazy",
+        "priority": "auto",
+        "width": 640,
+        "height": 480,
+        "naturalWidth": 0,
+        "naturalHeight": 0
+      }
+    ]
+  },
+  {
+    "requested": "/discover",
+    "width": 1440,
+    "route": "/discover",
+    "language": "en",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "h1": [
+      "Discover the coast."
+    ],
+    "headings": [
+      "H1:Discover the coast.",
+      "H2:Sunny Beach",
+      "H2:Nessebar",
+      "H2:Sveti Vlas",
+      "H2:Elenite"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/discover",
+    "width": 1440,
+    "route": "/discover",
+    "language": "bg",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "h1": [
+      "Открий брега."
+    ],
+    "headings": [
+      "H1:Открий брега.",
+      "H2:Слънчев бряг",
+      "H2:Несебър",
+      "H2:Свети Влас",
+      "H2:Елените"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 1440,
+    "route": "/plan",
+    "language": "en",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "h1": [
+      "Make a day of it."
+    ],
+    "headings": [
+      "H1:Make a day of it.",
+      "H2:Family Beach Day",
+      "H3:Suggested order",
+      "H2:Your saved stops",
+      "H2:Across the coast",
+      "H2:Practical checks"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/plan",
+    "width": 1440,
+    "route": "/plan",
+    "language": "bg",
+    "viewport": 1440,
+    "scrollWidth": 1425,
+    "h1": [
+      "Подреди деня си."
+    ],
+    "headings": [
+      "H1:Подреди деня си.",
+      "H2:Семеен плажен ден",
+      "H3:Предложен ред",
+      "H2:Твоите запазени спирки",
+      "H2:По крайбрежието",
+      "H2:Практични проверки"
+    ],
+    "skip": true,
+    "main": 1,
+    "images": []
+  },
+  {
+    "requested": "/",
+    "zoomSimulation": "1440x900 physical at 200% device scale, 720x450 CSS",
+    "viewport": 720,
+    "scrollWidth": 705
+  },
+  {
+    "requested": "/discover",
+    "zoomSimulation": "1440x900 physical at 200% device scale, 720x450 CSS",
+    "viewport": 720,
+    "scrollWidth": 705
+  },
+  {
+    "requested": "/plan",
+    "zoomSimulation": "1440x900 physical at 200% device scale, 720x450 CSS",
+    "viewport": 720,
+    "scrollWidth": 705
+  }
+]

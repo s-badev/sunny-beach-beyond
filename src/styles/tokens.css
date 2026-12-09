@@ -1,0 +1,25 @@
+:root {
+  --navy-950: #082A3C;
+  --navy-800: #123F54;
+  --cream-50: #FAF7EF;
+  --cream-100: #F1E9D9;
+  --gold-500: #C5A164;
+  --gold-700: #79551F;
+  --ink: #172B35;
+  --sea-mist: #708D96;
+  --terracotta: #A75D46;
+  --white: #FFFFFF;
+  --gutter: clamp(20px, 4vw, 64px);
+  --site-header-height: 68px;
+  --section-y: clamp(64px, 8vw, 128px);
+  --motion-fast: 180ms;
+  --motion-base: 420ms;
+  --motion-reveal: 700ms;
+  --motion-hero: 900ms;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
+  --scrim: linear-gradient(180deg, color-mix(in srgb, var(--navy-950) 15%, transparent) 0%, color-mix(in srgb, var(--navy-950) 5%, transparent) 48%, color-mix(in srgb, var(--navy-950) 75%, transparent) 100%);
+  --scrim-side: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 97%, transparent) 0%, color-mix(in srgb, var(--navy-950) 96%, transparent) 48%, color-mix(in srgb, var(--navy-950) 25%, transparent) 68%, transparent 78%);
+  --scrim-side-tablet: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 97%, transparent) 0%, color-mix(in srgb, var(--navy-950) 96%, transparent) 80%, color-mix(in srgb, var(--navy-950) 90%, transparent) 100%);
+  --scrim-mobile-text: linear-gradient(0deg, color-mix(in srgb, var(--navy-950) 96%, transparent) 0%, color-mix(in srgb, var(--navy-950) 94%, transparent) 60%, transparent 82%);
+  --scrim-side-mobile: linear-gradient(90deg, color-mix(in srgb, var(--navy-950) 96%, transparent), color-mix(in srgb, var(--navy-950) 92%, transparent));
+}

@@ -1,0 +1,1576 @@
+{
+  "date": "2026-10-03T09:50:55.865Z",
+  "url": "http://127.0.0.1:4173",
+  "browser": "Chrome/154.0.8037.93",
+  "checks": [
+    {
+      "name": "bg-1440 opening ran",
+      "pass": true,
+      "early": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "middle": "inset(25.6575% 0px 58.1571%)"
+    },
+    {
+      "name": "bg-1440 primary action visible by one second",
+      "pass": true,
+      "opacity": 0.949727,
+      "mediaTime": [
+        950
+      ]
+    },
+    {
+      "name": "bg-1440 no hero layout shift or exposed photo edges",
+      "pass": true,
+      "heights": [
+        832,
+        832
+      ],
+      "titleHeights": [
+        359.859375,
+        359.859375
+      ],
+      "cover": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg-1440 final full image and copy",
+      "pass": true,
+      "clip": "none"
+    },
+    {
+      "name": "bg-1440 actions and layout",
+      "pass": true,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 249.75,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 194.46875,
+          "height": 54
+        }
+      ],
+      "overflow": false,
+      "photoLoaded": true
+    },
+    {
+      "name": "bg-1440 localized heading intact",
+      "pass": true,
+      "title": "Слънчев бряг. И отвъд."
+    },
+    {
+      "name": "bg-1440 heading masks fit",
+      "pass": true,
+      "titleHeight": 359.859375,
+      "lineHeights": [
+        239.90625,
+        134.640625
+      ]
+    },
+    {
+      "name": "bg-390 opening ran",
+      "pass": true,
+      "early": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "middle": "inset(11.5034% 0px 26.0745%)"
+    },
+    {
+      "name": "bg-390 primary action visible by one second",
+      "pass": true,
+      "opacity": 0.999536,
+      "mediaTime": []
+    },
+    {
+      "name": "bg-390 no hero layout shift or exposed photo edges",
+      "pass": true,
+      "heights": [
+        730,
+        730
+      ],
+      "titleHeights": [
+        171.9375,
+        171.9375
+      ],
+      "cover": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg-390 final full image and copy",
+      "pass": true,
+      "clip": "none"
+    },
+    {
+      "name": "bg-390 actions and layout",
+      "pass": true,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 350,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 350,
+          "height": 54
+        }
+      ],
+      "overflow": false,
+      "photoLoaded": true
+    },
+    {
+      "name": "bg-390 localized heading intact",
+      "pass": true,
+      "title": "Слънчев бряг. И отвъд."
+    },
+    {
+      "name": "bg-390 heading masks fit",
+      "pass": true,
+      "titleHeight": 171.9375,
+      "lineHeights": [
+        114.625,
+        64.328125
+      ]
+    },
+    {
+      "name": "en-1440 opening ran",
+      "pass": true,
+      "early": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "middle": "inset(25.6575% 0px 58.1569%)"
+    },
+    {
+      "name": "en-1440 primary action visible by one second",
+      "pass": true,
+      "opacity": 0.906421,
+      "mediaTime": [
+        900
+      ]
+    },
+    {
+      "name": "en-1440 no hero layout shift or exposed photo edges",
+      "pass": true,
+      "heights": [
+        832,
+        832
+      ],
+      "titleHeights": [
+        254.59375,
+        254.59375
+      ],
+      "cover": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en-1440 final full image and copy",
+      "pass": true,
+      "clip": "none"
+    },
+    {
+      "name": "en-1440 actions and layout",
+      "pass": true,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 223.046875,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 158.0625,
+          "height": 54
+        }
+      ],
+      "overflow": false,
+      "photoLoaded": true
+    },
+    {
+      "name": "en-1440 localized heading intact",
+      "pass": true,
+      "title": "Sunny Beach. And beyond."
+    },
+    {
+      "name": "en-1440 heading masks fit",
+      "pass": true,
+      "titleHeight": 254.59375,
+      "lineHeights": [
+        134.640625,
+        134.640625
+      ]
+    },
+    {
+      "name": "en-390 opening ran",
+      "pass": true,
+      "early": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ],
+      "middle": "inset(13.7862% 0px 31.2486%)"
+    },
+    {
+      "name": "en-390 primary action visible by one second",
+      "pass": true,
+      "opacity": 0.999075,
+      "mediaTime": []
+    },
+    {
+      "name": "en-390 no hero layout shift or exposed photo edges",
+      "pass": true,
+      "heights": [
+        730,
+        730
+      ],
+      "titleHeights": [
+        121.640625,
+        121.640625
+      ],
+      "cover": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en-390 final full image and copy",
+      "pass": true,
+      "clip": "none"
+    },
+    {
+      "name": "en-390 actions and layout",
+      "pass": true,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 350,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 350,
+          "height": 54
+        }
+      ],
+      "overflow": false,
+      "photoLoaded": true
+    },
+    {
+      "name": "en-390 localized heading intact",
+      "pass": true,
+      "title": "Sunny Beach. And beyond."
+    },
+    {
+      "name": "en-390 heading masks fit",
+      "pass": true,
+      "titleHeight": 121.640625,
+      "lineHeights": [
+        64.328125,
+        64.328125
+      ]
+    },
+    {
+      "name": "BG 360 spot framing/layout",
+      "pass": true,
+      "overflow": false,
+      "photoLoaded": true,
+      "titleHeight": 159.890625,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 320,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 320,
+          "height": 54
+        }
+      ]
+    },
+    {
+      "name": "BG 360 no mobile parallax",
+      "pass": true,
+      "parallax": ""
+    },
+    {
+      "name": "BG 768 spot framing/layout",
+      "pass": true,
+      "overflow": false,
+      "photoLoaded": true,
+      "titleHeight": 135.765625,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 249.75,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 194.46875,
+          "height": 54
+        }
+      ]
+    },
+    {
+      "name": "BG 768 no mobile parallax",
+      "pass": true,
+      "parallax": ""
+    },
+    {
+      "name": "BG 1920 spot framing/layout",
+      "pass": true,
+      "overflow": false,
+      "photoLoaded": true,
+      "titleHeight": 399.796875,
+      "links": [
+        {
+          "href": "/discover",
+          "width": 249.75,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 194.46875,
+          "height": 54
+        }
+      ]
+    },
+    {
+      "name": "BG 1920 no mobile parallax",
+      "pass": true,
+      "parallax": "translate3d(0px, 0px, 0px)"
+    },
+    {
+      "name": "keyboard focus visible during opening",
+      "pass": true,
+      "visible": true,
+      "outline": "3px",
+      "href": "/plan"
+    },
+    {
+      "name": "primary action during opening",
+      "pass": true,
+      "actionOpacity": 0.580377
+    },
+    {
+      "name": "secondary action destination",
+      "pass": true
+    },
+    {
+      "name": "Back restores hero scroll",
+      "pass": true,
+      "before": 350,
+      "after": 350
+    },
+    {
+      "name": "reduced motion initial static",
+      "pass": true,
+      "reduced": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 121.640625,
+        "lineHeights": [
+          64.328125,
+          64.328125
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "none",
+        "parallax": "",
+        "lineTransforms": [
+          "none",
+          "none"
+        ],
+        "bodyOpacity": 1,
+        "actionOpacity": 1,
+        "animationTimes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      }
+    },
+    {
+      "name": "live reduced motion cancels opening",
+      "pass": true,
+      "animationTimes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "clip": "none",
+      "actionOpacity": 1
+    },
+    {
+      "name": "leaving reduced mode does not replay",
+      "pass": true,
+      "animationTimes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "clip": "none"
+    },
+    {
+      "name": "keyboard focus remains on action",
+      "pass": true,
+      "visible": true,
+      "outline": "3px",
+      "href": "/plan"
+    },
+    {
+      "name": "desktop photo parallax within 4-8%",
+      "pass": true,
+      "parallax": "translate3d(0px, 36px, 0px)",
+      "heroHeight": 832
+    },
+    {
+      "name": "offscreen photo stops updating",
+      "pass": true,
+      "first": "translate3d(0px, 42px, 0px)",
+      "second": "translate3d(0px, 42px, 0px)"
+    },
+    {
+      "name": "CoastRoute remains mounted",
+      "pass": true
+    },
+    {
+      "name": "language and resize no replay",
+      "pass": true,
+      "title": "Слънчев бряг. И отвъд.",
+      "times": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "overflow": false
+    },
+    {
+      "name": "animation setup failure falls back to static",
+      "pass": true,
+      "times": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "clip": "none",
+      "body": 1,
+      "actions": 1
+    }
+  ],
+  "samples": {
+    "bg-1440": {
+      "early": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 359.859375,
+        "lineHeights": [
+          239.90625,
+          134.640625
+        ],
+        "mediaClip": "inset(30% 0px 68%)",
+        "zoomTransform": "matrix(1.1, 0, 0, 1.1, 0, 0)",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 231.584)",
+          "matrix(1, 0, 0, 1, 0, 115.792)"
+        ],
+        "bodyOpacity": 0,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 249.75,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 194.46875,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      },
+      "middle": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 359.859375,
+        "lineHeights": [
+          239.90625,
+          134.640625
+        ],
+        "mediaClip": "inset(25.6575% 0px 58.1571%)",
+        "zoomTransform": "matrix(1.02276, 0, 0, 1.02276, 0, 0)",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 35.109)",
+          "matrix(1, 0, 0, 1, 0, 42.4833)"
+        ],
+        "bodyOpacity": 0,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 249.75,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 194.46875,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      },
+      "atOneSecond": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 359.859375,
+        "lineHeights": [
+          239.90625,
+          134.640625
+        ],
+        "mediaClip": "inset(1.01666% 0px 2.30444%)",
+        "zoomTransform": "matrix(1.00236, 0, 0, 1.00236, 0, 0)",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 0.0518599)",
+          "matrix(1, 0, 0, 1, 0, 0.333708)"
+        ],
+        "bodyOpacity": 0.970326,
+        "actionOpacity": 0.949727,
+        "animationTimes": [
+          [
+            950
+          ],
+          [
+            950
+          ],
+          [
+            950
+          ],
+          [
+            950
+          ],
+          [
+            950
+          ],
+          [
+            950
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 249.75,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 194.46875,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      },
+      "final": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 359.859375,
+        "lineHeights": [
+          239.90625,
+          134.640625
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "none",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "none",
+          "none"
+        ],
+        "bodyOpacity": 1,
+        "actionOpacity": 1,
+        "animationTimes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 249.75,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 194.46875,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      }
+    },
+    "bg-390": {
+      "early": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 171.9375,
+        "lineHeights": [
+          114.625,
+          64.328125
+        ],
+        "mediaClip": "inset(30% 0px 68%)",
+        "zoomTransform": "matrix(1.1, 0, 0, 1.1, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 110.653)",
+          "matrix(1, 0, 0, 1, 0, 55.3266)"
+        ],
+        "bodyOpacity": 0,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      },
+      "middle": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 171.9375,
+        "lineHeights": [
+          114.625,
+          64.328125
+        ],
+        "mediaClip": "inset(11.5034% 0px 26.0745%)",
+        "zoomTransform": "matrix(1.00883, 0, 0, 1.00883, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 4.77229)",
+          "matrix(1, 0, 0, 1, 0, 6.0633)"
+        ],
+        "bodyOpacity": 0.330646,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            450
+          ],
+          [
+            450
+          ],
+          [
+            450
+          ],
+          [
+            450
+          ],
+          [
+            450
+          ],
+          [
+            450
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      },
+      "atOneSecond": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 171.9375,
+        "lineHeights": [
+          114.625,
+          64.328125
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "matrix(1.00019, 0, 0, 1.00019, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "none",
+          "matrix(1, 0, 0, 1, 0, 2.1181e-05)"
+        ],
+        "bodyOpacity": 0.999999,
+        "actionOpacity": 0.999536,
+        "animationTimes": [
+          [],
+          [
+            900
+          ],
+          [],
+          [
+            900
+          ],
+          [
+            900
+          ],
+          [
+            900
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      },
+      "final": {
+        "lang": "bg",
+        "title": "Слънчев бряг. И отвъд.",
+        "titleHeight": 171.9375,
+        "lineHeights": [
+          114.625,
+          64.328125
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "none",
+        "parallax": "",
+        "lineTransforms": [
+          "none",
+          "none"
+        ],
+        "bodyOpacity": 1,
+        "actionOpacity": 1,
+        "animationTimes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+      }
+    },
+    "en-1440": {
+      "early": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 254.59375,
+        "lineHeights": [
+          134.640625,
+          134.640625
+        ],
+        "mediaClip": "inset(30% 0px 68%)",
+        "zoomTransform": "matrix(1.1, 0, 0, 1.1, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 115.792)",
+          "matrix(1, 0, 0, 1, 0, 115.792)"
+        ],
+        "bodyOpacity": 0,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 223.046875,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 158.0625,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      },
+      "middle": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 254.59375,
+        "lineHeights": [
+          134.640625,
+          134.640625
+        ],
+        "mediaClip": "inset(25.6575% 0px 58.1569%)",
+        "zoomTransform": "matrix(1.02276, 0, 0, 1.02276, 0, 0)",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 17.5541)",
+          "matrix(1, 0, 0, 1, 0, 42.4824)"
+        ],
+        "bodyOpacity": 0,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 223.046875,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 158.0625,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      },
+      "atOneSecond": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 254.59375,
+        "lineHeights": [
+          134.640625,
+          134.640625
+        ],
+        "mediaClip": "inset(1.58498% 0px 3.59262%)",
+        "zoomTransform": "matrix(1.00304, 0, 0, 1.00304, 0, 0)",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 0.0943987)",
+          "matrix(1, 0, 0, 1, 0, 0.672915)"
+        ],
+        "bodyOpacity": 0.943565,
+        "actionOpacity": 0.906421,
+        "animationTimes": [
+          [
+            900
+          ],
+          [
+            900
+          ],
+          [
+            900
+          ],
+          [
+            900
+          ],
+          [
+            900
+          ],
+          [
+            900
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 223.046875,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 158.0625,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      },
+      "final": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 254.59375,
+        "lineHeights": [
+          134.640625,
+          134.640625
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "none",
+        "parallax": "translate3d(0px, 0px, 0px)",
+        "lineTransforms": [
+          "none",
+          "none"
+        ],
+        "bodyOpacity": 1,
+        "actionOpacity": 1,
+        "animationTimes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 223.046875,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 158.0625,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+        "heroHeight": 832,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      }
+    },
+    "en-390": {
+      "early": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 121.640625,
+        "lineHeights": [
+          64.328125,
+          64.328125
+        ],
+        "mediaClip": "inset(30% 0px 68%)",
+        "zoomTransform": "matrix(1.1, 0, 0, 1.1, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 55.3266)",
+          "matrix(1, 0, 0, 1, 0, 55.3266)"
+        ],
+        "bodyOpacity": 0,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      },
+      "middle": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 121.640625,
+        "lineHeights": [
+          64.328125,
+          64.328125
+        ],
+        "mediaClip": "inset(13.7862% 0px 31.2486%)",
+        "zoomTransform": "matrix(1.0098, 0, 0, 1.0098, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "matrix(1, 0, 0, 1, 0, 2.86036)",
+          "matrix(1, 0, 0, 1, 0, 7.1412)"
+        ],
+        "bodyOpacity": 0.2013,
+        "actionOpacity": 0,
+        "animationTimes": [
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ],
+          [
+            433
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      },
+      "atOneSecond": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 121.640625,
+        "lineHeights": [
+          64.328125,
+          64.328125
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "matrix(1.00024, 0, 0, 1.00024, 0, 0)",
+        "parallax": "",
+        "lineTransforms": [
+          "none",
+          "matrix(1, 0, 0, 1, 0, 0.00041714)"
+        ],
+        "bodyOpacity": 0.999977,
+        "actionOpacity": 0.999075,
+        "animationTimes": [
+          [],
+          [
+            883
+          ],
+          [],
+          [
+            883
+          ],
+          [
+            883
+          ],
+          [
+            883
+          ]
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      },
+      "final": {
+        "lang": "en",
+        "title": "Sunny Beach. And beyond.",
+        "titleHeight": 121.640625,
+        "lineHeights": [
+          64.328125,
+          64.328125
+        ],
+        "mediaClip": "none",
+        "zoomTransform": "none",
+        "parallax": "",
+        "lineTransforms": [
+          "none",
+          "none"
+        ],
+        "bodyOpacity": 1,
+        "actionOpacity": 1,
+        "animationTimes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "links": [
+          {
+            "href": "/discover",
+            "width": 350,
+            "height": 54
+          },
+          {
+            "href": "/plan",
+            "width": 350,
+            "height": 54
+          }
+        ],
+        "photoLoaded": true,
+        "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+        "heroHeight": 730,
+        "imageCoversFrame": true,
+        "scrollY": 0,
+        "overflow": false,
+        "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Skip to main content</a><header class=\"coast-nav\" data-no-translate=\"tru"
+      }
+    },
+    "spot-360": {
+      "lang": "bg",
+      "title": "Слънчев бряг. И отвъд.",
+      "titleHeight": 159.890625,
+      "lineHeights": [
+        106.59375,
+        59.8125
+      ],
+      "mediaClip": "none",
+      "zoomTransform": "none",
+      "parallax": "",
+      "lineTransforms": [
+        "none",
+        "none"
+      ],
+      "bodyOpacity": 1,
+      "actionOpacity": 1,
+      "animationTimes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "links": [
+        {
+          "href": "/discover",
+          "width": 320,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 320,
+          "height": 54
+        }
+      ],
+      "photoLoaded": true,
+      "photoSrc": "http://127.0.0.1:4173/assets/hero-mobile-640-BmxmSQ5s.webp",
+      "heroHeight": 730,
+      "imageCoversFrame": true,
+      "scrollY": 0,
+      "overflow": false,
+      "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+    },
+    "spot-768": {
+      "lang": "bg",
+      "title": "Слънчев бряг. И отвъд.",
+      "titleHeight": 135.765625,
+      "lineHeights": [
+        71.796875,
+        71.796875
+      ],
+      "mediaClip": "none",
+      "zoomTransform": "none",
+      "parallax": "",
+      "lineTransforms": [
+        "none",
+        "none"
+      ],
+      "bodyOpacity": 1,
+      "actionOpacity": 1,
+      "animationTimes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "links": [
+        {
+          "href": "/discover",
+          "width": 249.75,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 194.46875,
+          "height": 54
+        }
+      ],
+      "photoLoaded": true,
+      "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+      "heroHeight": 832,
+      "imageCoversFrame": true,
+      "scrollY": 0,
+      "overflow": false,
+      "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+    },
+    "spot-1920": {
+      "lang": "bg",
+      "title": "Слънчев бряг. И отвъд.",
+      "titleHeight": 399.796875,
+      "lineHeights": [
+        266.53125,
+        149.578125
+      ],
+      "mediaClip": "none",
+      "zoomTransform": "none",
+      "parallax": "translate3d(0px, 0px, 0px)",
+      "lineTransforms": [
+        "none",
+        "none"
+      ],
+      "bodyOpacity": 1,
+      "actionOpacity": 1,
+      "animationTimes": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "links": [
+        {
+          "href": "/discover",
+          "width": 249.75,
+          "height": 54
+        },
+        {
+          "href": "/plan",
+          "width": 194.46875,
+          "height": 54
+        }
+      ],
+      "photoLoaded": true,
+      "photoSrc": "http://127.0.0.1:4173/assets/hero-desktop-1672-Ga_X95RI.webp",
+      "heroHeight": 832,
+      "imageCoversFrame": true,
+      "scrollY": 0,
+      "overflow": false,
+      "focus": "<body>\n    <div id=\"root\"><a class=\"skip-link\" href=\"#main-content\">Към основното съдържание</a><header class=\"coast-nav\" data-no-translate="
+    }
+  },
+  "captures": [
+    "hero-e02-desktop-intermediate-bg-1440.jpg",
+    "hero-e02-desktop-final-bg-1440.jpg",
+    "hero-e02-mobile-final-en-390.jpg",
+    "hero-e02-reduced-bg-390.jpg"
+  ]
+}

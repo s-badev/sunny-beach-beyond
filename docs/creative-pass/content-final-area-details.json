@@ -1,0 +1,128 @@
+[
+  {
+    "language": "bg",
+    "area": "sunny-beach",
+    "lang": "bg",
+    "title": "Слънчев бряг",
+    "profile": "Слънчев бряг се простира по приблизително 8 км пясък, затова изборът на район променя ритъма на деня. В централната част лесно ще намериш плажни барове, водни спортове и места за хапване; друга част може да подхожда на по-бавен плажен ден. Ресторантите, клубовете и партитата дават свой облик на вечерта, особено в силния сезон. Започни с плажа или заниманието, което търсиш, после провери точния достъп и пътя обратно до мястото за настаняване. Работното време, дейностите и цените се променят — потвърди ги на място.",
+    "activities": [
+      "Плаж и водни спортове",
+      "Плажни барове и ресторанти",
+      "Клубове и вечерни забавления"
+    ],
+    "forWhom": "Подходящо за: За хора, които искат много дневни и вечерни възможности в един курорт.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "bg",
+    "area": "nessebar",
+    "lang": "bg",
+    "title": "Несебър",
+    "profile": "Старият Несебър събира над 3000 години история на полуостров край морето. Античните останки, средновековните църкви и традиционните къщи правят разходката интересна и без зададен маршрут. ЮНЕСКО вписва историческия град в списъка на световното наследство през 1983 г. Остави време да разгледаш улиците и детайлите по сградите, после излез на брега за друг поглед към града. Подходът и тесните улици могат да бъдат натоварени през сезона, затова не планирай посещението като бърза снимка. Провери актуалния достъп до музеите на място.",
+    "activities": [
+      "Разгледай старите улици и историческите детайли",
+      "Разходи се край водата",
+      "Провери достъпа до музеите"
+    ],
+    "forWhom": "Подходящо за: За любопитни пешеходци, които обичат история и време край морето.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "bg",
+    "area": "sveti-vlas",
+    "lang": "bg",
+    "title": "Свети Влас",
+    "profile": "Свети Влас е там, където Стара планина среща Черно море. Край плажовете и ваканционните комплекси е Марина Диневи; според официалния ѝ сайт тя има 300 места за яхти. Разходка край марината и вечеря с морска гледка могат да оформят следобеда или вечерта. Ако искаш разходка с яхта, попитай на място за актуални оператори, свободни места и време; тук не обещаваме конкретно отплаване. Избери плажа или марината за основна спирка, после провери връщането, особено ако вечерята се проточи. Условията и работното време се променят през сезона.",
+    "activities": [
+      "Плаж и разходка край марината",
+      "Вечеря с морска гледка",
+      "Попитай на място за яхтени разходки"
+    ],
+    "forWhom": "Подходящо за: За хора, които искат плажен ден с разходка или вечеря край марината.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "bg",
+    "area": "elenite",
+    "lang": "bg",
+    "title": "Елените",
+    "profile": "Елените е ваканционен комплекс на брега под южните склонове на източна Стара планина. Зелените хълмове и курортното застрояване му дават различна среда от оживения център на Слънчев бряг. Подходящ е за ден с по-малко спирки и повече време на едно място. Планирай пътя и връщането, преди да тръгнеш, и провери актуалния достъп до плажа, настаняването и услугите директно при местните доставчици. Старите описания на комплекса не показват какво работи днес. Този гид не предполага достъп до пътеки, екскурзии или конкретни хотелски удобства.",
+    "activities": [
+      "Планирай по-бавен ден край брега",
+      "Провери достъпа до плажа и услугите"
+    ],
+    "forWhom": "Подходящо за: За хора, които предпочитат една планирана крайбрежна спирка пред натоварена програма.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "en",
+    "area": "sunny-beach",
+    "lang": "en",
+    "title": "Sunny Beach",
+    "profile": "Sunny Beach stretches along approximately 8 km of sand, so your choice of area changes the feel of the day. The central resort offers quick access to beach bars, water sports and places to eat; other stretches may suit a slower beach visit. Restaurants, clubs and parties give the evening its own energy, especially in the busy season. Start with the beach or activity you want, then check the exact access point and the route back to your accommodation. Opening hours, activities and prices change, so confirm them locally before making a plan.",
+    "activities": [
+      "Beach time and water sports",
+      "Beach bars and restaurants",
+      "Clubs and evening entertainment"
+    ],
+    "forWhom": "Good for: For visitors who want many daytime and evening choices within one resort.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "en",
+    "area": "nessebar",
+    "lang": "en",
+    "title": "Nessebar",
+    "profile": "The Old Town of Nessebar holds more than 3,000 years of history on a peninsula beside the sea. Ancient remains, medieval churches and traditional houses make the walk rewarding even without a fixed route. UNESCO inscribed the historic town on its World Heritage List in 1983. Leave time to look closely at the streets and building details, then reach the waterfront for a different view of the town. The approach and narrow lanes can be busy in season, so allow space in your day rather than treating this as a quick photo stop. Check current museum access locally.",
+    "activities": [
+      "Explore the old streets and heritage details",
+      "Walk by the waterfront",
+      "Check current museum access"
+    ],
+    "forWhom": "Good for: For curious walkers who enjoy history and time by the sea.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "en",
+    "area": "sveti-vlas",
+    "lang": "en",
+    "title": "Sveti Vlas",
+    "profile": "Sveti Vlas sits where the Balkan Mountains meet the Black Sea. Its beaches and holiday complexes share the coast with Marina Dinevi, whose official site describes 300 yacht berths. A walk around the marina and a meal with a sea view can shape an easy afternoon or evening. If a yacht trip interests you, ask locally about current operators, availability and weather before committing; no particular departure is assumed here. Choose the beach or marina as your main stop, then check how you will return, especially if dinner runs late. Conditions and opening times vary through the season.",
+    "activities": [
+      "Beach time and marina walks",
+      "Dining with a sea view",
+      "Ask locally about yacht trips"
+    ],
+    "forWhom": "Good for: For visitors who want a beach day with a marina walk or meal.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  },
+  {
+    "language": "en",
+    "area": "elenite",
+    "lang": "en",
+    "title": "Elenite",
+    "profile": "Elenite is a holiday complex on the coast below the southern slopes of the eastern Balkan Mountains. Green hills and the built holiday area give it a different setting from the busier centre of Sunny Beach. It may suit a day with fewer stops and more time in one place. Plan the journey and return before setting out, and check the current status of beach access, accommodation and services directly with local providers. Historical descriptions of the complex do not establish what is open today. This guide does not assume access to trails, excursions or a particular hotel facility.",
+    "activities": [
+      "Plan a slower coastal day",
+      "Check current beach access and services"
+    ],
+    "forWhom": "Good for: For visitors who prefer one planned coastal stop to a packed itinerary.",
+    "expanded": "true",
+    "overflow": false,
+    "words": 1
+  }
+]

@@ -1,0 +1,2530 @@
+{
+ "date": "2026-10-05T21:22:05.383Z",
+ "base": "http://127.0.0.1:4173",
+ "before": "http://127.0.0.1:4175",
+ "summary": {
+  "passed": 169,
+  "total": 169
+ },
+ "results": [
+  {
+   "group": "integrity",
+   "name": "records, titles, summaries, accessible names, slots, labels, alt text and image sources unchanged",
+   "pass": true,
+   "detail": {
+    "unexpected": [],
+    "intended": 10
+   }
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-1440-areas)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 738.328125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-1440-areas)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=areas",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Areas: four chapters, the lead photograph larger, sides alternating (en-1440-areas)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "x": 797,
+     "w": 563,
+     "h": 241
+    },
+    {
+     "x": 80,
+     "w": 563,
+     "h": 317
+    },
+    {
+     "x": 797,
+     "w": 563,
+     "h": 285
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-1440-areas)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 31
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-1440-areas)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 817.828125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=beaches",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "rgb(250, 247, 239)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Beaches: the lead photograph clearly the largest (en-1440-beaches)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 819,
+     "h": 461
+    },
+    {
+     "x": 80,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 732,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 80,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 732,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 80,
+     "w": 269,
+     "h": 202
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "4.82",
+     "minNormal": "4.82",
+     "n": 49
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-1440-beaches)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-1440-places)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 818.828125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-1440-places)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=places",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Places: one ruled index column (en-1440-places)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-1440-places)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "5.55",
+     "minNormal": "5.55",
+     "n": 55
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-1440-places)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-1440-night)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 817.828125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-1440-night)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=night",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(250, 247, 239)",
+    "bgOther": "rgb(18, 63, 84)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Evening: lead beside the programme (en-1440-night)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 517,
+     "h": 448
+    },
+    {
+     "x": 637,
+     "w": 240,
+     "h": 180
+    },
+    {
+     "x": 637,
+     "w": 240,
+     "h": 180
+    },
+    {
+     "x": 637,
+     "w": 240,
+     "h": 180
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-1440-night)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 45
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-1440-night)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-390-areas)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 785.15625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-390-areas)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=areas",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-390-areas)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 31
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-390-areas)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-390-beaches)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 914.65625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-390-beaches)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=beaches",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "rgb(250, 247, 239)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-390-beaches)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "4.82",
+     "minNormal": "4.82",
+     "n": 49
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-390-beaches)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-390-places)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 915.65625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-390-places)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=places",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-390-places)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "5.55",
+     "minNormal": "5.55",
+     "n": 55
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-390-places)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (en-390-night)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 914.65625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (en-390-night)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=night",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(250, 247, 239)",
+    "bgOther": "rgb(18, 63, 84)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (en-390-night)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 45
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (en-390-night)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-1440-areas)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 738.328125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-1440-areas)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=areas",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Areas: four chapters, the lead photograph larger, sides alternating (bg-1440-areas)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 667,
+     "h": 500
+    },
+    {
+     "x": 797,
+     "w": 563,
+     "h": 241
+    },
+    {
+     "x": 80,
+     "w": 563,
+     "h": 317
+    },
+    {
+     "x": 797,
+     "w": 563,
+     "h": 285
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-1440-areas)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 31
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-1440-areas)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 817.828125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=beaches",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "rgb(250, 247, 239)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Beaches: the lead photograph clearly the largest (bg-1440-beaches)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 819,
+     "h": 461
+    },
+    {
+     "x": 80,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 732,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 80,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 732,
+     "w": 276,
+     "h": 207
+    },
+    {
+     "x": 80,
+     "w": 269,
+     "h": 202
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "4.82",
+     "minNormal": "4.82",
+     "n": 49
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-1440-beaches)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-1440-places)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 818.828125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-1440-places)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=places",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Places: one ruled index column (bg-1440-places)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    },
+    {
+     "x": 80,
+     "w": 220,
+     "h": 165
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-1440-places)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "5.55",
+     "minNormal": "5.55",
+     "n": 55
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-1440-places)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-1440-night)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 678.328125,
+    "fieldTop": 678.328125,
+    "firstResultTop": 817.828125,
+    "vh": 900,
+    "h1": 86.4
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-1440-night)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=night",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(250, 247, 239)",
+    "bgOther": "rgb(18, 63, 84)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Evening: lead beside the programme (bg-1440-night)",
+   "pass": true,
+   "detail": [
+    {
+     "x": 80,
+     "w": 517,
+     "h": 448
+    },
+    {
+     "x": 637,
+     "w": 240,
+     "h": 180
+    },
+    {
+     "x": 637,
+     "w": 240,
+     "h": 180
+    },
+    {
+     "x": 637,
+     "w": 240,
+     "h": 180
+    }
+   ]
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-1440-night)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 45
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-1440-night)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-390-areas)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 785.15625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-390-areas)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=areas",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-390-areas)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 31
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-390-areas)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-390-beaches)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 914.65625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-390-beaches)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=beaches",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "rgb(250, 247, 239)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-390-beaches)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "4.82",
+     "minNormal": "4.82",
+     "n": 49
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-390-beaches)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-390-places)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 915.65625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-390-places)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=places",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(8, 42, 60)",
+    "bgOther": "color(srgb 0.991176 0.985882 0.971765)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-390-places)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "5.55",
+     "minNormal": "5.55",
+     "n": 55
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-390-places)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "first-screen",
+   "name": "controls visible and the view's field starts on the first screen (bg-390-night)",
+   "pass": true,
+   "detail": {
+    "tabsBottom": 735.15625,
+    "fieldTop": 735.15625,
+    "firstResultTop": 914.65625,
+    "vh": 844,
+    "h1": 50.7
+   }
+  },
+  {
+   "group": "active-view",
+   "name": "active view marked by bar, weight and notch, not colour alone (bg-390-night)",
+   "pass": true,
+   "detail": {
+    "href": "/discover?view=night",
+    "bar": "matrix(1, 0, 0, 1, 0, 0)",
+    "barOthers": [
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)",
+     "matrix(0, 0, 0, 1, 0, 0)"
+    ],
+    "weight": "700",
+    "weightOthers": [
+     "600",
+     "600",
+     "600"
+    ],
+    "notch": "7px",
+    "notchOthers": [
+     "none",
+     "none",
+     "none"
+    ],
+    "bgActive": "rgb(250, 247, 239)",
+    "bgOther": "rgb(18, 63, 84)"
+   }
+  },
+  {
+   "group": "text",
+   "name": "text ≥ 12 px and contrast ≥ 4.5:1 (3:1 large) on solid fields (bg-390-night)",
+   "pass": true,
+   "detail": {
+    "small": [],
+    "low": [],
+    "min": {
+     "min": "6.15",
+     "minNormal": "6.15",
+     "n": 45
+    }
+   }
+  },
+  {
+   "group": "targets",
+   "name": "controls and links at least 44 px tall (bg-390-night)",
+   "pass": true,
+   "detail": []
+  },
+  {
+   "group": "composition",
+   "name": "each view has its own field (four different backgrounds)",
+   "pass": true,
+   "detail": {
+    "en-1440-areas": "rgb(250, 247, 239)",
+    "en-1440-beaches": "color(srgb 0.907137 0.851608 0.750039)",
+    "en-1440-places": "rgb(241, 233, 217)",
+    "en-1440-night": "rgb(8, 42, 60)",
+    "en-390-areas": "rgb(250, 247, 239)",
+    "en-390-beaches": "color(srgb 0.907137 0.851608 0.750039)",
+    "en-390-places": "rgb(241, 233, 217)",
+    "en-390-night": "rgb(8, 42, 60)",
+    "bg-1440-areas": "rgb(250, 247, 239)",
+    "bg-1440-beaches": "color(srgb 0.907137 0.851608 0.750039)",
+    "bg-1440-places": "rgb(241, 233, 217)",
+    "bg-1440-night": "rgb(8, 42, 60)",
+    "bg-390-areas": "rgb(250, 247, 239)",
+    "bg-390-beaches": "color(srgb 0.907137 0.851608 0.750039)",
+    "bg-390-places": "rgb(241, 233, 217)",
+    "bg-390-night": "rgb(8, 42, 60)"
+   }
+  },
+  {
+   "group": "composition",
+   "name": "Evening field is deep navy",
+   "pass": true,
+   "detail": "rgb(8, 42, 60)"
+  },
+  {
+   "group": "counts",
+   "name": "night with 1 record at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[1280,818,1298],\"rest\":null}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 2 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[620,818,1302],\"rest\":[818,1302]}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 3 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[517,818,1302],\"rest\":[818,1302]}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 4 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[517,818,1450],\"rest\":[818,1450]}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 5 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[517,818,1667],\"rest\":[818,1667]}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 6 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[517,818,1884],\"rest\":[818,1884]}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 7 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "{\"lead\":[517,818,2101],\"rest\":[818,2101]}"
+  },
+  {
+   "group": "counts",
+   "name": "night with 1 record at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "night with 2 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "night with 3 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "night with 4 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "night with 5 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "night with 6 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "night with 7 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 1 record at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 2 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[[1280]]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 3 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[[628,628]]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 4 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[[628,628],[1280]]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 5 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[[628,628],[628,628]]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 6 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[[628,628],[628,628],[1280]]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 7 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "[[628,628],[628,628],[628,628]]"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 1 record at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 2 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 3 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 4 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 5 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 6 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "beaches with 7 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 1 record at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 2 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 3 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 4 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 5 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 6 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 7 records at 1440: no empty column or broken last row",
+   "pass": true,
+   "detail": "index rows full width"
+  },
+  {
+   "group": "counts",
+   "name": "places with 1 record at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 2 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 3 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 4 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 5 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 6 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "places with 7 records at 390: no empty column or broken last row",
+   "pass": true,
+   "detail": "mobile single column"
+  },
+  {
+   "group": "counts",
+   "name": "Evening with 0 records (en-1440): empty state on the dark field with its links",
+   "pass": true,
+   "detail": {
+    "links": [
+     "/discover?view=night",
+     "/discover?view=areas",
+     "/discover?view=beaches",
+     "/discover?view=places"
+    ],
+    "low": []
+   }
+  },
+  {
+   "group": "counts",
+   "name": "Evening with 0 records (bg-1440): empty state on the dark field with its links",
+   "pass": true,
+   "detail": {
+    "links": [
+     "/discover?view=night",
+     "/discover?view=areas",
+     "/discover?view=beaches",
+     "/discover?view=places"
+    ],
+    "low": []
+   }
+  },
+  {
+   "group": "counts",
+   "name": "Evening with 0 records (en-390): empty state on the dark field with its links",
+   "pass": true,
+   "detail": {
+    "links": [
+     "/discover?view=night",
+     "/discover?view=areas",
+     "/discover?view=beaches",
+     "/discover?view=places"
+    ],
+    "low": []
+   }
+  },
+  {
+   "group": "counts",
+   "name": "Evening with 0 records (bg-390): empty state on the dark field with its links",
+   "pass": true,
+   "detail": {
+    "links": [
+     "/discover?view=night",
+     "/discover?view=areas",
+     "/discover?view=beaches",
+     "/discover?view=places"
+    ],
+    "low": []
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-360-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-360-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-360-places)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-360-night)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-390-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-390-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-390-places)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-390-night)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-768-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-768-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-768-places)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-768-night)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-1440-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-1440-places)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (en-1440-night)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-360-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-360-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-360-places)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-360-night)",
+   "pass": true,
+   "detail": {
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-390-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-390-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-390-places)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-390-night)",
+   "pass": true,
+   "detail": {
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-768-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-768-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-768-places)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-768-night)",
+   "pass": true,
+   "detail": {
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-1440-areas)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-1440-beaches)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-1440-places)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "overflow",
+   "name": "scrollWidth ≤ clientWidth + 1 (bg-1440-night)",
+   "pass": true,
+   "detail": {
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "view change pushes history and enters results in 270 ms (1440)",
+   "pass": true,
+   "detail": {
+    "view": "beaches",
+    "len": 1,
+    "current": "beaches",
+    "n": 6,
+    "hidden": 0,
+    "inView": true,
+    "anim": [
+     270
+    ]
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "area filter replaces history and filters (1440)",
+   "pass": true,
+   "detail": {
+    "area": "sunny-beach",
+    "len": 1,
+    "n": 3
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "rapid view changes settle on the last view, fully visible (1440)",
+   "pass": true,
+   "detail": {
+    "view": "night",
+    "current": "night",
+    "n": 4,
+    "hidden": 0,
+    "running": 0,
+    "field": "rgb(8, 42, 60)"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "Back and Forward restore the view and its controls (1440)",
+   "pass": true,
+   "detail": {
+    "back": {
+     "view": "areas",
+     "current": "areas"
+    },
+    "fwd": {
+     "view": "night",
+     "current": "night"
+    }
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "keyboard reaches the view controls with visible focus; Enter selects (1440)",
+   "pass": true,
+   "detail": {
+    "reached": {
+     "cls": "discover-view",
+     "view": "areas",
+     "outline": "3px",
+     "fv": true
+    },
+    "kb": "areas"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "search with and without results (1440)",
+   "pass": true,
+   "detail": {
+    "q1": {
+     "layout": "search",
+     "n": 6
+    },
+    "q2": {
+     "empty": true,
+     "clear": true
+    }
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "direct detail URL opens its dialog (1440)",
+   "pass": true,
+   "detail": {
+    "open": true,
+    "title": "North Sunny Beach"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "reduced motion: complete content immediately, no entrance or bar transition (1440)",
+   "pass": true,
+   "detail": {
+    "anims": 0,
+    "n": 7,
+    "hidden": 0,
+    "bar": "0s"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "view change pushes history and enters results in 270 ms (390)",
+   "pass": true,
+   "detail": {
+    "view": "beaches",
+    "len": 1,
+    "current": "beaches",
+    "n": 6,
+    "hidden": 0,
+    "inView": false,
+    "anim": []
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "area filter replaces history and filters (390)",
+   "pass": true,
+   "detail": {
+    "area": "sunny-beach",
+    "len": 1,
+    "n": 3
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "rapid view changes settle on the last view, fully visible (390)",
+   "pass": true,
+   "detail": {
+    "view": "night",
+    "current": "night",
+    "n": 4,
+    "hidden": 0,
+    "running": 0,
+    "field": "rgb(8, 42, 60)"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "Back and Forward restore the view and its controls (390)",
+   "pass": true,
+   "detail": {
+    "back": {
+     "view": "areas",
+     "current": "areas"
+    },
+    "fwd": {
+     "view": "night",
+     "current": "night"
+    }
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "keyboard reaches the view controls with visible focus; Enter selects (390)",
+   "pass": true,
+   "detail": {
+    "reached": {
+     "cls": "discover-view",
+     "view": "areas",
+     "outline": "3px",
+     "fv": true
+    },
+    "kb": "areas"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "search with and without results (390)",
+   "pass": true,
+   "detail": {
+    "q1": {
+     "layout": "search",
+     "n": 6
+    },
+    "q2": {
+     "empty": true,
+     "clear": true
+    }
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "direct detail URL opens its dialog (390)",
+   "pass": true,
+   "detail": {
+    "open": true,
+    "title": "North Sunny Beach"
+   }
+  },
+  {
+   "group": "behaviour",
+   "name": "reduced motion: complete content immediately, no entrance or bar transition (390)",
+   "pass": true,
+   "detail": {
+    "anims": 0,
+    "n": 7,
+    "hidden": 0,
+    "bar": "0s"
+   }
+  }
+ ],
+ "data": {
+  "recordDiffs": [
+   {
+    "lang": "en",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-sunny-beach",
+    "field": "label",
+    "before": "Sunny Beach",
+    "after": null
+   },
+   {
+    "lang": "en",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-nessebar",
+    "field": "label",
+    "before": "Nessebar",
+    "after": null
+   },
+   {
+    "lang": "en",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-sveti-vlas",
+    "field": "label",
+    "before": "Sveti Vlas",
+    "after": null
+   },
+   {
+    "lang": "en",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-elenite",
+    "field": "label",
+    "before": "Elenite",
+    "after": null
+   },
+   {
+    "lang": "en",
+    "route": "/discover?view=areas&area=nessebar",
+    "id": "guide-trigger-area-nessebar",
+    "field": "label",
+    "before": "Nessebar",
+    "after": null
+   },
+   {
+    "lang": "bg",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-sunny-beach",
+    "field": "label",
+    "before": "Слънчев бряг",
+    "after": null
+   },
+   {
+    "lang": "bg",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-nessebar",
+    "field": "label",
+    "before": "Несебър",
+    "after": null
+   },
+   {
+    "lang": "bg",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-sveti-vlas",
+    "field": "label",
+    "before": "Свети Влас",
+    "after": null
+   },
+   {
+    "lang": "bg",
+    "route": "/discover?view=areas",
+    "id": "guide-trigger-area-elenite",
+    "field": "label",
+    "before": "Елените",
+    "after": null
+   },
+   {
+    "lang": "bg",
+    "route": "/discover?view=areas&area=nessebar",
+    "id": "guide-trigger-area-nessebar",
+    "field": "label",
+    "before": "Несебър",
+    "after": null
+   }
+  ],
+  "contrast-en-1440-areas": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 31
+  },
+  "contrast-en-1440-beaches": {
+   "min": "4.82",
+   "minNormal": "4.82",
+   "n": 49
+  },
+  "contrast-en-1440-places": {
+   "min": "5.55",
+   "minNormal": "5.55",
+   "n": 55
+  },
+  "contrast-en-1440-night": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 45
+  },
+  "contrast-en-390-areas": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 31
+  },
+  "contrast-en-390-beaches": {
+   "min": "4.82",
+   "minNormal": "4.82",
+   "n": 49
+  },
+  "contrast-en-390-places": {
+   "min": "5.55",
+   "minNormal": "5.55",
+   "n": 55
+  },
+  "contrast-en-390-night": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 45
+  },
+  "contrast-bg-1440-areas": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 31
+  },
+  "contrast-bg-1440-beaches": {
+   "min": "4.82",
+   "minNormal": "4.82",
+   "n": 49
+  },
+  "contrast-bg-1440-places": {
+   "min": "5.55",
+   "minNormal": "5.55",
+   "n": 55
+  },
+  "contrast-bg-1440-night": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 45
+  },
+  "contrast-bg-390-areas": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 31
+  },
+  "contrast-bg-390-beaches": {
+   "min": "4.82",
+   "minNormal": "4.82",
+   "n": 49
+  },
+  "contrast-bg-390-places": {
+   "min": "5.55",
+   "minNormal": "5.55",
+   "n": 55
+  },
+  "contrast-bg-390-night": {
+   "min": "6.15",
+   "minNormal": "6.15",
+   "n": 45
+  },
+  "overflow": [
+   {
+    "lang": "en",
+    "w": 360,
+    "view": "areas",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "en",
+    "w": 360,
+    "view": "beaches",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "en",
+    "w": 360,
+    "view": "places",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "en",
+    "w": 360,
+    "view": "night",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "en",
+    "w": 390,
+    "view": "areas",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "en",
+    "w": 390,
+    "view": "beaches",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "en",
+    "w": 390,
+    "view": "places",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "en",
+    "w": 390,
+    "view": "night",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "en",
+    "w": 768,
+    "view": "areas",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "en",
+    "w": 768,
+    "view": "beaches",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "en",
+    "w": 768,
+    "view": "places",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "en",
+    "w": 768,
+    "view": "night",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "en",
+    "w": 1440,
+    "view": "areas",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "en",
+    "w": 1440,
+    "view": "beaches",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "en",
+    "w": 1440,
+    "view": "places",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "en",
+    "w": 1440,
+    "view": "night",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "bg",
+    "w": 360,
+    "view": "areas",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "bg",
+    "w": 360,
+    "view": "beaches",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "bg",
+    "w": 360,
+    "view": "places",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "bg",
+    "w": 360,
+    "view": "night",
+    "sw": 360,
+    "cw": 360,
+    "iw": 360
+   },
+   {
+    "lang": "bg",
+    "w": 390,
+    "view": "areas",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "bg",
+    "w": 390,
+    "view": "beaches",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "bg",
+    "w": 390,
+    "view": "places",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "bg",
+    "w": 390,
+    "view": "night",
+    "sw": 390,
+    "cw": 390,
+    "iw": 390
+   },
+   {
+    "lang": "bg",
+    "w": 768,
+    "view": "areas",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "bg",
+    "w": 768,
+    "view": "beaches",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "bg",
+    "w": 768,
+    "view": "places",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "bg",
+    "w": 768,
+    "view": "night",
+    "sw": 768,
+    "cw": 768,
+    "iw": 768
+   },
+   {
+    "lang": "bg",
+    "w": 1440,
+    "view": "areas",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "bg",
+    "w": 1440,
+    "view": "beaches",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "bg",
+    "w": 1440,
+    "view": "places",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   },
+   {
+    "lang": "bg",
+    "w": 1440,
+    "view": "night",
+    "sw": 1425,
+    "cw": 1425,
+    "iw": 1440
+   }
+  ],
+  "errors": []
+ }
+}

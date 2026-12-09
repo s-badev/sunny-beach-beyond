@@ -1,0 +1,222 @@
+﻿[
+    {
+        "path":  "docs/baseline/phase-5-elenite-before-reconstructed-bg-1440.png",
+        "sha256":  "24A9474DA5839E4CFD356B13071BB8667A4D24F72DF6C6C09BC7E57915EB6959"
+    },
+    {
+        "path":  "docs/baseline/phase-5-elenite-before-reconstructed-en-390.png",
+        "sha256":  "016EF8C07D3911498F2C1C76A72998D4ADC9847FBF50ADED0E14EFF1E6D8CB18"
+    },
+    {
+        "path":  "docs/baseline/phase-5-lighthouse-discover-desktop.json",
+        "sha256":  "F16B10CFC8F4F7A2A19AFF0ED0C1711FDD069792816CEF8E66151C31A1F56DA4"
+    },
+    {
+        "path":  "docs/baseline/phase-5-lighthouse-discover-mobile.json",
+        "sha256":  "0D8ED9FEE4E75E1A242984E277A6BCBBD8B005DDE3AE0A6D90C9D4BB35E3EC2D"
+    },
+    {
+        "path":  "docs/baseline/phase-5-lighthouse-plan-desktop.json",
+        "sha256":  "86013405F9902F64715048DFC0BE92B673316EEF732B806DAF768F73EB7A3343"
+    },
+    {
+        "path":  "docs/baseline/phase-5-lighthouse-plan-mobile.json",
+        "sha256":  "88F51B4E26DAE17A85C122227A8AE6EBD3C72604AD5DA60AD14675F6A255ED5E"
+    },
+    {
+        "path":  "docs/baseline/run-discover-ux-touch.mjs",
+        "sha256":  "A4BAF151308891C5CA41694FB9B22C44C6BA0B4700E21D6D2E2B1CDA4F03A53A"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-bg-1440.png",
+        "sha256":  "12079FA9FE6CF5D572FA60AED1D09A2803F83F253E1698EB814C1DA7B3E8426C"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-bg-360.png",
+        "sha256":  "53CAA1999AE9996682F306B74CDDB5A6F7557E611EE0BC59B3E9ACD81AF3A3A6"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-bg-768.png",
+        "sha256":  "81BFFE1D1486AA948C79286304FBB5E843F1D20202375B90DB3728024A55262D"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-en-1440.png",
+        "sha256":  "CF317B9FEDAAE776345D8FD6E98E62722F77FF20DB02F2436B1F59D9D18E01F8"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-en-360.png",
+        "sha256":  "39ABD8EB9CC1F8AB2C5634001B87D5C396894874E50AA650C013BACB279069A5"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-en-390.png",
+        "sha256":  "7FD14071D93140CBDF7396F2D1B287E5D36BEB79BE5A1197DEA636018B8D1562"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-discover-en-768.png",
+        "sha256":  "72066DFAC73F98456599BA1F97F75117FD2C9C335298FFB9144E991EC9FF23DF"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-bg-1440.png",
+        "sha256":  "C4030719A67595954237F5FCFC71D4976A57D7CE1B422A82EDA8A7C6B16BFA95"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-bg-360.png",
+        "sha256":  "32540D499732E74BD55D2E7A64E09716A8EE2CFF8F70F0577F1EEB3966489595"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-bg-768.png",
+        "sha256":  "94563036F802A6D56BBAAF19654E21824262554A85423A5BA2735735E767666D"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-en-1440.png",
+        "sha256":  "0FF42B22923D61D58334210AF438A58499E3C439A00A43F32F96C786A130CEDF"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-en-360.png",
+        "sha256":  "B700F627B9B366F3CC41CF3EFF13C3995E1CAB4CDFC3AB1C8AB5E797354DE371"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-en-390.png",
+        "sha256":  "DA7F7FA0D95501C2800CBDE01E9537F650594E20DEE682C1D815E2E636FD6647"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-home-en-768.png",
+        "sha256":  "D4FCEA47575A30369FEED9CE7BCF926AF14DD7279E121A374E5F46D57BB58859"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-bg-1440.png",
+        "sha256":  "254C2B8C7EFCB9D26070277BCE054BA2CC3708610A2B03BAC57FCBFB5D4EDDBD"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-bg-360.png",
+        "sha256":  "C970C4D38391D6D10B8732B9F8D04F0B23623E6833EB63BF5720338FB375150F"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-bg-390.png",
+        "sha256":  "8BC2D146B33ACA68B7AD72CAA6210ACFC48C012B4D02DB14F00C20C7F8830A1A"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-bg-768.png",
+        "sha256":  "AA4CA2DD52971060FCA5C7517793F3E5455CF2F67B0A519B6B43EA2AE71A6F98"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-en-1440.png",
+        "sha256":  "DEC2C1AE35E5BCE9EC11BFD331C47CBA86201A5CF0608360104A3BEFE2F44696"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-en-360.png",
+        "sha256":  "60E23B53D93E5119501C1F40C979769E4A1564F17A465CCC811D5C0891A56860"
+    },
+    {
+        "path":  "docs/baseline/ux-after-bottom-plan-en-768.png",
+        "sha256":  "E0871099DA9F5C3D7B36DF208FAB137A471703C15E9F038A1D6797D82649AF98"
+    },
+    {
+        "path":  "docs/baseline/ux-after-one-bg-1440.png",
+        "sha256":  "743076889999B8E656F44A0347C1DBDCB31855E97582D2EF56757460F48DE301"
+    },
+    {
+        "path":  "docs/baseline/ux-after-one-bg-360.png",
+        "sha256":  "4A1EE22B18067AB0FFF3EC89F9A05F337CDB8D2AA033737B0421B810D5A99936"
+    },
+    {
+        "path":  "docs/baseline/ux-after-one-bg-768.png",
+        "sha256":  "A2104F2C61C212AECFD769341A31594346081034B2642A4AFEAB802DADB2F64A"
+    },
+    {
+        "path":  "docs/baseline/ux-after-one-en-360.png",
+        "sha256":  "ADEAB453B73FA436B12361CE87B74624E0340C4335A105DBA2B7B2510C1DFAB7"
+    },
+    {
+        "path":  "docs/baseline/ux-after-one-en-390.png",
+        "sha256":  "5CF1C306D5DF0F8479E9B5E4D0E9285279CB4D84E39433A2C8F97E5E3594E428"
+    },
+    {
+        "path":  "docs/baseline/ux-after-one-en-768.png",
+        "sha256":  "0BEA93E14FE3F36B4EAEB05A008A6D412E25A542778D687B0D01D1C3873BF2D3"
+    },
+    {
+        "path":  "docs/baseline/ux-after-three-bg-1440.png",
+        "sha256":  "C18F44735BE827B13E999CDA5DDDFBD1FCBC17ADE4E194358388839E5EB91EC3"
+    },
+    {
+        "path":  "docs/baseline/ux-after-three-bg-360.png",
+        "sha256":  "FE5BC6F2B5E0648432315C25993ADA46E34BEA9350F1ADD45AB3B3F80636BEB7"
+    },
+    {
+        "path":  "docs/baseline/ux-after-three-bg-390.png",
+        "sha256":  "4DC3E2E726B5EDD8B97DFBB2B761ED417F90415FE1F644D65408EEE2A3520813"
+    },
+    {
+        "path":  "docs/baseline/ux-after-three-en-360.png",
+        "sha256":  "27F57C7FB30787E502BED091020F907D9D00B54359F9C81ECAE12DEE57E51321"
+    },
+    {
+        "path":  "docs/baseline/ux-after-three-en-390.png",
+        "sha256":  "27B5494619F42F99E1631495E8606CD805F21167CA670F4594C6F64AC49F6F1B"
+    },
+    {
+        "path":  "docs/baseline/ux-after-three-en-768.png",
+        "sha256":  "241704E3FEB71A40A0D26CA178AB33CDFE883000D2422E68D966F6D8CF2AE6F1"
+    },
+    {
+        "path":  "docs/baseline/ux-after-two-bg-1440.png",
+        "sha256":  "7202F92A1AB489332F956EED7C31F234102F9E627FB2156D71095A2BE7ACA4A6"
+    },
+    {
+        "path":  "docs/baseline/ux-after-two-bg-360.png",
+        "sha256":  "2FC7F79F11BED1BBE2B51B3E730D4BF25610332590D71372B7BF6882A997F2A4"
+    },
+    {
+        "path":  "docs/baseline/ux-after-two-bg-390.png",
+        "sha256":  "1D17F42893ED56926E4F64AF1548C355E32B3D65500EDB5E3F1CD0BA9D8787F4"
+    },
+    {
+        "path":  "docs/baseline/ux-after-two-en-1440.png",
+        "sha256":  "FC6126F7555E616B79665D65D9E7A4798CA3165FEFCC6C2D4573485805396B31"
+    },
+    {
+        "path":  "docs/baseline/ux-after-two-en-360.png",
+        "sha256":  "9D6FFD53044DBCF855A4E6EBE99B6D9508F9771F1B7F7AD00B6ED885BF3D7FDE"
+    },
+    {
+        "path":  "docs/baseline/ux-after-two-en-768.png",
+        "sha256":  "6268C80DB7BBD0909587F3CC454E3074346A7EC1D67E6FC53237DE9CB3E182F7"
+    },
+    {
+        "path":  "docs/baseline/ux-after-zero-bg-1440.png",
+        "sha256":  "5676559B52A83D5928F27FE6AF8CB8C68C4C4245304612B6AE38221CBB7E32F2"
+    },
+    {
+        "path":  "docs/baseline/ux-after-zero-bg-360.png",
+        "sha256":  "5C991B4AD09AB85E35198DB43C56769D7926E4C19218563A903C5CCE351BC1F2"
+    },
+    {
+        "path":  "docs/baseline/ux-after-zero-bg-768.png",
+        "sha256":  "ACF5705566A0818B4E5BC360570A35EFBA27914AAFC1C626DE6AA38533179A5C"
+    },
+    {
+        "path":  "docs/baseline/ux-after-zero-en-360.png",
+        "sha256":  "D731A4B635B05CA53DB73DC84120B56130AECC41C31B4F982462911949B80E7B"
+    },
+    {
+        "path":  "docs/baseline/ux-after-zero-en-390.png",
+        "sha256":  "DB6E66DE2614B80531AC4607E7DC5A5063F2DB216846116F720DDEFDE1A00AAB"
+    },
+    {
+        "path":  "docs/baseline/ux-after-zero-en-768.png",
+        "sha256":  "01ADDECE4AC471949D87A0C0CD4F1F9867C1F9790226DD1D36CCDE155BF163F8"
+    },
+    {
+        "path":  "docs/baseline/ux-before-audit.json",
+        "sha256":  "5C9A6D4C2840921AF8A1D44E5FCDE2A93E07211C6BEAAB2192438CB6D65E2DA3"
+    },
+    {
+        "path":  "docs/baseline/ux-before-bottom-discover-en-390.png",
+        "sha256":  "2E1606B10274E3EDF8B5912DEF011A6E0053F598E4D2679AC656B2EF2831E67B"
+    },
+    {
+        "path":  "docs/baseline/ux-before-bottom-home-en-390.png",
+        "sha256":  "55BC536825FD467A602DD4FDD5B710874D6D08AC5878AA5758B8F63A0C9F07B8"
+    }
+]

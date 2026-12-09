@@ -1,0 +1,2230 @@
+{
+  "checkedAt": "2026-10-02T08:46:11.448Z",
+  "settings": "Chrome CDP / production preview :4173 / DPR1 / viewport height900 / no CPU or network throttling",
+  "checks": [
+    {
+      "name": "browser version recorded",
+      "pass": true,
+      "evidence": "Chrome/154.0.8037.93"
+    },
+    {
+      "name": "bg/360 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/360 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/360 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/360 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Назад към Плажове"
+      ]
+    },
+    {
+      "name": "bg/360 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 2012,
+          "idx": 1,
+          "length": 3
+        },
+        "close": {
+          "scroll": 2012,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/360 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "bg/360 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 2012
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/360 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 2012
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/360 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "bg/360 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/360 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/360 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/360 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "bg/360 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 2012,
+          "idx": 1,
+          "length": 3
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 2012,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "bg/360 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 1986,
+        "pop": {
+          "scroll": 1986,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "bg/360 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "bg/360 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "bg/360 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/360 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "bg/360 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "bg/360 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "bg/360 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "bg/360 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "bg/360 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Открий"
+        }
+      }
+    },
+    {
+      "name": "bg/360 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "bg/360 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "bg/360 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/390 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/390 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/390 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Назад към Плажове"
+      ]
+    },
+    {
+      "name": "bg/390 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 1948,
+          "idx": 1,
+          "length": 16
+        },
+        "close": {
+          "scroll": 1948,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/390 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 1948
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/390 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 1948
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/390 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "bg/390 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/390 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/390 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/390 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "bg/390 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 1948,
+          "idx": 1,
+          "length": 16
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 1948,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "bg/390 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 1948,
+        "pop": {
+          "scroll": 1948,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "bg/390 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "bg/390 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "bg/390 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "bg/390 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "bg/390 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "bg/390 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "bg/390 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "bg/390 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Открий"
+        }
+      }
+    },
+    {
+      "name": "bg/390 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "bg/390 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "bg/768 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/768 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/768 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Назад към Плажове",
+        "width": 95.40625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/768 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Назад към Плажове"
+      ]
+    },
+    {
+      "name": "bg/768 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 981,
+          "idx": 1,
+          "length": 29
+        },
+        "close": {
+          "scroll": 981,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/768 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "bg/768 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 981
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/768 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 981
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/768 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "bg/768 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/768 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/768 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/768 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "bg/768 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 981,
+          "idx": 1,
+          "length": 29
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 981,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "bg/768 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 981,
+        "pop": {
+          "scroll": 981,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "bg/768 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "bg/768 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "bg/768 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/768 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "bg/768 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "bg/768 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "bg/768 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "bg/768 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "bg/768 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Открий"
+        }
+      }
+    },
+    {
+      "name": "bg/768 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "bg/768 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "bg/768 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "none",
+        "desktop": "flex",
+        "label": "Назад към Плажове",
+        "width": 176.65625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/1440 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "none",
+        "desktop": "flex",
+        "label": "Назад към Плажове",
+        "width": 176.65625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/1440 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "none",
+        "desktop": "flex",
+        "label": "Назад към Плажове",
+        "width": 176.65625,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "bg/1440 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Скрий подробностите"
+      ]
+    },
+    {
+      "name": "bg/1440 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 983,
+          "idx": 1,
+          "length": 42
+        },
+        "close": {
+          "scroll": 983,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/1440 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 983
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/1440 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Назад към Плажове",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Плажове",
+          "scroll": {
+            "x": 0,
+            "y": 983
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "bg/1440 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "bg/1440 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 983,
+          "idx": 1,
+          "length": 42
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 983,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "bg/1440 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 983,
+        "pop": {
+          "scroll": 983,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "bg/1440 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "bg/1440 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Открий"
+        }
+      }
+    },
+    {
+      "name": "bg/1440 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "bg/1440 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "en/360 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/360 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/360 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/360 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Back to Beaches"
+      ]
+    },
+    {
+      "name": "en/360 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 1899,
+          "idx": 1,
+          "length": 50
+        },
+        "close": {
+          "scroll": 1899,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/360 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "en/360 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 1899
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/360 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 1899
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/360 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "en/360 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/360 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/360 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/360 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/360 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "en/360 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 1899,
+          "idx": 1,
+          "length": 50
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 1899,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "en/360 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 1899,
+        "pop": {
+          "scroll": 1899,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "en/360 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "en/360 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "en/360 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "en/360 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "en/360 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "en/360 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "en/360 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "en/360 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "en/360 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Discover"
+        }
+      }
+    },
+    {
+      "name": "en/360 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "en/360 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "en/360 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "en/390 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/390 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/390 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/390 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Back to Beaches"
+      ]
+    },
+    {
+      "name": "en/390 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 1881,
+          "idx": 1,
+          "length": 50
+        },
+        "close": {
+          "scroll": 1881,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/390 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "en/390 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 1881
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/390 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 1881
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/390 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "en/390 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/390 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/390 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/390 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/390 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "en/390 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 1881,
+          "idx": 1,
+          "length": 50
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 1881,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "en/390 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 1881,
+        "pop": {
+          "scroll": 1881,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "en/390 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "en/390 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "en/390 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "en/390 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "en/390 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "en/390 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "en/390 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "en/390 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "en/390 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Discover"
+        }
+      }
+    },
+    {
+      "name": "en/390 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "en/390 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "en/390 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "en/768 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/768 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/768 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "flex",
+        "desktop": "none",
+        "label": "Back to Beaches",
+        "width": 91.078125,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/768 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Back to Beaches"
+      ]
+    },
+    {
+      "name": "en/768 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 926,
+          "idx": 1,
+          "length": 50
+        },
+        "close": {
+          "scroll": 926,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/768 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "en/768 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 926
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/768 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 926
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/768 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "en/768 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/768 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/768 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/768 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/768 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "en/768 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 926,
+          "idx": 1,
+          "length": 50
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 926,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "en/768 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 926,
+        "pop": {
+          "scroll": 926,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "en/768 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "en/768 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "en/768 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "en/768 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "en/768 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "en/768 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "en/768 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "en/768 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "en/768 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Discover"
+        }
+      }
+    },
+    {
+      "name": "en/768 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "en/768 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "en/768 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "en/1440 dialog one visible close and correct label",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "none",
+        "desktop": "flex",
+        "label": "Back to Beaches",
+        "width": 114.859375,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/1440 detail pushes one entry",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "none",
+        "desktop": "flex",
+        "label": "Back to Beaches",
+        "width": 114.859375,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/1440 dialog target44",
+      "pass": true,
+      "evidence": {
+        "buttons": 1,
+        "mobile": "none",
+        "desktop": "flex",
+        "label": "Back to Beaches",
+        "width": 114.859375,
+        "height": 44,
+        "detail": "beach-nessebar",
+        "idx": 2
+      }
+    },
+    {
+      "name": "en/1440 close accessible name",
+      "pass": true,
+      "evidence": [
+        "Close details"
+      ]
+    },
+    {
+      "name": "en/1440 UI close consumes entry and returns exact focus/scroll",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 944,
+          "idx": 1,
+          "length": 50
+        },
+        "close": {
+          "scroll": 944,
+          "idx": 1,
+          "detail": null,
+          "focus": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/1440 browser Back closes dialog",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Plan pushes one after consuming modal",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 944
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/1440 Plan contextual label/from/top",
+      "pass": true,
+      "evidence": {
+        "idx": 2,
+        "scroll": 0,
+        "text": "Back to Beaches",
+        "href": "/discover?view=beaches",
+        "state": {
+          "from": "/discover?view=beaches",
+          "view": "beaches",
+          "label": "Beaches",
+          "scroll": {
+            "x": 0,
+            "y": 944
+          },
+          "focusId": "guide-trigger-beach-nessebar"
+        }
+      }
+    },
+    {
+      "name": "en/1440 Plan no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 refresh preserves contextual state/link",
+      "pass": true
+    },
+    {
+      "name": "en/1440 rhythm night replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/1440 rhythm sunset replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/1440 rhythm beach replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/1440 rhythm old-town replace/context",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BackLink visible keyboard focus/44px",
+      "pass": true,
+      "evidence": {
+        "link": true,
+        "outline": "3px",
+        "height": 44
+      }
+    },
+    {
+      "name": "en/1440 visible Plan return restores closed Beaches/scroll/card",
+      "pass": true,
+      "evidence": {
+        "before": {
+          "scroll": 944,
+          "idx": 1,
+          "length": 50
+        },
+        "returned": {
+          "url": "/discover?view=beaches",
+          "scroll": 944,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false,
+          "overflow": "visible"
+        }
+      }
+    },
+    {
+      "name": "en/1440 returned Discover no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 POP from Plan restores closed source/card",
+      "pass": true,
+      "evidence": {
+        "popBefore": 944,
+        "pop": {
+          "scroll": 944,
+          "focus": "guide-trigger-beach-nessebar",
+          "dialog": false
+        }
+      }
+    },
+    {
+      "name": "en/1440 Forward restores Plan scroll",
+      "pass": true,
+      "evidence": {
+        "planScroll": 700,
+        "actual": 700
+      }
+    },
+    {
+      "name": "en/1440 view pushes once",
+      "pass": true
+    },
+    {
+      "name": "en/1440 area sunny-beach replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 area nessebar replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 area sveti-vlas replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 area elenite replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 search refinement replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 clear search replaces",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Back skips all refinements to previous VIEW",
+      "pass": true
+    },
+    {
+      "name": "en/1440 direct detail close replaces entry",
+      "pass": true
+    },
+    {
+      "name": "en/1440 owned detail refresh close pops to base",
+      "pass": true
+    },
+    {
+      "name": "en/1440 direct Plan fallback",
+      "pass": true
+    },
+    {
+      "name": "en/1440 direct fallback stays on site",
+      "pass": true
+    },
+    {
+      "name": "en/1440 shared new tab has safe fallback/no origin",
+      "pass": true,
+      "evidence": {
+        "shared": {
+          "href": "/discover",
+          "text": "Discover"
+        }
+      }
+    },
+    {
+      "name": "en/1440 new-tab fallback never exits site",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reduced dialog has no transform",
+      "pass": true,
+      "evidence": "none"
+    },
+    {
+      "name": "en/1440 reduced return/focus",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"https://example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"//example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"///example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"/\\\\example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"discover?view=beaches\"",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"javascript:alert(1)\"",
+      "pass": true
+    },
+    {
+      "name": "bg unsafe origin rejected \"/\\nexample.com\"",
+      "pass": true
+    },
+    {
+      "name": "bg valid path cleaned and label localized",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"https://example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"//example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"///example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"/\\\\example.com/\"",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"discover?view=beaches\"",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"javascript:alert(1)\"",
+      "pass": true
+    },
+    {
+      "name": "en unsafe origin rejected \"/\\nexample.com\"",
+      "pass": true
+    },
+    {
+      "name": "en valid path cleaned and label localized",
+      "pass": true
+    }
+  ],
+  "passed": 305,
+  "failed": 0,
+  "unmeasured": [
+    "physical Android Back",
+    "physical touch device",
+    "screen reader speech output",
+    "200% browser zoom",
+    "non-Chrome engines",
+    "deployed host",
+    "Lighthouse or field CWV"
+  ]
+}

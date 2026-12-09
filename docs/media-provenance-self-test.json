@@ -1,0 +1,732 @@
+{
+  "checkedAt": "2026-10-01T15:10:51.397Z",
+  "scope": "Synthetic byte detector, intake policy and transactional failure tests only; no C2PA signature validation, browser, accessibility or visual tests.",
+  "tools": {
+    "node": "v24.13.1",
+    "sharp": "0.35.5"
+  },
+  "checks": [
+    {
+      "name": "markerless synthetic source observation",
+      "pass": true,
+      "evidence": {
+        "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+        "bytes": 29421,
+        "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+        "sourceBytes": 29421,
+        "containerFormat": "png",
+        "width": 1600,
+        "height": 1200,
+        "metadataBlocks": {
+          "exif": true,
+          "xmp": false,
+          "icc": true,
+          "jumbfC2pa": false
+        },
+        "aiOriginDeclaration": "not-found",
+        "c2paPresent": false,
+        "signatureValidation": "not-performed",
+        "signals": {
+          "strong": [],
+          "weak": []
+        },
+        "observedAt": "2026-10-01T15:10:49.805Z"
+      }
+    },
+    {
+      "name": "raw IPTC label found without pretending to validate a signature",
+      "pass": true
+    },
+    {
+      "name": "markerless derivative and unknown role never not-found",
+      "pass": true
+    },
+    {
+      "name": "same injected bytes HELD: actual",
+      "pass": true,
+      "evidence": {
+        "published": [],
+        "held": [
+          {
+            "file": "place-central-budget-food-window.png",
+            "slot": "place-central-budget-food-window",
+            "status": "held",
+            "reason": "AI-origin declaration found; owner review required; provenance_note never changes this HOLD",
+            "provenance": {
+              "sha256": "63b8910f246fac6f1790f303130269bef259adeac52f255dadad0d5a0eb3b7b0",
+              "bytes": 29493,
+              "sourceSha256": "63b8910f246fac6f1790f303130269bef259adeac52f255dadad0d5a0eb3b7b0",
+              "sourceBytes": 29493,
+              "containerFormat": "png",
+              "width": 1600,
+              "height": 1200,
+              "metadataBlocks": {
+                "exif": true,
+                "xmp": false,
+                "icc": true,
+                "jumbfC2pa": false
+              },
+              "aiOriginDeclaration": "found",
+              "c2paPresent": false,
+              "signatureValidation": "not-performed",
+              "signals": {
+                "strong": [
+                  "trainedAlgorithmicMedia"
+                ],
+                "weak": []
+              },
+              "observedAt": "2026-10-01T15:10:49.822Z"
+            },
+            "provenanceNote": ""
+          }
+        ],
+        "rejected": [],
+        "unmatched": [],
+        "warnings": [],
+        "errors": [],
+        "backfilled": [],
+        "provenanceUnknownLegacy": [
+          "public/favicon.svg",
+          "public/icons.svg",
+          "src/assets/optimized/beach-nessebar-commons-1200.webp",
+          "src/assets/optimized/beach-nessebar-commons-600.webp",
+          "src/assets/optimized/beach-vlas-commons-1200.webp",
+          "src/assets/optimized/beach-vlas-commons-600.webp",
+          "src/assets/optimized/coast-beach-1200.webp",
+          "src/assets/optimized/coast-beach-700.webp",
+          "src/assets/optimized/coast-day-1200.webp",
+          "src/assets/optimized/coast-day-700.webp",
+          "src/assets/optimized/coast-elenite-1200.webp",
+          "src/assets/optimized/coast-elenite-640.webp",
+          "src/assets/optimized/coast-marina-1300.webp",
+          "src/assets/optimized/coast-marina-700.webp",
+          "src/assets/optimized/coast-nessebar-1500.webp",
+          "src/assets/optimized/coast-nessebar-700.webp",
+          "src/assets/optimized/coast-night-1300.webp",
+          "src/assets/optimized/coast-night-700.webp",
+          "src/assets/optimized/hero-desktop-1440.webp",
+          "src/assets/optimized/hero-desktop-1672.webp",
+          "src/assets/optimized/hero-desktop-960.webp",
+          "src/assets/optimized/hero-mobile-640.webp"
+        ],
+        "backfillUnknown": []
+      }
+    },
+    {
+      "name": "held original and manifest byte-identical",
+      "pass": true
+    },
+    {
+      "name": "same injected bytes HELD: regional",
+      "pass": true,
+      "evidence": {
+        "published": [],
+        "held": [
+          {
+            "file": "place-central-budget-food-window.png",
+            "slot": "place-central-budget-food-window",
+            "status": "held",
+            "reason": "AI-origin declaration found; owner review required; provenance_note never changes this HOLD",
+            "provenance": {
+              "sha256": "63b8910f246fac6f1790f303130269bef259adeac52f255dadad0d5a0eb3b7b0",
+              "bytes": 29493,
+              "sourceSha256": "63b8910f246fac6f1790f303130269bef259adeac52f255dadad0d5a0eb3b7b0",
+              "sourceBytes": 29493,
+              "containerFormat": "png",
+              "width": 1600,
+              "height": 1200,
+              "metadataBlocks": {
+                "exif": true,
+                "xmp": false,
+                "icc": true,
+                "jumbfC2pa": false
+              },
+              "aiOriginDeclaration": "found",
+              "c2paPresent": false,
+              "signatureValidation": "not-performed",
+              "signals": {
+                "strong": [
+                  "trainedAlgorithmicMedia"
+                ],
+                "weak": []
+              },
+              "observedAt": "2026-10-01T15:10:49.835Z"
+            },
+            "provenanceNote": ""
+          }
+        ],
+        "rejected": [],
+        "unmatched": [],
+        "warnings": [],
+        "errors": [],
+        "backfilled": [],
+        "provenanceUnknownLegacy": [
+          "public/favicon.svg",
+          "public/icons.svg",
+          "src/assets/optimized/beach-nessebar-commons-1200.webp",
+          "src/assets/optimized/beach-nessebar-commons-600.webp",
+          "src/assets/optimized/beach-vlas-commons-1200.webp",
+          "src/assets/optimized/beach-vlas-commons-600.webp",
+          "src/assets/optimized/coast-beach-1200.webp",
+          "src/assets/optimized/coast-beach-700.webp",
+          "src/assets/optimized/coast-day-1200.webp",
+          "src/assets/optimized/coast-day-700.webp",
+          "src/assets/optimized/coast-elenite-1200.webp",
+          "src/assets/optimized/coast-elenite-640.webp",
+          "src/assets/optimized/coast-marina-1300.webp",
+          "src/assets/optimized/coast-marina-700.webp",
+          "src/assets/optimized/coast-nessebar-1500.webp",
+          "src/assets/optimized/coast-nessebar-700.webp",
+          "src/assets/optimized/coast-night-1300.webp",
+          "src/assets/optimized/coast-night-700.webp",
+          "src/assets/optimized/hero-desktop-1440.webp",
+          "src/assets/optimized/hero-desktop-1672.webp",
+          "src/assets/optimized/hero-desktop-960.webp",
+          "src/assets/optimized/hero-mobile-640.webp"
+        ],
+        "backfillUnknown": []
+      }
+    },
+    {
+      "name": "held original and manifest byte-identical",
+      "pass": true
+    },
+    {
+      "name": "same injected bytes HELD: regional with provenance_note",
+      "pass": true,
+      "evidence": {
+        "published": [],
+        "held": [
+          {
+            "file": "place-central-budget-food-window.png",
+            "slot": "place-central-budget-food-window",
+            "status": "held",
+            "reason": "AI-origin declaration found; owner review required; provenance_note never changes this HOLD",
+            "provenance": {
+              "sha256": "63b8910f246fac6f1790f303130269bef259adeac52f255dadad0d5a0eb3b7b0",
+              "bytes": 29493,
+              "sourceSha256": "63b8910f246fac6f1790f303130269bef259adeac52f255dadad0d5a0eb3b7b0",
+              "sourceBytes": 29493,
+              "containerFormat": "png",
+              "width": 1600,
+              "height": 1200,
+              "metadataBlocks": {
+                "exif": true,
+                "xmp": false,
+                "icc": true,
+                "jumbfC2pa": false
+              },
+              "aiOriginDeclaration": "found",
+              "c2paPresent": false,
+              "signatureValidation": "not-performed",
+              "signals": {
+                "strong": [
+                  "trainedAlgorithmicMedia"
+                ],
+                "weak": []
+              },
+              "observedAt": "2026-10-01T15:10:49.848Z"
+            },
+            "provenanceNote": "Owner note does not authorize publication"
+          }
+        ],
+        "rejected": [],
+        "unmatched": [],
+        "warnings": [],
+        "errors": [],
+        "backfilled": [],
+        "provenanceUnknownLegacy": [
+          "public/favicon.svg",
+          "public/icons.svg",
+          "src/assets/optimized/beach-nessebar-commons-1200.webp",
+          "src/assets/optimized/beach-nessebar-commons-600.webp",
+          "src/assets/optimized/beach-vlas-commons-1200.webp",
+          "src/assets/optimized/beach-vlas-commons-600.webp",
+          "src/assets/optimized/coast-beach-1200.webp",
+          "src/assets/optimized/coast-beach-700.webp",
+          "src/assets/optimized/coast-day-1200.webp",
+          "src/assets/optimized/coast-day-700.webp",
+          "src/assets/optimized/coast-elenite-1200.webp",
+          "src/assets/optimized/coast-elenite-640.webp",
+          "src/assets/optimized/coast-marina-1300.webp",
+          "src/assets/optimized/coast-marina-700.webp",
+          "src/assets/optimized/coast-nessebar-1500.webp",
+          "src/assets/optimized/coast-nessebar-700.webp",
+          "src/assets/optimized/coast-night-1300.webp",
+          "src/assets/optimized/coast-night-700.webp",
+          "src/assets/optimized/hero-desktop-1440.webp",
+          "src/assets/optimized/hero-desktop-1672.webp",
+          "src/assets/optimized/hero-desktop-960.webp",
+          "src/assets/optimized/hero-mobile-640.webp"
+        ],
+        "backfillUnknown": []
+      }
+    },
+    {
+      "name": "held original and manifest byte-identical",
+      "pass": true
+    },
+    {
+      "name": "markerless declared ai-generated REJECTED: area",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "area-sunny-beach.png",
+          "slot": "area-sunny-beach",
+          "status": "rejected",
+          "reason": "Declared ai-generated is rejected from every named-place slot",
+          "provenance": {
+            "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "bytes": 29421,
+            "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "sourceBytes": 29421,
+            "containerFormat": "png",
+            "width": 1600,
+            "height": 1200,
+            "metadataBlocks": {
+              "exif": true,
+              "xmp": false,
+              "icc": true,
+              "jumbfC2pa": false
+            },
+            "aiOriginDeclaration": "not-found",
+            "c2paPresent": false,
+            "signatureValidation": "not-performed",
+            "signals": {
+              "strong": [],
+              "weak": []
+            },
+            "observedAt": "2026-10-01T15:10:49.860Z"
+          },
+          "provenanceNote": ""
+        }
+      ]
+    },
+    {
+      "name": "markerless declared ai-generated REJECTED: beach",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "beach-central-sunny-beach.png",
+          "slot": "beach-central-sunny-beach",
+          "status": "rejected",
+          "reason": "Declared ai-generated is rejected from every named-place slot",
+          "provenance": {
+            "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "bytes": 29421,
+            "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "sourceBytes": 29421,
+            "containerFormat": "png",
+            "width": 1600,
+            "height": 1200,
+            "metadataBlocks": {
+              "exif": true,
+              "xmp": false,
+              "icc": true,
+              "jumbfC2pa": false
+            },
+            "aiOriginDeclaration": "not-found",
+            "c2paPresent": false,
+            "signatureValidation": "not-performed",
+            "signals": {
+              "strong": [],
+              "weak": []
+            },
+            "observedAt": "2026-10-01T15:10:49.872Z"
+          },
+          "provenanceNote": ""
+        }
+      ]
+    },
+    {
+      "name": "markerless declared ai-generated REJECTED: place",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "place-central-budget-food-window.png",
+          "slot": "place-central-budget-food-window",
+          "status": "rejected",
+          "reason": "Declared ai-generated is rejected from every named-place slot",
+          "provenance": {
+            "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "bytes": 29421,
+            "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "sourceBytes": 29421,
+            "containerFormat": "png",
+            "width": 1600,
+            "height": 1200,
+            "metadataBlocks": {
+              "exif": true,
+              "xmp": false,
+              "icc": true,
+              "jumbfC2pa": false
+            },
+            "aiOriginDeclaration": "not-found",
+            "c2paPresent": false,
+            "signatureValidation": "not-performed",
+            "signals": {
+              "strong": [],
+              "weak": []
+            },
+            "observedAt": "2026-10-01T15:10:49.884Z"
+          },
+          "provenanceNote": ""
+        }
+      ]
+    },
+    {
+      "name": "markerless declared ai-generated REJECTED: venue",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "venue-palm-beach-bar-grill.png",
+          "slot": "venue-palm-beach-bar-grill",
+          "status": "rejected",
+          "reason": "Declared ai-generated is rejected from every named-place slot",
+          "provenance": {
+            "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "bytes": 29421,
+            "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "sourceBytes": 29421,
+            "containerFormat": "png",
+            "width": 1600,
+            "height": 1200,
+            "metadataBlocks": {
+              "exif": true,
+              "xmp": false,
+              "icc": true,
+              "jumbfC2pa": false
+            },
+            "aiOriginDeclaration": "not-found",
+            "c2paPresent": false,
+            "signatureValidation": "not-performed",
+            "signals": {
+              "strong": [],
+              "weak": []
+            },
+            "observedAt": "2026-10-01T15:10:49.896Z"
+          },
+          "provenanceNote": ""
+        }
+      ]
+    },
+    {
+      "name": "markerless AI illustrative HELD pending separate UI",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "venue-type-pub-1.png",
+          "slot": "venue-type-pub-1",
+          "status": "held",
+          "reason": "All ai-generated files are HELD pending a separate BG/EN UI labeling/alt task",
+          "futureIllustrativeSlot": true,
+          "provenance": {
+            "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "bytes": 29421,
+            "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+            "sourceBytes": 29421,
+            "containerFormat": "png",
+            "width": 1600,
+            "height": 1200,
+            "metadataBlocks": {
+              "exif": true,
+              "xmp": false,
+              "icc": true,
+              "jumbfC2pa": false
+            },
+            "aiOriginDeclaration": "not-found",
+            "c2paPresent": false,
+            "signatureValidation": "not-performed",
+            "signals": {
+              "strong": [],
+              "weak": []
+            },
+            "observedAt": "2026-10-01T15:10:49.907Z"
+          },
+          "provenanceNote": ""
+        }
+      ]
+    },
+    {
+      "name": "exactly seven future illustrative slots, none enabled",
+      "pass": true,
+      "evidence": [
+        "venue-type-beach-bar-1",
+        "venue-type-cocktail-bar-1",
+        "venue-type-gastro-bar-1",
+        "venue-type-restaurant-1",
+        "venue-type-piano-bar-1",
+        "venue-type-pub-1",
+        "venue-type-beach-club-1"
+      ]
+    },
+    {
+      "name": "markerless synthetic intake passes with four variants",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "place-central-budget-food-window.png",
+          "slot": "place-central-budget-food-window",
+          "widths": [
+            640,
+            960,
+            1280,
+            1600
+          ],
+          "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+          "original": "media-src/originals/place-central-budget-food-window.png"
+        }
+      ]
+    },
+    {
+      "name": "source archived unchanged, complete observations retained before stripping",
+      "pass": true,
+      "evidence": {
+        "sha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+        "bytes": 29421,
+        "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+        "sourceBytes": 29421,
+        "containerFormat": "png",
+        "width": 1600,
+        "height": 1200,
+        "metadataBlocks": {
+          "exif": true,
+          "xmp": false,
+          "icc": true,
+          "jumbfC2pa": false
+        },
+        "aiOriginDeclaration": "not-found",
+        "c2paPresent": false,
+        "signatureValidation": "not-performed",
+        "signals": {
+          "strong": [],
+          "weak": []
+        },
+        "observedAt": "2026-10-01T15:10:49.920Z"
+      }
+    },
+    {
+      "name": "stripped derivative 640",
+      "pass": true
+    },
+    {
+      "name": "stripped derivative 960",
+      "pass": true
+    },
+    {
+      "name": "stripped derivative 1280",
+      "pass": true
+    },
+    {
+      "name": "stripped derivative 1600",
+      "pass": true
+    },
+    {
+      "name": "fresh intake default check passes",
+      "pass": true
+    },
+    {
+      "name": "version2 publication without provenance fails",
+      "pass": true
+    },
+    {
+      "name": "published declared AI fails",
+      "pass": true
+    },
+    {
+      "name": "published AI-origin declaration found fails",
+      "pass": true
+    },
+    {
+      "name": "raw marker in published derivative fails with exact detector terminology",
+      "pass": true
+    },
+    {
+      "name": "corrupt fixture metadata still readable before decode failure",
+      "pass": true
+    },
+    {
+      "name": "corrupt conversion actually fails",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "place-nessebar-old-town-pier.png",
+          "error": "Conversion failed: vipspng: libpng read error"
+        }
+      ]
+    },
+    {
+      "name": "failed batch publishes nothing including the valid staged member",
+      "pass": true,
+      "evidence": [
+        {
+          "file": "evening-live-music.png",
+          "reason": "Batch rolled back after conversion/check failure"
+        }
+      ]
+    },
+    {
+      "name": "failure previous manifest byte-identical",
+      "pass": true
+    },
+    {
+      "name": "failure all source bytes intact",
+      "pass": true
+    },
+    {
+      "name": "failure no partial output/archive or temporary file",
+      "pass": true
+    },
+    {
+      "name": "weak-only label cannot publish without complete credits",
+      "pass": true
+    },
+    {
+      "name": "weak-only labels publish with complete credits and warning",
+      "pass": true,
+      "evidence": {
+        "published": [
+          {
+            "file": "evening-live-music.png",
+            "slot": "evening-live-music",
+            "widths": [
+              640,
+              960,
+              1280,
+              1600
+            ],
+            "sourceSha256": "14187f499c620e0e2870fd1bde797acc58ad393e841a9a3dbd74e59e74e40ea4",
+            "original": "media-src/originals/evening-live-music.png"
+          }
+        ],
+        "held": [],
+        "rejected": [],
+        "unmatched": [],
+        "warnings": [
+          "evening-live-music.png: C2PA/JUMBF label observed; no trainedAlgorithmicMedia label detected; signatures not validated"
+        ],
+        "errors": [],
+        "backfilled": [],
+        "provenanceUnknownLegacy": [
+          "public/favicon.svg",
+          "public/icons.svg",
+          "src/assets/optimized/beach-nessebar-commons-1200.webp",
+          "src/assets/optimized/beach-nessebar-commons-600.webp",
+          "src/assets/optimized/beach-vlas-commons-1200.webp",
+          "src/assets/optimized/beach-vlas-commons-600.webp",
+          "src/assets/optimized/coast-beach-1200.webp",
+          "src/assets/optimized/coast-beach-700.webp",
+          "src/assets/optimized/coast-day-1200.webp",
+          "src/assets/optimized/coast-day-700.webp",
+          "src/assets/optimized/coast-elenite-1200.webp",
+          "src/assets/optimized/coast-elenite-640.webp",
+          "src/assets/optimized/coast-marina-1300.webp",
+          "src/assets/optimized/coast-marina-700.webp",
+          "src/assets/optimized/coast-nessebar-1500.webp",
+          "src/assets/optimized/coast-nessebar-700.webp",
+          "src/assets/optimized/coast-night-1300.webp",
+          "src/assets/optimized/coast-night-700.webp",
+          "src/assets/optimized/hero-desktop-1440.webp",
+          "src/assets/optimized/hero-desktop-1672.webp",
+          "src/assets/optimized/hero-desktop-960.webp",
+          "src/assets/optimized/hero-mobile-640.webp"
+        ],
+        "backfillUnknown": []
+      }
+    },
+    {
+      "name": "legacy default CLI exit0 lists provenance unknown (legacy)",
+      "pass": true
+    },
+    {
+      "name": "legacy --release CLI exit1",
+      "pass": true
+    },
+    {
+      "name": "legacy derivative is never rewritten",
+      "pass": true
+    },
+    {
+      "name": "available source without recorded original hash never backfilled",
+      "pass": true
+    },
+    {
+      "name": "mismatched candidate cannot authorize backfill",
+      "pass": true
+    },
+    {
+      "name": "derivative hash cannot authorize backfill",
+      "pass": true
+    },
+    {
+      "name": "hash-matched original declaration fails check before backfill",
+      "pass": true
+    },
+    {
+      "name": "known found original blocks publication and leaves previous manifest intact",
+      "pass": true
+    },
+    {
+      "name": "matching recorded original hash atomically backfills observations",
+      "pass": true,
+      "evidence": [
+        {
+          "slot": "place-central-budget-food-window",
+          "source": "media-src/originals/place-central-budget-food-window.png",
+          "sourceSha256": "9592f06626e454484085e96faecfcb963fe045e719af0534c1320378e116aeae",
+          "aiOriginDeclaration": "not-found"
+        }
+      ]
+    },
+    {
+      "name": "backfill does not compare or rewrite derivative",
+      "pass": true
+    },
+    {
+      "name": "backfill no temporary file retained",
+      "pass": true
+    },
+    {
+      "name": "CSV restored byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "manifest restored byte-for-byte",
+      "pass": true
+    },
+    {
+      "name": "all existing images unchanged, all synthetic images removed",
+      "pass": true,
+      "evidence": {
+        "before": 30,
+        "after": 30
+      }
+    },
+    {
+      "name": "no transaction temporary files remain",
+      "pass": true
+    },
+    {
+      "name": "restored real repository default check exit0",
+      "pass": true
+    }
+  ],
+  "logs": [
+    {
+      "command": "node scripts/media.mjs check --json",
+      "exit": 0,
+      "output": "{\n  \"publishedSlots\": 2,\n  \"assets\": 8,\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-commons-600.webp\",\n    \"src/assets/optimized/coast-beach-1200.webp\",\n    \"src/assets/optimized/coast-beach-700.webp\",\n    \"src/assets/optimized/coast-day-1200.webp\",\n    \"src/assets/optimized/coast-day-700.webp\",\n    \"src/assets/optimized/coast-elenite-1200.webp\",\n    \"src/assets/optimized/coast-elenite-640.webp\",\n    \"src/assets/optimized/coast-marina-1300.webp\",\n    \"src/assets/optimized/coast-marina-700.webp\",\n    \"src/assets/optimized/coast-nessebar-1500.webp\",\n    \"src/assets/optimized/coast-nessebar-700.webp\",\n    \"src/assets/optimized/coast-night-1300.webp\",\n    \"src/assets/optimized/coast-night-700.webp\",\n    \"src/assets/optimized/hero-desktop-1440.webp\",\n    \"src/assets/optimized/hero-desktop-1672.webp\",\n    \"src/assets/optimized/hero-desktop-960.webp\",\n    \"src/assets/optimized/hero-mobile-640.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-1280.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-1600.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-640.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-960.webp\"\n  ],\n  \"warnings\": [\n    \"evening-live-music: C2PA/JUMBF label observed; signatures not validated\"\n  ],\n  \"errors\": [],\n  \"release\": false\n}\n"
+    },
+    {
+      "command": "node scripts/media.mjs check --release --json",
+      "exit": 1,
+      "output": "{\n  \"publishedSlots\": 2,\n  \"assets\": 8,\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-commons-600.webp\",\n    \"src/assets/optimized/coast-beach-1200.webp\",\n    \"src/assets/optimized/coast-beach-700.webp\",\n    \"src/assets/optimized/coast-day-1200.webp\",\n    \"src/assets/optimized/coast-day-700.webp\",\n    \"src/assets/optimized/coast-elenite-1200.webp\",\n    \"src/assets/optimized/coast-elenite-640.webp\",\n    \"src/assets/optimized/coast-marina-1300.webp\",\n    \"src/assets/optimized/coast-marina-700.webp\",\n    \"src/assets/optimized/coast-nessebar-1500.webp\",\n    \"src/assets/optimized/coast-nessebar-700.webp\",\n    \"src/assets/optimized/coast-night-1300.webp\",\n    \"src/assets/optimized/coast-night-700.webp\",\n    \"src/assets/optimized/hero-desktop-1440.webp\",\n    \"src/assets/optimized/hero-desktop-1672.webp\",\n    \"src/assets/optimized/hero-desktop-960.webp\",\n    \"src/assets/optimized/hero-mobile-640.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-1280.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-1600.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-640.webp\",\n    \"src/assets/photos/place-central-budget-food-window-9592f06626e4-960.webp\"\n  ],\n  \"warnings\": [\n    \"evening-live-music: C2PA/JUMBF label observed; signatures not validated\"\n  ],\n  \"errors\": [\n    \"Release blocked: provenance unknown (legacy): src/assets/photos/place-central-budget-food-window-9592f06626e4-640.webp, src/assets/photos/place-central-budget-food-window-9592f06626e4-960.webp, src/assets/photos/place-central-budget-food-window-9592f06626e4-1280.webp, src/assets/photos/place-central-budget-food-window-9592f06626e4-1600.webp, src/assets/optimized/beach-nessebar-commons-1200.webp, src/assets/optimized/beach-nessebar-commons-600.webp, src/assets/optimized/beach-vlas-commons-1200.webp, src/assets/optimized/beach-vlas-commons-600.webp, src/assets/optimized/coast-beach-1200.webp, src/assets/optimized/coast-beach-700.webp, src/assets/optimized/coast-day-1200.webp, src/assets/optimized/coast-day-700.webp, src/assets/optimized/coast-elenite-1200.webp, src/assets/optimized/coast-elenite-640.webp, src/assets/optimized/coast-marina-1300.webp, src/assets/optimized/coast-marina-700.webp, src/assets/optimized/coast-nessebar-1500.webp, src/assets/optimized/coast-nessebar-700.webp, src/assets/optimized/coast-night-1300.webp, src/assets/optimized/coast-night-700.webp, src/assets/optimized/hero-desktop-1440.webp, src/assets/optimized/hero-desktop-1672.webp, src/assets/optimized/hero-desktop-960.webp, src/assets/optimized/hero-mobile-640.webp, public/favicon.svg, public/icons.svg\"\n  ],\n  \"release\": true\n}\n"
+    },
+    {
+      "command": "node scripts/media.mjs check --json",
+      "exit": 0,
+      "output": "{\n  \"publishedSlots\": 0,\n  \"assets\": 0,\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-commons-600.webp\",\n    \"src/assets/optimized/coast-beach-1200.webp\",\n    \"src/assets/optimized/coast-beach-700.webp\",\n    \"src/assets/optimized/coast-day-1200.webp\",\n    \"src/assets/optimized/coast-day-700.webp\",\n    \"src/assets/optimized/coast-elenite-1200.webp\",\n    \"src/assets/optimized/coast-elenite-640.webp\",\n    \"src/assets/optimized/coast-marina-1300.webp\",\n    \"src/assets/optimized/coast-marina-700.webp\",\n    \"src/assets/optimized/coast-nessebar-1500.webp\",\n    \"src/assets/optimized/coast-nessebar-700.webp\",\n    \"src/assets/optimized/coast-night-1300.webp\",\n    \"src/assets/optimized/coast-night-700.webp\",\n    \"src/assets/optimized/hero-desktop-1440.webp\",\n    \"src/assets/optimized/hero-desktop-1672.webp\",\n    \"src/assets/optimized/hero-desktop-960.webp\",\n    \"src/assets/optimized/hero-mobile-640.webp\"\n  ],\n  \"warnings\": [],\n  \"errors\": [],\n  \"release\": false\n}\n"
+    }
+  ],
+  "artifactsRemoved": true
+}

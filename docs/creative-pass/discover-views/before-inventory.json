@@ -1,0 +1,341 @@
+{
+  "phase": "before",
+  "base": "http://127.0.0.1:4174",
+  "records": {
+    "beaches": [
+      {
+        "id": "beach-central",
+        "title": "Central Sunny Beach",
+        "label": "Sunny Beach",
+        "summaryChars": 37,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          819,
+          461
+        ],
+        "src": "hero-desktop-1672-Ga_X95RI.webp",
+        "natural": [
+          1672,
+          941
+        ],
+        "sourcePerPhysicalDpr2": 1.02
+      },
+      {
+        "id": "beach-north",
+        "title": "North Sunny Beach",
+        "label": "Sunny Beach",
+        "summaryChars": 39,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          276,
+          207
+        ],
+        "src": "coast-day-1200-C2_pWoCN.webp",
+        "natural": [
+          1200,
+          900
+        ],
+        "sourcePerPhysicalDpr2": 2.17
+      },
+      {
+        "id": "beach-south",
+        "title": "South Sunny Beach",
+        "label": "Sunny Beach",
+        "summaryChars": 40,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          276,
+          207
+        ],
+        "src": "coast-beach-1200-vIY9mrOk.webp",
+        "natural": [
+          1200,
+          900
+        ],
+        "sourcePerPhysicalDpr2": 2.17
+      },
+      {
+        "id": "beach-nessebar",
+        "title": "Nessebar Beach",
+        "label": "Nessebar",
+        "summaryChars": 39,
+        "kind": "actual",
+        "illustrativeLabel": false,
+        "frame": [
+          276,
+          207
+        ],
+        "src": "beach-nessebar-commons-1200-D1IFljPZ.webp",
+        "natural": [
+          1200,
+          800
+        ],
+        "sourcePerPhysicalDpr2": 1.93
+      },
+      {
+        "id": "beach-vlas",
+        "title": "Sveti Vlas Beach",
+        "label": "Sveti Vlas",
+        "summaryChars": 41,
+        "kind": "actual",
+        "illustrativeLabel": false,
+        "frame": [
+          276,
+          207
+        ],
+        "src": "beach-vlas-commons-1200-7Z3MaXUo.webp",
+        "natural": [
+          1200,
+          800
+        ],
+        "sourcePerPhysicalDpr2": 1.93
+      },
+      {
+        "id": "beach-elenite",
+        "title": "Elenite Beach",
+        "label": "Elenite",
+        "summaryChars": 31,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          269,
+          202
+        ],
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "sourcePerPhysicalDpr2": 1.51
+      }
+    ],
+    "places": [
+      {
+        "id": "place-simple-food",
+        "title": "Simple food pause",
+        "label": "Sunny Beach",
+        "summaryChars": 47,
+        "kind": "illustrative",
+        "illustrativeLabel": true,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp",
+        "natural": [
+          960,
+          640
+        ],
+        "sourcePerPhysicalDpr2": 1.94
+      },
+      {
+        "id": "place-north",
+        "title": "North Beach",
+        "label": "Sunny Beach",
+        "summaryChars": 34,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "coast-day-1200-C2_pWoCN.webp",
+        "natural": [
+          1200,
+          900
+        ],
+        "sourcePerPhysicalDpr2": 2.73
+      },
+      {
+        "id": "place-central",
+        "title": "Central Sunny Beach",
+        "label": "Sunny Beach",
+        "summaryChars": 43,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "hero-desktop-1672-Ga_X95RI.webp",
+        "natural": [
+          1672,
+          941
+        ],
+        "sourcePerPhysicalDpr2": 2.85
+      },
+      {
+        "id": "place-nessebar",
+        "title": "Old Nessebar",
+        "label": "Nessebar",
+        "summaryChars": 45,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "sourcePerPhysicalDpr2": 1.95
+      },
+      {
+        "id": "place-pier",
+        "title": "Nessebar Old Town Pier",
+        "label": "Nessebar",
+        "summaryChars": 41,
+        "kind": "illustrative",
+        "illustrativeLabel": true,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp",
+        "natural": [
+          960,
+          640
+        ],
+        "sourcePerPhysicalDpr2": 1.94
+      },
+      {
+        "id": "place-marina",
+        "title": "Marina Dinevi",
+        "label": "Sveti Vlas",
+        "summaryChars": 41,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "sourcePerPhysicalDpr2": 2.22
+      },
+      {
+        "id": "place-elenite",
+        "title": "Elenite Bay",
+        "label": "Elenite",
+        "summaryChars": 40,
+        "kind": "regional",
+        "illustrativeLabel": false,
+        "frame": [
+          220,
+          165
+        ],
+        "src": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "sourcePerPhysicalDpr2": 1.84
+      }
+    ],
+    "night": [
+      {
+        "id": "night-clubs",
+        "title": "Night Clubs",
+        "label": "Sunny Beach",
+        "summaryChars": 56,
+        "kind": "illustrative",
+        "illustrativeLabel": true,
+        "frame": [
+          517,
+          448
+        ],
+        "src": "evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp",
+        "natural": [
+          1600,
+          1067
+        ],
+        "sourcePerPhysicalDpr2": 1.19
+      },
+      {
+        "id": "night-late-food",
+        "title": "Late Night Food",
+        "label": "Sunny Beach",
+        "summaryChars": 34,
+        "kind": "illustrative",
+        "illustrativeLabel": true,
+        "frame": [
+          240,
+          180
+        ],
+        "src": "evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+        "natural": [
+          640,
+          427
+        ],
+        "sourcePerPhysicalDpr2": 1.19
+      },
+      {
+        "id": "night-cocktails",
+        "title": "Chill Cocktail Bars",
+        "label": "Sveti Vlas",
+        "summaryChars": 44,
+        "kind": "illustrative",
+        "illustrativeLabel": true,
+        "frame": [
+          240,
+          180
+        ],
+        "src": "evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+        "natural": [
+          640,
+          427
+        ],
+        "sourcePerPhysicalDpr2": 1.19
+      },
+      {
+        "id": "night-live-music",
+        "title": "Live Music",
+        "label": "Night",
+        "summaryChars": 45,
+        "kind": "illustrative",
+        "illustrativeLabel": true,
+        "frame": [
+          240,
+          180
+        ],
+        "src": "evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp",
+        "natural": [
+          640,
+          427
+        ],
+        "sourcePerPhysicalDpr2": 1.19
+      }
+    ]
+  },
+  "counts": {
+    "beaches": {
+      "all": 6,
+      "sunny-beach": 3,
+      "nessebar": 1,
+      "sveti-vlas": 1,
+      "elenite": 1
+    },
+    "places": {
+      "all": 7,
+      "sunny-beach": 3,
+      "nessebar": 2,
+      "sveti-vlas": 1,
+      "elenite": 1
+    },
+    "night": {
+      "all": 4,
+      "sunny-beach": 2,
+      "nessebar": 0,
+      "sveti-vlas": 1,
+      "elenite": 0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+.coast-home {
+  /* The day's light, homepage only, mixed from existing tokens (no new token): noon → warm
+     afternoon → sunset → a twilight-blue dusk (still light enough for navy text), then a deep
+     twilight for the Nessebar pause before the navy night. */
+  --light-noon: var(--cream-100);
+  --light-afternoon: color-mix(in srgb, var(--cream-100) 82%, var(--gold-500));
+  --light-sunset: color-mix(in srgb, var(--cream-100) 74%, var(--terracotta));
+  --light-dusk: color-mix(in srgb, color-mix(in srgb, var(--white) 45%, var(--sea-mist)) 88%, color-mix(in srgb, var(--navy-800) 55%, var(--terracotta)));
+  --light-twilight: color-mix(in srgb, var(--navy-800) 62%, color-mix(in srgb, var(--sea-mist) 60%, var(--terracotta)));
+  background: var(--cream-50);
+  color: var(--ink);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+/* The coast scene ends at dusk in every mode, the Nessebar pause starts from that dusk and deepens
+   to twilight, and the evening photograph emerges from it into the navy footer: no cream band.
+   The evening section overlaps the pause's foot by this much (coordinated by both sections). */
+.coast-home { --evening-bleed: 120px; }
+@media (min-width: 1024px) { .coast-home { --evening-bleed: 260px; } }
+.coast-home .rhythm-picker {
+  background: linear-gradient(180deg, var(--cream-50), var(--cream-100) 65%, var(--cream-50));
+}

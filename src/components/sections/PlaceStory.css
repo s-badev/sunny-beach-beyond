@@ -1,0 +1,78 @@
+/* 04 Nessebar pause: type only, in the deep twilight. The dusk at the end of the coast scene
+   deepens to twilight above the eyebrow. The evening section slides up under this section's
+   last --evening-bleed (HomePage.css), where the twilight thins out (eased) over the night
+   photograph, so the photograph emerges from the twilight without a band or a straight edge.
+   The section sits above the evening so that overlap stays a fade, not a cut. */
+.place-story {
+  --bleed: var(--evening-bleed, 0px);
+  --tw: var(--light-twilight, var(--navy-800));
+  position: relative;
+  z-index: 1;
+  padding-block: 104px calc(var(--bleed) + 64px);
+  background: linear-gradient(180deg,
+    var(--light-dusk, var(--navy-800)) 0,
+    color-mix(in srgb, var(--light-dusk, var(--navy-800)) 55%, var(--tw)) 36px,
+    var(--tw) 96px,
+    var(--tw) calc(100% - var(--bleed)),
+    color-mix(in srgb, var(--tw) 94%, transparent) calc(100% - var(--bleed) * .8),
+    color-mix(in srgb, var(--tw) 78%, transparent) calc(100% - var(--bleed) * .6),
+    color-mix(in srgb, var(--tw) 52%, transparent) calc(100% - var(--bleed) * .4),
+    color-mix(in srgb, var(--tw) 22%, transparent) calc(100% - var(--bleed) * .2),
+    transparent 100%);
+  color: var(--cream-50);
+}
+.place-story .home-eyebrow {
+  margin: 0 0 22px;
+  color: var(--cream-50);
+}
+.place-story h2 {
+  max-width: 9ch;
+  color: var(--cream-50);
+  font-size: clamp(3rem, 11vw, 3.6rem);
+  line-height: .95;
+}
+.place-story h2 .accent-word {
+  color: var(--cream-50);
+  font-weight: 500;
+}
+.place-story__body p {
+  max-width: 36ch;
+  margin: 30px 0 0;
+  color: var(--cream-50);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+.place-story__body a {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  border-bottom: 2px solid var(--gold-500);
+  color: var(--cream-50);
+  font-weight: 700;
+}
+.place-story__body a:hover {
+  color: var(--gold-500);
+}
+@media (min-width: 1024px) {
+  /* A deliberate pause sized by its content, not by the viewport: no empty screenful. */
+  .place-story {
+    padding-block: 136px calc(var(--bleed) + 64px);
+  }
+  .place-story__layout {
+    display: grid;
+    grid-template-columns: 58% 42%;
+    align-items: end;
+  }
+  .place-story h2 {
+    font-size: clamp(5rem, 7.2vw, 6.8rem);
+  }
+  .place-story__body {
+    padding-bottom: 10px;
+  }
+  .place-story__body p {
+    margin-top: 0;
+    font-size: 1.2rem;
+  }
+}

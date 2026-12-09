@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Discover proposal — comparison index</title><link rel="stylesheet" href="prototype.css">
+<style>
+.review-index{max-width:1200px;margin:40px auto;padding:0 20px}.review-index h1{font-size:46px}.review-index h2{font-size:30px;margin:44px 0 16px}.review-index h3{font-size:22px;margin:24px 0 8px}.review-index p{margin:14px 0;max-width:80ch}
+.review-index table{border-collapse:collapse;width:100%}.review-index td,.review-index th{text-align:left;padding:10px;border-bottom:1px solid #79551f44;vertical-align:top}
+.review-index a{display:inline-flex;align-items:center;min-height:44px;margin-right:14px}.links{display:flex;flex-wrap:wrap}
+.frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.frames figure{margin:0}.frames a{display:block;min-height:0;margin:0}.frames img{height:220px;object-fit:cover;object-position:top;border:1px solid #79551f44}.frames figcaption{font-size:12px;padding-top:6px}
+.review-index p a{display:inline;min-height:0;margin:0}.frames.wide{grid-template-columns:1fr}.frames.wide img{height:auto}
+@media(max-width:767px){.review-index{margin:24px auto}.review-index h1{font-size:36px}.review-index td,.review-index th{padding:8px 4px}.review-index a{margin-right:8px;font-size:14px}.frames{grid-template-columns:repeat(2,minmax(0,1fr))}.frames img{height:160px}}
+</style></head><body><main class="review-index">
+<p class="eyebrow">Visual approval · Визуално одобрение · 2026-10-06</p>
+<h1>Discover / Открий — static prototype</h1>
+<p>One standalone design proposal using all 21 current records, their exact BG/EN copy and the existing project photographs. It is not the application: no file under <code>src/</code> changed. Read <a href="../GRAMMAR.md">GRAMMAR.md</a> for the rules, the photograph check and the self-critique.</p>
+<p><strong>Recommended navigation: A, text-led</strong>, at both widths. It keeps the four choices equally clear and shorter, and avoids a second row of 44–56 px thumbnails that are too small to read as subjects and mostly repeat images shown below. B is kept for direct comparison.</p>
+
+<h2>Open the prototype</h2>
+<table><thead><tr><th>View</th><th>A · text-led navigation</th><th>B · photographic cue</th></tr></thead><tbody id="links"></tbody></table>
+<h3>Opened details and handoff</h3>
+<div class="links" id="details"></div><div class="links"><a href="handoff.html">Two annotated still states of the card-to-detail handoff</a></div>
+
+<h2>Navigation A versus B</h2>
+<p>Same first screen of Beaches, EN (left) and BG (right); top row A, bottom row B.</p>
+<div class="frames wide"><figure><a href="evidence/compare-nav-A-text-vs-B-photo-1440.jpg"><img src="evidence/compare-nav-A-text-vs-B-photo-1440.jpg" alt="Navigation A and B at 1440 px, English and Bulgarian"></a><figcaption>1440 px</figcaption></figure>
+<figure><a href="evidence/compare-nav-A-text-vs-B-photo-390.jpg"><img src="evidence/compare-nav-A-text-vs-B-photo-390.jpg" alt="Navigation A and B at 390 px, English and Bulgarian"></a><figcaption>390 px</figcaption></figure></div>
+
+<h2>Rendered frames</h2>
+<p>Each view: the first screen and the full composition with its continuation. Rendered at DPR 2 at 1440 × 900 and 390 × 844, BG and EN, and saved at half the device size (1440 frames at CSS size; 390 frames at 2× in the first screens, CSS size in the full compositions). Thumbnails open the JPEG; the live prototype is linked above.</p>
+<div id="frames"></div>
+
+<h2 id="scope">Scope and limitations</h2>
+<p>Search, area filters, view and language switches and native dialogs are standalone review conveniences. The Plan action returns to this page. The prototype does not prove application motion or its smoothness, URL or history behaviour, focus trapping, browser compatibility or real-device performance; the two handoff states describe endpoints only.</p>
+<p>The narrow review bar above each frame and its asset notes are part of the review layer, not of the proposed page.</p>
+<p>No local Cormorant Garamond or Inter files exist in the project (the application loads them from Google Fonts), so this offline prototype uses the Georgia / system-sans fallback and makes no network request. Final type will set slightly narrower than these frames.</p>
+<p>Existing project photographs are referenced by relative path, including regional, illustrative and branded imagery; nothing was replaced or generated. Their location and publication-rights status are unchanged.</p>
+</main>
+<script>
+const views=['areas','beaches','places','night'];
+document.getElementById('links').innerHTML=views.map(v=>`<tr><th>${v}</th>${['text','photo'].map(n=>`<td>${['bg','en'].map(l=>`<a href="discover.html?view=${v}&lang=${l}&nav=${n}">${l.toUpperCase()}</a>`).join('')}</td>`).join('')}</tr>`).join('');
+document.getElementById('details').innerHTML=[['area-nessebar','areas','Large Area detail'],['beach-nessebar','beaches','Compact beach detail'],['night-cocktails','night','Evening detail']].map(([d,v,name])=>['bg','en'].map(l=>`<a href="discover.html?view=${v}&lang=${l}&detail=${d}">${name} · ${l.toUpperCase()}</a>`).join('')).join('');
+const fig=(src,cap)=>`<figure><a href="evidence/${src}.jpg"><img src="evidence/${src}.jpg" alt="${cap}" loading="lazy"></a><figcaption>${cap}</figcaption></figure>`;
+document.getElementById('frames').innerHTML=[...views.map(v=>`<h3>${v}</h3><div class="frames">${[1440,390].flatMap(w=>['bg','en'].flatMap(l=>[fig(`${v}-${l}-${w}-first`,`${l.toUpperCase()} ${w} · first screen`),fig(`${v}-${l}-${w}`,`${l.toUpperCase()} ${w} · full`)])).join('')}</div>`),
+ ...[['detail-area','Large Area detail (Nessebar)'],['detail-beach','Compact beach detail (Nessebar Beach)'],['detail-night','Evening detail (Chill Cocktail Bars)']].map(([k,name])=>`<h3>${name}</h3><div class="frames">${[1440,390].flatMap(w=>['bg','en'].map(l=>fig(`${k}-${l}-${w}`,`${l.toUpperCase()} ${w}`))).join('')}</div>`),
+ `<h3>Handoff still states</h3><div class="frames">${fig('handoff-origin','A · source')}${fig('handoff-destination','B · settled destination')}</div>`].join('');
+</script></body></html>

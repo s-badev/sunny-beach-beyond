@@ -1,0 +1,299 @@
+{
+  "date": "2026-10-07T14:28:47.946Z",
+  "fixture": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\sunny-pipeline-zhwKEx",
+  "checks": [
+    {
+      "name": "ordinary intake refuses published slot",
+      "pass": true,
+      "evidence": "{\n  \"published\": [],\n  \"held\": [\n    {\n      \"file\": \"fixture-replacement.png\",\n      \"reason\": \"Slot already published or staged; replacement needs review\",\n      \"provenance\": {\n        \"sha256\": \"1d35514da6d6063dfade14c138e6b360be644e977ecba4125c637593ac8699b7\",\n        \"bytes\": 31189,\n        \"sourceSha256\": \"1d35514da6d6063dfade14c138e6b360be644e977ecba4125c637593ac8699b7\",\n        \"sourceBytes\": 31189,\n        \"containerFormat\": \"png\",\n        \"width\": 1800,\n        \"height\": 1200,\n       "
+    },
+    {
+      "name": "ordinary refusal leaves manifest unchanged",
+      "pass": true
+    },
+    {
+      "name": "ordinary refusal leaves input bytes unchanged",
+      "pass": true
+    },
+    {
+      "name": "ordinary refusal leaves no stage files",
+      "pass": true
+    },
+    {
+      "name": "explicit replacement succeeds",
+      "pass": true,
+      "evidence": "{\n  \"replaced\": [\n    {\n      \"file\": \"fixture-replacement.png\",\n      \"slot\": \"venue-the-funny-pub\",\n      \"widths\": [\n        640,\n        960,\n        1280,\n        1600\n      ],\n      \"sourceSha256\": \"1d35514da6d6063dfade14c138e6b360be644e977ecba4125c637593ac8699b7\",\n      \"original\": \"media-src/originals/fixture-replacement.png\",\n      \"retainedVariants\": [\n        \"venue-the-funny-pub-b4be1c47444a-640.webp\",\n        \"venue-the-funny-pub-b4be1c47444a-960.webp\",\n        \"venue-the-funny-pub-"
+    },
+    {
+      "name": "synthetic source archived byte for byte",
+      "pass": true
+    },
+    {
+      "name": "replacement changes fixture manifest",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-chill-cocktail-bars-333b115a0344-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-chill-cocktail-bars-333b115a0344-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-chill-cocktail-bars-333b115a0344-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-chill-cocktail-bars-333b115a0344-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-late-night-food-c4cc0bd44067-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-late-night-food-c4cc0bd44067-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-late-night-food-c4cc0bd44067-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-late-night-food-c4cc0bd44067-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-live-music-f67f0a122ae9-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-live-music-f67f0a122ae9-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-live-music-f67f0a122ae9-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-live-music-f67f0a122ae9-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-night-clubs-f648955f9ed8-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-night-clubs-f648955f9ed8-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-night-clubs-f648955f9ed8-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: evening-night-clubs-f648955f9ed8-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-central-budget-food-window-308da5625d3e-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-central-budget-food-window-308da5625d3e-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-central-budget-food-window-308da5625d3e-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-central-budget-food-window-308da5625d3e-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-nessebar-old-town-pier-0f831a64dce8-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-nessebar-old-town-pier-0f831a64dce8-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-nessebar-old-town-pier-0f831a64dce8-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: place-nessebar-old-town-pier-0f831a64dce8-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-beach-bar-kimbo-7e5110b630f3-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-beach-bar-kimbo-7e5110b630f3-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-beach-bar-kimbo-7e5110b630f3-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-beach-bar-kimbo-7e5110b630f3-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-bedroom-beach-club-a284a084f252-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-bedroom-beach-club-a284a084f252-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-dionis-e188b896357b-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-dionis-e188b896357b-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-noti-piano-bar-7efca51f217b-588.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-palm-beach-bar-grill-f7fd90dc7575-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-sale-marino-d8f708d63ebe-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-soul-beach-65d2fb0b6a7d-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-5783b6758879-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-5783b6758879-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-5783b6758879-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-5783b6758879-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-b4be1c47444a-1280.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-b4be1c47444a-1600.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-b4be1c47444a-640.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-the-funny-pub-b4be1c47444a-960.webp",
+      "pass": true
+    },
+    {
+      "name": "original published asset retained: venue-vega-29e50574b462-640.webp",
+      "pass": true
+    },
+    {
+      "name": "new variants use non-conflicting names",
+      "pass": true,
+      "evidence": [
+        "venue-the-funny-pub-1d35514da6d6-1280.webp",
+        "venue-the-funny-pub-1d35514da6d6-1600.webp",
+        "venue-the-funny-pub-1d35514da6d6-640.webp",
+        "venue-the-funny-pub-1d35514da6d6-960.webp"
+      ]
+    },
+    {
+      "name": "replacement passes media check",
+      "pass": true
+    },
+    {
+      "name": "corrupt source retains a readable header",
+      "pass": true
+    },
+    {
+      "name": "corrupt conversion fails",
+      "pass": true,
+      "evidence": "{\n  \"replaced\": [],\n  \"held\": [],\n  \"rejected\": [],\n  \"warnings\": [],\n  \"errors\": [\n    {\n      \"file\": \"fixture-corrupt.png\",\n      \"error\": \"Conversion failed: vipspng: libpng read error\"\n    }\n  ],\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-com"
+    },
+    {
+      "name": "failed conversion preserves manifest byte for byte",
+      "pass": true
+    },
+    {
+      "name": "failed conversion preserves source bytes",
+      "pass": true
+    },
+    {
+      "name": "failed conversion leaves published outputs intact",
+      "pass": true
+    },
+    {
+      "name": "failed conversion leaves no archive or temporary stage",
+      "pass": true
+    },
+    {
+      "name": "real owner manifest remained untouched",
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "commands": [
+    {
+      "args": [
+        "sync"
+      ],
+      "exit": 0,
+      "output": "{\n  \"published\": [],\n  \"held\": [\n    {\n      \"file\": \"fixture-replacement.png\",\n      \"reason\": \"Slot already published or staged; replacement needs review\",\n      \"provenance\": {\n        \"sha256\": \"1d35514da6d6063dfade14c138e6b360be644e977ecba4125c637593ac8699b7\",\n        \"bytes\": 31189,\n        \"sourceSha256\": \"1d35514da6d6063dfade14c138e6b360be644e977ecba4125c637593ac8699b7\",\n        \"sourceBytes\": 31189,\n        \"containerFormat\": \"png\",\n        \"width\": 1800,\n        \"height\": 1200,\n        \"metadataBlocks\": {\n          \"exif\": false,\n          \"xmp\": false,\n          \"icc\": false,\n          \"jumbfC2pa\": false\n        },\n        \"aiOriginDeclaration\": \"not-found\",\n        \"c2paPresent\": false,\n        \"signatureValidation\": \"not-performed\",\n        \"signals\": {\n          \"strong\": [],\n          \"weak\": []\n        },\n        \"observedAt\": \"2026-10-07T14:28:48.416Z\"\n      }\n    }\n  ],\n  \"rejected\": [],\n  \"unmatched\": [],\n  \"warnings\": [],\n  \"errors\": [],\n  \"backfilled\": [],\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-commons-600.webp\",\n    \"src/assets/optimized/coast-beach-1200.webp\",\n    \"src/assets/optimized/coast-beach-700.webp\",\n    \"src/assets/optimized/coast-day-1200.webp\",\n    \"src/assets/optimized/coast-day-700.webp\",\n    \"src/assets/optimized/coast-elenite-1200.webp\",\n    \"src/assets/optimized/coast-elenite-640.webp\",\n    \"src/assets/optimized/coast-marina-1300.webp\",\n    \"src/assets/optimized/coast-marina-700.webp\",\n    \"src/assets/optimized/coast-nessebar-1500.webp\",\n    \"src/assets/optimized/coast-nessebar-700.webp\",\n    \"src/assets/optimized/coast-night-1300.webp\",\n    \"src/assets/optimized/coast-night-700.webp\",\n    \"src/assets/optimized/hero-desktop-1440.webp\",\n    \"src/assets/optimized/hero-desktop-1672.webp\",\n    \"src/assets/optimized/hero-desktop-960.webp\",\n    \"src/assets/optimized/hero-mobile-640.webp\"\n  ],\n  \"backfillUnknown\": []\n}\n"
+    },
+    {
+      "args": [
+        "sync",
+        "--replace",
+        "venue-the-funny-pub",
+        "--source",
+        "media-src/inbox/fixture-replacement.png"
+      ],
+      "exit": 0,
+      "output": "{\n  \"replaced\": [\n    {\n      \"file\": \"fixture-replacement.png\",\n      \"slot\": \"venue-the-funny-pub\",\n      \"widths\": [\n        640,\n        960,\n        1280,\n        1600\n      ],\n      \"sourceSha256\": \"1d35514da6d6063dfade14c138e6b360be644e977ecba4125c637593ac8699b7\",\n      \"original\": \"media-src/originals/fixture-replacement.png\",\n      \"retainedVariants\": [\n        \"venue-the-funny-pub-b4be1c47444a-640.webp\",\n        \"venue-the-funny-pub-b4be1c47444a-960.webp\",\n        \"venue-the-funny-pub-b4be1c47444a-1280.webp\",\n        \"venue-the-funny-pub-b4be1c47444a-1600.webp\",\n        \"venue-the-funny-pub-5783b6758879-640.webp\",\n        \"venue-the-funny-pub-5783b6758879-960.webp\",\n        \"venue-the-funny-pub-5783b6758879-1280.webp\",\n        \"venue-the-funny-pub-5783b6758879-1600.webp\"\n      ]\n    }\n  ],\n  \"held\": [],\n  \"rejected\": [],\n  \"warnings\": [],\n  \"errors\": [],\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-commons-600.webp\",\n    \"src/assets/optimized/coast-beach-1200.webp\",\n    \"src/assets/optimized/coast-beach-700.webp\",\n    \"src/assets/optimized/coast-day-1200.webp\",\n    \"src/assets/optimized/coast-day-700.webp\",\n    \"src/assets/optimized/coast-elenite-1200.webp\",\n    \"src/assets/optimized/coast-elenite-640.webp\",\n    \"src/assets/optimized/coast-marina-1300.webp\",\n    \"src/assets/optimized/coast-marina-700.webp\",\n    \"src/assets/optimized/coast-nessebar-1500.webp\",\n    \"src/assets/optimized/coast-nessebar-700.webp\",\n    \"src/assets/optimized/coast-night-1300.webp\",\n    \"src/assets/optimized/coast-night-700.webp\",\n    \"src/assets/optimized/hero-desktop-1440.webp\",\n    \"src/assets/optimized/hero-desktop-1672.webp\",\n    \"src/assets/optimized/hero-desktop-960.webp\",\n    \"src/assets/optimized/hero-mobile-640.webp\"\n  ]\n}\n"
+    },
+    {
+      "args": [
+        "check"
+      ],
+      "exit": 0,
+      "output": "CHECK OK: 15 published slots, 49 generated assets\nprovenance unknown (legacy):\n  public/favicon.svg\n  public/icons.svg\n  src/assets/optimized/beach-nessebar-commons-1200.webp\n  src/assets/optimized/beach-nessebar-commons-600.webp\n  src/assets/optimized/beach-vlas-commons-1200.webp\n  src/assets/optimized/beach-vlas-commons-600.webp\n  src/assets/optimized/coast-beach-1200.webp\n  src/assets/optimized/coast-beach-700.webp\n  src/assets/optimized/coast-day-1200.webp\n  src/assets/optimized/coast-day-700.webp\n  src/assets/optimized/coast-elenite-1200.webp\n  src/assets/optimized/coast-elenite-640.webp\n  src/assets/optimized/coast-marina-1300.webp\n  src/assets/optimized/coast-marina-700.webp\n  src/assets/optimized/coast-nessebar-1500.webp\n  src/assets/optimized/coast-nessebar-700.webp\n  src/assets/optimized/coast-night-1300.webp\n  src/assets/optimized/coast-night-700.webp\n  src/assets/optimized/hero-desktop-1440.webp\n  src/assets/optimized/hero-desktop-1672.webp\n  src/assets/optimized/hero-desktop-960.webp\n  src/assets/optimized/hero-mobile-640.webp\n"
+    },
+    {
+      "args": [
+        "sync",
+        "--replace",
+        "venue-the-funny-pub",
+        "--source",
+        "media-src/inbox/fixture-corrupt.png"
+      ],
+      "exit": 1,
+      "output": "{\n  \"replaced\": [],\n  \"held\": [],\n  \"rejected\": [],\n  \"warnings\": [],\n  \"errors\": [\n    {\n      \"file\": \"fixture-corrupt.png\",\n      \"error\": \"Conversion failed: vipspng: libpng read error\"\n    }\n  ],\n  \"provenanceUnknownLegacy\": [\n    \"public/favicon.svg\",\n    \"public/icons.svg\",\n    \"src/assets/optimized/beach-nessebar-commons-1200.webp\",\n    \"src/assets/optimized/beach-nessebar-commons-600.webp\",\n    \"src/assets/optimized/beach-vlas-commons-1200.webp\",\n    \"src/assets/optimized/beach-vlas-commons-600.webp\",\n    \"src/assets/optimized/coast-beach-1200.webp\",\n    \"src/assets/optimized/coast-beach-700.webp\",\n    \"src/assets/optimized/coast-day-1200.webp\",\n    \"src/assets/optimized/coast-day-700.webp\",\n    \"src/assets/optimized/coast-elenite-1200.webp\",\n    \"src/assets/optimized/coast-elenite-640.webp\",\n    \"src/assets/optimized/coast-marina-1300.webp\",\n    \"src/assets/optimized/coast-marina-700.webp\",\n    \"src/assets/optimized/coast-nessebar-1500.webp\",\n    \"src/assets/optimized/coast-nessebar-700.webp\",\n    \"src/assets/optimized/coast-night-1300.webp\",\n    \"src/assets/optimized/coast-night-700.webp\",\n    \"src/assets/optimized/hero-desktop-1440.webp\",\n    \"src/assets/optimized/hero-desktop-1672.webp\",\n    \"src/assets/optimized/hero-desktop-960.webp\",\n    \"src/assets/optimized/hero-mobile-640.webp\"\n  ]\n}\n"
+    }
+  ],
+  "cleanup": "fixture removed"
+}

@@ -1,0 +1,2661 @@
+{
+  "date": "2026-10-07T14:36:29.067Z",
+  "chrome": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+  "assertions": 266,
+  "failures": [],
+  "matrix": [
+    {
+      "key": "bg/360x800/areas",
+      "view": "areas",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/360x800/beaches",
+      "view": "beaches",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": false,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 579.859375,
+      "headerBottom": 69,
+      "railOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ],
+      "resultOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ]
+    },
+    {
+      "key": "bg/360x800/places",
+      "view": "places",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/360x800/night",
+      "view": "night",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/390x844/areas",
+      "view": "areas",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/390x844/beaches",
+      "view": "beaches",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 582.484375,
+      "headerBottom": 69,
+      "railOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ],
+      "resultOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ]
+    },
+    {
+      "key": "bg/390x844/places",
+      "view": "places",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/390x844/night",
+      "view": "night",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/768x900/areas",
+      "view": "areas",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/768x900/beaches",
+      "view": "beaches",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 721,
+      "headerBottom": 69,
+      "railOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ],
+      "resultOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ]
+    },
+    {
+      "key": "bg/768x900/places",
+      "view": "places",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/768x900/night",
+      "view": "night",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1024x900/areas",
+      "view": "areas",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1024x900/beaches",
+      "view": "beaches",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "vertical",
+      "railTop": 849,
+      "headerBottom": 69,
+      "railOrder": [
+        "Плаж Елените",
+        "Плаж Свети Влас",
+        "Северен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Южен плаж, Слънчев бряг",
+        "Плаж Несебър"
+      ],
+      "resultOrder": [
+        "Плаж Елените",
+        "Плаж Свети Влас",
+        "Северен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Южен плаж, Слънчев бряг",
+        "Плаж Несебър"
+      ]
+    },
+    {
+      "key": "bg/1024x900/places",
+      "view": "places",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1024x900/night",
+      "view": "night",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1440x900/areas",
+      "view": "areas",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1440x900/beaches",
+      "view": "beaches",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "vertical",
+      "railTop": 849,
+      "headerBottom": 69,
+      "railOrder": [
+        "Плаж Елените",
+        "Плаж Свети Влас",
+        "Северен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Южен плаж, Слънчев бряг",
+        "Плаж Несебър"
+      ],
+      "resultOrder": [
+        "Плаж Елените",
+        "Плаж Свети Влас",
+        "Северен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Южен плаж, Слънчев бряг",
+        "Плаж Несебър"
+      ]
+    },
+    {
+      "key": "bg/1440x900/places",
+      "view": "places",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1440x900/night",
+      "view": "night",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1440x600/areas",
+      "view": "areas",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1440x600/beaches",
+      "view": "beaches",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 730.328125,
+      "headerBottom": 69,
+      "railOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ],
+      "resultOrder": [
+        "Плаж Несебър",
+        "Южен плаж, Слънчев бряг",
+        "Централен плаж, Слънчев бряг",
+        "Северен плаж, Слънчев бряг",
+        "Плаж Свети Влас",
+        "Плаж Елените"
+      ]
+    },
+    {
+      "key": "bg/1440x600/places",
+      "view": "places",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "bg/1440x600/night",
+      "view": "night",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/360x800/areas",
+      "view": "areas",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/360x800/beaches",
+      "view": "beaches",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 579.859375,
+      "headerBottom": 69,
+      "railOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ],
+      "resultOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ]
+    },
+    {
+      "key": "en/360x800/places",
+      "view": "places",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/360x800/night",
+      "view": "night",
+      "width": 360,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/390x844/areas",
+      "view": "areas",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/390x844/beaches",
+      "view": "beaches",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 582.484375,
+      "headerBottom": 69,
+      "railOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ],
+      "resultOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ]
+    },
+    {
+      "key": "en/390x844/places",
+      "view": "places",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/390x844/night",
+      "view": "night",
+      "width": 390,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/768x900/areas",
+      "view": "areas",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/768x900/beaches",
+      "view": "beaches",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 721,
+      "headerBottom": 69,
+      "railOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ],
+      "resultOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ]
+    },
+    {
+      "key": "en/768x900/places",
+      "view": "places",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/768x900/night",
+      "view": "night",
+      "width": 768,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1024x900/areas",
+      "view": "areas",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1024x900/beaches",
+      "view": "beaches",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "vertical",
+      "railTop": 849,
+      "headerBottom": 69,
+      "railOrder": [
+        "Elenite Beach",
+        "Sveti Vlas Beach",
+        "North Sunny Beach",
+        "Central Sunny Beach",
+        "South Sunny Beach",
+        "Nessebar Beach"
+      ],
+      "resultOrder": [
+        "Elenite Beach",
+        "Sveti Vlas Beach",
+        "North Sunny Beach",
+        "Central Sunny Beach",
+        "South Sunny Beach",
+        "Nessebar Beach"
+      ]
+    },
+    {
+      "key": "en/1024x900/places",
+      "view": "places",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1024x900/night",
+      "view": "night",
+      "width": 1024,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1440x900/areas",
+      "view": "areas",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1440x900/beaches",
+      "view": "beaches",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "vertical",
+      "railTop": 849,
+      "headerBottom": 69,
+      "railOrder": [
+        "Elenite Beach",
+        "Sveti Vlas Beach",
+        "North Sunny Beach",
+        "Central Sunny Beach",
+        "South Sunny Beach",
+        "Nessebar Beach"
+      ],
+      "resultOrder": [
+        "Elenite Beach",
+        "Sveti Vlas Beach",
+        "North Sunny Beach",
+        "Central Sunny Beach",
+        "South Sunny Beach",
+        "Nessebar Beach"
+      ]
+    },
+    {
+      "key": "en/1440x900/places",
+      "view": "places",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1440x900/night",
+      "view": "night",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1440x600/areas",
+      "view": "areas",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "area-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-sveti-vlas",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "area-elenite",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1440x600/beaches",
+      "view": "beaches",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 6,
+      "photos": [
+        {
+          "slot": "beach-nessebar-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-south-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-north-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "beach-sveti-vlas-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "actual"
+        },
+        {
+          "slot": "beach-elenite-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "rail": "horizontal",
+      "railTop": 730.328125,
+      "headerBottom": 69,
+      "railOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ],
+      "resultOrder": [
+        "Nessebar Beach",
+        "South Sunny Beach",
+        "Central Sunny Beach",
+        "North Sunny Beach",
+        "Sveti Vlas Beach",
+        "Elenite Beach"
+      ]
+    },
+    {
+      "key": "en/1440x600/places",
+      "view": "places",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 7,
+      "photos": [
+        {
+          "slot": "place-central-budget-food-window",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-north-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-central-sunny-beach",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-old-nessebar",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-nessebar-old-town-pier",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "place-marina-dinevi",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        },
+        {
+          "slot": "place-elenite-bay",
+          "failed": false,
+          "loaded": true,
+          "kind": "regional"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(250, 247, 239)",
+      "switchBg": "rgb(250, 247, 239)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    },
+    {
+      "key": "en/1440x600/night",
+      "view": "night",
+      "width": 1440,
+      "scale": 1,
+      "overflow": 0,
+      "results": 4,
+      "photos": [
+        {
+          "slot": "evening-night-clubs",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-late-night-food",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-chill-cocktail-bars",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        },
+        {
+          "slot": "evening-live-music",
+          "failed": false,
+          "loaded": true,
+          "kind": "illustrative"
+        }
+      ],
+      "introCompass": 0,
+      "fieldBg": "rgb(8, 42, 60)",
+      "switchBg": "rgb(8, 42, 60)",
+      "headerBottom": 69,
+      "railOrder": [],
+      "resultOrder": []
+    }
+  ],
+  "interactions": {
+    "desktopRail": {
+      "rail": {
+        "x": 72.5,
+        "y": 96,
+        "width": 208,
+        "height": 560,
+        "top": 96,
+        "right": 280.5,
+        "bottom": 656,
+        "left": 72.5
+      },
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1425,
+        "height": 69,
+        "top": 0,
+        "right": 1425,
+        "bottom": 69,
+        "left": 0
+      },
+      "overflow": 0,
+      "scale": 1,
+      "buttons": [
+        {
+          "name": "Плаж Елените",
+          "visible": true,
+          "hit": true,
+          "width": 115.578125,
+          "height": 44
+        },
+        {
+          "name": "Плаж Свети Влас",
+          "visible": true,
+          "hit": true,
+          "width": 139.921875,
+          "height": 44
+        },
+        {
+          "name": "Северен плаж, Слънчев бряг",
+          "visible": true,
+          "hit": true,
+          "width": 170.859375,
+          "height": 44
+        },
+        {
+          "name": "Централен плаж, Слънчев бряг",
+          "visible": true,
+          "hit": true,
+          "width": 174.3125,
+          "height": 44
+        },
+        {
+          "name": "Южен плаж, Слънчев бряг",
+          "visible": true,
+          "hit": true,
+          "width": 174.578125,
+          "height": 44
+        },
+        {
+          "name": "Плаж Несебър",
+          "visible": true,
+          "hit": true,
+          "width": 120.953125,
+          "height": 44
+        }
+      ]
+    },
+    "mobileRail": {
+      "top": 68,
+      "headerBottom": 69,
+      "buttons": [
+        {
+          "hit": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "hit": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "hit": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "hit": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "hit": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "hit": true,
+          "width": 44,
+          "height": 44
+        }
+      ]
+    },
+    "travelSource": {
+      "complete": true,
+      "natural": 600,
+      "rect": {
+        "x": 328.5,
+        "y": 354.796875,
+        "width": 480,
+        "height": 270.140625,
+        "top": 354.796875,
+        "right": 808.5,
+        "bottom": 624.9375,
+        "left": 328.5
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "transform": "none",
+      "hits": [
+        true,
+        true
+      ]
+    },
+    "opening": {
+      "detail": "beach-central",
+      "mode": "travel",
+      "flight": 1,
+      "focus": "discover-dialog__close"
+    },
+    "baseVariantFallback": {
+      "unavailable": false,
+      "source": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+      "loaded": true
+    },
+    "failedImage": {
+      "slot": "true",
+      "media": "none",
+      "grid": "296px",
+      "title": "Night Clubs",
+      "summary": "A louder option around the resort and beach-party zones.",
+      "action": true
+    }
+  },
+  "console": [],
+  "localAssetFailures": [],
+  "expectedInjectedFailures": [
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp",
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp",
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+      "error": ""
+    },
+    {
+      "url": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+      "error": ""
+    }
+  ],
+  "expectedInjectedConsole": []
+}

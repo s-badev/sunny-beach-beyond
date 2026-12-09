@@ -1,0 +1,205 @@
+{
+  "skipFirstFocus": "skip-link",
+  "skipDestination": {
+    "hash": "#main-content",
+    "active": "main-content"
+  },
+  "menuOpen": "true",
+  "menuEscape": {
+    "expanded": "false",
+    "focus": "coast-nav__menu-button"
+  },
+  "rhythms": [
+    {
+      "pressed": [
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "plan": "/plan?rhythm=beach"
+    },
+    {
+      "pressed": [
+        "false",
+        "true",
+        "false",
+        "false"
+      ],
+      "plan": "/plan?rhythm=old-town"
+    },
+    {
+      "pressed": [
+        "false",
+        "false",
+        "true",
+        "false"
+      ],
+      "plan": "/plan?rhythm=sunset"
+    },
+    {
+      "pressed": [
+        "false",
+        "false",
+        "false",
+        "true"
+      ],
+      "plan": "/plan?rhythm=night"
+    }
+  ],
+  "rhythmArrow": {
+    "focus": 1,
+    "pressed": 1
+  },
+  "quietTask": {
+    "active": [
+      "Discover",
+      "Areas",
+      "Sveti Vlas"
+    ],
+    "cards": [
+      "Sveti Vlas"
+    ]
+  },
+  "walkTask": {
+    "cards": [
+      "Old Nessebar",
+      "Nessebar Old Town Pier"
+    ]
+  },
+  "nightTask": {
+    "title": "Party Night Route",
+    "return": "Return consideration: Agree on a meeting point and return option before the first stop, especially if staying outside Sunny Beach."
+  },
+  "searchEnter": {
+    "query": "Nessebar",
+    "count": 5
+  },
+  "search": [
+    {
+      "query": "Nessebar",
+      "count": 5,
+      "empty": false
+    },
+    {
+      "query": "quiet",
+      "count": 4,
+      "empty": false
+    },
+    {
+      "query": "night",
+      "count": 2,
+      "empty": false
+    },
+    {
+      "query": "zzzxnevermatch",
+      "count": 0,
+      "empty": true
+    }
+  ],
+  "saved": [
+    "Open your plan · Saved stops: 1/4",
+    "Open your plan · Saved stops: 2/4",
+    "Open your plan · Saved stops: 3/4",
+    "Open your plan · Saved stops: 4/4",
+    "Open your plan · Saved stops: 4/4",
+    "Open your plan · Saved stops: 4/4"
+  ],
+  "limit": {
+    "notice": true,
+    "disabled": 6
+  },
+  "planSaved": 4,
+  "afterRemove": 3,
+  "aliases": [
+    {
+      "alias": "/vibes",
+      "expected": "/#rhythm",
+      "actual": "/#rhythm",
+      "h1": "Sunny Beach is a starting point."
+    },
+    {
+      "alias": "/areas",
+      "expected": "/discover?view=areas",
+      "actual": "/discover?view=areas",
+      "h1": "Discover the coast."
+    },
+    {
+      "alias": "/beaches",
+      "expected": "/discover?view=beaches",
+      "actual": "/discover?view=beaches",
+      "h1": "Discover the coast."
+    },
+    {
+      "alias": "/nightlife",
+      "expected": "/discover?view=night",
+      "actual": "/discover?view=night",
+      "h1": "Discover the coast."
+    },
+    {
+      "alias": "/notes",
+      "expected": "/plan#tips",
+      "actual": "/plan#tips",
+      "h1": "Make a day of it."
+    },
+    {
+      "alias": "/map",
+      "expected": "/plan#map",
+      "actual": "/plan#map",
+      "h1": "Make a day of it."
+    },
+    {
+      "alias": "/places",
+      "expected": "/discover?view=places",
+      "actual": "/discover?view=places",
+      "h1": "Discover the coast."
+    },
+    {
+      "alias": "/routes",
+      "expected": "/plan#routes",
+      "actual": "/plan#routes",
+      "h1": "Make a day of it."
+    },
+    {
+      "alias": "/archive",
+      "expected": "/discover?view=areas&area=nessebar",
+      "actual": "/discover?view=areas&area=nessebar",
+      "h1": "Discover the coast."
+    }
+  ],
+  "bgKeyboard": [
+    {
+      "route": "/",
+      "first": {
+        "className": "skip-link",
+        "label": "Към основното съдържание"
+      },
+      "main": {
+        "active": "main-content",
+        "heading": "Слънчев бряг е начало."
+      }
+    },
+    {
+      "route": "/discover",
+      "first": {
+        "className": "skip-link",
+        "label": "Към основното съдържание"
+      },
+      "main": {
+        "active": "main-content",
+        "heading": "Открий брега."
+      }
+    },
+    {
+      "route": "/plan",
+      "first": {
+        "className": "skip-link",
+        "label": "Към основното съдържание"
+      },
+      "main": {
+        "active": "main-content",
+        "heading": "Подреди деня си."
+      }
+    }
+  ]
+}

@@ -1,0 +1,3326 @@
+{
+  "date": "2026-10-02T20:18:59.165Z",
+  "url": "http://127.0.0.1:4173",
+  "settings": {
+    "widths": [
+      390,
+      1440
+    ],
+    "height": 900,
+    "dpr": 1,
+    "throttling": "none",
+    "browser": "Chrome/154.0.8037.93"
+  },
+  "checks": [
+    {
+      "name": "discover/places/bg/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "place-central-budget-food-window",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на маса с храна и напитки край морето.",
+          "src": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+          "srcset": "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "place-nessebar-old-town-pier",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на пристанище с лодки.",
+          "src": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+          "srcset": "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/places/bg/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/bg/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "Илюстративна снимка на маса с храна и напитки край морето."
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "Илюстративна снимка на пристанище с лодки."
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/bg/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/bg/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+        "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+      ]
+    },
+    {
+      "name": "discover/places/bg/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "discover/places/bg/390: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "place-central-budget-food-window",
+        "tag": "Илюстративна снимка",
+        "alt": "Илюстративна снимка на маса с храна и напитки край морето.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/places/bg/390: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "discover/night/bg/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "evening-night-clubs",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на DJ пулт в синя клубна светлина.",
+          "src": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+          "srcset": "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "evening-late-night-food",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на бургер и пържени картофи край вода.",
+          "src": "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+          "srcset": "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "evening-chill-cocktail-bars",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на коктейл и бутилка на залез.",
+          "src": "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+          "srcset": "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "evening-live-music",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на китари и микрофон в бар.",
+          "src": "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp",
+          "srcset": "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/night/bg/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "evening-late-night-food",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "evening-live-music",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/bg/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "Илюстративна снимка на DJ пулт в синя клубна светлина."
+        ],
+        [
+          "evening-late-night-food",
+          "Илюстративна снимка на бургер и пържени картофи край вода."
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "Илюстративна снимка на коктейл и бутилка на залез."
+        ],
+        [
+          "evening-live-music",
+          "Илюстративна снимка на китари и микрофон в бар."
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/bg/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp"
+        ],
+        [
+          "evening-late-night-food",
+          "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp"
+        ],
+        [
+          "evening-live-music",
+          "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/bg/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+        "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+        "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+        "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+      ]
+    },
+    {
+      "name": "discover/night/bg/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "discover/night/bg/390: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "evening-night-clubs",
+        "tag": "Илюстративна снимка",
+        "alt": "Илюстративна снимка на DJ пулт в синя клубна светлина.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/night/bg/390: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "plan/beach/bg/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-palm-beach-bar-grill",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на плажен бар с палми.",
+          "src": "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+          "srcset": "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-beach-bar-kimbo",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на плажен бар с цветни коктейли.",
+          "src": "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp",
+          "srcset": "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/beach/bg/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/bg/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "Илюстративна снимка на плажен бар с палми."
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "Илюстративна снимка на плажен бар с цветни коктейли."
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/bg/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/bg/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+        "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+      ]
+    },
+    {
+      "name": "plan/beach/bg/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/beach/bg/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "Palm Beach Bar & Grill",
+          "Beach Bar KIMBO"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/old-town/bg/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-sale-marino",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на вход към гастро бар.",
+          "src": "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+          "srcset": "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-vega",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на вход към крайморски ресторант.",
+          "src": "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+          "srcset": "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-dionis",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на крайморски ресторант с открита тераса.",
+          "src": "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp",
+          "srcset": "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-vega",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-dionis",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "Илюстративна снимка на вход към гастро бар."
+        ],
+        [
+          "venue-vega",
+          "Илюстративна снимка на вход към крайморски ресторант."
+        ],
+        [
+          "venue-dionis",
+          "Илюстративна снимка на крайморски ресторант с открита тераса."
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp"
+        ],
+        [
+          "venue-vega",
+          "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp"
+        ],
+        [
+          "venue-dionis",
+          "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+        "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+        "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 3,
+        "expected": 3,
+        "names": [
+          "Sale Marino",
+          "Vega",
+          "Dionis"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+            "label": "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+            "label": "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/sunset/bg/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-noti-piano-bar",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на вход към крайморски пиано бар.",
+          "src": "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+          "srcset": "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            318,
+            212
+          ]
+        },
+        {
+          "id": "venue-soul-beach",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на осветен плажен бар вечер.",
+          "src": "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp",
+          "srcset": "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-soul-beach",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "Илюстративна снимка на вход към крайморски пиано бар."
+        ],
+        [
+          "venue-soul-beach",
+          "Илюстративна снимка на осветен плажен бар вечер."
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp"
+        ],
+        [
+          "venue-soul-beach",
+          "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+        "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "NOTI Piano Bar",
+          "Soul Beach"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/night/bg/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-the-funny-pub",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на интериор на пъб с бар и бирени кранове.",
+          "src": "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+          "srcset": "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-bedroom-beach-club",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на крайморски клуб с басейн при залез.",
+          "src": "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp",
+          "srcset": "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/night/bg/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/bg/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "Илюстративна снимка на интериор на пъб с бар и бирени кранове."
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "Илюстративна снимка на крайморски клуб с басейн при залез."
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/bg/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/bg/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+        "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+      ]
+    },
+    {
+      "name": "plan/night/bg/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/night/bg/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "The Funny Pub",
+          "Bedroom Beach Club"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+          }
+        ]
+      }
+    },
+    {
+      "name": "discover/places/bg/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "place-central-budget-food-window",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на маса с храна и напитки край морето.",
+          "src": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+          "srcset": "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "place-nessebar-old-town-pier",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на пристанище с лодки.",
+          "src": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+          "srcset": "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/places/bg/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/bg/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "Илюстративна снимка на маса с храна и напитки край морето."
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "Илюстративна снимка на пристанище с лодки."
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/bg/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/bg/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+        "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+      ]
+    },
+    {
+      "name": "discover/places/bg/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "discover/places/bg/1440: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "place-central-budget-food-window",
+        "tag": "Илюстративна снимка",
+        "alt": "Илюстративна снимка на маса с храна и напитки край морето.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/places/bg/1440: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "discover/night/bg/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "evening-night-clubs",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на DJ пулт в синя клубна светлина.",
+          "src": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+          "srcset": "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "evening-late-night-food",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на бургер и пържени картофи край вода.",
+          "src": "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+          "srcset": "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "evening-chill-cocktail-bars",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на коктейл и бутилка на залез.",
+          "src": "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+          "srcset": "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "evening-live-music",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на китари и микрофон в бар.",
+          "src": "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp",
+          "srcset": "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/night/bg/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "evening-late-night-food",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "evening-live-music",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/bg/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "Илюстративна снимка на DJ пулт в синя клубна светлина."
+        ],
+        [
+          "evening-late-night-food",
+          "Илюстративна снимка на бургер и пържени картофи край вода."
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "Илюстративна снимка на коктейл и бутилка на залез."
+        ],
+        [
+          "evening-live-music",
+          "Илюстративна снимка на китари и микрофон в бар."
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/bg/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp"
+        ],
+        [
+          "evening-late-night-food",
+          "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp"
+        ],
+        [
+          "evening-live-music",
+          "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/bg/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+        "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+        "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+        "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+      ]
+    },
+    {
+      "name": "discover/night/bg/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "discover/night/bg/1440: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "evening-night-clubs",
+        "tag": "Илюстративна снимка",
+        "alt": "Илюстративна снимка на DJ пулт в синя клубна светлина.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/night/bg/1440: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "plan/beach/bg/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-palm-beach-bar-grill",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на плажен бар с палми.",
+          "src": "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+          "srcset": "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-beach-bar-kimbo",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на плажен бар с цветни коктейли.",
+          "src": "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp",
+          "srcset": "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/beach/bg/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/bg/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "Илюстративна снимка на плажен бар с палми."
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "Илюстративна снимка на плажен бар с цветни коктейли."
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/bg/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/bg/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+        "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+      ]
+    },
+    {
+      "name": "plan/beach/bg/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/beach/bg/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "Palm Beach Bar & Grill",
+          "Beach Bar KIMBO"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/old-town/bg/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-sale-marino",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на вход към гастро бар.",
+          "src": "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+          "srcset": "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-vega",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на вход към крайморски ресторант.",
+          "src": "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+          "srcset": "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-dionis",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на крайморски ресторант с открита тераса.",
+          "src": "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp",
+          "srcset": "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-vega",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-dionis",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "Илюстративна снимка на вход към гастро бар."
+        ],
+        [
+          "venue-vega",
+          "Илюстративна снимка на вход към крайморски ресторант."
+        ],
+        [
+          "venue-dionis",
+          "Илюстративна снимка на крайморски ресторант с открита тераса."
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp"
+        ],
+        [
+          "venue-vega",
+          "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp"
+        ],
+        [
+          "venue-dionis",
+          "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+        "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+        "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/old-town/bg/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 3,
+        "expected": 3,
+        "names": [
+          "Sale Marino",
+          "Vega",
+          "Dionis"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+            "label": "Отвори в Google Maps — отваря мястото: Vega, Стария Несебър"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+            "label": "Отвори в Google Maps — отваря мястото: Dionis, Стария Несебър"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/sunset/bg/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-noti-piano-bar",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на вход към крайморски пиано бар.",
+          "src": "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+          "srcset": "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            431,
+            287
+          ]
+        },
+        {
+          "id": "venue-soul-beach",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на осветен плажен бар вечер.",
+          "src": "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp",
+          "srcset": "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-soul-beach",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "Илюстративна снимка на вход към крайморски пиано бар."
+        ],
+        [
+          "venue-soul-beach",
+          "Илюстративна снимка на осветен плажен бар вечер."
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp"
+        ],
+        [
+          "venue-soul-beach",
+          "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+        "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/sunset/bg/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "NOTI Piano Bar",
+          "Soul Beach"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Soul Beach, Свети Влас"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/night/bg/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-the-funny-pub",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на интериор на пъб с бар и бирени кранове.",
+          "src": "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+          "srcset": "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-bedroom-beach-club",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Илюстративна снимка",
+          "alt": "Илюстративна снимка на крайморски клуб с басейн при залез.",
+          "src": "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp",
+          "srcset": "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/night/bg/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "illustrative",
+          "Илюстративна снимка"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "illustrative",
+          "Илюстративна снимка"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/bg/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "Илюстративна снимка на интериор на пъб с бар и бирени кранове."
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "Илюстративна снимка на крайморски клуб с басейн при залез."
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/bg/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/bg/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+        "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+      ]
+    },
+    {
+      "name": "plan/night/bg/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/night/bg/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "The Funny Pub",
+          "Bedroom Beach Club"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+            "label": "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг"
+          }
+        ]
+      }
+    },
+    {
+      "name": "discover/places/en/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "place-central-budget-food-window",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a table with food and drinks by the sea.",
+          "src": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+          "srcset": "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "place-nessebar-old-town-pier",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a harbour with boats.",
+          "src": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+          "srcset": "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/places/en/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/en/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "Illustrative photograph of a table with food and drinks by the sea."
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "Illustrative photograph of a harbour with boats."
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/en/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/en/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+        "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+      ]
+    },
+    {
+      "name": "discover/places/en/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "discover/places/en/390: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "place-central-budget-food-window",
+        "tag": "Illustrative photo",
+        "alt": "Illustrative photograph of a table with food and drinks by the sea.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/places/en/390: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "discover/night/en/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "evening-night-clubs",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a DJ console in blue club lighting.",
+          "src": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+          "srcset": "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "evening-late-night-food",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a burger and fries beside the water.",
+          "src": "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+          "srcset": "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "evening-chill-cocktail-bars",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a cocktail and bottle at sunset.",
+          "src": "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+          "srcset": "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        },
+        {
+          "id": "evening-live-music",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of guitars and a microphone in a bar.",
+          "src": "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp",
+          "srcset": "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            350,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/night/en/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "evening-late-night-food",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "evening-live-music",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/en/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "Illustrative photograph of a DJ console in blue club lighting."
+        ],
+        [
+          "evening-late-night-food",
+          "Illustrative photograph of a burger and fries beside the water."
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "Illustrative photograph of a cocktail and bottle at sunset."
+        ],
+        [
+          "evening-live-music",
+          "Illustrative photograph of guitars and a microphone in a bar."
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/en/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp"
+        ],
+        [
+          "evening-late-night-food",
+          "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp"
+        ],
+        [
+          "evening-live-music",
+          "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/en/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+        "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+        "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+        "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+      ]
+    },
+    {
+      "name": "discover/night/en/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "discover/night/en/390: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "evening-night-clubs",
+        "tag": "Illustrative photo",
+        "alt": "Illustrative photograph of a DJ console in blue club lighting.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/night/en/390: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "plan/beach/en/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-palm-beach-bar-grill",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a beach bar with palm trees.",
+          "src": "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+          "srcset": "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-beach-bar-kimbo",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a beach bar with colourful cocktails.",
+          "src": "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp",
+          "srcset": "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/beach/en/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/en/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "Illustrative photograph of a beach bar with palm trees."
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "Illustrative photograph of a beach bar with colourful cocktails."
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/en/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/en/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+        "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+      ]
+    },
+    {
+      "name": "plan/beach/en/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/beach/en/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "Palm Beach Bar & Grill",
+          "Beach Bar KIMBO"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/old-town/en/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-sale-marino",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an entrance to a gastro bar.",
+          "src": "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+          "srcset": "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-vega",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an entrance to a seaside restaurant.",
+          "src": "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+          "srcset": "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-dionis",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a seaside restaurant with an open terrace.",
+          "src": "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp",
+          "srcset": "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/old-town/en/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-vega",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-dionis",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/en/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "Illustrative photograph of an entrance to a gastro bar."
+        ],
+        [
+          "venue-vega",
+          "Illustrative photograph of an entrance to a seaside restaurant."
+        ],
+        [
+          "venue-dionis",
+          "Illustrative photograph of a seaside restaurant with an open terrace."
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/en/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp"
+        ],
+        [
+          "venue-vega",
+          "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp"
+        ],
+        [
+          "venue-dionis",
+          "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/en/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+        "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+        "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+      ]
+    },
+    {
+      "name": "plan/old-town/en/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/old-town/en/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 3,
+        "expected": 3,
+        "names": [
+          "Sale Marino",
+          "Vega",
+          "Dionis"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+            "label": "Open in Google Maps — search: Sale Marino, Old Nessebar"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+            "label": "Open in Google Maps — opens the place: Vega, Old Nessebar"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+            "label": "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/sunset/en/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-noti-piano-bar",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an entrance to a seaside piano bar.",
+          "src": "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+          "srcset": "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            318,
+            212
+          ]
+        },
+        {
+          "id": "venue-soul-beach",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an illuminated beach bar at night.",
+          "src": "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp",
+          "srcset": "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/sunset/en/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-soul-beach",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/en/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "Illustrative photograph of an entrance to a seaside piano bar."
+        ],
+        [
+          "venue-soul-beach",
+          "Illustrative photograph of an illuminated beach bar at night."
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/en/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp"
+        ],
+        [
+          "venue-soul-beach",
+          "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/en/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+        "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+      ]
+    },
+    {
+      "name": "plan/sunset/en/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/sunset/en/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "NOTI Piano Bar",
+          "Soul Beach"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+            "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+            "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/night/en/390: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-the-funny-pub",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a pub interior with a bar and beer taps.",
+          "src": "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+          "srcset": "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        },
+        {
+          "id": "venue-bedroom-beach-club",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a seaside club with a pool at sunset.",
+          "src": "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp",
+          "srcset": "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            317,
+            212
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/night/en/390: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/en/390: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "Illustrative photograph of a pub interior with a bar and beer taps."
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "Illustrative photograph of a seaside club with a pool at sunset."
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/en/390: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/en/390: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+        "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+      ]
+    },
+    {
+      "name": "plan/night/en/390: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        390,
+        390
+      ]
+    },
+    {
+      "name": "plan/night/en/390: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "The Funny Pub",
+          "Bedroom Beach Club"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+          }
+        ]
+      }
+    },
+    {
+      "name": "discover/places/en/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "place-central-budget-food-window",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a table with food and drinks by the sea.",
+          "src": "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+          "srcset": "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "place-nessebar-old-town-pier",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a harbour with boats.",
+          "src": "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+          "srcset": "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/places/en/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/en/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "Illustrative photograph of a table with food and drinks by the sea."
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "Illustrative photograph of a harbour with boats."
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/en/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "place-central-budget-food-window",
+          "/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp 640w, /assets/place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp 960w, /assets/place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp 1280w, /assets/place-central-budget-food-window-308da5625d3e-1600-CyQ5Slzl.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp"
+        ],
+        [
+          "place-nessebar-old-town-pier",
+          "/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp 640w, /assets/place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp 960w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1280-CrdeU3UE.webp 1280w, /assets/place-nessebar-old-town-pier-0f831a64dce8-1600-B0_Lgfil.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/places/en/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/place-central-budget-food-window-308da5625d3e-640-CQd23ttT.webp",
+        "http://127.0.0.1:4173/assets/place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp"
+      ]
+    },
+    {
+      "name": "discover/places/en/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "discover/places/en/1440: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "place-central-budget-food-window",
+        "tag": "Illustrative photo",
+        "alt": "Illustrative photograph of a table with food and drinks by the sea.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/places/en/1440: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "discover/night/en/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "evening-night-clubs",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a DJ console in blue club lighting.",
+          "src": "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+          "srcset": "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "evening-late-night-food",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a burger and fries beside the water.",
+          "src": "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+          "srcset": "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "evening-chill-cocktail-bars",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a cocktail and bottle at sunset.",
+          "src": "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+          "srcset": "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        },
+        {
+          "id": "evening-live-music",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of guitars and a microphone in a bar.",
+          "src": "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp",
+          "srcset": "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "sizes": "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "complete": true,
+          "natural": [
+            446,
+            297
+          ]
+        }
+      ]
+    },
+    {
+      "name": "discover/night/en/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "evening-late-night-food",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "evening-live-music",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/en/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "Illustrative photograph of a DJ console in blue club lighting."
+        ],
+        [
+          "evening-late-night-food",
+          "Illustrative photograph of a burger and fries beside the water."
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "Illustrative photograph of a cocktail and bottle at sunset."
+        ],
+        [
+          "evening-live-music",
+          "Illustrative photograph of guitars and a microphone in a bar."
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/en/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "evening-night-clubs",
+          "/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp 640w, /assets/evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp 960w, /assets/evening-night-clubs-f648955f9ed8-1280-CDuwqMHc.webp 1280w, /assets/evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp"
+        ],
+        [
+          "evening-late-night-food",
+          "/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp 640w, /assets/evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp 960w, /assets/evening-late-night-food-c4cc0bd44067-1280-Dn4NalXX.webp 1280w, /assets/evening-late-night-food-c4cc0bd44067-1600-LZAMVQrU.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp"
+        ],
+        [
+          "evening-chill-cocktail-bars",
+          "/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp 640w, /assets/evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp 960w, /assets/evening-chill-cocktail-bars-333b115a0344-1280-CKhfo4eH.webp 1280w, /assets/evening-chill-cocktail-bars-333b115a0344-1600-DE_nTJqH.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp"
+        ],
+        [
+          "evening-live-music",
+          "/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp 640w, /assets/evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp 960w, /assets/evening-live-music-f67f0a122ae9-1280-QXLqceYg.webp 1280w, /assets/evening-live-music-f67f0a122ae9-1600-63ktarCL.webp 1600w",
+          "(min-width: 1024px) 31vw, (min-width: 768px) 46vw, calc(100vw - 40px)",
+          "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "discover/night/en/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/evening-night-clubs-f648955f9ed8-640-CPCXkPCn.webp",
+        "http://127.0.0.1:4173/assets/evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+        "http://127.0.0.1:4173/assets/evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+        "http://127.0.0.1:4173/assets/evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp"
+      ]
+    },
+    {
+      "name": "discover/night/en/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "discover/night/en/1440: details dialog retains illustration disclosure",
+      "pass": true,
+      "actual": {
+        "slot": "evening-night-clubs",
+        "tag": "Illustrative photo",
+        "alt": "Illustrative photograph of a DJ console in blue club lighting.",
+        "overflow": false
+      }
+    },
+    {
+      "name": "discover/night/en/1440: details dialog has no horizontal overflow",
+      "pass": true,
+      "actual": false
+    },
+    {
+      "name": "plan/beach/en/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-palm-beach-bar-grill",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a beach bar with palm trees.",
+          "src": "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+          "srcset": "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-beach-bar-kimbo",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a beach bar with colourful cocktails.",
+          "src": "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp",
+          "srcset": "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/beach/en/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/en/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "Illustrative photograph of a beach bar with palm trees."
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "Illustrative photograph of a beach bar with colourful cocktails."
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/en/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-palm-beach-bar-grill",
+          "/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp"
+        ],
+        [
+          "venue-beach-bar-kimbo",
+          "/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp 640w, /assets/venue-beach-bar-kimbo-7e5110b630f3-960-mOOcB5zg.webp 960w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1280-CYE6uLsw.webp 1280w, /assets/venue-beach-bar-kimbo-7e5110b630f3-1600-d_UWjbFD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/beach/en/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-palm-beach-bar-grill-f7fd90dc7575-640-BEYMOVCT.webp",
+        "http://127.0.0.1:4173/assets/venue-beach-bar-kimbo-7e5110b630f3-640-BeldXbH3.webp"
+      ]
+    },
+    {
+      "name": "plan/beach/en/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/beach/en/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "Palm Beach Bar & Grill",
+          "Beach Bar KIMBO"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/old-town/en/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-sale-marino",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an entrance to a gastro bar.",
+          "src": "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+          "srcset": "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-vega",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an entrance to a seaside restaurant.",
+          "src": "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+          "srcset": "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-dionis",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a seaside restaurant with an open terrace.",
+          "src": "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp",
+          "srcset": "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/old-town/en/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-vega",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-dionis",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/en/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "Illustrative photograph of an entrance to a gastro bar."
+        ],
+        [
+          "venue-vega",
+          "Illustrative photograph of an entrance to a seaside restaurant."
+        ],
+        [
+          "venue-dionis",
+          "Illustrative photograph of a seaside restaurant with an open terrace."
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/en/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-sale-marino",
+          "/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp"
+        ],
+        [
+          "venue-vega",
+          "/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp"
+        ],
+        [
+          "venue-dionis",
+          "/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp 640w, /assets/venue-dionis-e188b896357b-960-BDKPPtRd.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/old-town/en/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-sale-marino-d8f708d63ebe-640-DiPRL006.webp",
+        "http://127.0.0.1:4173/assets/venue-vega-29e50574b462-640-kRfgLOXl.webp",
+        "http://127.0.0.1:4173/assets/venue-dionis-e188b896357b-640-wm5OdgvH.webp"
+      ]
+    },
+    {
+      "name": "plan/old-town/en/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/old-town/en/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 3,
+        "expected": 3,
+        "names": [
+          "Sale Marino",
+          "Vega",
+          "Dionis"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+            "label": "Open in Google Maps — search: Sale Marino, Old Nessebar"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Vega/@42.6576681,27.7337931,168m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a6a1e003858f85:0x7aea9a249d6dbe61!8m2!3d42.6580284!4d27.7349025!16s%2Fg%2F11d_8_mdt1",
+            "label": "Open in Google Maps — opens the place: Vega, Old Nessebar"
+          },
+          {
+            "href": "https://www.google.com/maps/place/Dionis/@42.6590162,27.7319392,119m/data=!3m1!1e3!4m15!1m8!3m7!1s0x40a69f5d6d18eeab:0x6b0f7338542adf13!2sNessebar!3b1!8m2!3d42.6592159!4d27.7355859!16zL20vMDIwYjZ3!3m5!1s0x40a69f5fd61702db:0x80f87154c150ab59!8m2!3d42.6590008!4d27.7324547!16s%2Fg%2F11bc7pmry8",
+            "label": "Open in Google Maps — opens the place: Dionis, Old Nessebar"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/sunset/en/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-noti-piano-bar",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an entrance to a seaside piano bar.",
+          "src": "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+          "srcset": "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            431,
+            287
+          ]
+        },
+        {
+          "id": "venue-soul-beach",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of an illuminated beach bar at night.",
+          "src": "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp",
+          "srcset": "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/sunset/en/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-soul-beach",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/en/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "Illustrative photograph of an entrance to a seaside piano bar."
+        ],
+        [
+          "venue-soul-beach",
+          "Illustrative photograph of an illuminated beach bar at night."
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/en/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-noti-piano-bar",
+          "/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp 588w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp"
+        ],
+        [
+          "venue-soul-beach",
+          "/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp 640w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/sunset/en/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-noti-piano-bar-7efca51f217b-588-C28gf8qX.webp",
+        "http://127.0.0.1:4173/assets/venue-soul-beach-65d2fb0b6a7d-640-Vri4VoqO.webp"
+      ]
+    },
+    {
+      "name": "plan/sunset/en/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/sunset/en/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "NOTI Piano Bar",
+          "Soul Beach"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+            "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+            "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas"
+          }
+        ]
+      }
+    },
+    {
+      "name": "plan/night/en/1440: all expected slots render",
+      "pass": true,
+      "actual": [
+        {
+          "id": "venue-the-funny-pub",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a pub interior with a bar and beer taps.",
+          "src": "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+          "srcset": "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        },
+        {
+          "id": "venue-bedroom-beach-club",
+          "found": true,
+          "kind": "illustrative",
+          "tag": "Illustrative photo",
+          "alt": "Illustrative photograph of a seaside club with a pool at sunset.",
+          "src": "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp",
+          "srcset": "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "sizes": "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "complete": true,
+          "natural": [
+            432,
+            288
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plan/night/en/1440: all media are declared illustrative with localized visible label",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "illustrative",
+          "Illustrative photo"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "illustrative",
+          "Illustrative photo"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/en/1440: exact localized illustration alt",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "Illustrative photograph of a pub interior with a bar and beer taps."
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "Illustrative photograph of a seaside club with a pool at sunset."
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/en/1440: responsive source metadata",
+      "pass": true,
+      "actual": [
+        [
+          "venue-the-funny-pub",
+          "/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp 640w, /assets/venue-the-funny-pub-b4be1c47444a-960-Cfa7KUU-.webp 960w, /assets/venue-the-funny-pub-b4be1c47444a-1280-CW7JxrZx.webp 1280w, /assets/venue-the-funny-pub-b4be1c47444a-1600-DwoXrQDD.webp 1600w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp"
+        ],
+        [
+          "venue-bedroom-beach-club",
+          "/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp 640w, /assets/venue-bedroom-beach-club-a284a084f252-960-CqzTZkR9.webp 960w",
+          "(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)",
+          "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+        ]
+      ]
+    },
+    {
+      "name": "plan/night/en/1440: no image is reused within state",
+      "pass": true,
+      "actual": [
+        "http://127.0.0.1:4173/assets/venue-the-funny-pub-b4be1c47444a-640-DtTv7yyy.webp",
+        "http://127.0.0.1:4173/assets/venue-bedroom-beach-club-a284a084f252-640-CPPcjLYo.webp"
+      ]
+    },
+    {
+      "name": "plan/night/en/1440: no horizontal overflow",
+      "pass": true,
+      "actual": [
+        1425,
+        1440
+      ]
+    },
+    {
+      "name": "plan/night/en/1440: correct venue count and useful Maps actions",
+      "pass": true,
+      "actual": {
+        "count": 2,
+        "expected": 2,
+        "names": [
+          "The Funny Pub",
+          "Bedroom Beach Club"
+        ],
+        "maps": [
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach"
+          },
+          {
+            "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+            "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Plan rhythm tabs retain keyboard Arrow navigation",
+      "pass": true,
+      "actual": {
+        "active": "plan-rhythm-old-town",
+        "url": "http://127.0.0.1:4173/plan?rhythm=old-town"
+      }
+    },
+    {
+      "name": "Rapid Plan selections settle on latest rhythm",
+      "pass": true,
+      "actual": {
+        "url": "http://127.0.0.1:4173/plan?rhythm=night",
+        "count": 2
+      }
+    },
+    {
+      "name": "Reduced motion keeps latest venue content visible without item animation",
+      "pass": true,
+      "actual": {
+        "matches": true,
+        "animations": [
+          "none",
+          "none"
+        ],
+        "opacity": [
+          "1",
+          "1"
+        ]
+      }
+    }
+  ],
+  "screenshots": [
+    "docs/creative-pass/demo-media-discover-places-bg-390.jpg",
+    "docs/creative-pass/demo-media-plan-beach-bg-390.jpg",
+    "docs/creative-pass/demo-media-plan-night-bg-390.jpg",
+    "docs/creative-pass/demo-media-plan-old-town-bg-1440.jpg",
+    "docs/creative-pass/demo-media-plan-sunset-en-390.jpg",
+    "docs/creative-pass/demo-media-discover-night-en-1440.jpg",
+    "docs/creative-pass/demo-media-plan-beach-en-1440.jpg",
+    "docs/creative-pass/demo-media-plan-night-en-1440.jpg"
+  ],
+  "summary": {
+    "total": 179,
+    "passed": 179,
+    "failed": 0
+  }
+}

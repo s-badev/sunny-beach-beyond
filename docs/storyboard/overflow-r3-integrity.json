@@ -1,0 +1,76 @@
+{
+  "checkedDate": "2026-10-05",
+  "method": "Compare complete pre/post live geometry measurements; no screenshot-width inference",
+  "checks": [
+    {
+      "name": "bg/desktop/390: map rect, SVG viewBox, paths and label rectangles unchanged",
+      "pass": true
+    },
+    {
+      "name": "bg/desktop/390: all four destination names stay inside the CSS viewport",
+      "pass": true
+    },
+    {
+      "name": "en/desktop/390: map rect, SVG viewBox, paths and label rectangles unchanged",
+      "pass": true
+    },
+    {
+      "name": "en/desktop/390: all four destination names stay inside the CSS viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/mobile/390: map rect, SVG viewBox, paths and label rectangles unchanged",
+      "pass": true
+    },
+    {
+      "name": "bg/mobile/390: all four destination names stay inside the CSS viewport",
+      "pass": true
+    },
+    {
+      "name": "en/mobile/390: map rect, SVG viewBox, paths and label rectangles unchanged",
+      "pass": true
+    },
+    {
+      "name": "en/mobile/390: all four destination names stay inside the CSS viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/desktop/768: map rect, SVG viewBox, paths and label rectangles unchanged",
+      "pass": true
+    },
+    {
+      "name": "bg/desktop/768: all four destination names stay inside the CSS viewport",
+      "pass": true
+    },
+    {
+      "name": "en/desktop/768: map rect, SVG viewBox, paths and label rectangles unchanged",
+      "pass": true
+    },
+    {
+      "name": "en/desktop/768: all four destination names stay inside the CSS viewport",
+      "pass": true
+    },
+    {
+      "name": "all strict viewport/scroll samples pass",
+      "pass": true
+    },
+    {
+      "name": "horizontal scroll attempt cannot move the page",
+      "pass": true
+    },
+    {
+      "name": "all measured keyboard focus outlines remain visible",
+      "pass": true
+    },
+    {
+      "name": "clipped overview contains no interactive controls",
+      "pass": true
+    },
+    {
+      "name": "type-only Nessebar fallback retained",
+      "pass": true
+    }
+  ],
+  "pass": 17,
+  "fail": 0
+}

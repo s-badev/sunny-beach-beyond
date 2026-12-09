@@ -1,0 +1,1809 @@
+{
+  "date": "2026-10-07T18:40:42.897Z",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+  "assertions": 93,
+  "failures": [],
+  "cases": [
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "layout",
+      "initial": {
+        "viewport": 390,
+        "overflow": 0,
+        "nav": {
+          "x": 20,
+          "y": 393.484375,
+          "width": 350,
+          "height": 148.375,
+          "right": 370,
+          "bottom": 541.859375
+        },
+        "heading": {
+          "x": 20,
+          "y": 341.484375,
+          "width": 350,
+          "height": 44,
+          "right": 370,
+          "bottom": 385.484375
+        },
+        "plan": {
+          "x": 203.828125,
+          "y": 341.484375,
+          "width": 166.171875,
+          "height": 44,
+          "right": 370,
+          "bottom": 385.484375
+        },
+        "planText": "Виж примерните дни",
+        "standalone": {
+          "text": "4 резултата",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Райони 4 резултата",
+            "name": "Райони",
+            "count": "4 резултата",
+            "rect": {
+              "x": 21,
+              "y": 394.484375,
+              "width": 174,
+              "height": 72.6875,
+              "right": 195,
+              "bottom": 467.171875
+            },
+            "nameBox": {
+              "x": 37,
+              "y": 408.484375,
+              "width": 97.859375,
+              "height": 25.1875,
+              "right": 134.859375,
+              "bottom": 433.671875
+            },
+            "countBox": {
+              "x": 37,
+              "y": 436.671875,
+              "width": 74.515625,
+              "height": 17.5,
+              "right": 111.515625,
+              "bottom": 454.171875
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Плажове 6 резултата",
+            "name": "Плажове",
+            "count": "6 резултата",
+            "rect": {
+              "x": 195,
+              "y": 394.484375,
+              "width": 174,
+              "height": 72.6875,
+              "right": 369,
+              "bottom": 467.171875
+            },
+            "nameBox": {
+              "x": 211,
+              "y": 408.484375,
+              "width": 116.90625,
+              "height": 25.1875,
+              "right": 327.90625,
+              "bottom": 433.671875
+            },
+            "countBox": {
+              "x": 211,
+              "y": 436.671875,
+              "width": 74.515625,
+              "height": 17.5,
+              "right": 285.515625,
+              "bottom": 454.171875
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Места 7 резултата",
+            "name": "Места",
+            "count": "7 резултата",
+            "rect": {
+              "x": 21,
+              "y": 467.171875,
+              "width": 174,
+              "height": 73.6875,
+              "right": 195,
+              "bottom": 540.859375
+            },
+            "nameBox": {
+              "x": 37,
+              "y": 482.171875,
+              "width": 78.4375,
+              "height": 25.1875,
+              "right": 115.4375,
+              "bottom": 507.359375
+            },
+            "countBox": {
+              "x": 37,
+              "y": 510.359375,
+              "width": 74.515625,
+              "height": 17.5,
+              "right": 111.515625,
+              "bottom": 527.859375
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Вечер 4 резултата",
+            "name": "Вечер",
+            "count": "4 резултата",
+            "rect": {
+              "x": 195,
+              "y": 467.171875,
+              "width": 174,
+              "height": 73.6875,
+              "right": 369,
+              "bottom": 540.859375
+            },
+            "nameBox": {
+              "x": 211,
+              "y": 482.171875,
+              "width": 77.40625,
+              "height": 25.1875,
+              "right": 288.40625,
+              "bottom": 507.359375
+            },
+            "countBox": {
+              "x": 211,
+              "y": 510.359375,
+              "width": 74.515625,
+              "height": 17.5,
+              "right": 285.515625,
+              "bottom": 527.859375
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "174px 174px"
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "bg",
+      "width": 768,
+      "kind": "layout",
+      "initial": {
+        "viewport": 768,
+        "overflow": 0,
+        "nav": {
+          "x": 30.71875,
+          "y": 559,
+          "width": 691.546875,
+          "height": 90.0625,
+          "right": 722.265625,
+          "bottom": 649.0625
+        },
+        "heading": {
+          "x": 30.71875,
+          "y": 507,
+          "width": 691.546875,
+          "height": 44,
+          "right": 722.265625,
+          "bottom": 551
+        },
+        "plan": {
+          "x": 548.421875,
+          "y": 507,
+          "width": 173.84375,
+          "height": 44,
+          "right": 722.265625,
+          "bottom": 551
+        },
+        "planText": "Виж примерните дни",
+        "standalone": {
+          "text": "4 резултата",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Райони 4 резултата",
+            "name": "Райони",
+            "count": "4 резултата",
+            "rect": {
+              "x": 31.71875,
+              "y": 560,
+              "width": 172.375,
+              "height": 88.0625,
+              "right": 204.09375,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 55.71875,
+              "y": 580,
+              "width": 80.25,
+              "height": 28.5625,
+              "right": 135.96875,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 55.71875,
+              "y": 611.5625,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 136.0625,
+              "bottom": 629.0625
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Плажове 6 резултата",
+            "name": "Плажове",
+            "count": "6 резултата",
+            "rect": {
+              "x": 204.09375,
+              "y": 560,
+              "width": 172.390625,
+              "height": 88.0625,
+              "right": 376.484375,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 228.09375,
+              "y": 580,
+              "width": 100.015625,
+              "height": 28.5625,
+              "right": 328.109375,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 228.09375,
+              "y": 611.5625,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 308.4375,
+              "bottom": 629.0625
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Места 7 резултата",
+            "name": "Места",
+            "count": "7 резултата",
+            "rect": {
+              "x": 376.484375,
+              "y": 560,
+              "width": 172.390625,
+              "height": 88.0625,
+              "right": 548.875,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 400.484375,
+              "y": 580,
+              "width": 78.078125,
+              "height": 28.5625,
+              "right": 478.5625,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 400.484375,
+              "y": 611.5625,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 480.828125,
+              "bottom": 629.0625
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Вечер 4 резултата",
+            "name": "Вечер",
+            "count": "4 резултата",
+            "rect": {
+              "x": 548.875,
+              "y": 560,
+              "width": 172.390625,
+              "height": 88.0625,
+              "right": 721.265625,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 572.875,
+              "y": 580,
+              "width": 64.5,
+              "height": 28.5625,
+              "right": 637.375,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 572.875,
+              "y": 611.5625,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 653.21875,
+              "bottom": 629.0625
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "172.375px 172.391px 172.391px 172.391px"
+      }
+    },
+    {
+      "language": "bg",
+      "width": 768,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "layout",
+      "initial": {
+        "viewport": 1440,
+        "overflow": 0,
+        "nav": {
+          "x": 72.5,
+          "y": 565,
+          "width": 1280,
+          "height": 93,
+          "right": 1352.5,
+          "bottom": 658
+        },
+        "heading": {
+          "x": 72.5,
+          "y": 513,
+          "width": 1280,
+          "height": 44,
+          "right": 1352.5,
+          "bottom": 557
+        },
+        "plan": {
+          "x": 1178.65625,
+          "y": 513,
+          "width": 173.84375,
+          "height": 44,
+          "right": 1352.5,
+          "bottom": 557
+        },
+        "planText": "Виж примерните дни",
+        "standalone": {
+          "text": "4 резултата",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Райони 4 резултата",
+            "name": "Райони",
+            "count": "4 резултата",
+            "rect": {
+              "x": 73.5,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 393,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 97.5,
+              "y": 586,
+              "width": 88.5,
+              "height": 31.5,
+              "right": 186,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 97.5,
+              "y": 620.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 177.84375,
+              "bottom": 638
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Плажове 6 резултата",
+            "name": "Плажове",
+            "count": "6 резултата",
+            "rect": {
+              "x": 393,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 712.5,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 417,
+              "y": 586,
+              "width": 110.3125,
+              "height": 31.5,
+              "right": 527.3125,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 417,
+              "y": 620.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 497.34375,
+              "bottom": 638
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Места 7 резултата",
+            "name": "Места",
+            "count": "7 резултата",
+            "rect": {
+              "x": 712.5,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 1032,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 736.5,
+              "y": 586,
+              "width": 86.109375,
+              "height": 31.5,
+              "right": 822.609375,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 736.5,
+              "y": 620.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 816.84375,
+              "bottom": 638
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Вечер 4 резултата",
+            "name": "Вечер",
+            "count": "4 резултата",
+            "rect": {
+              "x": 1032,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 1351.5,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 1056,
+              "y": 586,
+              "width": 71.140625,
+              "height": 31.5,
+              "right": 1127.140625,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 1056,
+              "y": 620.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 1136.34375,
+              "bottom": 638
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "319.5px 319.5px 319.5px 319.5px"
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1920,
+      "kind": "layout",
+      "initial": {
+        "viewport": 1920,
+        "overflow": 0,
+        "nav": {
+          "x": 312.5,
+          "y": 443,
+          "width": 1280,
+          "height": 93,
+          "right": 1592.5,
+          "bottom": 536
+        },
+        "heading": {
+          "x": 312.5,
+          "y": 391,
+          "width": 1280,
+          "height": 44,
+          "right": 1592.5,
+          "bottom": 435
+        },
+        "plan": {
+          "x": 1418.65625,
+          "y": 391,
+          "width": 173.84375,
+          "height": 44,
+          "right": 1592.5,
+          "bottom": 435
+        },
+        "planText": "Виж примерните дни",
+        "standalone": {
+          "text": "4 резултата",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Райони 4 резултата",
+            "name": "Райони",
+            "count": "4 резултата",
+            "rect": {
+              "x": 313.5,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 633,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 337.5,
+              "y": 464,
+              "width": 88.5,
+              "height": 31.5,
+              "right": 426,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 337.5,
+              "y": 498.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 417.84375,
+              "bottom": 516
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Плажове 6 резултата",
+            "name": "Плажове",
+            "count": "6 резултата",
+            "rect": {
+              "x": 633,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 952.5,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 657,
+              "y": 464,
+              "width": 110.3125,
+              "height": 31.5,
+              "right": 767.3125,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 657,
+              "y": 498.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 737.34375,
+              "bottom": 516
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Места 7 резултата",
+            "name": "Места",
+            "count": "7 резултата",
+            "rect": {
+              "x": 952.5,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 1272,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 976.5,
+              "y": 464,
+              "width": 86.109375,
+              "height": 31.5,
+              "right": 1062.609375,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 976.5,
+              "y": 498.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 1056.84375,
+              "bottom": 516
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Вечер 4 резултата",
+            "name": "Вечер",
+            "count": "4 резултата",
+            "rect": {
+              "x": 1272,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 1591.5,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 1296,
+              "y": 464,
+              "width": 71.140625,
+              "height": 31.5,
+              "right": 1367.140625,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 1296,
+              "y": 498.5,
+              "width": 80.34375,
+              "height": 17.5,
+              "right": 1376.34375,
+              "bottom": 516
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "319.5px 319.5px 319.5px 319.5px"
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1920,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "layout",
+      "initial": {
+        "viewport": 390,
+        "overflow": 0,
+        "nav": {
+          "x": 20,
+          "y": 157.484375,
+          "width": 350,
+          "height": 148.375,
+          "right": 370,
+          "bottom": 305.859375
+        },
+        "heading": {
+          "x": 20,
+          "y": 105.484375,
+          "width": 350,
+          "height": 44,
+          "right": 370,
+          "bottom": 149.484375
+        },
+        "plan": {
+          "x": 222.546875,
+          "y": 105.484375,
+          "width": 147.453125,
+          "height": 44,
+          "right": 370,
+          "bottom": 149.484375
+        },
+        "planText": "See example days",
+        "standalone": {
+          "text": "4 results",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Areas 4 results",
+            "name": "Areas",
+            "count": "4 results",
+            "rect": {
+              "x": 21,
+              "y": 158.484375,
+              "width": 174,
+              "height": 72.6875,
+              "right": 195,
+              "bottom": 231.171875
+            },
+            "nameBox": {
+              "x": 37,
+              "y": 172.484375,
+              "width": 53.796875,
+              "height": 25.1875,
+              "right": 90.796875,
+              "bottom": 197.671875
+            },
+            "countBox": {
+              "x": 37,
+              "y": 200.671875,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 94.140625,
+              "bottom": 218.171875
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Beaches 6 results",
+            "name": "Beaches",
+            "count": "6 results",
+            "rect": {
+              "x": 195,
+              "y": 158.484375,
+              "width": 174,
+              "height": 72.6875,
+              "right": 369,
+              "bottom": 231.171875
+            },
+            "nameBox": {
+              "x": 211,
+              "y": 172.484375,
+              "width": 74.140625,
+              "height": 25.1875,
+              "right": 285.140625,
+              "bottom": 197.671875
+            },
+            "countBox": {
+              "x": 211,
+              "y": 200.671875,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 268.140625,
+              "bottom": 218.171875
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Places 7 results",
+            "name": "Places",
+            "count": "7 results",
+            "rect": {
+              "x": 21,
+              "y": 231.171875,
+              "width": 174,
+              "height": 73.6875,
+              "right": 195,
+              "bottom": 304.859375
+            },
+            "nameBox": {
+              "x": 37,
+              "y": 246.171875,
+              "width": 57.578125,
+              "height": 25.1875,
+              "right": 94.578125,
+              "bottom": 271.359375
+            },
+            "countBox": {
+              "x": 37,
+              "y": 274.359375,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 94.140625,
+              "bottom": 291.859375
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Evening 4 results",
+            "name": "Evening",
+            "count": "4 results",
+            "rect": {
+              "x": 195,
+              "y": 231.171875,
+              "width": 174,
+              "height": 73.6875,
+              "right": 369,
+              "bottom": 304.859375
+            },
+            "nameBox": {
+              "x": 211,
+              "y": 246.171875,
+              "width": 75.84375,
+              "height": 25.1875,
+              "right": 286.84375,
+              "bottom": 271.359375
+            },
+            "countBox": {
+              "x": 211,
+              "y": 274.359375,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 268.140625,
+              "bottom": 291.859375
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 24,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "174px 174px"
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "kind": "layout",
+      "initial": {
+        "viewport": 768,
+        "overflow": 0,
+        "nav": {
+          "x": 30.71875,
+          "y": 559,
+          "width": 691.546875,
+          "height": 90.0625,
+          "right": 722.265625,
+          "bottom": 649.0625
+        },
+        "heading": {
+          "x": 30.71875,
+          "y": 507,
+          "width": 691.546875,
+          "height": 44,
+          "right": 722.265625,
+          "bottom": 551
+        },
+        "plan": {
+          "x": 574.8125,
+          "y": 507,
+          "width": 147.453125,
+          "height": 44,
+          "right": 722.265625,
+          "bottom": 551
+        },
+        "planText": "See example days",
+        "standalone": {
+          "text": "4 results",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Areas 4 results",
+            "name": "Areas",
+            "count": "4 results",
+            "rect": {
+              "x": 31.71875,
+              "y": 560,
+              "width": 172.375,
+              "height": 88.0625,
+              "right": 204.09375,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 55.71875,
+              "y": 580,
+              "width": 60.953125,
+              "height": 28.5625,
+              "right": 116.671875,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 55.71875,
+              "y": 611.5625,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 112.859375,
+              "bottom": 629.0625
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Beaches 6 results",
+            "name": "Beaches",
+            "count": "6 results",
+            "rect": {
+              "x": 204.09375,
+              "y": 560,
+              "width": 172.390625,
+              "height": 88.0625,
+              "right": 376.484375,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 228.09375,
+              "y": 580,
+              "width": 84.03125,
+              "height": 28.5625,
+              "right": 312.125,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 228.09375,
+              "y": 611.5625,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 285.234375,
+              "bottom": 629.0625
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Places 7 results",
+            "name": "Places",
+            "count": "7 results",
+            "rect": {
+              "x": 376.484375,
+              "y": 560,
+              "width": 172.390625,
+              "height": 88.0625,
+              "right": 548.875,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 400.484375,
+              "y": 580,
+              "width": 65.265625,
+              "height": 28.5625,
+              "right": 465.75,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 400.484375,
+              "y": 611.5625,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 457.625,
+              "bottom": 629.0625
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Evening 4 results",
+            "name": "Evening",
+            "count": "4 results",
+            "rect": {
+              "x": 548.875,
+              "y": 560,
+              "width": 172.390625,
+              "height": 88.0625,
+              "right": 721.265625,
+              "bottom": 648.0625
+            },
+            "nameBox": {
+              "x": 572.875,
+              "y": 580,
+              "width": 85.953125,
+              "height": 28.5625,
+              "right": 658.828125,
+              "bottom": 608.5625
+            },
+            "countBox": {
+              "x": 572.875,
+              "y": 611.5625,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 630.015625,
+              "bottom": 629.0625
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 27.2,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "172.375px 172.391px 172.391px 172.391px"
+      }
+    },
+    {
+      "language": "en",
+      "width": 768,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "layout",
+      "initial": {
+        "viewport": 1440,
+        "overflow": 0,
+        "nav": {
+          "x": 72.5,
+          "y": 565,
+          "width": 1280,
+          "height": 93,
+          "right": 1352.5,
+          "bottom": 658
+        },
+        "heading": {
+          "x": 72.5,
+          "y": 513,
+          "width": 1280,
+          "height": 44,
+          "right": 1352.5,
+          "bottom": 557
+        },
+        "plan": {
+          "x": 1205.046875,
+          "y": 513,
+          "width": 147.453125,
+          "height": 44,
+          "right": 1352.5,
+          "bottom": 557
+        },
+        "planText": "See example days",
+        "standalone": {
+          "text": "4 results",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Areas 4 results",
+            "name": "Areas",
+            "count": "4 results",
+            "rect": {
+              "x": 73.5,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 393,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 97.5,
+              "y": 586,
+              "width": 67.234375,
+              "height": 31.5,
+              "right": 164.734375,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 97.5,
+              "y": 620.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 154.640625,
+              "bottom": 638
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Beaches 6 results",
+            "name": "Beaches",
+            "count": "6 results",
+            "rect": {
+              "x": 393,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 712.5,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 417,
+              "y": 586,
+              "width": 92.671875,
+              "height": 31.5,
+              "right": 509.671875,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 417,
+              "y": 620.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 474.140625,
+              "bottom": 638
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Places 7 results",
+            "name": "Places",
+            "count": "7 results",
+            "rect": {
+              "x": 712.5,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 1032,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 736.5,
+              "y": 586,
+              "width": 71.984375,
+              "height": 31.5,
+              "right": 808.484375,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 736.5,
+              "y": 620.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 793.640625,
+              "bottom": 638
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Evening 4 results",
+            "name": "Evening",
+            "count": "4 results",
+            "rect": {
+              "x": 1032,
+              "y": 566,
+              "width": 319.5,
+              "height": 91,
+              "right": 1351.5,
+              "bottom": 657
+            },
+            "nameBox": {
+              "x": 1056,
+              "y": 586,
+              "width": 94.8125,
+              "height": 31.5,
+              "right": 1150.8125,
+              "bottom": 617.5
+            },
+            "countBox": {
+              "x": 1056,
+              "y": 620.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 1113.140625,
+              "bottom": 638
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "319.5px 319.5px 319.5px 319.5px"
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "kind": "layout",
+      "initial": {
+        "viewport": 1920,
+        "overflow": 0,
+        "nav": {
+          "x": 312.5,
+          "y": 443,
+          "width": 1280,
+          "height": 93,
+          "right": 1592.5,
+          "bottom": 536
+        },
+        "heading": {
+          "x": 312.5,
+          "y": 391,
+          "width": 1280,
+          "height": 44,
+          "right": 1592.5,
+          "bottom": 435
+        },
+        "plan": {
+          "x": 1445.046875,
+          "y": 391,
+          "width": 147.453125,
+          "height": 44,
+          "right": 1592.5,
+          "bottom": 435
+        },
+        "planText": "See example days",
+        "standalone": {
+          "text": "4 results",
+          "hidden": true,
+          "role": "status"
+        },
+        "links": [
+          {
+            "view": "areas",
+            "current": "page",
+            "text": "Areas 4 results",
+            "name": "Areas",
+            "count": "4 results",
+            "rect": {
+              "x": 313.5,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 633,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 337.5,
+              "y": 464,
+              "width": 67.234375,
+              "height": 31.5,
+              "right": 404.734375,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 337.5,
+              "y": 498.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 394.640625,
+              "bottom": 516
+            },
+            "background": "rgb(250, 247, 239)",
+            "nameColor": "rgb(8, 42, 60)",
+            "countColor": "rgb(18, 63, 84)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 10.519156909879722,
+            "before": "0",
+            "after": {
+              "height": "3px",
+              "content": "\"\""
+            }
+          },
+          {
+            "view": "beaches",
+            "current": null,
+            "text": "Beaches 6 results",
+            "name": "Beaches",
+            "count": "6 results",
+            "rect": {
+              "x": 633,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 952.5,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 657,
+              "y": 464,
+              "width": 92.671875,
+              "height": 31.5,
+              "right": 749.671875,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 657,
+              "y": 498.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 714.140625,
+              "bottom": 516
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "0",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "places",
+            "current": null,
+            "text": "Places 7 results",
+            "name": "Places",
+            "count": "7 results",
+            "rect": {
+              "x": 952.5,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 1272,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 976.5,
+              "y": 464,
+              "width": 71.984375,
+              "height": 31.5,
+              "right": 1048.484375,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 976.5,
+              "y": 498.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 1033.640625,
+              "bottom": 516
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          },
+          {
+            "view": "night",
+            "current": null,
+            "text": "Evening 4 results",
+            "name": "Evening",
+            "count": "4 results",
+            "rect": {
+              "x": 1272,
+              "y": 444,
+              "width": 319.5,
+              "height": 91,
+              "right": 1591.5,
+              "bottom": 535
+            },
+            "nameBox": {
+              "x": 1296,
+              "y": 464,
+              "width": 94.8125,
+              "height": 31.5,
+              "right": 1390.8125,
+              "bottom": 495.5
+            },
+            "countBox": {
+              "x": 1296,
+              "y": 498.5,
+              "width": 57.140625,
+              "height": 17.5,
+              "right": 1353.140625,
+              "bottom": 516
+            },
+            "background": "rgb(8, 42, 60)",
+            "nameColor": "rgb(250, 247, 239)",
+            "countColor": "rgb(241, 233, 217)",
+            "nameSize": 30,
+            "countSize": 14,
+            "nameContrast": 13.943751428400724,
+            "countContrast": 12.367196969868024,
+            "before": "1",
+            "after": {
+              "height": "auto",
+              "content": "none"
+            }
+          }
+        ],
+        "grid": "319.5px 319.5px 319.5px 319.5px"
+      }
+    },
+    {
+      "language": "en",
+      "width": 1920,
+      "kind": "pointer totals",
+      "observedCounts": {
+        "areas": 4,
+        "beaches": 6,
+        "places": 7,
+        "night": 4
+      }
+    }
+  ],
+  "console": []
+}

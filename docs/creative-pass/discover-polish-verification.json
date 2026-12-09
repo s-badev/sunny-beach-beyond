@@ -1,0 +1,472 @@
+{
+  "checkedAt": "2026-10-04T08:46:14.687Z",
+  "settings": {
+    "preview": "http://127.0.0.1:4173",
+    "widths": [
+      390,
+      1440
+    ],
+    "height": 900,
+    "dpr": 1,
+    "throttling": "none"
+  },
+  "checks": [
+    {
+      "name": "bg/390 initial counts and no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/390 areas immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/390 areas bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/390 areas entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/390 places immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/390 places bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/390 places entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/390 night immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/390 night bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Evening navy surface",
+      "pass": true
+    },
+    {
+      "name": "bg/390 night entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/390 beaches immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/390 beaches bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/390 beaches entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/390 visible focus and touch target",
+      "pass": true
+    },
+    {
+      "name": "bg/390 filter replace and no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/390 filtered URL survives refresh",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Back reaches previous view",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Forward restores filtered view",
+      "pass": true
+    },
+    {
+      "name": "bg/390 rapid selections settle on latest",
+      "pass": true
+    },
+    {
+      "name": "bg/390 zero-result search",
+      "pass": true
+    },
+    {
+      "name": "bg/390 area detail opening and URL",
+      "pass": true
+    },
+    {
+      "name": "bg/390 Escape restores URL, focus and scroll",
+      "pass": true
+    },
+    {
+      "name": "bg/390 opening during card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/390 compact non-area detail unchanged",
+      "pass": true
+    },
+    {
+      "name": "bg/390 keyboard activation keeps category focus",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reduced motion has complete results",
+      "pass": true
+    },
+    {
+      "name": "bg/390 live motion reset does not replay",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 initial counts and no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 areas immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 areas bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 areas entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 places immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 places bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 places entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 night immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 night bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Evening navy surface",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 night entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 beaches immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 beaches bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 beaches entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 visible focus and touch target",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 filter replace and no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 filtered URL survives refresh",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Back reaches previous view",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Forward restores filtered view",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 rapid selections settle on latest",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 zero-result search",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 area detail opening and URL",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 Escape restores URL, focus and scroll",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 opening during card entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 compact non-area detail unchanged",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 keyboard activation keeps category focus",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reduced motion has complete results",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 live motion reset does not replay",
+      "pass": true
+    },
+    {
+      "name": "en/390 initial counts and no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/390 areas immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/390 areas bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/390 areas entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/390 places immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/390 places bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/390 places entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/390 night immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/390 night bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/390 Evening navy surface",
+      "pass": true
+    },
+    {
+      "name": "en/390 night entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/390 beaches immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/390 beaches bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/390 beaches entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/390 visible focus and touch target",
+      "pass": true
+    },
+    {
+      "name": "en/390 filter replace and no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/390 filtered URL survives refresh",
+      "pass": true
+    },
+    {
+      "name": "en/390 Back reaches previous view",
+      "pass": true
+    },
+    {
+      "name": "en/390 Forward restores filtered view",
+      "pass": true
+    },
+    {
+      "name": "en/390 rapid selections settle on latest",
+      "pass": true
+    },
+    {
+      "name": "en/390 zero-result search",
+      "pass": true
+    },
+    {
+      "name": "en/390 area detail opening and URL",
+      "pass": true
+    },
+    {
+      "name": "en/390 Escape restores URL, focus and scroll",
+      "pass": true
+    },
+    {
+      "name": "en/390 opening during card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/390 compact non-area detail unchanged",
+      "pass": true
+    },
+    {
+      "name": "en/390 keyboard activation keeps category focus",
+      "pass": true
+    },
+    {
+      "name": "en/390 reduced motion has complete results",
+      "pass": true
+    },
+    {
+      "name": "en/390 live motion reset does not replay",
+      "pass": true
+    },
+    {
+      "name": "en/1440 initial counts and no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1440 areas immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/1440 areas bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440 areas entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/1440 places immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/1440 places bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440 places entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/1440 night immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/1440 night bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Evening navy surface",
+      "pass": true
+    },
+    {
+      "name": "en/1440 night entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/1440 beaches immediate URL/count/current state",
+      "pass": true
+    },
+    {
+      "name": "en/1440 beaches bounded visible card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440 beaches entrance and selected color settle",
+      "pass": true
+    },
+    {
+      "name": "en/1440 visible focus and touch target",
+      "pass": true
+    },
+    {
+      "name": "en/1440 filter replace and no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1440 filtered URL survives refresh",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Back reaches previous view",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Forward restores filtered view",
+      "pass": true
+    },
+    {
+      "name": "en/1440 rapid selections settle on latest",
+      "pass": true
+    },
+    {
+      "name": "en/1440 zero-result search",
+      "pass": true
+    },
+    {
+      "name": "en/1440 area detail opening and URL",
+      "pass": true
+    },
+    {
+      "name": "en/1440 Escape restores URL, focus and scroll",
+      "pass": true
+    },
+    {
+      "name": "en/1440 opening during card entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440 compact non-area detail unchanged",
+      "pass": true
+    },
+    {
+      "name": "en/1440 keyboard activation keeps category focus",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reduced motion has complete results",
+      "pass": true
+    },
+    {
+      "name": "en/1440 live motion reset does not replay",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "docs/creative-pass/discover-polish-evening-390.jpg",
+    "docs/creative-pass/discover-polish-evening-1440.jpg",
+    "docs/creative-pass/discover-polish-area-opening-en-1440.jpg",
+    "docs/creative-pass/discover-polish-area-settled-en-1440.jpg"
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "passed": 112,
+  "failed": 0
+}

@@ -1,0 +1,1283 @@
+{
+  "date": "2026-10-06",
+  "browser": "Chrome headless production Vite preview",
+  "url": "http://127.0.0.1:4173",
+  "deviceScaleFactor": 2,
+  "throttling": "none",
+  "cases": [
+    {
+      "lang": "bg",
+      "width": 360,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 360,
+        "height": 450.453125,
+        "bottom": 519.453125
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 360,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 20,
+        "y": 263.70703125,
+        "width": 320,
+        "height": 44.453125,
+        "bottom": 308.16015625
+      },
+      "lead": {
+        "x": 20,
+        "y": 311.453125,
+        "width": 320,
+        "height": 48,
+        "bottom": 359.453125
+      },
+      "search": {
+        "x": 20,
+        "y": 375.453125,
+        "width": 320,
+        "height": 52,
+        "bottom": 427.453125
+      },
+      "views": {
+        "x": 20,
+        "y": 595.453125,
+        "width": 320,
+        "height": 136,
+        "bottom": 731.453125
+      },
+      "results": {
+        "x": 20,
+        "y": 781.453125,
+        "width": 320,
+        "height": 1629.859375,
+        "bottom": 2411.3125
+      },
+      "src": "hero-desktop-960-ClT_T2M6.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 46.8,
+        "lead": 15,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 20,
+          "y": 223,
+          "width": 320,
+          "height": 18,
+          "bottom": 241
+        },
+        "heading": {
+          "x": 20,
+          "y": 263.70703125,
+          "width": 320,
+          "height": 44.453125,
+          "bottom": 308.16015625
+        },
+        "lead": {
+          "x": 20,
+          "y": 311.453125,
+          "width": 320,
+          "height": 48,
+          "bottom": 359.453125
+        },
+        "example": {
+          "x": 20,
+          "y": 439.453125,
+          "width": 320,
+          "height": 44,
+          "bottom": 483.453125
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 225.484375,
+          "height": 44
+        },
+        {
+          "name": "Търси",
+          "width": 66.515625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 156,
+          "height": 64
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 156,
+          "height": 64
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 156,
+          "height": 64
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 156,
+          "height": 64
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 454.15625,
+        "bottom": 523.15625
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 20,
+        "y": 255.07655334472656,
+        "width": 350,
+        "height": 48.15623474121094,
+        "bottom": 303.2327880859375
+      },
+      "lead": {
+        "x": 20,
+        "y": 315.15625,
+        "width": 350,
+        "height": 48,
+        "bottom": 363.15625
+      },
+      "search": {
+        "x": 20,
+        "y": 379.15625,
+        "width": 350,
+        "height": 52,
+        "bottom": 431.15625
+      },
+      "views": {
+        "x": 20,
+        "y": 599.15625,
+        "width": 350,
+        "height": 136,
+        "bottom": 735.15625
+      },
+      "results": {
+        "x": 20,
+        "y": 785.15625,
+        "width": 350,
+        "height": 1697.28125,
+        "bottom": 2482.4375
+      },
+      "src": "hero-desktop-960-ClT_T2M6.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 50.7,
+        "lead": 15,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 20,
+          "y": 223,
+          "width": 350,
+          "height": 18,
+          "bottom": 241
+        },
+        "heading": {
+          "x": 20,
+          "y": 255.07655334472656,
+          "width": 350,
+          "height": 48.15623474121094,
+          "bottom": 303.2327880859375
+        },
+        "lead": {
+          "x": 20,
+          "y": 315.15625,
+          "width": 350,
+          "height": 48,
+          "bottom": 363.15625
+        },
+        "example": {
+          "x": 20,
+          "y": 443.15625,
+          "width": 350,
+          "height": 44,
+          "bottom": 487.15625
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 255.484375,
+          "height": 44
+        },
+        {
+          "name": "Търси",
+          "width": 66.515625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 171,
+          "height": 64
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 171,
+          "height": 64
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 171,
+          "height": 64
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 171,
+          "height": 64
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 768,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 472.296875,
+        "bottom": 541.296875
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 30.71875,
+        "y": 255.14208984375,
+        "width": 691.546875,
+        "height": 47.109375,
+        "bottom": 302.25146484375
+      },
+      "lead": {
+        "x": 30.71875,
+        "y": 320.109375,
+        "width": 524.875,
+        "height": 51.1875,
+        "bottom": 371.296875
+      },
+      "search": {
+        "x": 30.71875,
+        "y": 393.296875,
+        "width": 620,
+        "height": 56,
+        "bottom": 449.296875
+      },
+      "views": {
+        "x": 30.71875,
+        "y": 625.296875,
+        "width": 691.546875,
+        "height": 76,
+        "bottom": 701.296875
+      },
+      "results": {
+        "x": 30.71875,
+        "y": 757.296875,
+        "width": 691.546875,
+        "height": 2497.609375,
+        "bottom": 3254.90625
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 49.6,
+        "lead": 16,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 30.71875,
+          "y": 223,
+          "width": 691.546875,
+          "height": 18,
+          "bottom": 241
+        },
+        "heading": {
+          "x": 30.71875,
+          "y": 255.14208984375,
+          "width": 691.546875,
+          "height": 47.109375,
+          "bottom": 302.25146484375
+        },
+        "lead": {
+          "x": 30.71875,
+          "y": 320.109375,
+          "width": 524.875,
+          "height": 51.1875,
+          "bottom": 371.296875
+        },
+        "example": {
+          "x": 30.71875,
+          "y": 461.296875,
+          "width": 691.546875,
+          "height": 44,
+          "bottom": 505.296875
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 440.609375,
+          "height": 44
+        },
+        {
+          "name": "Търси",
+          "width": 109.390625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 165.375,
+          "height": 76
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 165.390625,
+          "height": 76
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 165.390625,
+          "height": 76
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 165.390625,
+          "height": 76
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 1425,
+        "height": 413.265625,
+        "bottom": 482.265625
+      },
+      "photo": {
+        "x": 825,
+        "y": 69,
+        "width": 600,
+        "height": 413.265625,
+        "bottom": 482.265625
+      },
+      "heading": {
+        "x": 72.5,
+        "y": 145.1062774658203,
+        "width": 712,
+        "height": 82.078125,
+        "bottom": 227.1844024658203
+      },
+      "lead": {
+        "x": 72.5,
+        "y": 245.078125,
+        "width": 524.875,
+        "height": 51.1875,
+        "bottom": 296.265625
+      },
+      "search": {
+        "x": 72.5,
+        "y": 318.265625,
+        "width": 620,
+        "height": 56,
+        "bottom": 374.265625
+      },
+      "views": {
+        "x": 72.5,
+        "y": 570.265625,
+        "width": 1280,
+        "height": 84,
+        "bottom": 654.265625
+      },
+      "results": {
+        "x": 72.5,
+        "y": 714.265625,
+        "width": 1280,
+        "height": 1874.640625,
+        "bottom": 2588.90625
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Крайбрежен изглед от високо с извит плаж, сгради и море",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 86.4,
+        "lead": 16,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 72.5,
+          "y": 113,
+          "width": 712,
+          "height": 18,
+          "bottom": 131
+        },
+        "heading": {
+          "x": 72.5,
+          "y": 145.1062774658203,
+          "width": 712,
+          "height": 82.078125,
+          "bottom": 227.1844024658203
+        },
+        "lead": {
+          "x": 72.5,
+          "y": 245.078125,
+          "width": 524.875,
+          "height": 51.1875,
+          "bottom": 296.265625
+        },
+        "example": {
+          "x": 72.5,
+          "y": 386.265625,
+          "width": 712,
+          "height": 44,
+          "bottom": 430.265625
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 440.609375,
+          "height": 44
+        },
+        {
+          "name": "Търси",
+          "width": 109.390625,
+          "height": 44
+        },
+        {
+          "name": "тих плаж",
+          "width": 87.65625,
+          "height": 44
+        },
+        {
+          "name": "Старият Несебър",
+          "width": 141.71875,
+          "height": 44
+        },
+        {
+          "name": "вечер",
+          "width": 67.859375,
+          "height": 44
+        },
+        {
+          "name": "Райони4 резултата",
+          "width": 312.5,
+          "height": 84
+        },
+        {
+          "name": "Плажове6 резултата",
+          "width": 312.5,
+          "height": 84
+        },
+        {
+          "name": "Места7 резултата",
+          "width": 312.5,
+          "height": 84
+        },
+        {
+          "name": "Вечер4 резултата",
+          "width": 312.5,
+          "height": 84
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 360,
+        "height": 450.453125,
+        "bottom": 519.453125
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 360,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 20,
+        "y": 265.0666809082031,
+        "width": 320,
+        "height": 44.453125,
+        "bottom": 309.5198059082031
+      },
+      "lead": {
+        "x": 20,
+        "y": 311.453125,
+        "width": 320,
+        "height": 48,
+        "bottom": 359.453125
+      },
+      "search": {
+        "x": 20,
+        "y": 375.453125,
+        "width": 320,
+        "height": 52,
+        "bottom": 427.453125
+      },
+      "views": {
+        "x": 20,
+        "y": 595.453125,
+        "width": 320,
+        "height": 136,
+        "bottom": 731.453125
+      },
+      "results": {
+        "x": 20,
+        "y": 781.453125,
+        "width": 320,
+        "height": 1653.859375,
+        "bottom": 2435.3125
+      },
+      "src": "hero-desktop-960-ClT_T2M6.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 46.8,
+        "lead": 15,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 20,
+          "y": 223,
+          "width": 320,
+          "height": 18,
+          "bottom": 241
+        },
+        "heading": {
+          "x": 20,
+          "y": 265.0666809082031,
+          "width": 320,
+          "height": 44.453125,
+          "bottom": 309.5198059082031
+        },
+        "lead": {
+          "x": 20,
+          "y": 311.453125,
+          "width": 320,
+          "height": 48,
+          "bottom": 359.453125
+        },
+        "example": {
+          "x": 20,
+          "y": 439.453125,
+          "width": 320,
+          "height": 44,
+          "bottom": 483.453125
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 220.859375,
+          "height": 44
+        },
+        {
+          "name": "Search",
+          "width": 71.140625,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 156,
+          "height": 64
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 156,
+          "height": 64
+        },
+        {
+          "name": "Places7 results",
+          "width": 156,
+          "height": 64
+        },
+        {
+          "name": "Night4 results",
+          "width": 156,
+          "height": 64
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 454.15625,
+        "bottom": 523.15625
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 390,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 20,
+        "y": 255.05239868164062,
+        "width": 350,
+        "height": 48.15625,
+        "bottom": 303.2086486816406
+      },
+      "lead": {
+        "x": 20,
+        "y": 315.15625,
+        "width": 350,
+        "height": 48,
+        "bottom": 363.15625
+      },
+      "search": {
+        "x": 20,
+        "y": 379.15625,
+        "width": 350,
+        "height": 52,
+        "bottom": 431.15625
+      },
+      "views": {
+        "x": 20,
+        "y": 599.15625,
+        "width": 350,
+        "height": 136,
+        "bottom": 735.15625
+      },
+      "results": {
+        "x": 20,
+        "y": 785.15625,
+        "width": 350,
+        "height": 1721.28125,
+        "bottom": 2506.4375
+      },
+      "src": "hero-desktop-960-ClT_T2M6.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 50.7,
+        "lead": 15,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 20,
+          "y": 223,
+          "width": 350,
+          "height": 18,
+          "bottom": 241
+        },
+        "heading": {
+          "x": 20,
+          "y": 255.05239868164062,
+          "width": 350,
+          "height": 48.15625,
+          "bottom": 303.2086486816406
+        },
+        "lead": {
+          "x": 20,
+          "y": 315.15625,
+          "width": 350,
+          "height": 48,
+          "bottom": 363.15625
+        },
+        "example": {
+          "x": 20,
+          "y": 443.15625,
+          "width": 350,
+          "height": 44,
+          "bottom": 487.15625
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 250.859375,
+          "height": 44
+        },
+        {
+          "name": "Search",
+          "width": 71.140625,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 171,
+          "height": 64
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 171,
+          "height": 64
+        },
+        {
+          "name": "Places7 results",
+          "width": 171,
+          "height": 64
+        },
+        {
+          "name": "Night4 results",
+          "width": 171,
+          "height": 64
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 446.703125,
+        "bottom": 515.703125
+      },
+      "photo": {
+        "x": 0,
+        "y": 69,
+        "width": 753,
+        "height": 200,
+        "bottom": 269
+      },
+      "heading": {
+        "x": 30.71875,
+        "y": 255.07656860351562,
+        "width": 691.546875,
+        "height": 47.109375,
+        "bottom": 302.1859436035156
+      },
+      "lead": {
+        "x": 30.71875,
+        "y": 320.109375,
+        "width": 524.875,
+        "height": 25.59375,
+        "bottom": 345.703125
+      },
+      "search": {
+        "x": 30.71875,
+        "y": 367.703125,
+        "width": 620,
+        "height": 56,
+        "bottom": 423.703125
+      },
+      "views": {
+        "x": 30.71875,
+        "y": 599.703125,
+        "width": 691.546875,
+        "height": 76,
+        "bottom": 675.703125
+      },
+      "results": {
+        "x": 30.71875,
+        "y": 731.703125,
+        "width": 691.546875,
+        "height": 2497.609375,
+        "bottom": 3229.3125
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 49.6,
+        "lead": 16,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 30.71875,
+          "y": 223,
+          "width": 691.546875,
+          "height": 18,
+          "bottom": 241
+        },
+        "heading": {
+          "x": 30.71875,
+          "y": 255.07656860351562,
+          "width": 691.546875,
+          "height": 47.109375,
+          "bottom": 302.1859436035156
+        },
+        "lead": {
+          "x": 30.71875,
+          "y": 320.109375,
+          "width": 524.875,
+          "height": 25.59375,
+          "bottom": 345.703125
+        },
+        "example": {
+          "x": 30.71875,
+          "y": 435.703125,
+          "width": 691.546875,
+          "height": 44,
+          "bottom": 479.703125
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 434.90625,
+          "height": 44
+        },
+        {
+          "name": "Search",
+          "width": 115.09375,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 165.375,
+          "height": 76
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 165.390625,
+          "height": 76
+        },
+        {
+          "name": "Places7 results",
+          "width": 165.390625,
+          "height": 76
+        },
+        {
+          "name": "Night4 results",
+          "width": 165.390625,
+          "height": 76
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "dpr": 2,
+      "intro": {
+        "x": 0,
+        "y": 69,
+        "width": 1425,
+        "height": 387.671875,
+        "bottom": 456.671875
+      },
+      "photo": {
+        "x": 825,
+        "y": 69,
+        "width": 600,
+        "height": 387.671875,
+        "bottom": 456.671875
+      },
+      "heading": {
+        "x": 72.5,
+        "y": 145.05223083496094,
+        "width": 712,
+        "height": 82.078125,
+        "bottom": 227.13035583496094
+      },
+      "lead": {
+        "x": 72.5,
+        "y": 245.078125,
+        "width": 524.875,
+        "height": 25.59375,
+        "bottom": 270.671875
+      },
+      "search": {
+        "x": 72.5,
+        "y": 292.671875,
+        "width": 620,
+        "height": 56,
+        "bottom": 348.671875
+      },
+      "views": {
+        "x": 72.5,
+        "y": 544.671875,
+        "width": 1280,
+        "height": 84,
+        "bottom": 628.671875
+      },
+      "results": {
+        "x": 72.5,
+        "y": 688.671875,
+        "width": 1280,
+        "height": 1874.640625,
+        "bottom": 2563.3125
+      },
+      "src": "hero-desktop-1672-Ga_X95RI.webp",
+      "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+      "sizes": "(min-width: 1024px) 520px, 100vw",
+      "alt": "Aerial coastal image with a curving beach, buildings, and sea",
+      "imageCount": 1,
+      "overflow": 0,
+      "colors": {
+        "eyebrow": "rgb(197, 161, 100)",
+        "heading": "rgb(250, 247, 239)",
+        "accent": "rgb(197, 161, 100)",
+        "lead": "rgb(241, 233, 217)",
+        "example": "rgb(250, 247, 239)"
+      },
+      "fonts": {
+        "eyebrow": 12,
+        "heading": 86.4,
+        "lead": 16,
+        "example": 13
+      },
+      "bounds": {
+        "eyebrow": {
+          "x": 72.5,
+          "y": 113,
+          "width": 712,
+          "height": 18,
+          "bottom": 131
+        },
+        "heading": {
+          "x": 72.5,
+          "y": 145.05223083496094,
+          "width": 712,
+          "height": 82.078125,
+          "bottom": 227.13035583496094
+        },
+        "lead": {
+          "x": 72.5,
+          "y": 245.078125,
+          "width": 524.875,
+          "height": 25.59375,
+          "bottom": 270.671875
+        },
+        "example": {
+          "x": 72.5,
+          "y": 360.671875,
+          "width": 712,
+          "height": 44,
+          "bottom": 404.671875
+        }
+      },
+      "targets": [
+        {
+          "name": "search input",
+          "width": 434.90625,
+          "height": 44
+        },
+        {
+          "name": "Search",
+          "width": 115.09375,
+          "height": 44
+        },
+        {
+          "name": "quiet beach",
+          "width": 102.375,
+          "height": 44
+        },
+        {
+          "name": "Old Nessebar",
+          "width": 113.671875,
+          "height": 44
+        },
+        {
+          "name": "evening",
+          "width": 78.453125,
+          "height": 44
+        },
+        {
+          "name": "Areas4 results",
+          "width": 312.5,
+          "height": 84
+        },
+        {
+          "name": "Beaches6 results",
+          "width": 312.5,
+          "height": 84
+        },
+        {
+          "name": "Places7 results",
+          "width": 312.5,
+          "height": 84
+        },
+        {
+          "name": "Night4 results",
+          "width": 312.5,
+          "height": 84
+        }
+      ],
+      "contrast": {
+        "eyebrow": 6.15,
+        "heading": 13.94,
+        "headingAccent": 6.15,
+        "lead": 12.37,
+        "examples": 13.94
+      }
+    }
+  ],
+  "interactions": {
+    "direct": true,
+    "switched": true,
+    "searched": true,
+    "focus": {
+      "visible": true,
+      "width": 3,
+      "style": "solid"
+    },
+    "searchContrast": {
+      "input": 13.68,
+      "button": 13.94
+    },
+    "viewFocus": true,
+    "keyboardView": true,
+    "reduced": true
+  },
+  "failures": []
+}

@@ -1,0 +1,276 @@
+{
+  "checkedAt": "2026-10-01T15:13:00.716Z",
+  "note": "Detection by raw-byte search; signatures not validated; absence of a marker does not prove a photograph; optimized derivatives carry no usable provenance.",
+  "rows": [
+    {
+      "file": "public/favicon.svg",
+      "bytes": 9522,
+      "sha256": "61bc9a161de5",
+      "fileRole": "unknown",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "public/icons.svg",
+      "bytes": 5031,
+      "sha256": "b45fa506195c",
+      "fileRole": "unknown",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/beach-nessebar-commons-1200.webp",
+      "bytes": 343896,
+      "sha256": "c9b2bbf2c4b7",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/beach-nessebar-commons-600.webp",
+      "bytes": 85616,
+      "sha256": "2a5a44be0819",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/beach-vlas-commons-1200.webp",
+      "bytes": 78624,
+      "sha256": "538089a80eeb",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/beach-vlas-commons-600.webp",
+      "bytes": 23688,
+      "sha256": "0101f2f5f80c",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-beach-1200.webp",
+      "bytes": 184742,
+      "sha256": "f8ffcd41f945",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-beach-700.webp",
+      "bytes": 76548,
+      "sha256": "9acf17c6a4d5",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-day-1200.webp",
+      "bytes": 188868,
+      "sha256": "41bdbd0b3929",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-day-700.webp",
+      "bytes": 72698,
+      "sha256": "afa3bf7751ae",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-elenite-1200.webp",
+      "bytes": 94460,
+      "sha256": "73760b6bf9bf",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-elenite-640.webp",
+      "bytes": 56894,
+      "sha256": "4e42b758ae38",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-marina-1300.webp",
+      "bytes": 132598,
+      "sha256": "a7d510a62cdb",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-marina-700.webp",
+      "bytes": 45752,
+      "sha256": "66ae51519e21",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-nessebar-1500.webp",
+      "bytes": 124766,
+      "sha256": "aa1bc474dfb4",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-nessebar-700.webp",
+      "bytes": 27786,
+      "sha256": "59470a5d18b9",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-night-1300.webp",
+      "bytes": 130556,
+      "sha256": "0b9d46dbb2f9",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/coast-night-700.webp",
+      "bytes": 43730,
+      "sha256": "49386ec26c60",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/hero-desktop-1440.webp",
+      "bytes": 147782,
+      "sha256": "4945f795f5a5",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/hero-desktop-1672.webp",
+      "bytes": 206966,
+      "sha256": "44d10cc10a0c",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/hero-desktop-960.webp",
+      "bytes": 78318,
+      "sha256": "178e75aa758b",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/optimized/hero-mobile-640.webp",
+      "bytes": 71358,
+      "sha256": "a46d07bff30b",
+      "fileRole": "derivative",
+      "aiOriginDeclaration": "unknown",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/elenite-coast-aerial.jpg",
+      "bytes": 252590,
+      "sha256": "ac7ffda794ff",
+      "fileRole": "source",
+      "aiOriginDeclaration": "not-found",
+      "c2paPresent": false,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/places-section-bg.png",
+      "bytes": 2486407,
+      "sha256": "dd53f07890c5",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/sunny-beach-archive.png",
+      "bytes": 3034649,
+      "sha256": "d1a57e45cc47",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/sunny-beach-beachfront.png",
+      "bytes": 2883800,
+      "sha256": "ecc859a62a41",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/sunny-beach-day-panorama.png",
+      "bytes": 2904082,
+      "sha256": "036d7078ee28",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/sunny-beach-nightlife.png",
+      "bytes": 2412334,
+      "sha256": "e120ecf4eca1",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/section-backgrounds/vlas-marina.png",
+      "bytes": 2689298,
+      "sha256": "ca7053572bd8",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    },
+    {
+      "file": "src/assets/sunny-beach-hero.png",
+      "bytes": 2643313,
+      "sha256": "552ccae0454b",
+      "fileRole": "source",
+      "aiOriginDeclaration": "found",
+      "c2paPresent": true,
+      "signatureValidation": "not-performed"
+    }
+  ]
+}

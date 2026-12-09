@@ -1,0 +1,813 @@
+{
+  "tasks": [
+    {
+      "lang": "bg",
+      "start": "home",
+      "task": "quiet",
+      "contentChoices": 2,
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "title": "Свети Влас"
+    },
+    {
+      "lang": "bg",
+      "start": "home",
+      "task": "old-town",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=old-town",
+      "title": "Историческа разходка в Несебър",
+      "returnNote": "Връщане: Остави повече време за пристигане и връщане, когато районът е натоварен."
+    },
+    {
+      "lang": "bg",
+      "start": "home",
+      "task": "night",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=night",
+      "title": "Вечерен маршрут",
+      "returnNote": "Връщане: Уговорете място за среща и начин за връщане преди първата спирка, особено ако нощувате извън Слънчев бряг."
+    },
+    {
+      "lang": "bg",
+      "start": "nav",
+      "task": "quiet",
+      "contentChoices": 2,
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "title": "Свети Влас"
+    },
+    {
+      "lang": "bg",
+      "start": "nav",
+      "task": "old-town",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=old-town",
+      "title": "Историческа разходка в Несебър",
+      "returnNote": "Връщане: Остави повече време за пристигане и връщане, когато районът е натоварен."
+    },
+    {
+      "lang": "bg",
+      "start": "nav",
+      "task": "night",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=night",
+      "title": "Вечерен маршрут",
+      "returnNote": "Връщане: Уговорете място за среща и начин за връщане преди първата спирка, особено ако нощувате извън Слънчев бряг."
+    },
+    {
+      "lang": "en",
+      "start": "home",
+      "task": "quiet",
+      "contentChoices": 2,
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "title": "Sveti Vlas"
+    },
+    {
+      "lang": "en",
+      "start": "home",
+      "task": "old-town",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=old-town",
+      "title": "History Walk in Nessebar",
+      "returnNote": "Return consideration: Allow extra time for the approach and the return when the area is busy."
+    },
+    {
+      "lang": "en",
+      "start": "home",
+      "task": "night",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=night",
+      "title": "Party Night Route",
+      "returnNote": "Return consideration: Agree on a meeting point and return option before the first stop, especially if staying outside Sunny Beach."
+    },
+    {
+      "lang": "en",
+      "start": "nav",
+      "task": "quiet",
+      "contentChoices": 2,
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "title": "Sveti Vlas"
+    },
+    {
+      "lang": "en",
+      "start": "nav",
+      "task": "old-town",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=old-town",
+      "title": "History Walk in Nessebar",
+      "returnNote": "Return consideration: Allow extra time for the approach and the return when the area is busy."
+    },
+    {
+      "lang": "en",
+      "start": "nav",
+      "task": "night",
+      "contentChoices": 2,
+      "url": "/plan?rhythm=night",
+      "title": "Party Night Route",
+      "returnNote": "Return consideration: Agree on a meeting point and return option before the first stop, especially if staying outside Sunny Beach."
+    }
+  ],
+  "rhythms": [
+    {
+      "lang": "bg",
+      "rhythm": "beach",
+      "returnNote": "Връщане: Избери плаж близо до мястото, където отсядаш, вместо да прекосяваш курорта многократно."
+    },
+    {
+      "lang": "bg",
+      "rhythm": "old-town",
+      "returnNote": "Връщане: Остави повече време за пристигане и връщане, когато районът е натоварен."
+    },
+    {
+      "lang": "bg",
+      "rhythm": "sunset",
+      "returnNote": "Връщане: Този пример пресича райони. Провери връщането, преди да останеш за вечеря далеч от нощувката си."
+    },
+    {
+      "lang": "bg",
+      "rhythm": "night",
+      "returnNote": "Връщане: Уговорете място за среща и начин за връщане преди първата спирка, особено ако нощувате извън Слънчев бряг."
+    },
+    {
+      "lang": "en",
+      "rhythm": "beach",
+      "returnNote": "Return consideration: Choose a beach base near your stay instead of crossing the resort repeatedly."
+    },
+    {
+      "lang": "en",
+      "rhythm": "old-town",
+      "returnNote": "Return consideration: Allow extra time for the approach and the return when the area is busy."
+    },
+    {
+      "lang": "en",
+      "rhythm": "sunset",
+      "returnNote": "Return consideration: This example crosses areas. Check your return before committing to dinner away from your stay."
+    },
+    {
+      "lang": "en",
+      "rhythm": "night",
+      "returnNote": "Return consideration: Agree on a meeting point and return option before the first stop, especially if staying outside Sunny Beach."
+    }
+  ],
+  "chapters": [
+    {
+      "lang": "bg",
+      "width": 390,
+      "index": 0,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "index": 1,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "index": 2,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "index": 3,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "index": 0,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "index": 1,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "index": 2,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "index": 3,
+      "activeImages": [
+        "Изглед от високо към извит бряг и сгради под горист хълм, с море отвъд."
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "index": 0,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "index": 1,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "index": 2,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "index": 3,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "index": 0,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "index": 1,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "index": 2,
+      "activeImages": [
+        ""
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "index": 3,
+      "activeImages": [
+        "Aerial view of a curving shore and buildings below a wooded hillside, with sea beyond."
+      ]
+    }
+  ],
+  "heroContrast": [
+    {
+      "lang": "bg",
+      "width": 360,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 20,
+          "y": 387.46875,
+          "w": 320,
+          "h": 140.34375,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "54.4px",
+          "conservativeMinContrast": 6.246899967570123
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 20,
+          "y": 344.28125,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 4.511290974452004
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 20,
+          "y": 551.8125,
+          "w": 320,
+          "h": 51.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "16px",
+          "conservativeMinContrast": 10.568991291539962
+        }
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 20,
+          "y": 376.921875,
+          "w": 350,
+          "h": 150.890625,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "58.5px",
+          "conservativeMinContrast": 5.119803134561752
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 20,
+          "y": 333.734375,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 4.609048239325407
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 20,
+          "y": 551.8125,
+          "w": 350,
+          "h": 51.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "16px",
+          "conservativeMinContrast": 10.568991291539962
+        }
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 768,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 30.734375,
+          "y": 369.859375,
+          "w": 680,
+          "h": 112.28125,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "65.28px",
+          "conservativeMinContrast": 5.8271453620602145
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 30.734375,
+          "y": 322.671875,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 9.238098325899587
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 30.734375,
+          "y": 510.140625,
+          "w": 381.953125,
+          "h": 51.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "16px",
+          "conservativeMinContrast": 7.606324806668855
+        }
+      ]
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 72.5,
+          "y": 261.6875,
+          "w": 680,
+          "h": 315.796875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "122.4px",
+          "conservativeMinContrast": 3.056074675091622
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 72.5,
+          "y": 214.5,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 7.586372056959716
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 72.5,
+          "y": 605.484375,
+          "w": 477.4375,
+          "h": 64,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "20px",
+          "conservativeMinContrast": 5.737022342087173
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 360,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 20,
+          "y": 361.875,
+          "w": 320,
+          "h": 140.34375,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "54.4px",
+          "conservativeMinContrast": 4.688067891159062
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 20,
+          "y": 318.6875,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 5.520712079231776
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 20,
+          "y": 526.21875,
+          "w": 320,
+          "h": 76.78125,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "16px",
+          "conservativeMinContrast": 10.36113636733924
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 20,
+          "y": 376.921875,
+          "w": 350,
+          "h": 150.890625,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "58.5px",
+          "conservativeMinContrast": 5.119803134561752
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 20,
+          "y": 333.734375,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 4.609048239325407
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 20,
+          "y": 551.8125,
+          "w": 350,
+          "h": 51.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "16px",
+          "conservativeMinContrast": 10.568991291539962
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 30.734375,
+          "y": 369.859375,
+          "w": 680,
+          "h": 112.28125,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "65.28px",
+          "conservativeMinContrast": 5.8271453620602145
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 30.734375,
+          "y": 322.671875,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 9.238098325899587
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 30.734375,
+          "y": 510.140625,
+          "w": 381.953125,
+          "h": 51.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "16px",
+          "conservativeMinContrast": 7.606324806668855
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "measured": [
+        {
+          "selector": "h1",
+          "x": 72.5,
+          "y": 261.6875,
+          "w": 680,
+          "h": 315.796875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "122.4px",
+          "conservativeMinContrast": 3.056074675091622
+        },
+        {
+          "selector": ".coast-hero__eyebrow",
+          "x": 72.5,
+          "y": 214.5,
+          "w": 286.46875,
+          "h": 19.1875,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "12px",
+          "conservativeMinContrast": 7.586372056959716
+        },
+        {
+          "selector": ".coast-hero__copy > p:last-of-type",
+          "x": 72.5,
+          "y": 605.484375,
+          "w": 477.4375,
+          "h": 64,
+          "color": "rgb(250, 247, 239)",
+          "fontSize": "20px",
+          "conservativeMinContrast": 5.737022342087173
+        }
+      ]
+    }
+  ],
+  "semantics": [
+    {
+      "width": 360,
+      "route": "/",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 360,
+      "route": "/discover",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 360,
+      "route": "/plan",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 390,
+      "route": "/discover",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 390,
+      "route": "/plan",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 768,
+      "route": "/discover",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 768,
+      "route": "/plan",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 1440,
+      "route": "/discover",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 1440,
+      "route": "/plan",
+      "lang": "bg",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 360,
+      "route": "/",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 360,
+      "route": "/discover",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 360,
+      "route": "/plan",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 390,
+      "route": "/discover",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 390,
+      "route": "/plan",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 768,
+      "route": "/discover",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 768,
+      "route": "/plan",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 1440,
+      "route": "/discover",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    },
+    {
+      "width": 1440,
+      "route": "/plan",
+      "lang": "en",
+      "h1": 1,
+      "main": 1,
+      "skip": true,
+      "overflow": false,
+      "unnamed": 0
+    }
+  ],
+  "pass": true
+}

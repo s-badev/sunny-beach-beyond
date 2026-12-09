@@ -1,0 +1,618 @@
+{
+  "checkedAt": "2026-10-05T07:26:02.772Z",
+  "settings": {
+    "preview": "http://127.0.0.1:4173",
+    "widths": [
+      390,
+      1440
+    ],
+    "height": 900,
+    "dpr": 1,
+    "throttling": "none",
+    "sampling": "requestAnimationFrame, every rendered frame"
+  },
+  "timing": {
+    "bg/390/beach-central open": {
+      "firstFrame": 12,
+      "flight": [
+        12,
+        574
+      ],
+      "headingVisible": 12,
+      "headingReadable": 141,
+      "standInReleased": 607
+    },
+    "bg/390/beach-central close": {
+      "flight": [
+        4,
+        322
+      ],
+      "closed": 340
+    },
+    "bg/390/night-clubs open": {
+      "firstFrame": 15,
+      "flight": [
+        15,
+        581
+      ],
+      "headingVisible": 15,
+      "headingReadable": 149,
+      "standInReleased": 615
+    },
+    "bg/390/night-clubs close": {
+      "flight": [
+        15,
+        332
+      ],
+      "closed": 349
+    },
+    "bg/1440/beach-central open": {
+      "firstFrame": 13,
+      "flight": [
+        13,
+        580
+      ],
+      "headingVisible": 13,
+      "headingReadable": 147,
+      "standInReleased": 613
+    },
+    "bg/1440/beach-central close": {
+      "flight": [
+        10,
+        327
+      ],
+      "closed": 345
+    },
+    "bg/1440/night-clubs open": {
+      "firstFrame": 18,
+      "flight": [
+        18,
+        585
+      ],
+      "headingVisible": 18,
+      "headingReadable": 152,
+      "standInReleased": 618
+    },
+    "bg/1440/night-clubs close": {
+      "flight": [
+        5,
+        320
+      ],
+      "closed": 338
+    },
+    "en/390/beach-central open": {
+      "firstFrame": 14,
+      "flight": [
+        14,
+        579
+      ],
+      "headingVisible": 14,
+      "headingReadable": 146,
+      "standInReleased": 613
+    },
+    "en/390/beach-central close": {
+      "flight": [
+        19,
+        336
+      ],
+      "closed": 354
+    },
+    "en/390/night-clubs open": {
+      "firstFrame": 10,
+      "flight": [
+        10,
+        577
+      ],
+      "headingVisible": 10,
+      "headingReadable": 144,
+      "standInReleased": 610
+    },
+    "en/390/night-clubs close": {
+      "flight": [
+        9,
+        326
+      ],
+      "closed": 343
+    },
+    "en/1440/beach-central open": {
+      "firstFrame": 8,
+      "flight": [
+        8,
+        573
+      ],
+      "headingVisible": 8,
+      "headingReadable": 140,
+      "standInReleased": 606
+    },
+    "en/1440/beach-central close": {
+      "flight": [
+        18,
+        335
+      ],
+      "closed": 354
+    },
+    "en/1440/night-clubs open": {
+      "firstFrame": 9,
+      "flight": [
+        9,
+        576
+      ],
+      "headingVisible": 9,
+      "headingReadable": 142,
+      "standInReleased": 608
+    },
+    "en/1440/night-clubs close": {
+      "flight": [
+        10,
+        326
+      ],
+      "closed": 344
+    },
+    "delayed destination": {
+      "flightEnds": 584,
+      "destReady": 1534,
+      "standInReleased": 1534
+    }
+  },
+  "checks": [
+    {
+      "name": "bg/390/beach-central opening travels",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-central closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs opening travels",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "bg/390/night-clubs closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central opening travels",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-central closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs opening travels",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/night-clubs closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central opening travels",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-central closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs opening travels",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "en/390/night-clubs closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central opening travels",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-central closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs opening travels",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs source photo stays visible behind backdrop",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs no empty destination or placeholder while opening",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs lands on destination bounds without jump",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs heading visible within two frames, readable by 260 ms",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs heading keeps its layout position",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs opening cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs close button focused, no overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs closing returns with source visible every frame",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs return lands on card bounds",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs close restores focus, scroll, history and URL",
+      "pass": true
+    },
+    {
+      "name": "en/1440/night-clubs closing cleans temporary layers",
+      "pass": true
+    },
+    {
+      "name": "early Escape keeps source visible and cleans up",
+      "pass": true
+    },
+    {
+      "name": "rapid reopen travels",
+      "pass": true
+    },
+    {
+      "name": "language change mid-opening completes content immediately",
+      "pass": true
+    },
+    {
+      "name": "resize mid-opening cancels safely",
+      "pass": true
+    },
+    {
+      "name": "direct URL uses local reveal without temporary layers",
+      "pass": true
+    },
+    {
+      "name": "direct close removes detail",
+      "pass": true
+    },
+    {
+      "name": "reduced motion shows complete content immediately",
+      "pass": true
+    },
+    {
+      "name": "reduced motion closes immediately and cleanly",
+      "pass": true
+    },
+    {
+      "name": "fixture really delays the destination",
+      "pass": true
+    },
+    {
+      "name": "delayed destination keeps a real photo visible every frame",
+      "pass": true
+    },
+    {
+      "name": "delayed destination releases stand-in only after it loads",
+      "pass": true
+    },
+    {
+      "name": "failed destination falls back to the established placeholder and cleans up",
+      "pass": true
+    },
+    {
+      "name": "stale earlier load cannot release the newer stand-in",
+      "pass": true
+    },
+    {
+      "name": "newer selection releases after its own load",
+      "pass": true
+    },
+    {
+      "name": "large area keeps its Astra transition",
+      "pass": true
+    },
+    {
+      "name": "large area closes cleanly",
+      "pass": true
+    }
+  ],
+  "screenshots": [
+    "docs/creative-pass/compact-continuity-evening-opening-bg-390.jpg",
+    "docs/creative-pass/compact-continuity-opening-en-1440.jpg",
+    "docs/creative-pass/compact-continuity-closing-en-1440.jpg",
+    "docs/creative-pass/compact-continuity-delayed-image-bg-1440.jpg"
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "summary": {
+    "passed": 112,
+    "total": 112
+  }
+}

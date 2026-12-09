@@ -1,0 +1,3293 @@
+{
+  "date": "2026-10-07T16:14:01.020Z",
+  "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+  "assertions": 109,
+  "failures": [],
+  "cases": [
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "Places layout",
+      "layout": {
+        "count": 7,
+        "overflow": 0,
+        "scale": 1,
+        "lang": "bg",
+        "image": {
+          "x": 20,
+          "y": 652.15625,
+          "width": 350,
+          "height": 233.40625,
+          "bottom": 885.5625
+        },
+        "body": {
+          "x": 20,
+          "y": 899.5625,
+          "width": 350,
+          "height": 127.59375,
+          "bottom": 1027.15625
+        },
+        "titleSize": 32,
+        "summarySize": 16,
+        "trigger": {
+          "x": 20,
+          "y": 899.5625,
+          "width": 335.15625,
+          "height": 44,
+          "bottom": 943.5625
+        },
+        "titleContrast": 13.943751428400724,
+        "summaryContrast": 13.943751428400724,
+        "loaded": false
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "areas",
+      "point": {
+        "x": 102.5,
+        "y": 411.484375,
+        "hit": "",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "beaches",
+      "point": {
+        "x": 287.5,
+        "y": 411.484375,
+        "hit": "discover-view__name",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "places",
+      "point": {
+        "x": 102.5,
+        "y": 462.484375,
+        "hit": "",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "night",
+      "point": {
+        "x": 287.5,
+        "y": 462.484375,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "compact pointer",
+      "view": "places",
+      "id": "place-nessebar",
+      "point": {
+        "x": 143.71875,
+        "y": 502.203125,
+        "hit": "guide-trigger-place-nessebar",
+        "inside": true,
+        "width": 247.4375,
+        "height": 44
+      },
+      "cardPhoto": {
+        "left": 20,
+        "top": 316.171875,
+        "width": 350,
+        "height": 150.03125
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 16,
+          "y": 155.328125,
+          "width": 358,
+          "height": 533.34375,
+          "bottom": 688.671875
+        },
+        "content": {
+          "x": 16,
+          "y": 208.328125,
+          "width": 358,
+          "height": 407.34375,
+          "bottom": 615.671875
+        },
+        "scrollHeight": 407,
+        "photo": {
+          "x": 16,
+          "y": 208.328125,
+          "width": 358,
+          "height": 153.453125,
+          "bottom": 361.78125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953223018,
+        "close": {
+          "x": 36,
+          "y": 159.328125,
+          "width": 81.203125,
+          "height": 44,
+          "bottom": 203.328125
+        },
+        "plan": {
+          "x": 36,
+          "y": 628.671875,
+          "width": 318,
+          "height": 48,
+          "bottom": 676.671875
+        },
+        "bar": {
+          "x": 16,
+          "y": 155.328125,
+          "width": 358,
+          "height": 53,
+          "bottom": 208.328125
+        },
+        "footer": {
+          "x": 16,
+          "y": 615.671875,
+          "width": 358,
+          "height": 73,
+          "bottom": 688.671875
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 20,
+            "top": 316.172,
+            "width": 350,
+            "height": 150.031
+          },
+          {
+            "left": 16,
+            "top": 208.328,
+            "width": 358,
+            "height": 153.453
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 208.328125,
+          "width": 358,
+          "height": 153.453125
+        },
+        "flight": {
+          "left": 17.96875,
+          "top": 261.484375,
+          "width": 354.046875,
+          "height": 151.765625
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 16,
+          "y": 155.328125,
+          "width": 358,
+          "height": 533.34375,
+          "bottom": 688.671875
+        },
+        "content": {
+          "x": 16,
+          "y": 208.328125,
+          "width": 358,
+          "height": 407.34375,
+          "bottom": 615.671875
+        },
+        "scrollHeight": 407,
+        "photo": {
+          "x": 16,
+          "y": 208.328125,
+          "width": 358,
+          "height": 153.453125,
+          "bottom": 361.78125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 36,
+          "y": 159.328125,
+          "width": 81.203125,
+          "height": 44,
+          "bottom": 203.328125
+        },
+        "plan": {
+          "x": 36,
+          "y": 628.671875,
+          "width": 318,
+          "height": 48,
+          "bottom": 676.671875
+        },
+        "bar": {
+          "x": 16,
+          "y": 155.328125,
+          "width": 358,
+          "height": 53,
+          "bottom": 208.328125
+        },
+        "footer": {
+          "x": 16,
+          "y": 615.671875,
+          "width": 358,
+          "height": 73,
+          "bottom": 688.671875
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "compact close",
+      "view": "places",
+      "id": "place-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 20,
+        "top": 316.171875,
+        "width": 350,
+        "height": 150.03125
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 16,
+            "top": 208.328,
+            "width": 358,
+            "height": 153.453
+          },
+          {
+            "left": 20,
+            "top": 316.172,
+            "width": 350,
+            "height": 150.031
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 208.328125,
+          "width": 358,
+          "height": 153.453125
+        },
+        "flight": {
+          "left": 16,
+          "top": 208.328125,
+          "width": 358,
+          "height": 153.453125
+        }
+      },
+      "closed": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-place-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "compact pointer",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "point": {
+        "x": 115.5234375,
+        "y": 501.7734375,
+        "hit": "guide-trigger-beach-nessebar",
+        "inside": true,
+        "width": 191.046875,
+        "height": 34.546875
+      },
+      "cardPhoto": {
+        "left": 20,
+        "top": 311.875,
+        "width": 250,
+        "height": 140.625
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 16,
+          "y": 54.125,
+          "width": 358,
+          "height": 735.734375,
+          "bottom": 789.859375
+        },
+        "content": {
+          "x": 16,
+          "y": 107.125,
+          "width": 358,
+          "height": 609.734375,
+          "bottom": 716.859375
+        },
+        "scrollHeight": 610,
+        "photo": {
+          "x": 16,
+          "y": 107.125,
+          "width": 358,
+          "height": 238.65625,
+          "bottom": 345.78125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953223018,
+        "close": {
+          "x": 36,
+          "y": 58.125,
+          "width": 99.8125,
+          "height": 44,
+          "bottom": 102.125
+        },
+        "plan": {
+          "x": 36,
+          "y": 729.859375,
+          "width": 318,
+          "height": 48,
+          "bottom": 777.859375
+        },
+        "bar": {
+          "x": 16,
+          "y": 54.125,
+          "width": 358,
+          "height": 53,
+          "bottom": 107.125
+        },
+        "footer": {
+          "x": 16,
+          "y": 716.859375,
+          "width": 358,
+          "height": 73,
+          "bottom": 789.859375
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 20,
+            "top": 311.875,
+            "width": 250,
+            "height": 140.625
+          },
+          {
+            "left": 16,
+            "top": 107.125,
+            "width": 358,
+            "height": 238.656
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 107.125,
+          "width": 358,
+          "height": 238.65625
+        },
+        "flight": {
+          "left": 17.96875,
+          "top": 208.046875,
+          "width": 304.75,
+          "height": 190.328125
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 16,
+          "y": 54.125,
+          "width": 358,
+          "height": 735.734375,
+          "bottom": 789.859375
+        },
+        "content": {
+          "x": 16,
+          "y": 107.125,
+          "width": 358,
+          "height": 609.734375,
+          "bottom": 716.859375
+        },
+        "scrollHeight": 610,
+        "photo": {
+          "x": 16,
+          "y": 107.125,
+          "width": 358,
+          "height": 238.65625,
+          "bottom": 345.78125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 36,
+          "y": 58.125,
+          "width": 99.8125,
+          "height": 44,
+          "bottom": 102.125
+        },
+        "plan": {
+          "x": 36,
+          "y": 729.859375,
+          "width": 318,
+          "height": 48,
+          "bottom": 777.859375
+        },
+        "bar": {
+          "x": 16,
+          "y": 54.125,
+          "width": 358,
+          "height": 53,
+          "bottom": 107.125
+        },
+        "footer": {
+          "x": 16,
+          "y": 716.859375,
+          "width": 358,
+          "height": 73,
+          "bottom": 789.859375
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "compact close",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 20,
+        "top": 311.875,
+        "width": 250,
+        "height": 140.625
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 16,
+            "top": 107.125,
+            "width": 358,
+            "height": 238.656
+          },
+          {
+            "left": 20,
+            "top": 311.875,
+            "width": 250,
+            "height": 140.625
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 107.125,
+          "width": 358,
+          "height": 238.65625
+        },
+        "flight": {
+          "left": 16,
+          "top": 107.125,
+          "width": 358,
+          "height": 238.65625
+        }
+      },
+      "closed": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-beach-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "compact pointer",
+      "view": "night",
+      "id": "night-cocktails",
+      "point": {
+        "x": 156.5,
+        "y": 502,
+        "hit": "guide-trigger-night-cocktails",
+        "inside": true,
+        "width": 273,
+        "height": 57.03125
+      },
+      "cardPhoto": {
+        "left": 20,
+        "top": 249.484375,
+        "width": 273,
+        "height": 182
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "opening": "travel",
+        "panel": {
+          "x": 16,
+          "y": 95.40625,
+          "width": 358,
+          "height": 653.171875,
+          "bottom": 748.578125
+        },
+        "content": {
+          "x": 16,
+          "y": 148.40625,
+          "width": 358,
+          "height": 527.171875,
+          "bottom": 675.578125
+        },
+        "scrollHeight": 527,
+        "photo": {
+          "x": 16,
+          "y": 148.40625,
+          "width": 358,
+          "height": 238.734375,
+          "bottom": 387.140625
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 19.603190000750793,
+        "close": {
+          "x": 36,
+          "y": 99.40625,
+          "width": 80.015625,
+          "height": 44,
+          "bottom": 143.40625
+        },
+        "plan": {
+          "x": 36,
+          "y": 688.578125,
+          "width": 318,
+          "height": 48,
+          "bottom": 736.578125
+        },
+        "bar": {
+          "x": 16,
+          "y": 95.40625,
+          "width": 358,
+          "height": 53,
+          "bottom": 148.40625
+        },
+        "footer": {
+          "x": 16,
+          "y": 675.578125,
+          "width": 358,
+          "height": 73,
+          "bottom": 748.578125
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 20,
+            "top": 249.484,
+            "width": 273,
+            "height": 182
+          },
+          {
+            "left": 16,
+            "top": 148.406,
+            "width": 358,
+            "height": 238.734
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 148.40625,
+          "width": 358,
+          "height": 238.734375
+        },
+        "flight": {
+          "left": 17.96875,
+          "top": 198.203125,
+          "width": 316.109375,
+          "height": 210.765625
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "panel": {
+          "x": 16,
+          "y": 95.40625,
+          "width": 358,
+          "height": 653.171875,
+          "bottom": 748.578125
+        },
+        "content": {
+          "x": 16,
+          "y": 148.40625,
+          "width": 358,
+          "height": 527.171875,
+          "bottom": 675.578125
+        },
+        "scrollHeight": 527,
+        "photo": {
+          "x": 16,
+          "y": 148.40625,
+          "width": 358,
+          "height": 238.734375,
+          "bottom": 387.140625
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 10.519156909879722,
+        "close": {
+          "x": 36,
+          "y": 99.40625,
+          "width": 80.015625,
+          "height": 44,
+          "bottom": 143.40625
+        },
+        "plan": {
+          "x": 36,
+          "y": 688.578125,
+          "width": 318,
+          "height": 48,
+          "bottom": 736.578125
+        },
+        "bar": {
+          "x": 16,
+          "y": 95.40625,
+          "width": 358,
+          "height": 53,
+          "bottom": 148.40625
+        },
+        "footer": {
+          "x": 16,
+          "y": 675.578125,
+          "width": 358,
+          "height": 73,
+          "bottom": 748.578125
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "compact close",
+      "view": "night",
+      "id": "night-cocktails",
+      "cardPhotoBeforeClose": {
+        "left": 20,
+        "top": 249.484375,
+        "width": 273,
+        "height": 182
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 16,
+            "top": 148.406,
+            "width": 358,
+            "height": 238.734
+          },
+          {
+            "left": 20,
+            "top": 249.484,
+            "width": 273,
+            "height": 182
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 148.40625,
+          "width": 358,
+          "height": 238.734375
+        },
+        "flight": {
+          "left": 16,
+          "top": 148.40625,
+          "width": 358,
+          "height": 238.734375
+        }
+      },
+      "closed": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-night-cocktails",
+        "flight": 0
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "Places layout",
+      "layout": {
+        "count": 7,
+        "overflow": 0,
+        "scale": 1,
+        "lang": "bg",
+        "image": {
+          "x": 284.5,
+          "y": 881,
+          "width": 400,
+          "height": 266.75,
+          "bottom": 1147.75
+        },
+        "body": {
+          "x": 716.5,
+          "y": 946.78125,
+          "width": 636,
+          "height": 135.1875,
+          "bottom": 1081.96875
+        },
+        "titleSize": 40.32,
+        "summarySize": 17,
+        "trigger": {
+          "x": 716.5,
+          "y": 946.78125,
+          "width": 367.8125,
+          "height": 44,
+          "bottom": 990.78125
+        },
+        "titleContrast": 13.943751428400724,
+        "summaryContrast": 13.943751428400724,
+        "loaded": true
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "areas",
+      "point": {
+        "x": 226.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "beaches",
+      "point": {
+        "x": 550.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "places",
+      "point": {
+        "x": 874.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "night",
+      "point": {
+        "x": 1198.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "compact pointer",
+      "view": "places",
+      "id": "place-nessebar",
+      "point": {
+        "x": 872.3828125,
+        "y": 529.984375,
+        "hit": "guide-trigger-place-nessebar",
+        "inside": true,
+        "width": 311.765625,
+        "height": 44
+      },
+      "cardPhoto": {
+        "left": 284.5,
+        "top": 489.859375,
+        "width": 400,
+        "height": 171.453125
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 670.28125,
+          "bottom": 785.140625
+        },
+        "content": {
+          "x": 310,
+          "y": 167.859375,
+          "width": 820,
+          "height": 544.28125,
+          "bottom": 712.140625
+        },
+        "scrollHeight": 544,
+        "photo": {
+          "x": 345,
+          "y": 167.859375,
+          "width": 750,
+          "height": 321.5,
+          "bottom": 489.359375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953095083,
+        "close": {
+          "x": 916.515625,
+          "y": 118.859375,
+          "width": 189.484375,
+          "height": 44,
+          "bottom": 162.859375
+        },
+        "plan": {
+          "x": 334,
+          "y": 725.140625,
+          "width": 772,
+          "height": 48,
+          "bottom": 773.140625
+        },
+        "bar": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 53,
+          "bottom": 167.859375
+        },
+        "footer": {
+          "x": 310,
+          "y": 712.140625,
+          "width": 820,
+          "height": 73,
+          "bottom": 785.140625
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 284.5,
+            "top": 489.859,
+            "width": 400,
+            "height": 171.453
+          },
+          {
+            "left": 345,
+            "top": 167.859,
+            "width": 750,
+            "height": 321.5
+          }
+        ],
+        "slot": {
+          "left": 345,
+          "top": 167.859375,
+          "width": 750,
+          "height": 321.5
+        },
+        "flight": {
+          "left": 320.640625,
+          "top": 297.4375,
+          "width": 609.140625,
+          "height": 261.109375
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 670.28125,
+          "bottom": 785.140625
+        },
+        "content": {
+          "x": 310,
+          "y": 167.859375,
+          "width": 820,
+          "height": 544.28125,
+          "bottom": 712.140625
+        },
+        "scrollHeight": 544,
+        "photo": {
+          "x": 345,
+          "y": 167.859375,
+          "width": 750,
+          "height": 321.5,
+          "bottom": 489.359375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 916.515625,
+          "y": 118.859375,
+          "width": 189.484375,
+          "height": 44,
+          "bottom": 162.859375
+        },
+        "plan": {
+          "x": 334,
+          "y": 725.140625,
+          "width": 772,
+          "height": 48,
+          "bottom": 773.140625
+        },
+        "bar": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 53,
+          "bottom": 167.859375
+        },
+        "footer": {
+          "x": 310,
+          "y": 712.140625,
+          "width": 820,
+          "height": 73,
+          "bottom": 785.140625
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "compact close",
+      "view": "places",
+      "id": "place-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 284.5,
+        "top": 489.859375,
+        "width": 400,
+        "height": 171.453125
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 345,
+            "top": 167.859,
+            "width": 750,
+            "height": 321.5
+          },
+          {
+            "left": 284.5,
+            "top": 489.859,
+            "width": 400,
+            "height": 171.453
+          }
+        ],
+        "slot": {
+          "left": 345,
+          "top": 167.859375,
+          "width": 750,
+          "height": 321.5
+        },
+        "flight": {
+          "left": 345,
+          "top": 167.859375,
+          "width": 750,
+          "height": 321.5
+        }
+      },
+      "closed": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-place-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "compact pointer",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "point": {
+        "x": 1000.5,
+        "y": 530.3359375,
+        "hit": "guide-trigger-beach-nessebar",
+        "inside": true,
+        "width": 288,
+        "height": 47.265625
+      },
+      "cardPhoto": {
+        "left": 328.5,
+        "top": 407.9375,
+        "width": 480,
+        "height": 320
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 310,
+          "y": 39.015625,
+          "width": 820,
+          "height": 821.96875,
+          "bottom": 860.984375
+        },
+        "content": {
+          "x": 310,
+          "y": 92.015625,
+          "width": 820,
+          "height": 695.96875,
+          "bottom": 787.984375
+        },
+        "scrollHeight": 696,
+        "photo": {
+          "x": 420,
+          "y": 92.015625,
+          "width": 600,
+          "height": 400,
+          "bottom": 492.015625
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953424062,
+        "close": {
+          "x": 916.515625,
+          "y": 43.015625,
+          "width": 189.484375,
+          "height": 44,
+          "bottom": 87.015625
+        },
+        "plan": {
+          "x": 334,
+          "y": 800.984375,
+          "width": 772,
+          "height": 48,
+          "bottom": 848.984375
+        },
+        "bar": {
+          "x": 310,
+          "y": 39.015625,
+          "width": 820,
+          "height": 53,
+          "bottom": 92.015625
+        },
+        "footer": {
+          "x": 310,
+          "y": 787.984375,
+          "width": 820,
+          "height": 73,
+          "bottom": 860.984375
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 328.5,
+            "top": 407.938,
+            "width": 480,
+            "height": 320
+          },
+          {
+            "left": 420,
+            "top": 92.0156,
+            "width": 600,
+            "height": 400
+          }
+        ],
+        "slot": {
+          "left": 420,
+          "top": 92.015625,
+          "width": 600,
+          "height": 400
+        },
+        "flight": {
+          "left": 374.875,
+          "top": 247.765625,
+          "width": 540.828125,
+          "height": 360.546875
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 310,
+          "y": 39.015625,
+          "width": 820,
+          "height": 821.96875,
+          "bottom": 860.984375
+        },
+        "content": {
+          "x": 310,
+          "y": 92.015625,
+          "width": 820,
+          "height": 695.96875,
+          "bottom": 787.984375
+        },
+        "scrollHeight": 696,
+        "photo": {
+          "x": 420,
+          "y": 92.015625,
+          "width": 600,
+          "height": 400,
+          "bottom": 492.015625
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 916.515625,
+          "y": 43.015625,
+          "width": 189.484375,
+          "height": 44,
+          "bottom": 87.015625
+        },
+        "plan": {
+          "x": 334,
+          "y": 800.984375,
+          "width": 772,
+          "height": 48,
+          "bottom": 848.984375
+        },
+        "bar": {
+          "x": 310,
+          "y": 39.015625,
+          "width": 820,
+          "height": 53,
+          "bottom": 92.015625
+        },
+        "footer": {
+          "x": 310,
+          "y": 787.984375,
+          "width": 820,
+          "height": 73,
+          "bottom": 860.984375
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "compact close",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 328.5,
+        "top": 407.9375,
+        "width": 480,
+        "height": 320
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 420,
+            "top": 92.0156,
+            "width": 600,
+            "height": 400
+          },
+          {
+            "left": 328.5,
+            "top": 407.938,
+            "width": 480,
+            "height": 320
+          }
+        ],
+        "slot": {
+          "left": 420,
+          "top": 92.015625,
+          "width": 600,
+          "height": 400
+        },
+        "flight": {
+          "left": 420,
+          "top": 92.015625,
+          "width": 600,
+          "height": 400
+        }
+      },
+      "closed": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-beach-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "compact pointer",
+      "view": "night",
+      "id": "night-cocktails",
+      "point": {
+        "x": 872.0390625,
+        "y": 529.5859375,
+        "hit": "guide-trigger-night-cocktails",
+        "inside": true,
+        "width": 287.078125,
+        "height": 28.515625
+      },
+      "cardPhoto": {
+        "left": 728.5,
+        "top": 276,
+        "width": 296,
+        "height": 197.328125
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "opening": "travel",
+        "panel": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 741.59375,
+          "bottom": 820.796875
+        },
+        "content": {
+          "x": 310,
+          "y": 132.203125,
+          "width": 820,
+          "height": 615.59375,
+          "bottom": 747.796875
+        },
+        "scrollHeight": 616,
+        "photo": {
+          "x": 340,
+          "y": 132.203125,
+          "width": 760,
+          "height": 420,
+          "bottom": 552.203125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 19.603190000750793,
+        "close": {
+          "x": 916.515625,
+          "y": 83.203125,
+          "width": 189.484375,
+          "height": 44,
+          "bottom": 127.203125
+        },
+        "plan": {
+          "x": 334,
+          "y": 760.796875,
+          "width": 772,
+          "height": 48,
+          "bottom": 808.796875
+        },
+        "bar": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 53,
+          "bottom": 132.203125
+        },
+        "footer": {
+          "x": 310,
+          "y": 747.796875,
+          "width": 820,
+          "height": 73,
+          "bottom": 820.796875
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 728.5,
+            "top": 276,
+            "width": 296,
+            "height": 197.328
+          },
+          {
+            "left": 340,
+            "top": 132.203,
+            "width": 760,
+            "height": 420
+          }
+        ],
+        "slot": {
+          "left": 340,
+          "top": 132.203125,
+          "width": 760,
+          "height": 420
+        },
+        "flight": {
+          "left": 531.40625,
+          "top": 203.046875,
+          "width": 531.390625,
+          "height": 310.28125
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "panel": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 741.59375,
+          "bottom": 820.796875
+        },
+        "content": {
+          "x": 310,
+          "y": 132.203125,
+          "width": 820,
+          "height": 615.59375,
+          "bottom": 747.796875
+        },
+        "scrollHeight": 616,
+        "photo": {
+          "x": 340,
+          "y": 132.203125,
+          "width": 760,
+          "height": 420,
+          "bottom": 552.203125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 10.519156909879722,
+        "close": {
+          "x": 916.515625,
+          "y": 83.203125,
+          "width": 189.484375,
+          "height": 44,
+          "bottom": 127.203125
+        },
+        "plan": {
+          "x": 334,
+          "y": 760.796875,
+          "width": 772,
+          "height": 48,
+          "bottom": 808.796875
+        },
+        "bar": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 53,
+          "bottom": 132.203125
+        },
+        "footer": {
+          "x": 310,
+          "y": 747.796875,
+          "width": 820,
+          "height": 73,
+          "bottom": 820.796875
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "compact close",
+      "view": "night",
+      "id": "night-cocktails",
+      "cardPhotoBeforeClose": {
+        "left": 728.5,
+        "top": 276,
+        "width": 296,
+        "height": 197.328125
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 340,
+            "top": 132.203,
+            "width": 760,
+            "height": 420
+          },
+          {
+            "left": 728.5,
+            "top": 276,
+            "width": 296,
+            "height": 197.328
+          }
+        ],
+        "slot": {
+          "left": 340,
+          "top": 132.203125,
+          "width": 760,
+          "height": 420
+        },
+        "flight": {
+          "left": 340,
+          "top": 132.203125,
+          "width": 760,
+          "height": 420
+        }
+      },
+      "closed": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-night-cocktails",
+        "flight": 0
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "Places layout",
+      "layout": {
+        "count": 7,
+        "overflow": 0,
+        "scale": 1,
+        "lang": "en",
+        "image": {
+          "x": 20,
+          "y": 652.15625,
+          "width": 350,
+          "height": 233.40625,
+          "bottom": 885.5625
+        },
+        "body": {
+          "x": 20,
+          "y": 899.5625,
+          "width": 350,
+          "height": 153.1875,
+          "bottom": 1052.75
+        },
+        "titleSize": 32,
+        "summarySize": 16,
+        "trigger": {
+          "x": 20,
+          "y": 899.5625,
+          "width": 228.671875,
+          "height": 44,
+          "bottom": 943.5625
+        },
+        "titleContrast": 13.943751428400724,
+        "summaryContrast": 13.943751428400724,
+        "loaded": true
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "areas",
+      "point": {
+        "x": 102.5,
+        "y": 411.484375,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "beaches",
+      "point": {
+        "x": 287.5,
+        "y": 411.484375,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "places",
+      "point": {
+        "x": 102.5,
+        "y": 462.484375,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "category pointer",
+      "view": "night",
+      "point": {
+        "x": 287.5,
+        "y": 462.484375,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 165,
+        "height": 52
+      },
+      "selected": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "compact pointer",
+      "view": "places",
+      "id": "place-nessebar",
+      "point": {
+        "x": 104.7421875,
+        "y": 501.703125,
+        "hit": "guide-trigger-place-nessebar",
+        "inside": true,
+        "width": 169.484375,
+        "height": 44
+      },
+      "cardPhoto": {
+        "left": 20,
+        "top": 315.671875,
+        "width": 350,
+        "height": 150.03125
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 16,
+          "y": 168.921875,
+          "width": 358,
+          "height": 506.15625,
+          "bottom": 675.078125
+        },
+        "content": {
+          "x": 16,
+          "y": 221.921875,
+          "width": 358,
+          "height": 380.15625,
+          "bottom": 602.078125
+        },
+        "scrollHeight": 380,
+        "photo": {
+          "x": 16,
+          "y": 221.921875,
+          "width": 358,
+          "height": 153.453125,
+          "bottom": 375.375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953095083,
+        "close": {
+          "x": 36,
+          "y": 172.921875,
+          "width": 81.75,
+          "height": 44,
+          "bottom": 216.921875
+        },
+        "plan": {
+          "x": 36,
+          "y": 615.078125,
+          "width": 318,
+          "height": 48,
+          "bottom": 663.078125
+        },
+        "bar": {
+          "x": 16,
+          "y": 168.921875,
+          "width": 358,
+          "height": 53,
+          "bottom": 221.921875
+        },
+        "footer": {
+          "x": 16,
+          "y": 602.078125,
+          "width": 358,
+          "height": 73,
+          "bottom": 675.078125
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 20,
+            "top": 315.672,
+            "width": 350,
+            "height": 150.031
+          },
+          {
+            "left": 16,
+            "top": 221.922,
+            "width": 358,
+            "height": 153.453
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 221.921875,
+          "width": 358,
+          "height": 153.453125
+        },
+        "flight": {
+          "left": 17.59375,
+          "top": 259.609375,
+          "width": 354.78125,
+          "height": 152.0625
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 16,
+          "y": 168.921875,
+          "width": 358,
+          "height": 506.15625,
+          "bottom": 675.078125
+        },
+        "content": {
+          "x": 16,
+          "y": 221.921875,
+          "width": 358,
+          "height": 380.15625,
+          "bottom": 602.078125
+        },
+        "scrollHeight": 380,
+        "photo": {
+          "x": 16,
+          "y": 221.921875,
+          "width": 358,
+          "height": 153.453125,
+          "bottom": 375.375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 36,
+          "y": 172.921875,
+          "width": 81.75,
+          "height": 44,
+          "bottom": 216.921875
+        },
+        "plan": {
+          "x": 36,
+          "y": 615.078125,
+          "width": 318,
+          "height": 48,
+          "bottom": 663.078125
+        },
+        "bar": {
+          "x": 16,
+          "y": 168.921875,
+          "width": 358,
+          "height": 53,
+          "bottom": 221.921875
+        },
+        "footer": {
+          "x": 16,
+          "y": 602.078125,
+          "width": 358,
+          "height": 73,
+          "bottom": 675.078125
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "compact close",
+      "view": "places",
+      "id": "place-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 20,
+        "top": 315.671875,
+        "width": 350,
+        "height": 150.03125
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 16,
+            "top": 221.922,
+            "width": 358,
+            "height": 153.453
+          },
+          {
+            "left": 20,
+            "top": 315.672,
+            "width": 350,
+            "height": 150.031
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 221.921875,
+          "width": 358,
+          "height": 153.453125
+        },
+        "flight": {
+          "left": 16,
+          "top": 221.921875,
+          "width": 358,
+          "height": 153.453125
+        }
+      },
+      "closed": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-place-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "compact pointer",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "point": {
+        "x": 117.1328125,
+        "y": 501.7734375,
+        "hit": "guide-trigger-beach-nessebar",
+        "inside": true,
+        "width": 194.265625,
+        "height": 34.546875
+      },
+      "cardPhoto": {
+        "left": 20,
+        "top": 311.8750305175781,
+        "width": 250,
+        "height": 140.625
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 16,
+          "y": 82.171875,
+          "width": 358,
+          "height": 679.65625,
+          "bottom": 761.828125
+        },
+        "content": {
+          "x": 16,
+          "y": 135.171875,
+          "width": 358,
+          "height": 553.65625,
+          "bottom": 688.828125
+        },
+        "scrollHeight": 554,
+        "photo": {
+          "x": 16,
+          "y": 135.171875,
+          "width": 358,
+          "height": 238.65625,
+          "bottom": 373.828125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953095083,
+        "close": {
+          "x": 36,
+          "y": 86.171875,
+          "width": 95.15625,
+          "height": 44,
+          "bottom": 130.171875
+        },
+        "plan": {
+          "x": 36,
+          "y": 701.828125,
+          "width": 318,
+          "height": 48,
+          "bottom": 749.828125
+        },
+        "bar": {
+          "x": 16,
+          "y": 82.171875,
+          "width": 358,
+          "height": 53,
+          "bottom": 135.171875
+        },
+        "footer": {
+          "x": 16,
+          "y": 688.828125,
+          "width": 358,
+          "height": 73,
+          "bottom": 761.828125
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 20,
+            "top": 311.875,
+            "width": 250,
+            "height": 140.625
+          },
+          {
+            "left": 16,
+            "top": 135.172,
+            "width": 358,
+            "height": 238.656
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 135.171875,
+          "width": 358,
+          "height": 238.65625
+        },
+        "flight": {
+          "left": 17.59375,
+          "top": 206.234375,
+          "width": 314.5625,
+          "height": 199.21875
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 16,
+          "y": 82.171875,
+          "width": 358,
+          "height": 679.65625,
+          "bottom": 761.828125
+        },
+        "content": {
+          "x": 16,
+          "y": 135.171875,
+          "width": 358,
+          "height": 553.65625,
+          "bottom": 688.828125
+        },
+        "scrollHeight": 554,
+        "photo": {
+          "x": 16,
+          "y": 135.171875,
+          "width": 358,
+          "height": 238.65625,
+          "bottom": 373.828125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 36,
+          "y": 86.171875,
+          "width": 95.15625,
+          "height": 44,
+          "bottom": 130.171875
+        },
+        "plan": {
+          "x": 36,
+          "y": 701.828125,
+          "width": 318,
+          "height": 48,
+          "bottom": 749.828125
+        },
+        "bar": {
+          "x": 16,
+          "y": 82.171875,
+          "width": 358,
+          "height": 53,
+          "bottom": 135.171875
+        },
+        "footer": {
+          "x": 16,
+          "y": 688.828125,
+          "width": 358,
+          "height": 73,
+          "bottom": 761.828125
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "compact close",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 20,
+        "top": 311.875,
+        "width": 250,
+        "height": 140.625
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 16,
+            "top": 135.172,
+            "width": 358,
+            "height": 238.656
+          },
+          {
+            "left": 20,
+            "top": 311.875,
+            "width": 250,
+            "height": 140.625
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 135.171875,
+          "width": 358,
+          "height": 238.65625
+        },
+        "flight": {
+          "left": 16,
+          "top": 135.171875,
+          "width": 358,
+          "height": 238.65625
+        }
+      },
+      "closed": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-beach-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "compact pointer",
+      "view": "night",
+      "id": "night-cocktails",
+      "point": {
+        "x": 119.0546875,
+        "y": 501.7421875,
+        "hit": "guide-trigger-night-cocktails",
+        "inside": true,
+        "width": 198.109375,
+        "height": 28.515625
+      },
+      "cardPhoto": {
+        "left": 20,
+        "top": 263.484375,
+        "width": 273,
+        "height": 182
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "opening": "travel",
+        "panel": {
+          "x": 16,
+          "y": 126.28125,
+          "width": 358,
+          "height": 591.4375,
+          "bottom": 717.71875
+        },
+        "content": {
+          "x": 16,
+          "y": 179.28125,
+          "width": 358,
+          "height": 465.4375,
+          "bottom": 644.71875
+        },
+        "scrollHeight": 465,
+        "photo": {
+          "x": 16,
+          "y": 179.28125,
+          "width": 358,
+          "height": 238.734375,
+          "bottom": 418.015625
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 19.603190000750793,
+        "close": {
+          "x": 36,
+          "y": 130.28125,
+          "width": 73.390625,
+          "height": 44,
+          "bottom": 174.28125
+        },
+        "plan": {
+          "x": 36,
+          "y": 657.71875,
+          "width": 318,
+          "height": 48,
+          "bottom": 705.71875
+        },
+        "bar": {
+          "x": 16,
+          "y": 126.28125,
+          "width": 358,
+          "height": 53,
+          "bottom": 179.28125
+        },
+        "footer": {
+          "x": 16,
+          "y": 644.71875,
+          "width": 358,
+          "height": 73,
+          "bottom": 717.71875
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 20,
+            "top": 263.484,
+            "width": 273,
+            "height": 182
+          },
+          {
+            "left": 16,
+            "top": 179.281,
+            "width": 358,
+            "height": 238.734
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 179.28125,
+          "width": 358,
+          "height": 238.734375
+        },
+        "flight": {
+          "left": 17.96875,
+          "top": 220.765625,
+          "width": 316.109375,
+          "height": 210.765625
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "panel": {
+          "x": 16,
+          "y": 126.28125,
+          "width": 358,
+          "height": 591.4375,
+          "bottom": 717.71875
+        },
+        "content": {
+          "x": 16,
+          "y": 179.28125,
+          "width": 358,
+          "height": 465.4375,
+          "bottom": 644.71875
+        },
+        "scrollHeight": 465,
+        "photo": {
+          "x": 16,
+          "y": 179.28125,
+          "width": 358,
+          "height": 238.734375,
+          "bottom": 418.015625
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 10.519156909879722,
+        "close": {
+          "x": 36,
+          "y": 130.28125,
+          "width": 73.390625,
+          "height": 44,
+          "bottom": 174.28125
+        },
+        "plan": {
+          "x": 36,
+          "y": 657.71875,
+          "width": 318,
+          "height": 48,
+          "bottom": 705.71875
+        },
+        "bar": {
+          "x": 16,
+          "y": 126.28125,
+          "width": 358,
+          "height": 53,
+          "bottom": 179.28125
+        },
+        "footer": {
+          "x": 16,
+          "y": 644.71875,
+          "width": 358,
+          "height": 73,
+          "bottom": 717.71875
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "compact close",
+      "view": "night",
+      "id": "night-cocktails",
+      "cardPhotoBeforeClose": {
+        "left": 20,
+        "top": 263.484375,
+        "width": 273,
+        "height": 182
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 16,
+            "top": 179.281,
+            "width": 358,
+            "height": 238.734
+          },
+          {
+            "left": 20,
+            "top": 263.484,
+            "width": 273,
+            "height": 182
+          }
+        ],
+        "slot": {
+          "left": 16,
+          "top": 179.28125,
+          "width": 358,
+          "height": 238.734375
+        },
+        "flight": {
+          "left": 16,
+          "top": 179.28125,
+          "width": 358,
+          "height": 238.734375
+        }
+      },
+      "closed": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-night-cocktails",
+        "flight": 0
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "Places layout",
+      "layout": {
+        "count": 7,
+        "overflow": 0,
+        "scale": 1,
+        "lang": "en",
+        "image": {
+          "x": 284.5,
+          "y": 881,
+          "width": 400,
+          "height": 266.75,
+          "bottom": 1147.75
+        },
+        "body": {
+          "x": 716.5,
+          "y": 946.78125,
+          "width": 636,
+          "height": 135.1875,
+          "bottom": 1081.96875
+        },
+        "titleSize": 40.32,
+        "summarySize": 17,
+        "trigger": {
+          "x": 716.5,
+          "y": 946.78125,
+          "width": 288.140625,
+          "height": 44,
+          "bottom": 990.78125
+        },
+        "titleContrast": 13.943751428400724,
+        "summaryContrast": 13.943751428400724,
+        "loaded": true
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "areas",
+      "point": {
+        "x": 226.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "beaches",
+      "point": {
+        "x": 550.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "places",
+      "point": {
+        "x": 874.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "category pointer",
+      "view": "night",
+      "point": {
+        "x": 1198.5,
+        "y": 490,
+        "hit": "discover-view",
+        "inside": true,
+        "width": 308,
+        "height": 64
+      },
+      "selected": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "compact pointer",
+      "view": "places",
+      "id": "place-nessebar",
+      "point": {
+        "x": 823.2734375,
+        "y": 529.984375,
+        "hit": "guide-trigger-place-nessebar",
+        "inside": true,
+        "width": 213.546875,
+        "height": 44
+      },
+      "cardPhoto": {
+        "left": 284.5,
+        "top": 489.859375,
+        "width": 400,
+        "height": 171.453125
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 670.28125,
+          "bottom": 785.140625
+        },
+        "content": {
+          "x": 310,
+          "y": 167.859375,
+          "width": 820,
+          "height": 544.28125,
+          "bottom": 712.140625
+        },
+        "scrollHeight": 544,
+        "photo": {
+          "x": 345,
+          "y": 167.859375,
+          "width": 750,
+          "height": 321.5,
+          "bottom": 489.359375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953424062,
+        "close": {
+          "x": 983.078125,
+          "y": 118.859375,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 162.859375
+        },
+        "plan": {
+          "x": 334,
+          "y": 725.140625,
+          "width": 772,
+          "height": 48,
+          "bottom": 773.140625
+        },
+        "bar": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 53,
+          "bottom": 167.859375
+        },
+        "footer": {
+          "x": 310,
+          "y": 712.140625,
+          "width": 820,
+          "height": 73,
+          "bottom": 785.140625
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 284.5,
+            "top": 489.859,
+            "width": 400,
+            "height": 171.453
+          },
+          {
+            "left": 345,
+            "top": 167.859,
+            "width": 750,
+            "height": 321.5
+          }
+        ],
+        "slot": {
+          "left": 345,
+          "top": 167.859375,
+          "width": 750,
+          "height": 321.5
+        },
+        "flight": {
+          "left": 308.78125,
+          "top": 360.609375,
+          "width": 540.46875,
+          "height": 231.671875
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 670.28125,
+          "bottom": 785.140625
+        },
+        "content": {
+          "x": 310,
+          "y": 167.859375,
+          "width": 820,
+          "height": 544.28125,
+          "bottom": 712.140625
+        },
+        "scrollHeight": 544,
+        "photo": {
+          "x": 345,
+          "y": 167.859375,
+          "width": 750,
+          "height": 321.5,
+          "bottom": 489.359375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 983.078125,
+          "y": 118.859375,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 162.859375
+        },
+        "plan": {
+          "x": 334,
+          "y": 725.140625,
+          "width": 772,
+          "height": 48,
+          "bottom": 773.140625
+        },
+        "bar": {
+          "x": 310,
+          "y": 114.859375,
+          "width": 820,
+          "height": 53,
+          "bottom": 167.859375
+        },
+        "footer": {
+          "x": 310,
+          "y": 712.140625,
+          "width": 820,
+          "height": 73,
+          "bottom": 785.140625
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "compact close",
+      "view": "places",
+      "id": "place-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 284.5,
+        "top": 489.859375,
+        "width": 400,
+        "height": 171.453125
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 345,
+            "top": 167.859,
+            "width": 750,
+            "height": 321.5
+          },
+          {
+            "left": 284.5,
+            "top": 489.859,
+            "width": 400,
+            "height": 171.453
+          }
+        ],
+        "slot": {
+          "left": 345,
+          "top": 167.859375,
+          "width": 750,
+          "height": 321.5
+        },
+        "flight": {
+          "left": 345,
+          "top": 167.859375,
+          "width": 750,
+          "height": 321.5
+        }
+      },
+      "closed": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "detail": null,
+        "count": 7,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-place-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "compact pointer",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "point": {
+        "x": 1002.9296875,
+        "y": 530.3359375,
+        "hit": "guide-trigger-beach-nessebar",
+        "inside": true,
+        "width": 292.859375,
+        "height": 47.265625
+      },
+      "cardPhoto": {
+        "left": 328.5,
+        "top": 407.9375,
+        "width": 480,
+        "height": 320
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "opening": "travel",
+        "panel": {
+          "x": 310,
+          "y": 52.609375,
+          "width": 820,
+          "height": 794.78125,
+          "bottom": 847.390625
+        },
+        "content": {
+          "x": 310,
+          "y": 105.609375,
+          "width": 820,
+          "height": 668.78125,
+          "bottom": 774.390625
+        },
+        "scrollHeight": 669,
+        "photo": {
+          "x": 420,
+          "y": 105.609375,
+          "width": 600,
+          "height": 400,
+          "bottom": 505.609375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 1.4049817953223018,
+        "close": {
+          "x": 983.078125,
+          "y": 56.609375,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 100.609375
+        },
+        "plan": {
+          "x": 334,
+          "y": 787.390625,
+          "width": 772,
+          "height": 48,
+          "bottom": 835.390625
+        },
+        "bar": {
+          "x": 310,
+          "y": 52.609375,
+          "width": 820,
+          "height": 53,
+          "bottom": 105.609375
+        },
+        "footer": {
+          "x": 310,
+          "y": 774.390625,
+          "width": 820,
+          "height": 73,
+          "bottom": 847.390625
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 328.5,
+            "top": 407.938,
+            "width": 480,
+            "height": 320
+          },
+          {
+            "left": 420,
+            "top": 105.609,
+            "width": 600,
+            "height": 400
+          }
+        ],
+        "slot": {
+          "left": 420,
+          "top": 105.609375,
+          "width": 600,
+          "height": 400
+        },
+        "flight": {
+          "left": 374.90625,
+          "top": 254.59375,
+          "width": 540.859375,
+          "height": 360.5625
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "panel": {
+          "x": 310,
+          "y": 52.609375,
+          "width": 820,
+          "height": 794.78125,
+          "bottom": 847.390625
+        },
+        "content": {
+          "x": 310,
+          "y": 105.609375,
+          "width": 820,
+          "height": 668.78125,
+          "bottom": 774.390625
+        },
+        "scrollHeight": 669,
+        "photo": {
+          "x": 420,
+          "y": 105.609375,
+          "width": 600,
+          "height": 400,
+          "bottom": 505.609375
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 13.943751428400724,
+        "close": {
+          "x": 983.078125,
+          "y": 56.609375,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 100.609375
+        },
+        "plan": {
+          "x": 334,
+          "y": 787.390625,
+          "width": 772,
+          "height": 48,
+          "bottom": 835.390625
+        },
+        "bar": {
+          "x": 310,
+          "y": 52.609375,
+          "width": 820,
+          "height": 53,
+          "bottom": 105.609375
+        },
+        "footer": {
+          "x": 310,
+          "y": 774.390625,
+          "width": 820,
+          "height": 73,
+          "bottom": 847.390625
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "compact close",
+      "view": "beaches",
+      "id": "beach-nessebar",
+      "cardPhotoBeforeClose": {
+        "left": 328.5,
+        "top": 407.9375,
+        "width": 480,
+        "height": 320
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 420,
+            "top": 105.609,
+            "width": 600,
+            "height": 400
+          },
+          {
+            "left": 328.5,
+            "top": 407.938,
+            "width": 480,
+            "height": 320
+          }
+        ],
+        "slot": {
+          "left": 420,
+          "top": 105.609375,
+          "width": 600,
+          "height": 400
+        },
+        "flight": {
+          "left": 420,
+          "top": 105.609375,
+          "width": 600,
+          "height": 400
+        }
+      },
+      "closed": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "detail": null,
+        "count": 6,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-beach-nessebar",
+        "flight": 0
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "compact pointer",
+      "view": "night",
+      "id": "night-cocktails",
+      "point": {
+        "x": 827.5546875,
+        "y": 529.5859375,
+        "hit": "guide-trigger-night-cocktails",
+        "inside": true,
+        "width": 198.109375,
+        "height": 28.515625
+      },
+      "cardPhoto": {
+        "left": 728.5,
+        "top": 276,
+        "width": 296,
+        "height": 197.328125
+      },
+      "opening": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "opening": "travel",
+        "panel": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 741.59375,
+          "bottom": 820.796875
+        },
+        "content": {
+          "x": 310,
+          "y": 132.203125,
+          "width": 820,
+          "height": 615.59375,
+          "bottom": 747.796875
+        },
+        "scrollHeight": 616,
+        "photo": {
+          "x": 340,
+          "y": 132.203125,
+          "width": 760,
+          "height": 420,
+          "bottom": 552.203125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 19.603190000750793,
+        "close": {
+          "x": 983.078125,
+          "y": 83.203125,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 127.203125
+        },
+        "plan": {
+          "x": 334,
+          "y": 760.796875,
+          "width": 772,
+          "height": 48,
+          "bottom": 808.796875
+        },
+        "bar": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 53,
+          "bottom": 132.203125
+        },
+        "footer": {
+          "x": 310,
+          "y": 747.796875,
+          "width": 820,
+          "height": 73,
+          "bottom": 820.796875
+        },
+        "flight": 1,
+        "overflow": 0,
+        "scale": 1
+      },
+      "openingTravel": {
+        "mode": "travel",
+        "frames": [
+          {
+            "left": 728.5,
+            "top": 276,
+            "width": 296,
+            "height": 197.328
+          },
+          {
+            "left": 340,
+            "top": 132.203,
+            "width": 760,
+            "height": 420
+          }
+        ],
+        "slot": {
+          "left": 340,
+          "top": 132.203125,
+          "width": 760,
+          "height": 420
+        },
+        "flight": {
+          "left": 531.421875,
+          "top": 203.046875,
+          "width": 531.375,
+          "height": 310.28125
+        }
+      },
+      "settled": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "panel": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 741.59375,
+          "bottom": 820.796875
+        },
+        "content": {
+          "x": 310,
+          "y": 132.203125,
+          "width": 820,
+          "height": 615.59375,
+          "bottom": 747.796875
+        },
+        "scrollHeight": 616,
+        "photo": {
+          "x": 340,
+          "y": 132.203125,
+          "width": 760,
+          "height": 420,
+          "bottom": 552.203125
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 10.519156909879722,
+        "close": {
+          "x": 983.078125,
+          "y": 83.203125,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 127.203125
+        },
+        "plan": {
+          "x": 334,
+          "y": 760.796875,
+          "width": 772,
+          "height": 48,
+          "bottom": 808.796875
+        },
+        "bar": {
+          "x": 310,
+          "y": 79.203125,
+          "width": 820,
+          "height": 53,
+          "bottom": 132.203125
+        },
+        "footer": {
+          "x": 310,
+          "y": 747.796875,
+          "width": 820,
+          "height": 73,
+          "bottom": 820.796875
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "compact close",
+      "view": "night",
+      "id": "night-cocktails",
+      "cardPhotoBeforeClose": {
+        "left": 728.5,
+        "top": 276,
+        "width": 296,
+        "height": 197.328125
+      },
+      "closingMode": "travel",
+      "closingTravel": {
+        "closing": "travel",
+        "frames": [
+          {
+            "left": 340,
+            "top": 132.203,
+            "width": 760,
+            "height": 420
+          },
+          {
+            "left": 728.5,
+            "top": 276,
+            "width": 296,
+            "height": 197.328
+          }
+        ],
+        "slot": {
+          "left": 340,
+          "top": 132.203125,
+          "width": 760,
+          "height": 420
+        },
+        "flight": {
+          "left": 340,
+          "top": 132.203125,
+          "width": 760,
+          "height": 420
+        }
+      },
+      "closed": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "detail": null,
+        "count": 4,
+        "overflow": 0,
+        "scale": 1
+      },
+      "cleanup": {
+        "focus": "guide-trigger-night-cocktails",
+        "flight": 0
+      }
+    },
+    {
+      "kind": "short window",
+      "short": {
+        "open": true,
+        "presentation": "compact",
+        "mood": "night",
+        "panel": {
+          "x": 310,
+          "y": 16,
+          "width": 820,
+          "height": 568,
+          "bottom": 584
+        },
+        "content": {
+          "x": 310,
+          "y": 69,
+          "width": 820,
+          "height": 442,
+          "bottom": 511
+        },
+        "scrollHeight": 616,
+        "photo": {
+          "x": 332.5,
+          "y": 69,
+          "width": 760,
+          "height": 420,
+          "bottom": 489
+        },
+        "photoLoaded": true,
+        "photoOpacity": "1",
+        "titleContrast": 10.519156909879722,
+        "close": {
+          "x": 983.078125,
+          "y": 20,
+          "width": 122.921875,
+          "height": 44,
+          "bottom": 64
+        },
+        "plan": {
+          "x": 334,
+          "y": 524,
+          "width": 772,
+          "height": 48,
+          "bottom": 572
+        },
+        "bar": {
+          "x": 310,
+          "y": 16,
+          "width": 820,
+          "height": 53,
+          "bottom": 69
+        },
+        "footer": {
+          "x": 310,
+          "y": 511,
+          "width": 820,
+          "height": 73,
+          "bottom": 584
+        },
+        "flight": 0,
+        "overflow": 0,
+        "scale": 1
+      }
+    }
+  ],
+  "console": []
+}

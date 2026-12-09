@@ -1,0 +1,6947 @@
+{
+  "checkedAt": "2026-10-06T13:12:46.389Z",
+  "settings": {
+    "url": "http://127.0.0.1:4173",
+    "DPR": 1,
+    "height": 900,
+    "throttling": "none"
+  },
+  "checks": [
+    {
+      "name": "bg/1440/sunny-beach: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sunny-beach: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 672.3999999761581,
+        "finalMs": 855.8999999761581
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sunny-beach: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 685.484375,
+          "y": 256.3069763183594,
+          "width": 667,
+          "height": 500.2500305175781,
+          "top": 256.3069763183594,
+          "right": 1352.484375,
+          "bottom": 756.5570068359375,
+          "left": 685.484375
+        },
+        "first": {
+          "x": 685.484375,
+          "y": 256.296875,
+          "width": 667,
+          "height": 500.25,
+          "top": 256.296875,
+          "right": 1352.484375,
+          "bottom": 756.546875,
+          "left": 685.484375
+        },
+        "middle": {
+          "x": 677.03125,
+          "y": 208.28125,
+          "width": 667,
+          "height": 469.5,
+          "top": 208.28125,
+          "right": 1344.03125,
+          "bottom": 677.78125,
+          "left": 677.03125
+        },
+        "last": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 400.1875,
+          "top": 100,
+          "right": 1325,
+          "bottom": 500.1875,
+          "left": 658
+        },
+        "target": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 400.1875,
+          "top": 100,
+          "right": 1325,
+          "bottom": 500.1875,
+          "left": 658
+        }
+      }
+    },
+    {
+      "name": "bg/1440/sunny-beach: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sunny-beach: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sunny-beach: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/nessebar: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/nessebar: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 671.3000000119209,
+        "finalMs": 853.6999999880791
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/nessebar: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 72.5,
+          "y": 291.515625,
+          "width": 833,
+          "height": 357.078125,
+          "top": 291.515625,
+          "right": 905.5,
+          "bottom": 648.59375,
+          "left": 72.5
+        },
+        "first": {
+          "x": 72.5,
+          "y": 291.515625,
+          "width": 833,
+          "height": 357.078125,
+          "top": 291.515625,
+          "right": 905.5,
+          "bottom": 648.59375,
+          "left": 72.5
+        },
+        "middle": {
+          "x": 226.796875,
+          "y": 232.703125,
+          "width": 807.5,
+          "height": 346.140625,
+          "top": 232.703125,
+          "right": 1034.296875,
+          "bottom": 578.84375,
+          "left": 226.796875
+        },
+        "last": {
+          "x": 575,
+          "y": 100,
+          "width": 750,
+          "height": 321.5,
+          "top": 100,
+          "right": 1325,
+          "bottom": 421.5,
+          "left": 575
+        },
+        "target": {
+          "x": 575,
+          "y": 100,
+          "width": 750,
+          "height": 321.5,
+          "top": 100,
+          "right": 1325,
+          "bottom": 421.5,
+          "left": 575
+        }
+      }
+    },
+    {
+      "name": "bg/1440/nessebar: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/nessebar: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/nessebar: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sveti-vlas: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sveti-vlas: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 687.1999999880791,
+        "finalMs": 853.6999999880791
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sveti-vlas: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 630.5,
+          "y": 378.59375,
+          "width": 722,
+          "height": 406.53125,
+          "top": 378.59375,
+          "right": 1352.5,
+          "bottom": 785.125,
+          "left": 630.5
+        },
+        "first": {
+          "x": 630.5,
+          "y": 378.59375,
+          "width": 722,
+          "height": 406.53125,
+          "top": 378.59375,
+          "right": 1352.5,
+          "bottom": 785.125,
+          "left": 630.5
+        },
+        "middle": {
+          "x": 623.984375,
+          "y": 312.703125,
+          "width": 722,
+          "height": 406.53125,
+          "top": 312.703125,
+          "right": 1345.984375,
+          "bottom": 719.234375,
+          "left": 623.984375
+        },
+        "last": {
+          "x": 603,
+          "y": 100,
+          "width": 722,
+          "height": 406.53125,
+          "top": 100,
+          "right": 1325,
+          "bottom": 506.53125,
+          "left": 603
+        },
+        "target": {
+          "x": 603,
+          "y": 100,
+          "width": 722,
+          "height": 406.53125,
+          "top": 100,
+          "right": 1325,
+          "bottom": 506.53125,
+          "left": 603
+        }
+      }
+    },
+    {
+      "name": "bg/1440/sveti-vlas: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sveti-vlas: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/sveti-vlas: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/elenite: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "bg/1440/elenite: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/elenite: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 672.3999999761581,
+        "finalMs": 856.0999999642372
+      }
+    },
+    {
+      "name": "bg/1440/elenite: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/elenite: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 379,
+          "y": 440.25,
+          "width": 667,
+          "height": 337.390625,
+          "top": 440.25,
+          "right": 1046,
+          "bottom": 777.640625,
+          "left": 379
+        },
+        "first": {
+          "x": 379,
+          "y": 440.25,
+          "width": 667,
+          "height": 337.390625,
+          "top": 440.25,
+          "right": 1046,
+          "bottom": 777.640625,
+          "left": 379
+        },
+        "middle": {
+          "x": 464.703125,
+          "y": 335.71875,
+          "width": 667,
+          "height": 337.390625,
+          "top": 335.71875,
+          "right": 1131.703125,
+          "bottom": 673.109375,
+          "left": 464.703125
+        },
+        "last": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 337.390625,
+          "top": 100,
+          "right": 1325,
+          "bottom": 437.390625,
+          "left": 658
+        },
+        "target": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 337.390625,
+          "top": 100,
+          "right": 1325,
+          "bottom": 437.390625,
+          "left": 658
+        }
+      }
+    },
+    {
+      "name": "bg/1440/elenite: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/elenite: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/elenite: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "bg/390/nessebar: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "mask",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "bg/390/nessebar: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "bg/390/nessebar: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 425.10000002384186,
+        "finalMs": 859.6999999880791
+      }
+    },
+    {
+      "name": "bg/390/nessebar: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "bg/390/nessebar: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "bg/390/nessebar: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sunny-beach: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sunny-beach: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 681.5,
+        "finalMs": 866.1000000238419
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sunny-beach: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 685.484375,
+          "y": 255.77032470703125,
+          "width": 667,
+          "height": 500.25,
+          "top": 255.77032470703125,
+          "right": 1352.484375,
+          "bottom": 756.0203247070312,
+          "left": 685.484375
+        },
+        "first": {
+          "x": 685.484375,
+          "y": 255.765625,
+          "width": 667,
+          "height": 500.25,
+          "top": 255.765625,
+          "right": 1352.484375,
+          "bottom": 756.015625,
+          "left": 685.484375
+        },
+        "middle": {
+          "x": 678.96875,
+          "y": 218.921875,
+          "width": 667,
+          "height": 476.578125,
+          "top": 218.921875,
+          "right": 1345.96875,
+          "bottom": 695.5,
+          "left": 678.96875
+        },
+        "last": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 400.1875,
+          "top": 100,
+          "right": 1325,
+          "bottom": 500.1875,
+          "left": 658
+        },
+        "target": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 400.1875,
+          "top": 100,
+          "right": 1325,
+          "bottom": 500.1875,
+          "left": 658
+        }
+      }
+    },
+    {
+      "name": "en/1440/sunny-beach: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sunny-beach: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sunny-beach: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/nessebar: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "en/1440/nessebar: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "en/1440/nessebar: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 687.5,
+        "finalMs": 853.5
+      }
+    },
+    {
+      "name": "en/1440/nessebar: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "en/1440/nessebar: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 72.5,
+          "y": 291.921875,
+          "width": 833,
+          "height": 357.078125,
+          "top": 291.921875,
+          "right": 905.5,
+          "bottom": 649,
+          "left": 72.5
+        },
+        "first": {
+          "x": 72.5,
+          "y": 291.921875,
+          "width": 833,
+          "height": 357.078125,
+          "top": 291.921875,
+          "right": 905.5,
+          "bottom": 649,
+          "left": 72.5
+        },
+        "middle": {
+          "x": 191.328125,
+          "y": 246.53125,
+          "width": 813.359375,
+          "height": 348.65625,
+          "top": 246.53125,
+          "right": 1004.6875,
+          "bottom": 595.1875,
+          "left": 191.328125
+        },
+        "last": {
+          "x": 575,
+          "y": 100,
+          "width": 750,
+          "height": 321.5,
+          "top": 100,
+          "right": 1325,
+          "bottom": 421.5,
+          "left": 575
+        },
+        "target": {
+          "x": 575,
+          "y": 100,
+          "width": 750,
+          "height": 321.5,
+          "top": 100,
+          "right": 1325,
+          "bottom": 421.5,
+          "left": 575
+        }
+      }
+    },
+    {
+      "name": "en/1440/nessebar: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "en/1440/nessebar: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440/nessebar: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sveti-vlas: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sveti-vlas: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 680.1999999880791,
+        "finalMs": 862.8999999761581
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sveti-vlas: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 630.5,
+          "y": 379,
+          "width": 722,
+          "height": 406.53125,
+          "top": 379,
+          "right": 1352.5,
+          "bottom": 785.53125,
+          "left": 630.5
+        },
+        "first": {
+          "x": 630.5,
+          "y": 379,
+          "width": 722,
+          "height": 406.53125,
+          "top": 379,
+          "right": 1352.5,
+          "bottom": 785.53125,
+          "left": 630.5
+        },
+        "middle": {
+          "x": 622.046875,
+          "y": 293.265625,
+          "width": 722,
+          "height": 406.53125,
+          "top": 293.265625,
+          "right": 1344.046875,
+          "bottom": 699.796875,
+          "left": 622.046875
+        },
+        "last": {
+          "x": 603,
+          "y": 100,
+          "width": 722,
+          "height": 406.53125,
+          "top": 100,
+          "right": 1325,
+          "bottom": 506.53125,
+          "left": 603
+        },
+        "target": {
+          "x": 603,
+          "y": 100,
+          "width": 722,
+          "height": 406.53125,
+          "top": 100,
+          "right": 1325,
+          "bottom": 506.53125,
+          "left": 603
+        }
+      }
+    },
+    {
+      "name": "en/1440/sveti-vlas: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sveti-vlas: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440/sveti-vlas: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "en/1440/elenite: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "travel",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "en/1440/elenite: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "en/1440/elenite: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 665.3999999761581,
+        "finalMs": 863.6999999880791
+      }
+    },
+    {
+      "name": "en/1440/elenite: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "en/1440/elenite: source-to-destination travel and exact handoff",
+      "pass": true,
+      "actual": {
+        "source": {
+          "x": 379,
+          "y": 440.65625,
+          "width": 667,
+          "height": 337.390625,
+          "top": 440.65625,
+          "right": 1046,
+          "bottom": 778.046875,
+          "left": 379
+        },
+        "first": {
+          "x": 379,
+          "y": 440.65625,
+          "width": 667,
+          "height": 337.390625,
+          "top": 440.65625,
+          "right": 1046,
+          "bottom": 778.046875,
+          "left": 379
+        },
+        "middle": {
+          "x": 445.046875,
+          "y": 360,
+          "width": 667,
+          "height": 337.390625,
+          "top": 360,
+          "right": 1112.046875,
+          "bottom": 697.390625,
+          "left": 445.046875
+        },
+        "last": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 337.390625,
+          "top": 100,
+          "right": 1325,
+          "bottom": 437.390625,
+          "left": 658
+        },
+        "target": {
+          "x": 658,
+          "y": 100,
+          "width": 667,
+          "height": 337.390625,
+          "top": 100,
+          "right": 1325,
+          "bottom": 437.390625,
+          "left": 658
+        }
+      }
+    },
+    {
+      "name": "en/1440/elenite: intrinsic crop, hidden noninteractive layer, 600ms geometry",
+      "pass": true
+    },
+    {
+      "name": "en/1440/elenite: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "en/1440/elenite: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "en/390/nessebar: intended opening mode",
+      "pass": true,
+      "actual": {
+        "modes": [
+          "mask",
+          "settled"
+        ]
+      }
+    },
+    {
+      "name": "en/390/nessebar: controls usable, body locked, no overflow throughout",
+      "pass": true
+    },
+    {
+      "name": "en/390/nessebar: opening settled by 850ms with no temporary layer",
+      "pass": true,
+      "actual": {
+        "lastActiveMs": 424.4000000357628,
+        "finalMs": 857
+      }
+    },
+    {
+      "name": "en/390/nessebar: restrained title reveal measured",
+      "pass": true
+    },
+    {
+      "name": "en/390/nessebar: reading scroll does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "en/390/nessebar: Escape restores focus, scroll, history and source image",
+      "pass": true
+    },
+    {
+      "name": "early Close: no flight, hidden source, locked body or dangling URL",
+      "pass": true
+    },
+    {
+      "name": "rapid Back/Forward during exit settles on reopened detail",
+      "pass": true
+    },
+    {
+      "name": "resize cancels safely and shows full content",
+      "pass": true
+    },
+    {
+      "name": "language change cancels without replay",
+      "pass": true
+    },
+    {
+      "name": "bg: direct detail uses mask without source travel",
+      "pass": true
+    },
+    {
+      "name": "bg: direct close uses replace",
+      "pass": true
+    },
+    {
+      "name": "en: direct detail uses mask without source travel",
+      "pass": true
+    },
+    {
+      "name": "en: direct close uses replace",
+      "pass": true
+    },
+    {
+      "name": "offscreen source uses mask",
+      "pass": true
+    },
+    {
+      "name": "missing source image uses mask",
+      "pass": true
+    },
+    {
+      "name": "keyboard activation uses travel and initial Close focus",
+      "pass": true
+    },
+    {
+      "name": "Tab wraps visibly to Close during opening",
+      "pass": true
+    },
+    {
+      "name": "outside click during opening closes and cleans up",
+      "pass": true
+    },
+    {
+      "name": "live reduced motion cancels to complete visible detail",
+      "pass": true
+    },
+    {
+      "name": "fresh reduced motion is immediate with no area animations",
+      "pass": true
+    },
+    {
+      "name": "returning to normal preference does not replay entrance",
+      "pass": true
+    },
+    {
+      "name": "mobile reduced motion shows complete detail immediately",
+      "pass": true
+    },
+    {
+      "name": "Plan action during opening unmounts cleanly",
+      "pass": true
+    },
+    {
+      "name": "contextual return remains closed and focusable",
+      "pass": true
+    },
+    {
+      "name": "390: compact beach has no area transition",
+      "pass": true
+    },
+    {
+      "name": "1440: compact beach has no area transition",
+      "pass": true
+    }
+  ],
+  "samples": [
+    {
+      "name": "bg/1440/sunny-beach",
+      "frames": [
+        {
+          "t": 17.600000023841858,
+          "mode": "travel",
+          "flight": {
+            "x": 685.484375,
+            "y": 256.296875,
+            "width": 667,
+            "height": 500.25,
+            "top": 256.296875,
+            "right": 1352.484375,
+            "bottom": 756.546875,
+            "left": 685.484375
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 106.19999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 683.96875,
+            "y": 247.703125,
+            "width": 667,
+            "height": 494.734375,
+            "top": 247.703125,
+            "right": 1350.96875,
+            "bottom": 742.4375,
+            "left": 683.96875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 83.38799995593726,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 83.38799995593726,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 83.38799995593726,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 83.38799995593726,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 83.38799995593726,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.39999999999992,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 83.38799995593726,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 83.38799995593726,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 83.38799995593726,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 205.89999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 674.953125,
+            "y": 196.46875,
+            "width": 667,
+            "height": 461.9375,
+            "top": 196.46875,
+            "right": 1341.953125,
+            "bottom": 658.40625,
+            "left": 674.953125
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.0423808",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 11.4914)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 183.38799995593735,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 183.38799995593735,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 183.38799995593735,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 183.38799995593735,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.4,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 183.38799995593735,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 183.38799995593735,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 183.38799995593735,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 305.69999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 665.1875,
+            "y": 140.953125,
+            "width": 667,
+            "height": 426.40625,
+            "top": 140.953125,
+            "right": 1332.1875,
+            "bottom": 567.359375,
+            "left": 665.1875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.816526",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.20169)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 283.2879999559372,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 283.2879999559372,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 283.2879999559372,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.2999999999999,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 283.2879999559372,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 283.2879999559372,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 283.2879999559372,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 405.89999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 660.640625,
+            "y": 115.03125,
+            "width": 667,
+            "height": 409.8125,
+            "top": 115.03125,
+            "right": 1327.640625,
+            "bottom": 524.84375,
+            "left": 660.640625
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.977545",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.269464)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 383.2879999559373,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 383.2879999559373,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.29999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 383.2879999559373,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 383.2879999559373,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 383.2879999559373,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 505.39999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 658.625,
+            "y": 103.625,
+            "width": 667,
+            "height": 402.515625,
+            "top": 103.625,
+            "right": 1325.625,
+            "bottom": 506.140625,
+            "left": 658.625
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.999321",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.00814333)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 483.2879999559372,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 483.2879999559372,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.29999999999984,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 483.2879999559372,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 483.2879999559372,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 483.2879999559372,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 605.8999999761581,
+          "mode": "travel",
+          "flight": {
+            "x": 658,
+            "y": 100.0625,
+            "width": 667,
+            "height": 400.21875,
+            "top": 100.0625,
+            "right": 1325,
+            "bottom": 500.28125,
+            "left": 658
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 583.2879999559373,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 583.2879999559373,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 583.2879999559373,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 583.2879999559373,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 704.8999999761581,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 805,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 855.8999999761581,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/nessebar",
+      "frames": [
+        {
+          "t": 11.400000035762787,
+          "mode": "travel",
+          "flight": {
+            "x": 72.5,
+            "y": 291.515625,
+            "width": 833,
+            "height": 357.078125,
+            "top": 291.515625,
+            "right": 905.5,
+            "bottom": 648.59375,
+            "left": 72.5
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 104.10000002384186,
+          "mode": "travel",
+          "flight": {
+            "x": 100.046875,
+            "y": 281,
+            "width": 828.4375,
+            "height": 355.125,
+            "top": 281,
+            "right": 928.484375,
+            "bottom": 636.125,
+            "left": 100.046875
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 83.25299999909474,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 83.25299999909474,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 83.25299999909474,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 83.25299999909474,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 83.25299999909474,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.29999999999993,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 83.25299999909474,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 83.25299999909474,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 83.25299999909474,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 205,
+          "mode": "travel",
+          "flight": {
+            "x": 264.5,
+            "y": 218.328125,
+            "width": 801.28125,
+            "height": 343.46875,
+            "top": 218.328125,
+            "right": 1065.78125,
+            "bottom": 561.796875,
+            "left": 264.5
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.0407075",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 11.5115)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 183.25299999909484,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 183.25299999909484,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 183.25299999909484,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 183.25299999909484,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 183.25299999909484,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 183.25299999909484,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 183.25299999909484,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 304.4000000357628,
+          "mode": "travel",
+          "flight": {
+            "x": 443.40625,
+            "y": 150.140625,
+            "width": 771.734375,
+            "height": 330.8125,
+            "top": 150.140625,
+            "right": 1215.140625,
+            "bottom": 480.953125,
+            "left": 443.40625
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.816751",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.19899)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 283.35299999909466,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 283.35299999909466,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 283.35299999909466,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.39999999999986,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 283.35299999909466,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 283.35299999909466,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 283.35299999909466,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 404.80000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 526.6875,
+            "y": 118.40625,
+            "width": 757.96875,
+            "height": 324.90625,
+            "top": 118.40625,
+            "right": 1284.65625,
+            "bottom": 443.3125,
+            "left": 526.6875
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.97758",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.269037)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 383.3529999990948,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 383.3529999990948,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.4,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 383.3529999990948,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 383.3529999990948,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 383.3529999990948,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 505.30000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 563.296875,
+            "y": 104.453125,
+            "width": 751.921875,
+            "height": 322.328125,
+            "top": 104.453125,
+            "right": 1315.21875,
+            "bottom": 426.78125,
+            "left": 563.296875
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.99932",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.00815953)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 483.25299999909464,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 483.25299999909464,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.29999999999984,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 483.25299999909464,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 483.25299999909464,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 483.25299999909464,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 604.3000000119209,
+          "mode": "travel",
+          "flight": {
+            "x": 574.78125,
+            "y": 100.078125,
+            "width": 750.03125,
+            "height": 321.5,
+            "top": 100.078125,
+            "right": 1324.8125,
+            "bottom": 421.578125,
+            "left": 574.78125
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 583.2529999990948,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 583.2529999990948,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 583.2529999990948,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 583.2529999990948,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 703.9000000357628,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 804.8000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 853.6999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/sveti-vlas",
+      "frames": [
+        {
+          "t": 9.899999976158142,
+          "mode": "travel",
+          "flight": {
+            "x": 630.5,
+            "y": 378.59375,
+            "width": 722,
+            "height": 406.53125,
+            "top": 378.59375,
+            "right": 1352.5,
+            "bottom": 785.125,
+            "left": 630.5
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 104.5,
+          "mode": "travel",
+          "flight": {
+            "x": 629.59375,
+            "y": 369.453125,
+            "width": 722,
+            "height": 406.53125,
+            "top": 369.453125,
+            "right": 1351.59375,
+            "bottom": 775.984375,
+            "left": 629.59375
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 66.66699998723335,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 66.66699998723335,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 66.66699998723335,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 66.66699998723335,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 66.66699998723335,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.29999999999993,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 66.66699998723335,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 66.66699998723335,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 66.66699998723335,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 204.30000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 622.046875,
+            "y": 293.015625,
+            "width": 722,
+            "height": 406.53125,
+            "top": 293.015625,
+            "right": 1344.046875,
+            "bottom": 699.546875,
+            "left": 622.046875
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 166.66699998723345,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 166.66699998723345,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 166.66699998723345,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 166.66699998723345,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 166.66699998723345,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 166.66699998723345,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 166.66699998723345,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 166.66699998723345,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 304.60000002384186,
+          "mode": "travel",
+          "flight": {
+            "x": 611.375,
+            "y": 184.890625,
+            "width": 722,
+            "height": 406.53125,
+            "top": 184.890625,
+            "right": 1333.375,
+            "bottom": 591.421875,
+            "left": 611.375
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.749984",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 3.00019)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 266.6669999872335,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 266.6669999872335,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 266.6669999872335,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.3000000000001,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 266.6669999872335,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 266.6669999872335,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 266.6669999872335,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 404.39999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 606.171875,
+            "y": 132.171875,
+            "width": 722,
+            "height": 406.53125,
+            "top": 132.171875,
+            "right": 1328.171875,
+            "bottom": 538.703125,
+            "left": 606.171875
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.966777",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.398673)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 366.6669999872334,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 366.6669999872334,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.29999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 366.6669999872334,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 366.6669999872334,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 366.6669999872334,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 504.69999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 603.84375,
+            "y": 108.6875,
+            "width": 722,
+            "height": 406.53125,
+            "top": 108.6875,
+            "right": 1325.84375,
+            "bottom": 515.21875,
+            "left": 603.84375
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.998432",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.0188103)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 466.6669999872335,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 466.6669999872335,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.30000000000007,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 466.6669999872335,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 466.6669999872335,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 466.6669999872335,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 604.8999999761581,
+          "mode": "travel",
+          "flight": {
+            "x": 603.03125,
+            "y": 100.46875,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100.46875,
+            "right": 1325.03125,
+            "bottom": 507,
+            "left": 603.03125
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 566.5669999872333,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.1999999999999,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 566.5669999872333,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 566.5669999872333,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 566.5669999872333,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 704.6999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 803.8000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 853.6999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/elenite",
+      "frames": [
+        {
+          "t": 9.300000011920929,
+          "mode": "travel",
+          "flight": {
+            "x": 379,
+            "y": 440.25,
+            "width": 667,
+            "height": 337.390625,
+            "top": 440.25,
+            "right": 1046,
+            "bottom": 777.640625,
+            "left": 379
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 106.30000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 394.34375,
+            "y": 421.515625,
+            "width": 667,
+            "height": 337.390625,
+            "top": 421.515625,
+            "right": 1061.34375,
+            "bottom": 758.90625,
+            "left": 394.34375
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 83.37900000941012,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 83.37900000941012,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 83.37900000941012,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 83.37900000941012,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 83.37900000941012,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.40000000000015,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 83.37900000941012,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 83.37900000941012,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 83.37900000941012,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 206.39999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 485.765625,
+            "y": 310.03125,
+            "width": 667,
+            "height": 337.390625,
+            "top": 310.03125,
+            "right": 1152.765625,
+            "bottom": 647.421875,
+            "left": 485.765625
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.0422692",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 11.4928)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 183.37900000941,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 183.37900000941,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 183.37900000941,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 183.37900000941,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.4,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 183.37900000941,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 183.37900000941,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 183.37900000941,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 305.80000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 584.953125,
+            "y": 189.078125,
+            "width": 667,
+            "height": 337.390625,
+            "top": 189.078125,
+            "right": 1251.953125,
+            "bottom": 526.46875,
+            "left": 584.953125
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.816841",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.19791)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 283.37900000941005,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 283.37900000941005,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 283.37900000941005,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.4000000000001,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 283.37900000941005,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 283.37900000941005,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 283.37900000941005,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 406.89999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 631.140625,
+            "y": 132.734375,
+            "width": 667,
+            "height": 337.390625,
+            "top": 132.734375,
+            "right": 1298.140625,
+            "bottom": 470.125,
+            "left": 631.140625
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.97754",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.269523)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 383.2790000094102,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 383.2790000094102,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.3000000000002,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 383.2790000094102,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 383.2790000094102,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 383.2790000094102,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 505.89999997615814,
+          "mode": "travel",
+          "flight": {
+            "x": 651.5,
+            "y": 107.90625,
+            "width": 667,
+            "height": 337.390625,
+            "top": 107.90625,
+            "right": 1318.5,
+            "bottom": 445.296875,
+            "left": 651.5
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.999321",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.00814749)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 483.27900000941,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 483.27900000941,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.30000000000007,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 483.27900000941,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 483.27900000941,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 483.27900000941,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 605.8000000119209,
+          "mode": "travel",
+          "flight": {
+            "x": 657.875,
+            "y": 100.140625,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100.140625,
+            "right": 1324.875,
+            "bottom": 437.53125,
+            "left": 657.875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 583.2790000094101,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.3000000000002,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 583.2790000094101,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 583.2790000094101,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 583.2790000094101,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 705.1999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 805.1999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 856.0999999642372,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "bg/390/nessebar",
+      "frames": [
+        {
+          "t": 10.400000035762787,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 0,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 109.40000003576279,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.437384",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 6.7514)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 99.9309999491087,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 99.9309999491087,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 99.9309999491087,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 99.9309999491087,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 99.9309999491087,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 209.19999998807907,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.910053",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 1.07936)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 199.93099994910878,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 199.93099994910878,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 199.93099994910878,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 199.93099994910878,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 309.19999998807907,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.991569",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.101167)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 299.93099994910887,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 299.93099994910887,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 299.93099994910887,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 408.60000002384186,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.999974",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.000310123)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 400.0309999491087,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 360,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 508.60000002384186,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 608.9000000357628,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 708.8000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 808.1999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 859.6999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "en/1440/sunny-beach",
+      "frames": [
+        {
+          "t": 16.200000047683716,
+          "mode": "travel",
+          "flight": {
+            "x": 685.484375,
+            "y": 255.765625,
+            "width": 667,
+            "height": 500.25,
+            "top": 255.765625,
+            "right": 1352.484375,
+            "bottom": 756.015625,
+            "left": 685.484375
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 115.60000002384186,
+          "mode": "travel",
+          "flight": {
+            "x": 683.96875,
+            "y": 247.21875,
+            "width": 667,
+            "height": 494.75,
+            "top": 247.21875,
+            "right": 1350.96875,
+            "bottom": 741.96875,
+            "left": 683.96875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 83.28699996033673,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 83.28699996033673,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 83.28699996033673,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 83.28699996033673,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 83.28699996033673,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.19999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 83.28699996033673,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 83.28699996033673,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 83.28699996033673,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 215.5,
+          "mode": "travel",
+          "flight": {
+            "x": 674.96875,
+            "y": 196.21875,
+            "width": 667,
+            "height": 461.984375,
+            "top": 196.21875,
+            "right": 1341.96875,
+            "bottom": 658.203125,
+            "left": 674.96875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.0411291",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 11.5065)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 183.28699996033683,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 183.28699996033683,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 183.28699996033683,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 183.28699996033683,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.20000000000002,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 183.28699996033683,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 183.28699996033683,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 183.28699996033683,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 316.4000000357628,
+          "mode": "travel",
+          "flight": {
+            "x": 665.1875,
+            "y": 140.765625,
+            "width": 667,
+            "height": 426.375,
+            "top": 140.765625,
+            "right": 1332.1875,
+            "bottom": 567.140625,
+            "left": 665.1875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.816868",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.19758)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 283.3869999603369,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 283.3869999603369,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 283.3869999603369,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.3000000000001,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 283.3869999603369,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 283.3869999603369,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 283.3869999603369,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 415.7000000476837,
+          "mode": "travel",
+          "flight": {
+            "x": 660.640625,
+            "y": 114.96875,
+            "width": 667,
+            "height": 409.796875,
+            "top": 114.96875,
+            "right": 1327.640625,
+            "bottom": 524.765625,
+            "left": 660.640625
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.977599",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.268815)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 383.38699996033677,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 383.38699996033677,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.29999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 383.38699996033677,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 383.38699996033677,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 383.38699996033677,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 515.6000000238419,
+          "mode": "travel",
+          "flight": {
+            "x": 658.625,
+            "y": 103.625,
+            "width": 667,
+            "height": 402.515625,
+            "top": 103.625,
+            "right": 1325.625,
+            "bottom": 506.140625,
+            "left": 658.625
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.999321",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.00814379)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 483.28699996033686,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 483.28699996033686,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.20000000000005,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 483.28699996033686,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 483.28699996033686,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 483.28699996033686,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 616.5,
+          "mode": "travel",
+          "flight": {
+            "x": 658,
+            "y": 100.0625,
+            "width": 667,
+            "height": 400.21875,
+            "top": 100.0625,
+            "right": 1325,
+            "bottom": 500.28125,
+            "left": 658
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 583.2869999603367,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.1999999999999,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 583.2869999603367,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 583.2869999603367,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 583.2869999603367,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 715.3000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 815.3000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 866.1000000238419,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 400.1875,
+            "top": 100,
+            "right": 1325,
+            "bottom": 500.1875,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "en/1440/nessebar",
+      "frames": [
+        {
+          "t": 10.799999952316284,
+          "mode": "travel",
+          "flight": {
+            "x": 72.5,
+            "y": 291.921875,
+            "width": 833,
+            "height": 357.078125,
+            "top": 291.921875,
+            "right": 905.5,
+            "bottom": 649,
+            "left": 72.5
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 103.79999995231628,
+          "mode": "travel",
+          "flight": {
+            "x": 88.984375,
+            "y": 285.609375,
+            "width": 830.265625,
+            "height": 355.90625,
+            "top": 285.609375,
+            "right": 919.25,
+            "bottom": 641.515625,
+            "left": 88.984375
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 66.67499999040727,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 66.67499999040727,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 66.67499999040727,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 66.67499999040727,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 66.67499999040727,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.29999999999993,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 66.67499999040727,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 66.67499999040727,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 66.67499999040727,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 204.19999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 226.84375,
+            "y": 232.953125,
+            "width": 807.5,
+            "height": 346.140625,
+            "top": 232.953125,
+            "right": 1034.34375,
+            "bottom": 579.09375,
+            "left": 226.84375
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 166.67499999040734,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 166.67499999040734,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 166.67499999040734,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 166.67499999040734,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 166.67499999040734,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 166.67499999040734,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 166.67499999040734,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 166.67499999040734,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 304.0999999642372,
+          "mode": "travel",
+          "flight": {
+            "x": 421.859375,
+            "y": 158.484375,
+            "width": 775.28125,
+            "height": 332.328125,
+            "top": 158.484375,
+            "right": 1197.140625,
+            "bottom": 490.8125,
+            "left": 421.859375
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.750021",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.99975)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 266.67499999040746,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 266.67499999040746,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 266.67499999040746,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.3000000000001,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 266.67499999040746,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 266.67499999040746,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 266.67499999040746,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 404.5999999642372,
+          "mode": "travel",
+          "flight": {
+            "x": 516.9375,
+            "y": 122.15625,
+            "width": 759.578125,
+            "height": 325.609375,
+            "top": 122.15625,
+            "right": 1276.515625,
+            "bottom": 447.765625,
+            "left": 516.9375
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.966783",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.3986)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 366.6749999904073,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 366.6749999904073,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.29999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 366.6749999904073,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 366.6749999904073,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 366.6749999904073,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 504.19999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 559.3125,
+            "y": 105.984375,
+            "width": 752.578125,
+            "height": 322.609375,
+            "top": 105.984375,
+            "right": 1311.890625,
+            "bottom": 428.59375,
+            "left": 559.3125
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.998433",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.0188035)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 466.6749999904074,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 466.6749999904074,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.30000000000007,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 466.6749999904074,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 466.6749999904074,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 466.6749999904074,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 604.3999999761581,
+          "mode": "travel",
+          "flight": {
+            "x": 574.15625,
+            "y": 100.3125,
+            "width": 750.125,
+            "height": 321.546875,
+            "top": 100.3125,
+            "right": 1324.28125,
+            "bottom": 421.859375,
+            "left": 574.15625
+          },
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 566.6749999904073,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 566.6749999904073,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 566.6749999904073,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 566.6749999904073,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 705,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 803.5,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 853.5,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 575,
+            "y": 100,
+            "width": 750,
+            "height": 321.5,
+            "top": 100,
+            "right": 1325,
+            "bottom": 421.5,
+            "left": 575
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "en/1440/sveti-vlas",
+      "frames": [
+        {
+          "t": 13.5,
+          "mode": "travel",
+          "flight": {
+            "x": 630.5,
+            "y": 379,
+            "width": 722,
+            "height": 406.53125,
+            "top": 379,
+            "right": 1352.5,
+            "bottom": 785.53125,
+            "left": 630.5
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 113.30000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 628.984375,
+            "y": 363.625,
+            "width": 722,
+            "height": 406.53125,
+            "top": 363.625,
+            "right": 1350.984375,
+            "bottom": 770.15625,
+            "left": 628.984375
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 83.3970000149682,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 83.3970000149682,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 83.3970000149682,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 83.3970000149682,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 83.3970000149682,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.39999999999992,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 83.3970000149682,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 83.3970000149682,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 83.3970000149682,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 213.19999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 619.96875,
+            "y": 272.203125,
+            "width": 722,
+            "height": 406.53125,
+            "top": 272.203125,
+            "right": 1341.96875,
+            "bottom": 678.734375,
+            "left": 619.96875
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.0424923",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 11.4901)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 183.39700001496828,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 183.39700001496828,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 183.39700001496828,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 183.39700001496828,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.4,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 183.39700001496828,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 183.39700001496828,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 183.39700001496828,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 312.80000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 610.203125,
+            "y": 173.09375,
+            "width": 722,
+            "height": 406.53125,
+            "top": 173.09375,
+            "right": 1332.203125,
+            "bottom": 579.625,
+            "left": 610.203125
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.816557",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.20132)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 283.29700001496815,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 283.29700001496815,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 283.29700001496815,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.2999999999999,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 283.29700001496815,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 283.29700001496815,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 283.29700001496815,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 414,
+          "mode": "travel",
+          "flight": {
+            "x": 605.640625,
+            "y": 126.828125,
+            "width": 722,
+            "height": 406.53125,
+            "top": 126.828125,
+            "right": 1327.640625,
+            "bottom": 533.359375,
+            "left": 605.640625
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.97755",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.269405)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 383.29700001496826,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 383.29700001496826,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.29999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 383.29700001496826,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 383.29700001496826,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 383.29700001496826,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 513.1999999880791,
+          "mode": "travel",
+          "flight": {
+            "x": 603.625,
+            "y": 106.484375,
+            "width": 722,
+            "height": 406.53125,
+            "top": 106.484375,
+            "right": 1325.625,
+            "bottom": 513.015625,
+            "left": 603.625
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.999322",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.00813917)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 483.2970000149681,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 483.2970000149681,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.29999999999984,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 483.2970000149681,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 483.2970000149681,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 483.2970000149681,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 613.5,
+          "mode": "travel",
+          "flight": {
+            "x": 603,
+            "y": 100.109375,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100.109375,
+            "right": 1325,
+            "bottom": 506.640625,
+            "left": 603
+          },
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 583.2970000149681,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 583.2970000149681,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 583.2970000149681,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 583.2970000149681,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 712.5,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 812.6000000238419,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 862.8999999761581,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 603,
+            "y": 100,
+            "width": 722,
+            "height": 406.53125,
+            "top": 100,
+            "right": 1325,
+            "bottom": 506.53125,
+            "left": 603
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "en/1440/elenite",
+      "frames": [
+        {
+          "t": 14,
+          "mode": "travel",
+          "flight": {
+            "x": 379,
+            "y": 440.65625,
+            "width": 667,
+            "height": 337.390625,
+            "top": 440.65625,
+            "right": 1046,
+            "bottom": 778.046875,
+            "left": 379
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 0,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 0,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 0,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 114.09999996423721,
+          "mode": "travel",
+          "flight": {
+            "x": 394.328125,
+            "y": 421.921875,
+            "width": 667,
+            "height": 337.390625,
+            "top": 421.921875,
+            "right": 1061.328125,
+            "bottom": 759.3125,
+            "left": 394.328125
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 83.343000018131,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 83.343000018131,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 83.343000018131,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 83.343000018131,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 83.343000018131,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 83.29999999999993,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 83.343000018131,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 83.343000018131,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 83.343000018131,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 214.80000001192093,
+          "mode": "travel",
+          "flight": {
+            "x": 485.59375,
+            "y": 310.5,
+            "width": 667,
+            "height": 337.390625,
+            "top": 310.5,
+            "right": 1152.59375,
+            "bottom": 647.890625,
+            "left": 485.59375
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.0405835",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 11.513)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 183.24300001813108,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 183.24300001813108,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 183.24300001813108,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 183.24300001813108,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 183.20000000000002,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 183.24300001813108,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 183.24300001813108,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 183.24300001813108,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 314.19999998807907,
+          "mode": "travel",
+          "flight": {
+            "x": 584.921875,
+            "y": 189.203125,
+            "width": 667,
+            "height": 337.390625,
+            "top": 189.203125,
+            "right": 1251.921875,
+            "bottom": 526.59375,
+            "left": 584.921875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.816716",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 2.19941)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 283.34300001813097,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 283.34300001813097,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 283.34300001813097,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 283.2999999999999,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 283.34300001813097,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 283.34300001813097,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 283.34300001813097,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 414.0999999642372,
+          "mode": "travel",
+          "flight": {
+            "x": 631.171875,
+            "y": 132.75,
+            "width": 667,
+            "height": 337.390625,
+            "top": 132.75,
+            "right": 1298.171875,
+            "bottom": 470.140625,
+            "left": 631.171875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.977575",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.269103)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 383.343000018131,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 383.343000018131,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 383.29999999999995,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 383.343000018131,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 383.343000018131,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 383.343000018131,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 514.8000000119209,
+          "mode": "travel",
+          "flight": {
+            "x": 651.5,
+            "y": 107.90625,
+            "width": 667,
+            "height": 337.390625,
+            "top": 107.90625,
+            "right": 1318.5,
+            "bottom": 445.296875,
+            "left": 651.5
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "0.999323",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.00811792)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 483.3430000181309,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 483.3430000181309,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 483.29999999999984,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 483.3430000181309,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 483.3430000181309,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 483.3430000181309,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 614.1999999880791,
+          "mode": "travel",
+          "flight": {
+            "x": 657.875,
+            "y": 100.125,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100.125,
+            "right": 1324.875,
+            "bottom": 437.515625,
+            "left": 657.875
+          },
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": "1",
+          "titleOpacity": "1",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": "cover",
+          "uniform": true,
+          "hidden": "true",
+          "pointer": "none",
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 540,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-travel",
+              "time": 583.343000018131,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-crop",
+              "time": 583.3,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-edge",
+              "time": 583.343000018131,
+              "duration": 600
+            },
+            {
+              "id": "area-photo-fade",
+              "time": 583.343000018131,
+              "duration": 650
+            },
+            {
+              "id": "area-photo-handoff",
+              "time": 583.343000018131,
+              "duration": 650
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 714.5,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 813.3000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 863.6999999880791,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 658,
+            "y": 100,
+            "width": 667,
+            "height": 337.390625,
+            "top": 100,
+            "right": 1325,
+            "bottom": 437.390625,
+            "left": 658
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    },
+    {
+      "name": "en/390/nessebar",
+      "frames": [
+        {
+          "t": 9.100000023841858,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 12)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 0,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 0,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 0,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 0,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 0,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 107.20000004768372,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.438304",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 6.74036)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 100.03300002142778,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 100.03300002142778,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 100.03300002142778,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 100.03300002142778,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 100.03300002142778,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 207.9000000357628,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.910238",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 1.07715)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 200.03300002142788,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 200.03300002142788,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 200.03300002142788,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 200.03300002142788,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 307.2000000476837,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.991595",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.100861)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 300.03300002142794,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 300.03300002142794,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 407.2000000476837,
+          "mode": "mask",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "0.999974",
+          "titleTransform": "matrix(1, 0, 0, 1, 0, 0.000314821)",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [
+            {
+              "id": "area-backdrop",
+              "time": 220,
+              "duration": 220
+            },
+            {
+              "id": "area-surface",
+              "time": 180,
+              "duration": 180
+            },
+            {
+              "id": "area-content",
+              "time": 300,
+              "duration": 300
+            },
+            {
+              "id": "area-title",
+              "time": 399.93300002142786,
+              "duration": 360
+            },
+            {
+              "id": "area-photo-mask",
+              "time": 360,
+              "duration": 360
+            }
+          ],
+          "overflow": 0
+        },
+        {
+          "t": 506.9000000357628,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 606.9000000357628,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 707.8000000119209,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 807.2000000476837,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        },
+        {
+          "t": 857,
+          "mode": "settled",
+          "flight": null,
+          "target": {
+            "x": 0,
+            "y": 60,
+            "width": 390,
+            "height": 219.375,
+            "top": 60,
+            "right": 390,
+            "bottom": 279.375,
+            "left": 0
+          },
+          "flightOpacity": null,
+          "titleOpacity": "1",
+          "titleTransform": "none",
+          "controls": true,
+          "bodyLocked": true,
+          "fit": null,
+          "uniform": null,
+          "pointer": null,
+          "active": [],
+          "overflow": 0
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "path": "area-opening-intermediate-bg-390.jpg",
+      "stateBeforeCapture": {
+        "mode": "mask",
+        "timings": [
+          {
+            "id": "area-backdrop",
+            "time": 116.73099994910885
+          },
+          {
+            "id": "area-surface",
+            "time": 116.73099994910885
+          },
+          {
+            "id": "area-content",
+            "time": 116.73099994910885
+          },
+          {
+            "id": "area-title",
+            "time": 116.73099994910885
+          },
+          {
+            "id": "area-photo-mask",
+            "time": 116.73099994910885
+          }
+        ]
+      }
+    },
+    {
+      "path": "area-opening-intermediate-en-1440.jpg",
+      "stateBeforeCapture": {
+        "mode": "travel",
+        "timings": [
+          {
+            "id": "area-backdrop",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-surface",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-content",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-title",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-photo-travel",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-photo-crop",
+            "time": 183.3
+          },
+          {
+            "id": "area-photo-edge",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-photo-fade",
+            "time": 166.67499999040734
+          },
+          {
+            "id": "area-photo-handoff",
+            "time": 166.67499999040734
+          }
+        ]
+      }
+    },
+    {
+      "path": "area-opening-settled-en-1440.jpg",
+      "stateBeforeCapture": {
+        "mode": "settled",
+        "timings": []
+      }
+    }
+  ],
+  "browser": "Chrome/154.0.8037.98",
+  "passed": 97,
+  "failed": 0
+}

@@ -1,0 +1,6268 @@
+{
+  "checkedAt": "2026-10-01T09:54:00.020Z",
+  "tool": "Chrome CDP via existing browser.mjs; production vite preview :4173; DPR 1; height 900; no throttling",
+  "checks": [
+    {
+      "name": "bg/360/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/360/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "bg/360/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/360/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "bg/360/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "1fr",
+        "rects": [
+          {
+            "x": 20,
+            "y": 659.578125,
+            "w": 320,
+            "h": 477.0625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/360/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 659.578125,
+          "w": 320,
+          "h": 477.0625
+        }
+      ]
+    },
+    {
+      "name": "bg/360/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "bg/360/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 20,
+        "y": 659.578125,
+        "w": 320,
+        "h": 477.0625
+      }
+    },
+    {
+      "name": "bg/360/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "320px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 320,
+            "h": 188.0625
+          },
+          {
+            "x": 20,
+            "y": 1005.140625,
+            "w": 320,
+            "h": 217.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/360/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 320,
+          "h": 188.0625
+        },
+        {
+          "x": 20,
+          "y": 1005.140625,
+          "w": 320,
+          "h": 217.625
+        }
+      ]
+    },
+    {
+      "name": "bg/360/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "320px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 320,
+            "h": 476.625
+          },
+          {
+            "x": 20,
+            "y": 1293.703125,
+            "w": 320,
+            "h": 476.625
+          },
+          {
+            "x": 20,
+            "y": 1790.328125,
+            "w": 320,
+            "h": 476.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/360/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 320,
+          "h": 476.625
+        },
+        {
+          "x": 20,
+          "y": 1293.703125,
+          "w": 320,
+          "h": 476.625
+        },
+        {
+          "x": 20,
+          "y": 1790.328125,
+          "w": 320,
+          "h": 476.625
+        }
+      ]
+    },
+    {
+      "name": "bg/360/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "320px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 320,
+            "h": 506.625
+          },
+          {
+            "x": 20,
+            "y": 1323.703125,
+            "w": 320,
+            "h": 506.625
+          },
+          {
+            "x": 20,
+            "y": 1850.328125,
+            "w": 320,
+            "h": 506.625
+          },
+          {
+            "x": 20,
+            "y": 2376.953125,
+            "w": 320,
+            "h": 459.0625
+          },
+          {
+            "x": 20,
+            "y": 2856.015625,
+            "w": 320,
+            "h": 459.0625
+          },
+          {
+            "x": 20,
+            "y": 3335.078125,
+            "w": 320,
+            "h": 477.0625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/360/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 320,
+          "h": 506.625
+        },
+        {
+          "x": 20,
+          "y": 1323.703125,
+          "w": 320,
+          "h": 506.625
+        },
+        {
+          "x": 20,
+          "y": 1850.328125,
+          "w": 320,
+          "h": 506.625
+        },
+        {
+          "x": 20,
+          "y": 2376.953125,
+          "w": 320,
+          "h": 459.0625
+        },
+        {
+          "x": 20,
+          "y": 2856.015625,
+          "w": 320,
+          "h": 459.0625
+        },
+        {
+          "x": 20,
+          "y": 3335.078125,
+          "w": 320,
+          "h": 477.0625
+        }
+      ]
+    },
+    {
+      "name": "bg/360/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "bg/360/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Централен плаж, Слънчев бряг",
+        "focus": true,
+        "y": 0,
+        "x": 20,
+        "overflow": "hidden",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "bg/360/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 900
+      }
+    },
+    {
+      "name": "bg/360/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "bg/360/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/390/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/390/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "bg/390/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/390/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "bg/390/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "1fr",
+        "rects": [
+          {
+            "x": 20,
+            "y": 659.578125,
+            "w": 350,
+            "h": 479.0625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/390/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 659.578125,
+          "w": 350,
+          "h": 479.0625
+        }
+      ]
+    },
+    {
+      "name": "bg/390/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "bg/390/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 20,
+        "y": 659.578125,
+        "w": 350,
+        "h": 479.0625
+      }
+    },
+    {
+      "name": "bg/390/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "350px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 350,
+            "h": 188.0625
+          },
+          {
+            "x": 20,
+            "y": 1005.140625,
+            "w": 350,
+            "h": 217.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/390/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 350,
+          "h": 188.0625
+        },
+        {
+          "x": 20,
+          "y": 1005.140625,
+          "w": 350,
+          "h": 217.625
+        }
+      ]
+    },
+    {
+      "name": "bg/390/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "350px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 350,
+            "h": 496.625
+          },
+          {
+            "x": 20,
+            "y": 1313.703125,
+            "w": 350,
+            "h": 442.3125
+          },
+          {
+            "x": 20,
+            "y": 1776.015625,
+            "w": 350,
+            "h": 442.3125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/390/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 350,
+          "h": 496.625
+        },
+        {
+          "x": 20,
+          "y": 1313.703125,
+          "w": 350,
+          "h": 442.3125
+        },
+        {
+          "x": 20,
+          "y": 1776.015625,
+          "w": 350,
+          "h": 442.3125
+        }
+      ]
+    },
+    {
+      "name": "bg/390/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "350px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 350,
+            "h": 526.625
+          },
+          {
+            "x": 20,
+            "y": 1343.703125,
+            "w": 350,
+            "h": 472.3125
+          },
+          {
+            "x": 20,
+            "y": 1836.015625,
+            "w": 350,
+            "h": 472.3125
+          },
+          {
+            "x": 20,
+            "y": 2328.328125,
+            "w": 350,
+            "h": 479.0625
+          },
+          {
+            "x": 20,
+            "y": 2827.390625,
+            "w": 350,
+            "h": 479.0625
+          },
+          {
+            "x": 20,
+            "y": 3326.453125,
+            "w": 350,
+            "h": 472.3125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/390/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 350,
+          "h": 526.625
+        },
+        {
+          "x": 20,
+          "y": 1343.703125,
+          "w": 350,
+          "h": 472.3125
+        },
+        {
+          "x": 20,
+          "y": 1836.015625,
+          "w": 350,
+          "h": 472.3125
+        },
+        {
+          "x": 20,
+          "y": 2328.328125,
+          "w": 350,
+          "h": 479.0625
+        },
+        {
+          "x": 20,
+          "y": 2827.390625,
+          "w": 350,
+          "h": 479.0625
+        },
+        {
+          "x": 20,
+          "y": 3326.453125,
+          "w": 350,
+          "h": 472.3125
+        }
+      ]
+    },
+    {
+      "name": "bg/390/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "bg/390/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Централен плаж, Слънчев бряг",
+        "focus": true,
+        "y": 0,
+        "x": 20,
+        "overflow": "hidden",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "bg/390/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 900
+      }
+    },
+    {
+      "name": "bg/390/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "bg/390/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/768/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/768/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "bg/768/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/768/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "bg/768/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "repeat(2, minmax(0px, 1fr))",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 679.171875,
+            "w": 691.546875,
+            "h": 280
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/768/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 679.171875,
+          "w": 691.546875,
+          "h": 280
+        }
+      ]
+    },
+    {
+      "name": "bg/768/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "bg/768/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 30.71875,
+        "y": 679.171875,
+        "w": 691.546875,
+        "h": 280
+      }
+    },
+    {
+      "name": "bg/768/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "333.766px 333.781px",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 768.671875,
+            "w": 333.765625,
+            "h": 221.625
+          },
+          {
+            "x": 388.484375,
+            "y": 768.671875,
+            "w": 333.78125,
+            "h": 221.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/768/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 221.625
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 221.625
+        }
+      ]
+    },
+    {
+      "name": "bg/768/2 balanced two",
+      "pass": true
+    },
+    {
+      "name": "bg/768/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "333.766px 333.781px",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 768.671875,
+            "w": 333.765625,
+            "h": 489.8125
+          },
+          {
+            "x": 388.484375,
+            "y": 768.671875,
+            "w": 333.78125,
+            "h": 489.8125
+          },
+          {
+            "x": 209.609375,
+            "y": 1286.484375,
+            "w": 333.765625,
+            "h": 460.234375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/768/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 489.8125
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 489.8125
+        },
+        {
+          "x": 209.609375,
+          "y": 1286.484375,
+          "w": 333.765625,
+          "h": 460.234375
+        }
+      ]
+    },
+    {
+      "name": "bg/768/3 centered third",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 489.8125
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 489.8125
+        },
+        {
+          "x": 209.609375,
+          "y": 1286.484375,
+          "w": 333.765625,
+          "h": 460.234375
+        }
+      ]
+    },
+    {
+      "name": "bg/768/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "333.766px 333.781px",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 768.671875,
+            "w": 333.765625,
+            "h": 519.8125
+          },
+          {
+            "x": 388.484375,
+            "y": 768.671875,
+            "w": 333.78125,
+            "h": 519.8125
+          },
+          {
+            "x": 30.71875,
+            "y": 1316.484375,
+            "w": 333.765625,
+            "h": 490.234375
+          },
+          {
+            "x": 388.484375,
+            "y": 1316.484375,
+            "w": 333.78125,
+            "h": 490.234375
+          },
+          {
+            "x": 30.71875,
+            "y": 1834.71875,
+            "w": 333.765625,
+            "h": 490.25
+          },
+          {
+            "x": 388.484375,
+            "y": 1834.71875,
+            "w": 333.78125,
+            "h": 490.25
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/768/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 519.8125
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 519.8125
+        },
+        {
+          "x": 30.71875,
+          "y": 1316.484375,
+          "w": 333.765625,
+          "h": 490.234375
+        },
+        {
+          "x": 388.484375,
+          "y": 1316.484375,
+          "w": 333.78125,
+          "h": 490.234375
+        },
+        {
+          "x": 30.71875,
+          "y": 1834.71875,
+          "w": 333.765625,
+          "h": 490.25
+        },
+        {
+          "x": 388.484375,
+          "y": 1834.71875,
+          "w": 333.78125,
+          "h": 490.25
+        }
+      ]
+    },
+    {
+      "name": "bg/768/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "bg/768/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Централен плаж, Слънчев бряг",
+        "focus": true,
+        "y": 0,
+        "x": 30.71875,
+        "overflow": "hidden",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "bg/768/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 900
+      }
+    },
+    {
+      "name": "bg/768/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "bg/768/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/1440/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "bg/1440/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/1440/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "repeat(2, minmax(0px, 1fr))",
+        "rects": [
+          {
+            "x": 212.5,
+            "y": 617.375,
+            "w": 1000,
+            "h": 362.65625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1440/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 212.5,
+          "y": 617.375,
+          "w": 1000,
+          "h": 362.65625
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 212.5,
+        "y": 617.375,
+        "w": 1000,
+        "h": 362.65625
+      }
+    },
+    {
+      "name": "bg/1440/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "628px 628px",
+        "rects": [
+          {
+            "x": 72.5,
+            "y": 706.875,
+            "w": 628,
+            "h": 177.171875
+          },
+          {
+            "x": 724.5,
+            "y": 706.875,
+            "w": 628,
+            "h": 177.171875
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1440/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 72.5,
+          "y": 706.875,
+          "w": 628,
+          "h": 177.171875
+        },
+        {
+          "x": 724.5,
+          "y": 706.875,
+          "w": 628,
+          "h": 177.171875
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/2 balanced two",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 72.5,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 536.03125
+          },
+          {
+            "x": 507.15625,
+            "y": 706.875,
+            "w": 410.671875,
+            "h": 536.03125
+          },
+          {
+            "x": 941.828125,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 536.03125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1440/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 72.5,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 536.03125
+        },
+        {
+          "x": 507.15625,
+          "y": 706.875,
+          "w": 410.671875,
+          "h": 536.03125
+        },
+        {
+          "x": 941.828125,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 536.03125
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/3 three columns",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 72.5,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 566.03125
+          },
+          {
+            "x": 507.15625,
+            "y": 706.875,
+            "w": 410.671875,
+            "h": 566.03125
+          },
+          {
+            "x": 941.828125,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 566.03125
+          },
+          {
+            "x": 72.5,
+            "y": 1300.90625,
+            "w": 410.65625,
+            "h": 526.609375
+          },
+          {
+            "x": 507.15625,
+            "y": 1300.90625,
+            "w": 410.671875,
+            "h": 526.609375
+          },
+          {
+            "x": 941.828125,
+            "y": 1300.90625,
+            "w": 410.65625,
+            "h": 526.609375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1440/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 72.5,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 566.03125
+        },
+        {
+          "x": 507.15625,
+          "y": 706.875,
+          "w": 410.671875,
+          "h": 566.03125
+        },
+        {
+          "x": 941.828125,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 566.03125
+        },
+        {
+          "x": 72.5,
+          "y": 1300.90625,
+          "w": 410.65625,
+          "h": 526.609375
+        },
+        {
+          "x": 507.15625,
+          "y": 1300.90625,
+          "w": 410.671875,
+          "h": 526.609375
+        },
+        {
+          "x": 941.828125,
+          "y": 1300.90625,
+          "w": 410.65625,
+          "h": 526.609375
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "bg/1440/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Централен плаж, Слънчев бряг",
+        "focus": true,
+        "y": 0,
+        "x": 72.5,
+        "overflow": "hidden",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "w": 620,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "bg/1440/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 820,
+        "y": 0,
+        "w": 620,
+        "h": 900
+      }
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/1920/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "bg/1920/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "bg/1920/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "bg/1920/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "repeat(2, minmax(0px, 1fr))",
+        "rects": [
+          {
+            "x": 452.5,
+            "y": 626.34375,
+            "w": 1000,
+            "h": 362.65625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1920/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "bg/1920/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 452.5,
+          "y": 626.34375,
+          "w": 1000,
+          "h": 362.65625
+        }
+      ]
+    },
+    {
+      "name": "bg/1920/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 452.5,
+        "y": 626.34375,
+        "w": 1000,
+        "h": 362.65625
+      }
+    },
+    {
+      "name": "bg/1920/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "628px 628px",
+        "rects": [
+          {
+            "x": 312.5,
+            "y": 715.84375,
+            "w": 628,
+            "h": 177.171875
+          },
+          {
+            "x": 964.5,
+            "y": 715.84375,
+            "w": 628,
+            "h": 177.171875
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1920/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "bg/1920/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 312.5,
+          "y": 715.84375,
+          "w": 628,
+          "h": 177.171875
+        },
+        {
+          "x": 964.5,
+          "y": 715.84375,
+          "w": 628,
+          "h": 177.171875
+        }
+      ]
+    },
+    {
+      "name": "bg/1920/2 balanced two",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 312.5,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 536.03125
+          },
+          {
+            "x": 747.15625,
+            "y": 715.84375,
+            "w": 410.671875,
+            "h": 536.03125
+          },
+          {
+            "x": 1181.828125,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 536.03125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1920/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "bg/1920/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 312.5,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 536.03125
+        },
+        {
+          "x": 747.15625,
+          "y": 715.84375,
+          "w": 410.671875,
+          "h": 536.03125
+        },
+        {
+          "x": 1181.828125,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 536.03125
+        }
+      ]
+    },
+    {
+      "name": "bg/1920/3 three columns",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 312.5,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 566.03125
+          },
+          {
+            "x": 747.15625,
+            "y": 715.84375,
+            "w": 410.671875,
+            "h": 566.03125
+          },
+          {
+            "x": 1181.828125,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 566.03125
+          },
+          {
+            "x": 312.5,
+            "y": 1309.875,
+            "w": 410.65625,
+            "h": 526.609375
+          },
+          {
+            "x": 747.15625,
+            "y": 1309.875,
+            "w": 410.671875,
+            "h": 526.609375
+          },
+          {
+            "x": 1181.828125,
+            "y": 1309.875,
+            "w": 410.65625,
+            "h": 526.609375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "bg/1920/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "bg/1920/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 312.5,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 566.03125
+        },
+        {
+          "x": 747.15625,
+          "y": 715.84375,
+          "w": 410.671875,
+          "h": 566.03125
+        },
+        {
+          "x": 1181.828125,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 566.03125
+        },
+        {
+          "x": 312.5,
+          "y": 1309.875,
+          "w": 410.65625,
+          "h": 526.609375
+        },
+        {
+          "x": 747.15625,
+          "y": 1309.875,
+          "w": 410.671875,
+          "h": 526.609375
+        },
+        {
+          "x": 1181.828125,
+          "y": 1309.875,
+          "w": 410.65625,
+          "h": 526.609375
+        }
+      ]
+    },
+    {
+      "name": "bg/1920/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Регионална крайбрежна снимка с плаж и море; точният плаж не е потвърден.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "bg/1920/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Централен плаж, Слънчев бряг",
+        "focus": true,
+        "y": 0,
+        "x": 312.5,
+        "overflow": "hidden",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "w": 620,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "bg/1920/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 1300,
+        "y": 0,
+        "w": 620,
+        "h": 900
+      }
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "en/360/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/360/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "en/360/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/360/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "en/360/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "1fr",
+        "rects": [
+          {
+            "x": 20,
+            "y": 710.15625,
+            "w": 320,
+            "h": 459.0625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/360/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 710.15625,
+          "w": 320,
+          "h": 459.0625
+        }
+      ]
+    },
+    {
+      "name": "en/360/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "en/360/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 20,
+        "y": 710.15625,
+        "w": 320,
+        "h": 459.0625
+      }
+    },
+    {
+      "name": "en/360/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "320px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 847.65625,
+            "w": 320,
+            "h": 188.0625
+          },
+          {
+            "x": 20,
+            "y": 1055.71875,
+            "w": 320,
+            "h": 217.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/360/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 847.65625,
+          "w": 320,
+          "h": 188.0625
+        },
+        {
+          "x": 20,
+          "y": 1055.71875,
+          "w": 320,
+          "h": 217.625
+        }
+      ]
+    },
+    {
+      "name": "en/360/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "320px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 847.65625,
+            "w": 320,
+            "h": 422.3125
+          },
+          {
+            "x": 20,
+            "y": 1289.96875,
+            "w": 320,
+            "h": 422.3125
+          },
+          {
+            "x": 20,
+            "y": 1732.28125,
+            "w": 320,
+            "h": 447.0625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/360/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 847.65625,
+          "w": 320,
+          "h": 422.3125
+        },
+        {
+          "x": 20,
+          "y": 1289.96875,
+          "w": 320,
+          "h": 422.3125
+        },
+        {
+          "x": 20,
+          "y": 1732.28125,
+          "w": 320,
+          "h": 447.0625
+        }
+      ]
+    },
+    {
+      "name": "en/360/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "320px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 847.65625,
+            "w": 320,
+            "h": 452.3125
+          },
+          {
+            "x": 20,
+            "y": 1319.96875,
+            "w": 320,
+            "h": 452.3125
+          },
+          {
+            "x": 20,
+            "y": 1792.28125,
+            "w": 320,
+            "h": 477.0625
+          },
+          {
+            "x": 20,
+            "y": 2289.34375,
+            "w": 320,
+            "h": 459.0625
+          },
+          {
+            "x": 20,
+            "y": 2768.40625,
+            "w": 320,
+            "h": 459.0625
+          },
+          {
+            "x": 20,
+            "y": 3247.46875,
+            "w": 320,
+            "h": 452.3125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/360/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 847.65625,
+          "w": 320,
+          "h": 452.3125
+        },
+        {
+          "x": 20,
+          "y": 1319.96875,
+          "w": 320,
+          "h": 452.3125
+        },
+        {
+          "x": 20,
+          "y": 1792.28125,
+          "w": 320,
+          "h": 477.0625
+        },
+        {
+          "x": 20,
+          "y": 2289.34375,
+          "w": 320,
+          "h": 459.0625
+        },
+        {
+          "x": 20,
+          "y": 2768.40625,
+          "w": 320,
+          "h": 459.0625
+        },
+        {
+          "x": 20,
+          "y": 3247.46875,
+          "w": 320,
+          "h": 452.3125
+        }
+      ]
+    },
+    {
+      "name": "en/360/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 318,
+          "height": 212,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "en/360/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Central Sunny Beach",
+        "focus": true,
+        "y": 0,
+        "x": 20,
+        "overflow": "hidden",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "en/360/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 900
+      }
+    },
+    {
+      "name": "en/360/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "en/360/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "en/390/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/390/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "en/390/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/390/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "en/390/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "1fr",
+        "rects": [
+          {
+            "x": 20,
+            "y": 659.578125,
+            "w": 350,
+            "h": 479.0625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/390/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 659.578125,
+          "w": 350,
+          "h": 479.0625
+        }
+      ]
+    },
+    {
+      "name": "en/390/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "en/390/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 20,
+        "y": 659.578125,
+        "w": 350,
+        "h": 479.0625
+      }
+    },
+    {
+      "name": "en/390/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "350px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 350,
+            "h": 188.0625
+          },
+          {
+            "x": 20,
+            "y": 1005.140625,
+            "w": 350,
+            "h": 217.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/390/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 350,
+          "h": 188.0625
+        },
+        {
+          "x": 20,
+          "y": 1005.140625,
+          "w": 350,
+          "h": 217.625
+        }
+      ]
+    },
+    {
+      "name": "en/390/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "350px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 350,
+            "h": 424.3125
+          },
+          {
+            "x": 20,
+            "y": 1241.390625,
+            "w": 350,
+            "h": 424.3125
+          },
+          {
+            "x": 20,
+            "y": 1685.703125,
+            "w": 350,
+            "h": 424.3125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/390/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 350,
+          "h": 424.3125
+        },
+        {
+          "x": 20,
+          "y": 1241.390625,
+          "w": 350,
+          "h": 424.3125
+        },
+        {
+          "x": 20,
+          "y": 1685.703125,
+          "w": 350,
+          "h": 424.3125
+        }
+      ]
+    },
+    {
+      "name": "en/390/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "350px",
+        "rects": [
+          {
+            "x": 20,
+            "y": 797.078125,
+            "w": 350,
+            "h": 454.3125
+          },
+          {
+            "x": 20,
+            "y": 1271.390625,
+            "w": 350,
+            "h": 454.3125
+          },
+          {
+            "x": 20,
+            "y": 1745.703125,
+            "w": 350,
+            "h": 454.3125
+          },
+          {
+            "x": 20,
+            "y": 2220.015625,
+            "w": 350,
+            "h": 454.3125
+          },
+          {
+            "x": 20,
+            "y": 2694.328125,
+            "w": 350,
+            "h": 454.3125
+          },
+          {
+            "x": 20,
+            "y": 3168.640625,
+            "w": 350,
+            "h": 454.3125
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/390/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 20,
+          "y": 797.078125,
+          "w": 350,
+          "h": 454.3125
+        },
+        {
+          "x": 20,
+          "y": 1271.390625,
+          "w": 350,
+          "h": 454.3125
+        },
+        {
+          "x": 20,
+          "y": 1745.703125,
+          "w": 350,
+          "h": 454.3125
+        },
+        {
+          "x": 20,
+          "y": 2220.015625,
+          "w": 350,
+          "h": 454.3125
+        },
+        {
+          "x": 20,
+          "y": 2694.328125,
+          "w": 350,
+          "h": 454.3125
+        },
+        {
+          "x": 20,
+          "y": 3168.640625,
+          "w": 350,
+          "h": 454.3125
+        }
+      ]
+    },
+    {
+      "name": "en/390/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 348,
+          "height": 232,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "en/390/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Central Sunny Beach",
+        "focus": true,
+        "y": 0,
+        "x": 20,
+        "overflow": "hidden",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "en/390/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 900
+      }
+    },
+    {
+      "name": "en/390/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "en/390/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "en/768/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/768/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "en/768/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/768/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "en/768/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "repeat(2, minmax(0px, 1fr))",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 679.171875,
+            "w": 691.546875,
+            "h": 280
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/768/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 679.171875,
+          "w": 691.546875,
+          "h": 280
+        }
+      ]
+    },
+    {
+      "name": "en/768/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "en/768/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 30.71875,
+        "y": 679.171875,
+        "w": 691.546875,
+        "h": 280
+      }
+    },
+    {
+      "name": "en/768/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "333.766px 333.781px",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 768.671875,
+            "w": 333.765625,
+            "h": 221.625
+          },
+          {
+            "x": 388.484375,
+            "y": 768.671875,
+            "w": 333.78125,
+            "h": 221.625
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/768/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 221.625
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 221.625
+        }
+      ]
+    },
+    {
+      "name": "en/768/2 balanced two",
+      "pass": true
+    },
+    {
+      "name": "en/768/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "333.766px 333.781px",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 768.671875,
+            "w": 333.765625,
+            "h": 435.5
+          },
+          {
+            "x": 388.484375,
+            "y": 768.671875,
+            "w": 333.78125,
+            "h": 435.5
+          },
+          {
+            "x": 209.609375,
+            "y": 1232.171875,
+            "w": 333.765625,
+            "h": 460.234375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/768/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 435.5
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 435.5
+        },
+        {
+          "x": 209.609375,
+          "y": 1232.171875,
+          "w": 333.765625,
+          "h": 460.234375
+        }
+      ]
+    },
+    {
+      "name": "en/768/3 centered third",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 435.5
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 435.5
+        },
+        {
+          "x": 209.609375,
+          "y": 1232.171875,
+          "w": 333.765625,
+          "h": 460.234375
+        }
+      ]
+    },
+    {
+      "name": "en/768/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "333.766px 333.781px",
+        "rects": [
+          {
+            "x": 30.71875,
+            "y": 768.671875,
+            "w": 333.765625,
+            "h": 465.5
+          },
+          {
+            "x": 388.484375,
+            "y": 768.671875,
+            "w": 333.78125,
+            "h": 465.5
+          },
+          {
+            "x": 30.71875,
+            "y": 1262.171875,
+            "w": 333.765625,
+            "h": 490.234375
+          },
+          {
+            "x": 388.484375,
+            "y": 1262.171875,
+            "w": 333.78125,
+            "h": 490.234375
+          },
+          {
+            "x": 30.71875,
+            "y": 1780.40625,
+            "w": 333.765625,
+            "h": 472.234375
+          },
+          {
+            "x": 388.484375,
+            "y": 1780.40625,
+            "w": 333.78125,
+            "h": 472.234375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/768/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 30.71875,
+          "y": 768.671875,
+          "w": 333.765625,
+          "h": 465.5
+        },
+        {
+          "x": 388.484375,
+          "y": 768.671875,
+          "w": 333.78125,
+          "h": 465.5
+        },
+        {
+          "x": 30.71875,
+          "y": 1262.171875,
+          "w": 333.765625,
+          "h": 490.234375
+        },
+        {
+          "x": 388.484375,
+          "y": 1262.171875,
+          "w": 333.78125,
+          "h": 490.234375
+        },
+        {
+          "x": 30.71875,
+          "y": 1780.40625,
+          "w": 333.765625,
+          "h": 472.234375
+        },
+        {
+          "x": 388.484375,
+          "y": 1780.40625,
+          "w": 333.78125,
+          "h": 472.234375
+        }
+      ]
+    },
+    {
+      "name": "en/768/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 332,
+          "height": 221,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "en/768/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Central Sunny Beach",
+        "focus": true,
+        "y": 0,
+        "x": 30.71875,
+        "overflow": "hidden",
+        "panel": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "en/768/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "h": 900
+      }
+    },
+    {
+      "name": "en/768/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "en/768/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "en/1440/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/1440/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "en/1440/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/1440/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "en/1440/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "repeat(2, minmax(0px, 1fr))",
+        "rects": [
+          {
+            "x": 212.5,
+            "y": 617.375,
+            "w": 1000,
+            "h": 362.65625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1440/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 212.5,
+          "y": 617.375,
+          "w": 1000,
+          "h": 362.65625
+        }
+      ]
+    },
+    {
+      "name": "en/1440/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "en/1440/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 212.5,
+        "y": 617.375,
+        "w": 1000,
+        "h": 362.65625
+      }
+    },
+    {
+      "name": "en/1440/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "628px 628px",
+        "rects": [
+          {
+            "x": 72.5,
+            "y": 706.875,
+            "w": 628,
+            "h": 177.171875
+          },
+          {
+            "x": 724.5,
+            "y": 706.875,
+            "w": 628,
+            "h": 177.171875
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1440/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 72.5,
+          "y": 706.875,
+          "w": 628,
+          "h": 177.171875
+        },
+        {
+          "x": 724.5,
+          "y": 706.875,
+          "w": 628,
+          "h": 177.171875
+        }
+      ]
+    },
+    {
+      "name": "en/1440/2 balanced two",
+      "pass": true
+    },
+    {
+      "name": "en/1440/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 72.5,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 478.609375
+          },
+          {
+            "x": 507.15625,
+            "y": 706.875,
+            "w": 410.671875,
+            "h": 478.609375
+          },
+          {
+            "x": 941.828125,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 478.609375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1440/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 72.5,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 478.609375
+        },
+        {
+          "x": 507.15625,
+          "y": 706.875,
+          "w": 410.671875,
+          "h": 478.609375
+        },
+        {
+          "x": 941.828125,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 478.609375
+        }
+      ]
+    },
+    {
+      "name": "en/1440/3 three columns",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 72.5,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 508.609375
+          },
+          {
+            "x": 507.15625,
+            "y": 706.875,
+            "w": 410.671875,
+            "h": 508.609375
+          },
+          {
+            "x": 941.828125,
+            "y": 706.875,
+            "w": 410.65625,
+            "h": 508.609375
+          },
+          {
+            "x": 72.5,
+            "y": 1243.484375,
+            "w": 410.65625,
+            "h": 508.609375
+          },
+          {
+            "x": 507.15625,
+            "y": 1243.484375,
+            "w": 410.671875,
+            "h": 508.609375
+          },
+          {
+            "x": 941.828125,
+            "y": 1243.484375,
+            "w": 410.65625,
+            "h": 508.609375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1440/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 72.5,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 508.609375
+        },
+        {
+          "x": 507.15625,
+          "y": 706.875,
+          "w": 410.671875,
+          "h": 508.609375
+        },
+        {
+          "x": 941.828125,
+          "y": 706.875,
+          "w": 410.65625,
+          "h": 508.609375
+        },
+        {
+          "x": 72.5,
+          "y": 1243.484375,
+          "w": 410.65625,
+          "h": 508.609375
+        },
+        {
+          "x": 507.15625,
+          "y": 1243.484375,
+          "w": 410.671875,
+          "h": 508.609375
+        },
+        {
+          "x": 941.828125,
+          "y": 1243.484375,
+          "w": 410.65625,
+          "h": 508.609375
+        }
+      ]
+    },
+    {
+      "name": "en/1440/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "en/1440/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Central Sunny Beach",
+        "focus": true,
+        "y": 0,
+        "x": 72.5,
+        "overflow": "hidden",
+        "panel": {
+          "x": 820,
+          "y": 0,
+          "w": 620,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "en/1440/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 820,
+        "y": 0,
+        "w": 620,
+        "h": 900
+      }
+    },
+    {
+      "name": "en/1440/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "en/1440/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "en/1920/0 result count",
+      "pass": true,
+      "evidence": {
+        "count": 0,
+        "columns": null,
+        "rects": [],
+        "areas": true,
+        "countLabel": true,
+        "empty": true,
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/1920/0 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "en/1920/0 card targets",
+      "pass": true,
+      "evidence": []
+    },
+    {
+      "name": "en/1920/0 disabled zero view and recovery",
+      "pass": true,
+      "evidence": {
+        "disabled": "true",
+        "recovery": [
+          "/discover?view=night",
+          "/discover?view=areas&area=nessebar",
+          "/discover?view=beaches&area=nessebar",
+          "/discover?view=places&area=nessebar"
+        ]
+      }
+    },
+    {
+      "name": "en/1920/0 recovery works",
+      "pass": true
+    },
+    {
+      "name": "en/1920/1 result count",
+      "pass": true,
+      "evidence": {
+        "count": 1,
+        "columns": "repeat(2, minmax(0px, 1fr))",
+        "rects": [
+          {
+            "x": 452.5,
+            "y": 626.34375,
+            "w": 1000,
+            "h": 362.65625
+          }
+        ],
+        "areas": false,
+        "countLabel": false,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1920/1 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "en/1920/1 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 452.5,
+          "y": 626.34375,
+          "w": 1000,
+          "h": 362.65625
+        }
+      ]
+    },
+    {
+      "name": "en/1920/1 area controls hidden",
+      "pass": true
+    },
+    {
+      "name": "en/1920/1 centered single",
+      "pass": true,
+      "evidence": {
+        "x": 452.5,
+        "y": 626.34375,
+        "w": 1000,
+        "h": 362.65625
+      }
+    },
+    {
+      "name": "en/1920/2 result count",
+      "pass": true,
+      "evidence": {
+        "count": 2,
+        "columns": "628px 628px",
+        "rects": [
+          {
+            "x": 312.5,
+            "y": 715.84375,
+            "w": 628,
+            "h": 177.171875
+          },
+          {
+            "x": 964.5,
+            "y": 715.84375,
+            "w": 628,
+            "h": 177.171875
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1920/2 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "en/1920/2 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 312.5,
+          "y": 715.84375,
+          "w": 628,
+          "h": 177.171875
+        },
+        {
+          "x": 964.5,
+          "y": 715.84375,
+          "w": 628,
+          "h": 177.171875
+        }
+      ]
+    },
+    {
+      "name": "en/1920/2 balanced two",
+      "pass": true
+    },
+    {
+      "name": "en/1920/3 result count",
+      "pass": true,
+      "evidence": {
+        "count": 3,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 312.5,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 478.609375
+          },
+          {
+            "x": 747.15625,
+            "y": 715.84375,
+            "w": 410.671875,
+            "h": 478.609375
+          },
+          {
+            "x": 1181.828125,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 478.609375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1920/3 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "en/1920/3 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 312.5,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 478.609375
+        },
+        {
+          "x": 747.15625,
+          "y": 715.84375,
+          "w": 410.671875,
+          "h": 478.609375
+        },
+        {
+          "x": 1181.828125,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 478.609375
+        }
+      ]
+    },
+    {
+      "name": "en/1920/3 three columns",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 result count",
+      "pass": true,
+      "evidence": {
+        "count": 6,
+        "columns": "410.656px 410.672px 410.656px",
+        "rects": [
+          {
+            "x": 312.5,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 508.609375
+          },
+          {
+            "x": 747.15625,
+            "y": 715.84375,
+            "w": 410.671875,
+            "h": 508.609375
+          },
+          {
+            "x": 1181.828125,
+            "y": 715.84375,
+            "w": 410.65625,
+            "h": 508.609375
+          },
+          {
+            "x": 312.5,
+            "y": 1252.453125,
+            "w": 410.65625,
+            "h": 508.609375
+          },
+          {
+            "x": 747.15625,
+            "y": 1252.453125,
+            "w": 410.671875,
+            "h": 508.609375
+          },
+          {
+            "x": 1181.828125,
+            "y": 1252.453125,
+            "w": 410.65625,
+            "h": 508.609375
+          }
+        ],
+        "areas": true,
+        "countLabel": true,
+        "empty": false,
+        "recovery": []
+      }
+    },
+    {
+      "name": "en/1920/6 no overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "en/1920/6 card targets",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 312.5,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 508.609375
+        },
+        {
+          "x": 747.15625,
+          "y": 715.84375,
+          "w": 410.671875,
+          "h": 508.609375
+        },
+        {
+          "x": 1181.828125,
+          "y": 715.84375,
+          "w": 410.65625,
+          "h": 508.609375
+        },
+        {
+          "x": 312.5,
+          "y": 1252.453125,
+          "w": 410.65625,
+          "h": 508.609375
+        },
+        {
+          "x": 747.15625,
+          "y": 1252.453125,
+          "w": 410.671875,
+          "h": 508.609375
+        },
+        {
+          "x": 1181.828125,
+          "y": 1252.453125,
+          "w": 410.65625,
+          "h": 508.609375
+        }
+      ]
+    },
+    {
+      "name": "en/1920/6 six unique beach photos responsive/lazy/alt",
+      "pass": true,
+      "evidence": [
+        {
+          "src": "/assets/hero-desktop-960-ClT_T2M6.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/hero-desktop-960-ClT_T2M6.webp 960w, /assets/hero-desktop-1672-Ga_X95RI.webp 1672w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-day-700-DzHAKNVW.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-day-700-DzHAKNVW.webp 700w, /assets/coast-day-1200-C2_pWoCN.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-beach-700-9j1p07LA.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-beach-700-9j1p07LA.webp 700w, /assets/coast-beach-1200-vIY9mrOk.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp",
+          "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-nessebar-commons-600-DWwTFSNq.webp 600w, /assets/beach-nessebar-commons-1200-D1IFljPZ.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/beach-vlas-commons-600-D-QChz4c.webp",
+          "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/beach-vlas-commons-600-D-QChz4c.webp 600w, /assets/beach-vlas-commons-1200-7Z3MaXUo.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        },
+        {
+          "src": "/assets/coast-elenite-640-iRtXrSen.webp",
+          "alt": "Regional coastal photograph with beach and sea; the exact beach is unverified.",
+          "width": 409,
+          "height": 272,
+          "srcset": "/assets/coast-elenite-640-iRtXrSen.webp 640w, /assets/coast-elenite-1200-Ctmo_do1.webp 1200w",
+          "sizes": "(min-width: 1200px) 410px, (min-width: 768px) 44vw, calc(100vw - 40px)",
+          "loading": "lazy"
+        }
+      ]
+    },
+    {
+      "name": "en/1920/6 first beach immediate/current URL/locked/no jump",
+      "pass": true,
+      "evidence": {
+        "detail": "beach-central",
+        "title": "Central Sunny Beach",
+        "focus": true,
+        "y": 0,
+        "x": 312.5,
+        "overflow": "hidden",
+        "panel": {
+          "x": 1300,
+          "y": 0,
+          "w": 620,
+          "h": 900
+        },
+        "close": 1
+      }
+    },
+    {
+      "name": "en/1920/6 responsive dialog width",
+      "pass": true,
+      "evidence": {
+        "x": 1300,
+        "y": 0,
+        "w": 620,
+        "h": 900
+      }
+    },
+    {
+      "name": "en/1920/6 trapped Tab 0",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 1",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 2",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 3",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 4",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 5",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 6",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 7",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 trapped Tab 8",
+      "pass": true
+    },
+    {
+      "name": "en/1920/6 Escape URL/focus/unlock",
+      "pass": true
+    },
+    {
+      "name": "bg back closes on Discover",
+      "pass": true
+    },
+    {
+      "name": "bg forward restores dialog",
+      "pass": true
+    },
+    {
+      "name": "bg refresh restores detail and filters",
+      "pass": true
+    },
+    {
+      "name": "bg direct/refresh close preserves filters",
+      "pass": true
+    },
+    {
+      "name": "bg invalid id ignored",
+      "pass": true
+    },
+    {
+      "name": "bg filter change closes stale dialog",
+      "pass": true
+    },
+    {
+      "name": "bg search тих плаж",
+      "pass": true,
+      "evidence": {
+        "q": "тих плаж",
+        "count": 1
+      }
+    },
+    {
+      "name": "bg search Старият Несебър",
+      "pass": true,
+      "evidence": {
+        "q": "Старият Несебър",
+        "count": 2
+      }
+    },
+    {
+      "name": "bg search вечер",
+      "pass": true,
+      "evidence": {
+        "q": "вечер",
+        "count": 7
+      }
+    },
+    {
+      "name": "bg clear search restores six",
+      "pass": true
+    },
+    {
+      "name": "bg area URL",
+      "pass": true
+    },
+    {
+      "name": "bg view URL keeps area",
+      "pass": true
+    },
+    {
+      "name": "bg filter refresh preserves state",
+      "pass": true
+    },
+    {
+      "name": "bg filter back/forward",
+      "pass": true
+    },
+    {
+      "name": "en back closes on Discover",
+      "pass": true
+    },
+    {
+      "name": "en forward restores dialog",
+      "pass": true
+    },
+    {
+      "name": "en refresh restores detail and filters",
+      "pass": true
+    },
+    {
+      "name": "en direct/refresh close preserves filters",
+      "pass": true
+    },
+    {
+      "name": "en invalid id ignored",
+      "pass": true
+    },
+    {
+      "name": "en filter change closes stale dialog",
+      "pass": true
+    },
+    {
+      "name": "en search quiet beach",
+      "pass": true,
+      "evidence": {
+        "q": "quiet beach",
+        "count": 1
+      }
+    },
+    {
+      "name": "en search Old Nessebar",
+      "pass": true,
+      "evidence": {
+        "q": "Old Nessebar",
+        "count": 4
+      }
+    },
+    {
+      "name": "en search evening",
+      "pass": true,
+      "evidence": {
+        "q": "evening",
+        "count": 6
+      }
+    },
+    {
+      "name": "en clear search restores six",
+      "pass": true
+    },
+    {
+      "name": "en area URL",
+      "pass": true
+    },
+    {
+      "name": "en view URL keeps area",
+      "pass": true
+    },
+    {
+      "name": "en filter refresh preserves state",
+      "pass": true
+    },
+    {
+      "name": "en filter back/forward",
+      "pass": true
+    },
+    {
+      "name": "desktop drawer has actual interpolated frames",
+      "pass": true,
+      "evidence": [
+        {
+          "ms": 0,
+          "open": false,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 6.299999982118607,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 23.099999994039536,
+          "open": true,
+          "opacity": "0.29168",
+          "transform": "matrix(1, 0, 0, 1, 31.4176, 0)",
+          "backdrop": "0.167277"
+        },
+        {
+          "ms": 39.19999998807907,
+          "open": true,
+          "opacity": "0.52375",
+          "transform": "matrix(1, 0, 0, 1, 21.9986, 0)",
+          "backdrop": "0.320772"
+        },
+        {
+          "ms": 55.69999998807907,
+          "open": true,
+          "opacity": "0.691005",
+          "transform": "matrix(1, 0, 0, 1, 15.0169, 0)",
+          "backdrop": "0.461518"
+        },
+        {
+          "ms": 73.09999999403954,
+          "open": true,
+          "opacity": "0.804996",
+          "transform": "matrix(1, 0, 0, 1, 9.88642, 0)",
+          "backdrop": "0.590944"
+        },
+        {
+          "ms": 89.2999999821186,
+          "open": true,
+          "opacity": "0.879316",
+          "transform": "matrix(1, 0, 0, 1, 6.02018, 0)",
+          "backdrop": "0.707164"
+        },
+        {
+          "ms": 106,
+          "open": true,
+          "opacity": "0.926695",
+          "transform": "matrix(1, 0, 0, 1, 3.79841, 0)",
+          "backdrop": "0.807978"
+        },
+        {
+          "ms": 123.09999999403954,
+          "open": true,
+          "opacity": "0.956768",
+          "transform": "matrix(1, 0, 0, 1, 2.2757, 0)",
+          "backdrop": "0.891762"
+        },
+        {
+          "ms": 139.2999999821186,
+          "open": true,
+          "opacity": "0.975656",
+          "transform": "matrix(1, 0, 0, 1, 1.31929, 0)",
+          "backdrop": "0.955398"
+        },
+        {
+          "ms": 156.5,
+          "open": true,
+          "opacity": "0.987134",
+          "transform": "matrix(1, 0, 0, 1, 0.759276, 0)",
+          "backdrop": "0.993098"
+        },
+        {
+          "ms": 173.09999999403954,
+          "open": true,
+          "opacity": "0.99382",
+          "transform": "matrix(1, 0, 0, 1, 0.395476, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 189.2999999821186,
+          "open": true,
+          "opacity": "0.997449",
+          "transform": "matrix(1, 0, 0, 1, 0.186411, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 205.69999998807907,
+          "open": true,
+          "opacity": "0.999186",
+          "transform": "matrix(1, 0, 0, 1, 0.078749, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 223.40000000596046,
+          "open": true,
+          "opacity": "0.999854",
+          "transform": "matrix(1, 0, 0, 1, 0.0261617, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 240,
+          "open": true,
+          "opacity": "0.999997",
+          "transform": "matrix(1, 0, 0, 1, 0.0038954, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 256.2999999821186,
+          "open": true,
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 4.24e-05, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 272.40000000596046,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 290.5,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 306.09999999403954,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 322.40000000596046,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 339.69999998807907,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 356.40000000596046,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        }
+      ]
+    },
+    {
+      "name": "mobile drawer actual vertical motion",
+      "pass": true,
+      "evidence": [
+        {
+          "ms": 13,
+          "opacity": "0.130009",
+          "transform": "matrix(1, 0, 0, 1, 0, 10.1605)"
+        },
+        {
+          "ms": 30,
+          "opacity": "0.442502",
+          "transform": "matrix(1, 0, 0, 1, 0, 6.40756)"
+        },
+        {
+          "ms": 46.900000005960464,
+          "opacity": "0.665518",
+          "transform": "matrix(1, 0, 0, 1, 0, 3.91189)"
+        },
+        {
+          "ms": 63.400000005960464,
+          "opacity": "0.807072",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.22883)"
+        },
+        {
+          "ms": 80.59999999403954,
+          "opacity": "0.89185",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.23403)"
+        },
+        {
+          "ms": 96.5,
+          "opacity": "0.941154",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.684852)"
+        },
+        {
+          "ms": 113.19999998807907,
+          "opacity": "0.969664",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.34848)"
+        },
+        {
+          "ms": 130.09999999403954,
+          "opacity": "0.985556",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.161851)"
+        },
+        {
+          "ms": 147,
+          "opacity": "0.993919",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0654496)"
+        },
+        {
+          "ms": 163.30000001192093,
+          "opacity": "0.997962",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0224892)"
+        },
+        {
+          "ms": 179.80000001192093,
+          "opacity": "0.999566",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0043924)"
+        },
+        {
+          "ms": 197.59999999403954,
+          "opacity": "0.999976",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0001593)"
+        },
+        {
+          "ms": 213.90000000596046,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 230.80000001192093,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 247.09999999403954,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 263.30000001192093,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 279.59999999403954,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 296.30000001192093,
+          "opacity": "1",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "name": "bg/360/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Плаж в Свети ВласАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+        "overflow": 360,
+        "client": 360
+      }
+    },
+    {
+      "name": "bg/360/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Южен плаж, НесебърJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+        "overflow": 360,
+        "client": 360
+      }
+    },
+    {
+      "name": "bg/360 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "bg/360 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "bg/360 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "bg/360 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "bg/360 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "bg/360 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "bg/360 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "bg/360 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/360 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 604,
+          "bottom": 652
+        },
+        "footerTop": 667.140625
+      }
+    },
+    {
+      "name": "bg/360 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "bg/360 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "bg/360 mobile menu",
+      "pass": true
+    },
+    {
+      "name": "bg/360 menu Escape/return",
+      "pass": true
+    },
+    {
+      "name": "bg/360 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "bg/390/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Плаж в Свети ВласАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+        "overflow": 390,
+        "client": 390
+      }
+    },
+    {
+      "name": "bg/390/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Южен плаж, НесебърJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+        "overflow": 390,
+        "client": 390
+      }
+    },
+    {
+      "name": "bg/390 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "bg/390 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "bg/390 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "bg/390 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/390 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 653,
+          "bottom": 701
+        },
+        "footerTop": 716.765625
+      }
+    },
+    {
+      "name": "bg/390 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "bg/390 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "bg/390 mobile menu",
+      "pass": true
+    },
+    {
+      "name": "bg/390 menu Escape/return",
+      "pass": true
+    },
+    {
+      "name": "bg/390 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "bg/768/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Плаж в Свети ВласАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+        "overflow": 753,
+        "client": 753
+      }
+    },
+    {
+      "name": "bg/768/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Южен плаж, НесебърJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+        "overflow": 753,
+        "client": 753
+      }
+    },
+    {
+      "name": "bg/768 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "bg/768 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "bg/768 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "bg/768 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "bg/768 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "bg/768 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "bg/768 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "bg/768 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/768 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754
+        },
+        "footerTop": 769.96875
+      }
+    },
+    {
+      "name": "bg/768 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "bg/768 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "bg/768 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "bg/1440/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Плаж в Свети ВласАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "bg/1440/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Южен плаж, НесебърJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "bg/1440 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "bg/1440 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "bg/1440 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754
+        },
+        "footerTop": 769.515625
+      }
+    },
+    {
+      "name": "bg/1440 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "bg/1440 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "bg/1440 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "bg/1920/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Плаж в Свети ВласАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Пясък, сламени чадъри и дървена спасителна кула на плаж в Свети Влас.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "bg/1920/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "Южен плаж, НесебърJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Море и пясъчен плаж отвъд скалист бряг на Южния плаж в Несебър.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "bg/1920 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "bg/1920 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "bg/1920 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754
+        },
+        "footerTop": 769.484375
+      }
+    },
+    {
+      "name": "bg/1920 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "bg/1920 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "bg/1920 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "en/360/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "A beach in Sveti VlasАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+        "overflow": 360,
+        "client": 360
+      }
+    },
+    {
+      "name": "en/360/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "South Beach, NessebarJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+        "overflow": 360,
+        "client": 360
+      }
+    },
+    {
+      "name": "en/360 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "en/360 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "en/360 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "en/360 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "en/360 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "en/360 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "en/360 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "en/360 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "en/360 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "en/360 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 653,
+          "bottom": 701
+        },
+        "footerTop": 716.78125
+      }
+    },
+    {
+      "name": "en/360 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "en/360 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 360,
+        "scroll": 360
+      }
+    },
+    {
+      "name": "en/360 mobile menu",
+      "pass": true
+    },
+    {
+      "name": "en/360 menu Escape/return",
+      "pass": true
+    },
+    {
+      "name": "en/360 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "en/390/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "A beach in Sveti VlasАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+        "overflow": 390,
+        "client": 390
+      }
+    },
+    {
+      "name": "en/390/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "South Beach, NessebarJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+        "overflow": 390,
+        "client": 390
+      }
+    },
+    {
+      "name": "en/390 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "en/390 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "en/390 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "en/390 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "en/390 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "en/390 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "en/390 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "en/390 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "en/390 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "en/390 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 653,
+          "bottom": 701
+        },
+        "footerTop": 716.953125
+      }
+    },
+    {
+      "name": "en/390 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "en/390 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "en/390 mobile menu",
+      "pass": true
+    },
+    {
+      "name": "en/390 menu Escape/return",
+      "pass": true
+    },
+    {
+      "name": "en/390 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "en/768/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "A beach in Sveti VlasАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+        "overflow": 753,
+        "client": 753
+      }
+    },
+    {
+      "name": "en/768/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "South Beach, NessebarJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+        "overflow": 753,
+        "client": 753
+      }
+    },
+    {
+      "name": "en/768 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "en/768 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "en/768 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "en/768 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "en/768 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "en/768 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "en/768 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "en/768 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "en/768 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "en/768 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754
+        },
+        "footerTop": 769.640625
+      }
+    },
+    {
+      "name": "en/768 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "en/768 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 768,
+        "scroll": 753
+      }
+    },
+    {
+      "name": "en/768 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "en/1440/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "A beach in Sveti VlasАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "en/1440/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "South Beach, NessebarJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "en/1440 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "en/1440 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "en/1440 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "en/1440 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "en/1440 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754
+        },
+        "footerTop": 770.09375
+      }
+    },
+    {
+      "name": "en/1440 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "en/1440 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1440,
+        "scroll": 1425
+      }
+    },
+    {
+      "name": "en/1440 rapid latest",
+      "pass": true
+    },
+    {
+      "name": "en/1920/beach-vlas credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "A beach in Sveti VlasАндрей Романенко (Andrey Romanenko) · The beach in Sveti Vlas (04) · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:The_beach_in_Sveti_Vlas_(04).jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "Sand, thatched umbrellas and a wooden lifeguard tower at a beach in Sveti Vlas.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "en/1920/beach-nessebar credits/alt/no overflow",
+      "pass": true,
+      "evidence": {
+        "text": "South Beach, NessebarJeca22 · South Beach u Nessebru u Bugarskoj · CC BY-SA 4.0",
+        "links": [
+          "https://commons.wikimedia.org/wiki/File:South_Beach_u_Nessebru_u_Bugarskoj.jpg",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        "alt": "The sea and a sandy beach beyond a rocky shore at South Beach, Nessebar.",
+        "overflow": 620,
+        "client": 620
+      }
+    },
+    {
+      "name": "en/1920 visible keyboard focus",
+      "pass": true,
+      "evidence": {
+        "id": "guide-trigger-beach-central",
+        "outline": "3px"
+      }
+    },
+    {
+      "name": "en/1920 reverse focus trap 0",
+      "pass": true
+    },
+    {
+      "name": "en/1920 reverse focus trap 1",
+      "pass": true
+    },
+    {
+      "name": "en/1920 reverse focus trap 2",
+      "pass": true
+    },
+    {
+      "name": "en/1920 reverse focus trap 3",
+      "pass": true
+    },
+    {
+      "name": "en/1920 reverse focus trap 4",
+      "pass": true
+    },
+    {
+      "name": "en/1920 reduced motion immediate",
+      "pass": true,
+      "evidence": {
+        "opacity": "1",
+        "transform": "none",
+        "transition": "0s"
+      }
+    },
+    {
+      "name": "en/1920 reduced exit unlock",
+      "pass": true
+    },
+    {
+      "name": "en/1920 BackToTop after first viewport",
+      "pass": true
+    },
+    {
+      "name": "en/1920 BackToTop footer spacing",
+      "pass": true,
+      "evidence": {
+        "button": {
+          "top": 706,
+          "bottom": 754
+        },
+        "footerTop": 770.0625
+      }
+    },
+    {
+      "name": "en/1920 BackToTop returns/hides",
+      "pass": true
+    },
+    {
+      "name": "en/1920 footer overflow",
+      "pass": true,
+      "evidence": {
+        "width": 1920,
+        "scroll": 1905
+      }
+    },
+    {
+      "name": "en/1920 rapid latest",
+      "pass": true
+    }
+  ],
+  "samples": [
+    {
+      "kind": "desktop-open",
+      "frames": [
+        {
+          "ms": 0,
+          "open": false,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 6.299999982118607,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 23.099999994039536,
+          "open": true,
+          "opacity": "0.29168",
+          "transform": "matrix(1, 0, 0, 1, 31.4176, 0)",
+          "backdrop": "0.167277"
+        },
+        {
+          "ms": 39.19999998807907,
+          "open": true,
+          "opacity": "0.52375",
+          "transform": "matrix(1, 0, 0, 1, 21.9986, 0)",
+          "backdrop": "0.320772"
+        },
+        {
+          "ms": 55.69999998807907,
+          "open": true,
+          "opacity": "0.691005",
+          "transform": "matrix(1, 0, 0, 1, 15.0169, 0)",
+          "backdrop": "0.461518"
+        },
+        {
+          "ms": 73.09999999403954,
+          "open": true,
+          "opacity": "0.804996",
+          "transform": "matrix(1, 0, 0, 1, 9.88642, 0)",
+          "backdrop": "0.590944"
+        },
+        {
+          "ms": 89.2999999821186,
+          "open": true,
+          "opacity": "0.879316",
+          "transform": "matrix(1, 0, 0, 1, 6.02018, 0)",
+          "backdrop": "0.707164"
+        },
+        {
+          "ms": 106,
+          "open": true,
+          "opacity": "0.926695",
+          "transform": "matrix(1, 0, 0, 1, 3.79841, 0)",
+          "backdrop": "0.807978"
+        },
+        {
+          "ms": 123.09999999403954,
+          "open": true,
+          "opacity": "0.956768",
+          "transform": "matrix(1, 0, 0, 1, 2.2757, 0)",
+          "backdrop": "0.891762"
+        },
+        {
+          "ms": 139.2999999821186,
+          "open": true,
+          "opacity": "0.975656",
+          "transform": "matrix(1, 0, 0, 1, 1.31929, 0)",
+          "backdrop": "0.955398"
+        },
+        {
+          "ms": 156.5,
+          "open": true,
+          "opacity": "0.987134",
+          "transform": "matrix(1, 0, 0, 1, 0.759276, 0)",
+          "backdrop": "0.993098"
+        },
+        {
+          "ms": 173.09999999403954,
+          "open": true,
+          "opacity": "0.99382",
+          "transform": "matrix(1, 0, 0, 1, 0.395476, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 189.2999999821186,
+          "open": true,
+          "opacity": "0.997449",
+          "transform": "matrix(1, 0, 0, 1, 0.186411, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 205.69999998807907,
+          "open": true,
+          "opacity": "0.999186",
+          "transform": "matrix(1, 0, 0, 1, 0.078749, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 223.40000000596046,
+          "open": true,
+          "opacity": "0.999854",
+          "transform": "matrix(1, 0, 0, 1, 0.0261617, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 240,
+          "open": true,
+          "opacity": "0.999997",
+          "transform": "matrix(1, 0, 0, 1, 0.0038954, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 256.2999999821186,
+          "open": true,
+          "opacity": "1",
+          "transform": "matrix(1, 0, 0, 1, 4.24e-05, 0)",
+          "backdrop": "1"
+        },
+        {
+          "ms": 272.40000000596046,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 290.5,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 306.09999999403954,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 322.40000000596046,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 339.69999998807907,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        },
+        {
+          "ms": 356.40000000596046,
+          "open": true,
+          "opacity": "1",
+          "transform": "none",
+          "backdrop": "1"
+        }
+      ]
+    },
+    {
+      "kind": "mobile-open",
+      "frames": [
+        {
+          "ms": 13,
+          "opacity": "0.130009",
+          "transform": "matrix(1, 0, 0, 1, 0, 10.1605)"
+        },
+        {
+          "ms": 30,
+          "opacity": "0.442502",
+          "transform": "matrix(1, 0, 0, 1, 0, 6.40756)"
+        },
+        {
+          "ms": 46.900000005960464,
+          "opacity": "0.665518",
+          "transform": "matrix(1, 0, 0, 1, 0, 3.91189)"
+        },
+        {
+          "ms": 63.400000005960464,
+          "opacity": "0.807072",
+          "transform": "matrix(1, 0, 0, 1, 0, 2.22883)"
+        },
+        {
+          "ms": 80.59999999403954,
+          "opacity": "0.89185",
+          "transform": "matrix(1, 0, 0, 1, 0, 1.23403)"
+        },
+        {
+          "ms": 96.5,
+          "opacity": "0.941154",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.684852)"
+        },
+        {
+          "ms": 113.19999998807907,
+          "opacity": "0.969664",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.34848)"
+        },
+        {
+          "ms": 130.09999999403954,
+          "opacity": "0.985556",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.161851)"
+        },
+        {
+          "ms": 147,
+          "opacity": "0.993919",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0654496)"
+        },
+        {
+          "ms": 163.30000001192093,
+          "opacity": "0.997962",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0224892)"
+        },
+        {
+          "ms": 179.80000001192093,
+          "opacity": "0.999566",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0043924)"
+        },
+        {
+          "ms": 197.59999999403954,
+          "opacity": "0.999976",
+          "transform": "matrix(1, 0, 0, 1, 0, 0.0001593)"
+        },
+        {
+          "ms": 213.90000000596046,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 230.80000001192093,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 247.09999999403954,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 263.30000001192093,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 279.59999999403954,
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "ms": 296.30000001192093,
+          "opacity": "1",
+          "transform": "none"
+        }
+      ]
+    }
+  ],
+  "passed": 520,
+  "failed": 0,
+  "unmeasured": [
+    "screen reader",
+    "physical devices",
+    "200% browser zoom",
+    "Lighthouse/field CWV",
+    "deployed redirects",
+    "independent exact geolocation of Commons photos"
+  ]
+}

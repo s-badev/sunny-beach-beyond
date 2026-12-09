@@ -1,0 +1,13 @@
+.save-button { position: relative; z-index: 2; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 44px; min-height: 44px; padding: 0 14px; border: 1px solid var(--navy-950); border-radius: 3px; background: transparent; color: var(--navy-950); font: inherit; font-size: .90625rem; font-weight: 600; line-height: 1.2; cursor: pointer; transition: background-color var(--motion-fast) var(--ease-out), color var(--motion-fast) var(--ease-out); }
+.save-button svg { flex: 0 0 auto; }
+.save-button:hover { background: color-mix(in srgb, var(--navy-950) 6%, transparent); }
+.save-button[aria-pressed="true"] { background: var(--navy-950); color: var(--cream-50); }
+.save-button[aria-pressed="true"]:hover { background: var(--navy-800); }
+.save-button:focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
+.save-button[data-popped] svg { animation: save-pop .35s ease; }
+.save-button--dialog { flex: 0 0 auto; min-height: 48px; padding-inline: 20px; font-size: .9375rem; }
+@keyframes save-pop { 0% { transform: scale(.7); } 60% { transform: scale(1.2); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .save-button { transition: none; }
+  .save-button[data-popped] svg { animation: none; }
+}

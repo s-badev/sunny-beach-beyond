@@ -1,0 +1,218 @@
+[
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 6506,
+    "h1": "Слънчев бряг е начало.",
+    "words": 238
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2344,
+    "h1": "Открий брега.",
+    "words": 85
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2944,
+    "h1": "Подреди деня си.",
+    "words": 174
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 6332,
+    "h1": "Sunny Beach is a starting point.",
+    "words": 273
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2244,
+    "h1": "Discover the coast.",
+    "words": 93
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 360,
+    "scrollWidth": 360,
+    "height": 2783,
+    "h1": "Make a day of it.",
+    "words": 186
+  },
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 6470,
+    "h1": "Слънчев бряг е начало.",
+    "words": 238
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2295,
+    "h1": "Открий брега.",
+    "words": 85
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2746,
+    "h1": "Подреди деня си.",
+    "words": 174
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 6355,
+    "h1": "Sunny Beach is a starting point.",
+    "words": 273
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2147,
+    "h1": "Discover the coast.",
+    "words": 93
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 390,
+    "scrollWidth": 390,
+    "height": 2577,
+    "h1": "Make a day of it.",
+    "words": 186
+  },
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 6677,
+    "h1": "Слънчев бряг е начало.",
+    "words": 238
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 1494,
+    "h1": "Открий брега.",
+    "words": 85
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 2080,
+    "h1": "Подреди деня си.",
+    "words": 174
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 6651,
+    "h1": "Sunny Beach is a starting point.",
+    "words": 273
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 1442,
+    "h1": "Discover the coast.",
+    "words": 93
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 768,
+    "scrollWidth": 768,
+    "height": 2003,
+    "h1": "Make a day of it.",
+    "words": 186
+  },
+  {
+    "route": "/",
+    "language": "bg",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 6290,
+    "h1": "Слънчев бряг е начало.",
+    "words": 238
+  },
+  {
+    "route": "/discover",
+    "language": "bg",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1504,
+    "h1": "Открий брега.",
+    "words": 85
+  },
+  {
+    "route": "/plan",
+    "language": "bg",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 2201,
+    "h1": "Подреди деня си.",
+    "words": 174
+  },
+  {
+    "route": "/",
+    "language": "en",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 6290,
+    "h1": "Sunny Beach is a starting point.",
+    "words": 273
+  },
+  {
+    "route": "/discover",
+    "language": "en",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 1569,
+    "h1": "Discover the coast.",
+    "words": 93
+  },
+  {
+    "route": "/plan",
+    "language": "en",
+    "width": 1440,
+    "scrollWidth": 1440,
+    "height": 2085,
+    "h1": "Make a day of it.",
+    "words": 186
+  }
+]

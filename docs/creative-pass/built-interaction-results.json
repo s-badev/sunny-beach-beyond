@@ -1,0 +1,1373 @@
+{
+  "date": "2026-09-30T08:06:26.491Z",
+  "combinations": [
+    {
+      "lang": "bg",
+      "url": "/discover?view=areas",
+      "total": 4,
+      "visible": 4,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=areas&area=sunny-beach",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=areas&area=nessebar",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=areas&area=elenite",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=beaches",
+      "total": 6,
+      "visible": 6,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "total": 3,
+      "visible": 3,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=beaches&area=nessebar",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=beaches&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=beaches&area=elenite",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=places",
+      "total": 7,
+      "visible": 6,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=places&area=sunny-beach",
+      "total": 3,
+      "visible": 3,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=places&area=nessebar",
+      "total": 2,
+      "visible": 2,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=places&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=places&area=elenite",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=night",
+      "total": 4,
+      "visible": 4,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=night&area=sunny-beach",
+      "total": 2,
+      "visible": 2,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=night&area=nessebar",
+      "total": 0,
+      "visible": 0,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=night&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "bg",
+      "url": "/discover?view=night&area=elenite",
+      "total": 0,
+      "visible": 0,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=areas",
+      "total": 4,
+      "visible": 4,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=areas&area=sunny-beach",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=areas&area=nessebar",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=areas&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=areas&area=elenite",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=beaches",
+      "total": 6,
+      "visible": 6,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "total": 3,
+      "visible": 3,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=beaches&area=nessebar",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=beaches&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=beaches&area=elenite",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=places",
+      "total": 7,
+      "visible": 6,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=places&area=sunny-beach",
+      "total": 3,
+      "visible": 3,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=places&area=nessebar",
+      "total": 2,
+      "visible": 2,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=places&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=places&area=elenite",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=night",
+      "total": 4,
+      "visible": 4,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=night&area=sunny-beach",
+      "total": 2,
+      "visible": 2,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=night&area=nessebar",
+      "total": 0,
+      "visible": 0,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=night&area=sveti-vlas",
+      "total": 1,
+      "visible": 1,
+      "pass": true
+    },
+    {
+      "lang": "en",
+      "url": "/discover?view=night&area=elenite",
+      "total": 0,
+      "visible": 0,
+      "pass": true
+    }
+  ],
+  "interactions": [
+    {
+      "lang": "bg",
+      "rhythm": 0,
+      "links": [
+        "/discover?view=beaches&area=sunny-beach",
+        "/plan?rhythm=beach"
+      ]
+    },
+    {
+      "lang": "bg",
+      "rhythm": 1,
+      "links": [
+        "/discover?view=places&area=nessebar",
+        "/plan?rhythm=old-town"
+      ]
+    },
+    {
+      "lang": "bg",
+      "rhythm": 2,
+      "links": [
+        "/discover?view=places&area=sveti-vlas",
+        "/plan?rhythm=sunset"
+      ]
+    },
+    {
+      "lang": "bg",
+      "rhythm": 3,
+      "links": [
+        "/discover?view=night&area=sunny-beach",
+        "/plan?rhythm=night"
+      ]
+    },
+    {
+      "lang": "bg",
+      "refresh": true,
+      "backForward": true,
+      "detailsEnterSpace": true,
+      "savedLimit4": true,
+      "remove": true,
+      "searchIntentions": 3,
+      "rhythmArrow": true,
+      "menuEscapeFocus": true,
+      "touchMenu": true
+    },
+    {
+      "lang": "en",
+      "rhythm": 0,
+      "links": [
+        "/discover?view=beaches&area=sunny-beach",
+        "/plan?rhythm=beach"
+      ]
+    },
+    {
+      "lang": "en",
+      "rhythm": 1,
+      "links": [
+        "/discover?view=places&area=nessebar",
+        "/plan?rhythm=old-town"
+      ]
+    },
+    {
+      "lang": "en",
+      "rhythm": 2,
+      "links": [
+        "/discover?view=places&area=sveti-vlas",
+        "/plan?rhythm=sunset"
+      ]
+    },
+    {
+      "lang": "en",
+      "rhythm": 3,
+      "links": [
+        "/discover?view=night&area=sunny-beach",
+        "/plan?rhythm=night"
+      ]
+    },
+    {
+      "lang": "en",
+      "refresh": true,
+      "backForward": true,
+      "detailsEnterSpace": true,
+      "savedLimit4": true,
+      "remove": true,
+      "searchIntentions": 3,
+      "rhythmArrow": true,
+      "menuEscapeFocus": true,
+      "touchMenu": true
+    }
+  ],
+  "states": [
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 441.53125,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 355.53125,
+          "width": 320
+        },
+        {
+          "x": 20,
+          "y": 664.71875,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 274.53125,
+          "width": 320
+        },
+        {
+          "x": 20,
+          "y": 615.71875,
+          "width": 320
+        },
+        {
+          "x": 20,
+          "y": 931.3125,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 454.9375,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 342.9375,
+          "width": 320
+        },
+        {
+          "x": 20,
+          "y": 652.125,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 264.9375,
+          "width": 320
+        },
+        {
+          "x": 20,
+          "y": 580.53125,
+          "width": 320
+        },
+        {
+          "x": 20,
+          "y": 896.125,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 438.9375,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 342.9375,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": 652.125,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 264.9375,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": 580.53125,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": 896.125,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 461.140625,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 329.140625,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": 612.734375,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 20,
+          "y": 256.140625,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": 571.734375,
+          "width": 350
+        },
+        {
+          "x": 20,
+          "y": 855.328125,
+          "width": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 30.71875,
+          "y": 431.390625,
+          "width": 691.546875
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 30.71875,
+          "y": 396.390625,
+          "width": 331.765625
+        },
+        {
+          "x": 390.484375,
+          "y": 396.390625,
+          "width": 331.765625
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 30.71875,
+          "y": 165.390625,
+          "width": 691.546875
+        },
+        {
+          "x": 30.71875,
+          "y": 452.984375,
+          "width": 691.546875
+        },
+        {
+          "x": 30.71875,
+          "y": 740.578125,
+          "width": 691.546875
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 30.71875,
+          "y": 441.421875,
+          "width": 691.546875
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 30.71875,
+          "y": 405.421875,
+          "width": 331.765625
+        },
+        {
+          "x": 390.484375,
+          "y": 405.421875,
+          "width": 331.765625
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 30.71875,
+          "y": 180.421875,
+          "width": 691.546875
+        },
+        {
+          "x": 30.71875,
+          "y": 468.015625,
+          "width": 691.546875
+        },
+        {
+          "x": 30.71875,
+          "y": 755.609375,
+          "width": 691.546875
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 352.5,
+          "y": 418.46875,
+          "width": 720
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 72.5,
+          "y": 373.46875,
+          "width": 626
+        },
+        {
+          "x": 726.5,
+          "y": 373.46875,
+          "width": 626
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 72.515625,
+          "y": 352.46875,
+          "width": 407.984375
+        },
+        {
+          "x": 508.5,
+          "y": 352.46875,
+          "width": 407.984375
+        },
+        {
+          "x": 944.484375,
+          "y": 352.46875,
+          "width": 407.984375
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "one",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 352.5,
+          "y": 465.578125,
+          "width": 720
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "two",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 72.5,
+          "y": 447.578125,
+          "width": 626
+        },
+        {
+          "x": 726.5,
+          "y": 447.578125,
+          "width": 626
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "three",
+      "overflow": false,
+      "cards": [
+        {
+          "x": 72.515625,
+          "y": 401.578125,
+          "width": 407.984375
+        },
+        {
+          "x": 508.5,
+          "y": 401.578125,
+          "width": 407.984375
+        },
+        {
+          "x": 944.484375,
+          "y": 401.578125,
+          "width": 407.984375
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "zero",
+      "overflow": false,
+      "cards": []
+    }
+  ],
+  "footer": [
+    {
+      "width": 360,
+      "lang": "bg",
+      "route": "/",
+      "label": "Към началото",
+      "bottom": 652,
+      "footer": 667.734375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "route": "/discover",
+      "label": "Към началото",
+      "bottom": 652,
+      "footer": 667.6875,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "route": "/plan",
+      "label": "Към началото",
+      "bottom": 652,
+      "footer": 667.359375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "route": "/",
+      "label": "Back to top",
+      "bottom": 701,
+      "footer": 716.65625,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "route": "/discover",
+      "label": "Back to top",
+      "bottom": 701,
+      "footer": 716.90625,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "route": "/plan",
+      "label": "Back to top",
+      "bottom": 701,
+      "footer": 716.8125,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "route": "/",
+      "label": "Към началото",
+      "bottom": 701,
+      "footer": 716.25,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "route": "/discover",
+      "label": "Към началото",
+      "bottom": 701,
+      "footer": 717.09375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "route": "/plan",
+      "label": "Към началото",
+      "bottom": 701,
+      "footer": 716.796875,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "route": "/",
+      "label": "Back to top",
+      "bottom": 701,
+      "footer": 716.640625,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "route": "/discover",
+      "label": "Back to top",
+      "bottom": 701,
+      "footer": 717.109375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "route": "/plan",
+      "label": "Back to top",
+      "bottom": 701,
+      "footer": 716.4375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "route": "/",
+      "label": "Към началото",
+      "bottom": 754,
+      "footer": 769.90625,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "route": "/discover",
+      "shortPage": true,
+      "button": false
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "route": "/plan",
+      "label": "Към началото",
+      "bottom": 754,
+      "footer": 769.734375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "route": "/",
+      "label": "Back to top",
+      "bottom": 754,
+      "footer": 770.171875,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "route": "/discover",
+      "shortPage": true,
+      "button": false
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "route": "/plan",
+      "label": "Back to top",
+      "bottom": 754,
+      "footer": 769.546875,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "route": "/",
+      "label": "Към началото",
+      "bottom": 754,
+      "footer": 769.59375,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "route": "/discover",
+      "shortPage": true,
+      "button": false
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "route": "/plan",
+      "label": "Към началото",
+      "bottom": 754,
+      "footer": 769.53125,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "route": "/",
+      "label": "Back to top",
+      "bottom": 754,
+      "footer": 769.875,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "route": "/discover",
+      "shortPage": true,
+      "button": false
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "route": "/plan",
+      "label": "Back to top",
+      "bottom": 754,
+      "footer": 769.5625,
+      "overlaps": false,
+      "focus": {
+        "visible": true,
+        "outline": "3px"
+      },
+      "reduced": {
+        "behaviors": [
+          "instant"
+        ],
+        "focus": "coast-nav__brand"
+      },
+      "smooth": true,
+      "showClickHide": true
+    }
+  ],
+  "tasks": [],
+  "legacy": [
+    {
+      "from": "/vibes",
+      "to": "/#rhythm",
+      "clientOnly": true,
+      "hashTarget": true
+    },
+    {
+      "from": "/areas",
+      "to": "/discover?view=areas",
+      "clientOnly": true,
+      "hashTarget": null
+    },
+    {
+      "from": "/beaches",
+      "to": "/discover?view=beaches",
+      "clientOnly": true,
+      "hashTarget": null
+    },
+    {
+      "from": "/nightlife",
+      "to": "/discover?view=night",
+      "clientOnly": true,
+      "hashTarget": null
+    },
+    {
+      "from": "/notes",
+      "to": "/plan#tips",
+      "clientOnly": true,
+      "hashTarget": true
+    },
+    {
+      "from": "/map",
+      "to": "/plan#map",
+      "clientOnly": true,
+      "hashTarget": true
+    },
+    {
+      "from": "/places",
+      "to": "/discover?view=places",
+      "clientOnly": true,
+      "hashTarget": null
+    },
+    {
+      "from": "/routes",
+      "to": "/plan#routes",
+      "clientOnly": true,
+      "hashTarget": true
+    },
+    {
+      "from": "/archive",
+      "to": "/discover?view=areas&area=nessebar",
+      "clientOnly": true,
+      "hashTarget": null
+    }
+  ],
+  "pass": true
+}

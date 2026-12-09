@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-03T09:04:59.108Z",
+  "ok": true,
+  "results": [
+    {
+      "width": 390,
+      "language": "bg",
+      "endGaps": [
+        [
+          0.16,
+          0.08
+        ],
+        [
+          0.08,
+          0.01
+        ],
+        [
+          0.01,
+          0.15
+        ]
+      ],
+      "shore": [
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        }
+      ],
+      "contained": true,
+      "overlaps": 0,
+      "aspect": 1.238,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "endGaps": [
+        [
+          0.16,
+          0.08
+        ],
+        [
+          0.08,
+          0.02
+        ],
+        [
+          0.02,
+          0.16
+        ]
+      ],
+      "shore": [
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        }
+      ],
+      "contained": true,
+      "overlaps": 0,
+      "aspect": 1.238,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "language": "bg",
+      "endGaps": [
+        [
+          0.16,
+          0.09
+        ],
+        [
+          0.09,
+          0
+        ],
+        [
+          0,
+          0.16
+        ]
+      ],
+      "shore": [
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        }
+      ],
+      "contained": true,
+      "overlaps": 0,
+      "aspect": 1.238,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "endGaps": [
+        [
+          0.16,
+          0.09
+        ],
+        [
+          0.09,
+          0
+        ],
+        [
+          0,
+          0.16
+        ]
+      ],
+      "shore": [
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        },
+        {
+          "landNear": true,
+          "seaNear": true
+        }
+      ],
+      "contained": true,
+      "overlaps": 0,
+      "aspect": 1.238,
+      "overflow": false
+    }
+  ]
+}

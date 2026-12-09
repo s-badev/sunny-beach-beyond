@@ -1,0 +1,861 @@
+{
+  "date": "2026-09-30T15:56:37.499Z",
+  "preview": "http://127.0.0.1:4173",
+  "states": [
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": 0,
+      "grid": 320,
+      "cards": [
+        {
+          "x": 20,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": 0,
+      "grid": 320,
+      "cards": [
+        {
+          "x": 20,
+          "w": 320
+        },
+        {
+          "x": 20,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": 0,
+      "grid": 320,
+      "cards": [
+        {
+          "x": 20,
+          "w": 320
+        },
+        {
+          "x": 20,
+          "w": 320
+        },
+        {
+          "x": 20,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "bg",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": 0,
+      "cards": []
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": 0,
+      "grid": 320,
+      "cards": [
+        {
+          "x": 20,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": 0,
+      "grid": 320,
+      "cards": [
+        {
+          "x": 20,
+          "w": 320
+        },
+        {
+          "x": 20,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": 0,
+      "grid": 320,
+      "cards": [
+        {
+          "x": 20,
+          "w": 320
+        },
+        {
+          "x": 20,
+          "w": 320
+        },
+        {
+          "x": 20,
+          "w": 320
+        }
+      ]
+    },
+    {
+      "width": 360,
+      "lang": "en",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": 0,
+      "cards": []
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": 0,
+      "grid": 350,
+      "cards": [
+        {
+          "x": 20,
+          "w": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": 0,
+      "grid": 350,
+      "cards": [
+        {
+          "x": 20,
+          "w": 350
+        },
+        {
+          "x": 20,
+          "w": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": 0,
+      "grid": 350,
+      "cards": [
+        {
+          "x": 20,
+          "w": 350
+        },
+        {
+          "x": 20,
+          "w": 350
+        },
+        {
+          "x": 20,
+          "w": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "bg",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": 0,
+      "cards": []
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": 0,
+      "grid": 350,
+      "cards": [
+        {
+          "x": 20,
+          "w": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": 0,
+      "grid": 350,
+      "cards": [
+        {
+          "x": 20,
+          "w": 350
+        },
+        {
+          "x": 20,
+          "w": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": 0,
+      "grid": 350,
+      "cards": [
+        {
+          "x": 20,
+          "w": 350
+        },
+        {
+          "x": 20,
+          "w": 350
+        },
+        {
+          "x": 20,
+          "w": 350
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": 0,
+      "cards": []
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": -15,
+      "grid": 420,
+      "cards": [
+        {
+          "x": 31,
+          "w": 420
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": -15,
+      "grid": 691.546875,
+      "cards": [
+        {
+          "x": 31,
+          "w": 334
+        },
+        {
+          "x": 388,
+          "w": 334
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": -15,
+      "grid": 691.546875,
+      "cards": [
+        {
+          "x": 31,
+          "w": 692
+        },
+        {
+          "x": 31,
+          "w": 692
+        },
+        {
+          "x": 31,
+          "w": 692
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "bg",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": -15,
+      "cards": []
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": -15,
+      "grid": 420,
+      "cards": [
+        {
+          "x": 31,
+          "w": 420
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": -15,
+      "grid": 691.546875,
+      "cards": [
+        {
+          "x": 31,
+          "w": 334
+        },
+        {
+          "x": 388,
+          "w": 334
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": -15,
+      "grid": 691.546875,
+      "cards": [
+        {
+          "x": 31,
+          "w": 692
+        },
+        {
+          "x": 31,
+          "w": 692
+        },
+        {
+          "x": 31,
+          "w": 692
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "lang": "en",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": -15,
+      "cards": []
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": -15,
+      "grid": 420,
+      "cards": [
+        {
+          "x": 73,
+          "w": 420
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": -15,
+      "grid": 1280,
+      "cards": [
+        {
+          "x": 73,
+          "w": 628
+        },
+        {
+          "x": 725,
+          "w": 628
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": -15,
+      "grid": 1280,
+      "cards": [
+        {
+          "x": 73,
+          "w": 411
+        },
+        {
+          "x": 507,
+          "w": 411
+        },
+        {
+          "x": 942,
+          "w": 411
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": -15,
+      "cards": []
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "one",
+      "url": "/discover?view=areas&area=elenite",
+      "count": 1,
+      "overflow": -15,
+      "grid": 420,
+      "cards": [
+        {
+          "x": 73,
+          "w": 420
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "two",
+      "url": "/discover?view=places&area=nessebar",
+      "count": 2,
+      "overflow": -15,
+      "grid": 1280,
+      "cards": [
+        {
+          "x": 73,
+          "w": 628
+        },
+        {
+          "x": 725,
+          "w": 628
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "three",
+      "url": "/discover?view=beaches&area=sunny-beach",
+      "count": 3,
+      "overflow": -15,
+      "grid": 1280,
+      "cards": [
+        {
+          "x": 73,
+          "w": 411
+        },
+        {
+          "x": 507,
+          "w": 411
+        },
+        {
+          "x": 942,
+          "w": 411
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "name": "zero",
+      "url": "/discover?view=night&area=nessebar",
+      "count": 0,
+      "overflow": -15,
+      "cards": []
+    }
+  ],
+  "details": [
+    {
+      "lang": "bg",
+      "opened": {
+        "title": "Несебър",
+        "panelWidth": 350,
+        "gridWidth": 350,
+        "expanded": 1,
+        "focus": "guide-trigger-area-nessebar"
+      },
+      "switched": {
+        "title": "Свети Влас",
+        "panels": 1,
+        "expanded": 1
+      },
+      "closeFocusReturned": true
+    },
+    {
+      "lang": "en",
+      "opened": {
+        "title": "Nessebar",
+        "panelWidth": 350,
+        "gridWidth": 350,
+        "expanded": 1,
+        "focus": "guide-detail-panel"
+      },
+      "switched": {
+        "title": "Sveti Vlas",
+        "panels": 1,
+        "expanded": 1
+      },
+      "closeFocusReturned": true
+    }
+  ],
+  "plan": [
+    {
+      "width": 390,
+      "lang": "bg",
+      "images": [
+        {
+          "rhythm": "beach",
+          "url": "?rhythm=beach",
+          "title": "Семеен плажен ден",
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=beach"
+        },
+        {
+          "rhythm": "old-town",
+          "url": "?rhythm=old-town",
+          "title": "Историческа разходка в Несебър",
+          "src": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=old-town"
+        },
+        {
+          "rhythm": "sunset",
+          "url": "?rhythm=sunset",
+          "title": "Залез и вечеря",
+          "src": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=sunset"
+        },
+        {
+          "rhythm": "night",
+          "url": "?rhythm=night",
+          "title": "Вечерен маршрут",
+          "src": "http://127.0.0.1:4173/assets/coast-night-700-CrS2KoWr.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=night"
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "images": [
+        {
+          "rhythm": "beach",
+          "url": "?rhythm=beach",
+          "title": "Family Beach Day",
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=beach"
+        },
+        {
+          "rhythm": "old-town",
+          "url": "?rhythm=old-town",
+          "title": "History Walk in Nessebar",
+          "src": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=old-town"
+        },
+        {
+          "rhythm": "sunset",
+          "url": "?rhythm=sunset",
+          "title": "Sunset & Dinner Route",
+          "src": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=sunset"
+        },
+        {
+          "rhythm": "night",
+          "url": "?rhythm=night",
+          "title": "Party Night Route",
+          "src": "http://127.0.0.1:4173/assets/coast-night-700-CrS2KoWr.webp",
+          "stops": 4,
+          "overflow": 0,
+          "active": "/plan?rhythm=night"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "bg",
+      "images": [
+        {
+          "rhythm": "beach",
+          "url": "?rhythm=beach",
+          "title": "Семеен плажен ден",
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=beach"
+        },
+        {
+          "rhythm": "old-town",
+          "url": "?rhythm=old-town",
+          "title": "Историческа разходка в Несебър",
+          "src": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=old-town"
+        },
+        {
+          "rhythm": "sunset",
+          "url": "?rhythm=sunset",
+          "title": "Залез и вечеря",
+          "src": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=sunset"
+        },
+        {
+          "rhythm": "night",
+          "url": "?rhythm=night",
+          "title": "Вечерен маршрут",
+          "src": "http://127.0.0.1:4173/assets/coast-night-700-CrS2KoWr.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=night"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "images": [
+        {
+          "rhythm": "beach",
+          "url": "?rhythm=beach",
+          "title": "Family Beach Day",
+          "src": "http://127.0.0.1:4173/assets/coast-beach-700-9j1p07LA.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=beach"
+        },
+        {
+          "rhythm": "old-town",
+          "url": "?rhythm=old-town",
+          "title": "History Walk in Nessebar",
+          "src": "http://127.0.0.1:4173/assets/coast-nessebar-700-BzFcor_u.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=old-town"
+        },
+        {
+          "rhythm": "sunset",
+          "url": "?rhythm=sunset",
+          "title": "Sunset & Dinner Route",
+          "src": "http://127.0.0.1:4173/assets/coast-marina-700-BSd0OzfG.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=sunset"
+        },
+        {
+          "rhythm": "night",
+          "url": "?rhythm=night",
+          "title": "Party Night Route",
+          "src": "http://127.0.0.1:4173/assets/coast-night-700-CrS2KoWr.webp",
+          "stops": 4,
+          "overflow": -15,
+          "active": "/plan?rhythm=night"
+        }
+      ]
+    }
+  ],
+  "interactions": {
+    "urls": {
+      "zeroExit": true,
+      "back": true,
+      "forward": true,
+      "refresh": true
+    },
+    "saved": {
+      "limit": 4,
+      "fifthDisabled": true,
+      "bgSwitchPreserved": true,
+      "remove": true
+    },
+    "reducedMotion": {
+      "matches": true,
+      "animations": []
+    },
+    "menu": {
+      "keyboardOpenEscapeFocus": true
+    }
+  },
+  "footer": [
+    {
+      "route": "/",
+      "topHidden": true,
+      "atFooter": {
+        "button": true,
+        "overflow": 0,
+        "scrollY": 5446
+      },
+      "focus": {
+        "visible": false,
+        "outline": "3px"
+      },
+      "returnedAndHidden": true
+    },
+    {
+      "route": "/discover",
+      "topHidden": true,
+      "atFooter": {
+        "button": true,
+        "overflow": 0,
+        "scrollY": 1958
+      },
+      "focus": {
+        "visible": false,
+        "outline": "3px"
+      },
+      "returnedAndHidden": true
+    },
+    {
+      "route": "/plan",
+      "topHidden": true,
+      "atFooter": {
+        "button": true,
+        "overflow": 0,
+        "scrollY": 1835
+      },
+      "focus": {
+        "visible": false,
+        "outline": "3px"
+      },
+      "returnedAndHidden": true
+    }
+  ],
+  "legacy": [
+    {
+      "from": "/vibes",
+      "to": "/#rhythm",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/areas",
+      "to": "/discover?view=areas",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/beaches",
+      "to": "/discover?view=beaches",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/nightlife",
+      "to": "/discover?view=night",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/notes",
+      "to": "/plan#tips",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/map",
+      "to": "/plan#map",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/places",
+      "to": "/discover?view=places",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/routes",
+      "to": "/plan#routes",
+      "pass": true,
+      "clientOnly": true
+    },
+    {
+      "from": "/archive",
+      "to": "/discover?view=areas&area=nessebar",
+      "pass": true,
+      "clientOnly": true
+    }
+  ],
+  "errors": [],
+  "pass": true
+}

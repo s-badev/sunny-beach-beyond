@@ -1,0 +1,13 @@
+import fs from 'node:fs';
+const read=p=>fs.readFileSync(p,'utf8'),write=(p,s)=>fs.writeFileSync(p,s);
+let s=read('docs/creative-pass/tasks-contrast-final.mjs');
+s=s.replace(" await b.send('Network.setBlockedURLs',{urls:['*fonts.googleapis.com*','*fonts.gstatic.com*']})\n",'');
+s=s.replace("await b.evaluate(\"Promise.race([document.querySelector('.coast-hero img').decode(),new Promise(r=>setTimeout(r,2500))])\");await sleep(900)","await b.evaluate(\"Promise.race([document.querySelector('.coast-hero img').decode(),new Promise(r=>setTimeout(r,2500))])\");await b.evaluate(\"Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,8000))])\");await sleep(400)");
+write('docs/creative-pass/tasks-contrast-final.mjs',s);
+s=read('docs/creative-pass/capture-pages.mjs');
+s=s.replace("const b=await browser(),stage=process.argv[2]||'after',results=[]","const b=await browser(),stage='final',results=[]");
+s=s.replace(" await b.send('Network.setBlockedURLs',{urls:['*fonts.googleapis.com*','*fonts.gstatic.com*']})\n",'');
+s=s.replace("for(const width of [360,390,768,1440])","for(const width of [390,1440])");
+s=s.replace("  await sleep(450);await b.evaluate(\"window.scrollTo({top:0,behavior:'instant'})\");await sleep(300)","  await sleep(450);if(route==='/'){await b.evaluate(\"document.querySelector('.coast-chapters__chapter').scrollIntoView({block:'center',behavior:'instant'})\");await sleep(500)}await b.evaluate(\"window.scrollTo({top:0,behavior:'instant'})\");await b.evaluate(\"Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,8000))])\");await sleep(300)");
+write('docs/creative-pass/capture-final.mjs',s);
+console.log('Final font-aware capture and contrast runners prepared');

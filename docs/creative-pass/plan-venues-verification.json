@@ -1,0 +1,1865 @@
+{
+  "date": "2026-09-30T21:08:46.955Z",
+  "after": "http://localhost:4787 (vite preview, working tree)",
+  "before": "http://localhost:4788 (vite preview, clean c6d1060 export)",
+  "passed": 183,
+  "failed": 0,
+  "results": [
+    {
+      "name": "URL BG 360 beach: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=beach",
+        "current": "/plan?rhythm=beach"
+      }
+    },
+    {
+      "name": "URL BG 360 beach: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "URL BG 360 beach: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 360 beach: Palm Beach Bar & Grill locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 beach: Palm Beach Bar & Grill Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 beach: Beach Bar KIMBO locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 beach: Beach Bar KIMBO Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 beach: stacked on mobile",
+      "pass": true,
+      "detail": {
+        "a": {
+          "x": 20,
+          "y": 1578,
+          "w": 320,
+          "h": 221,
+          "bottom": 1799
+        },
+        "b": {
+          "x": 20,
+          "y": 1811,
+          "w": 320,
+          "h": 189,
+          "bottom": 2000
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 beach: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL BG 360 old-town: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=old-town",
+        "current": "/plan?rhythm=old-town"
+      }
+    },
+    {
+      "name": "URL BG 360 old-town: 1 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Sale Marino"
+      ]
+    },
+    {
+      "name": "URL BG 360 old-town: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 360 old-town: Sale Marino locality/address",
+      "pass": true,
+      "detail": {
+        "area": "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 old-town: Sale Marino Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 old-town: single venue fills the row, no reserved space",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 320,
+          "h": 185,
+          "top": 1603
+        },
+        "item": {
+          "x": 20,
+          "y": 1603,
+          "w": 320,
+          "h": 185,
+          "bottom": 1788
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 old-town: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL BG 360 sunset: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=sunset",
+        "current": "/plan?rhythm=sunset"
+      }
+    },
+    {
+      "name": "URL BG 360 sunset: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "URL BG 360 sunset: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 360 sunset: NOTI Piano Bar locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Свети Влас",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 sunset: NOTI Piano Bar Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 sunset: Soul Beach locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Свети Влас",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 sunset: Soul Beach Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Soul Beach, Свети Влас",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 sunset: stacked on mobile",
+      "pass": true,
+      "detail": {
+        "a": {
+          "x": 20,
+          "y": 1521,
+          "w": 320,
+          "h": 189,
+          "bottom": 1710
+        },
+        "b": {
+          "x": 20,
+          "y": 1722,
+          "w": 320,
+          "h": 189,
+          "bottom": 1912
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 sunset: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL BG 360 night: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=night",
+        "current": "/plan?rhythm=night"
+      }
+    },
+    {
+      "name": "URL BG 360 night: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "URL BG 360 night: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 360 night: The Funny Pub locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 night: The Funny Pub Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 night: Bedroom Beach Club locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 360 night: Bedroom Beach Club Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 night: stacked on mobile",
+      "pass": true,
+      "detail": {
+        "a": {
+          "x": 20,
+          "y": 1568,
+          "w": 320,
+          "h": 189,
+          "bottom": 1757
+        },
+        "b": {
+          "x": 20,
+          "y": 1769,
+          "w": 320,
+          "h": 221,
+          "bottom": 1990
+        }
+      }
+    },
+    {
+      "name": "URL BG 360 night: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL EN 360 beach: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=beach",
+        "current": "/plan?rhythm=beach"
+      }
+    },
+    {
+      "name": "URL EN 360 beach: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "URL EN 360 beach: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 360 beach: Palm Beach Bar & Grill locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 360 beach: Palm Beach Bar & Grill Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 beach: Beach Bar KIMBO locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 360 beach: Beach Bar KIMBO Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 beach: stacked on mobile",
+      "pass": true,
+      "detail": {
+        "a": {
+          "x": 20,
+          "y": 1493,
+          "w": 320,
+          "h": 221,
+          "bottom": 1714
+        },
+        "b": {
+          "x": 20,
+          "y": 1726,
+          "w": 320,
+          "h": 189,
+          "bottom": 1915
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 beach: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL EN 360 old-town: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=old-town",
+        "current": "/plan?rhythm=old-town"
+      }
+    },
+    {
+      "name": "URL EN 360 old-town: 1 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Sale Marino"
+      ]
+    },
+    {
+      "name": "URL EN 360 old-town: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 360 old-town: Sale Marino locality/address",
+      "pass": true,
+      "detail": {
+        "area": "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "lang": "bg"
+      }
+    },
+    {
+      "name": "URL EN 360 old-town: Sale Marino Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+        "label": "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 old-town: single venue fills the row, no reserved space",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 320,
+          "h": 185,
+          "top": 1536
+        },
+        "item": {
+          "x": 20,
+          "y": 1536,
+          "w": 320,
+          "h": 185,
+          "bottom": 1721
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 old-town: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL EN 360 sunset: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=sunset",
+        "current": "/plan?rhythm=sunset"
+      }
+    },
+    {
+      "name": "URL EN 360 sunset: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "URL EN 360 sunset: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 360 sunset: NOTI Piano Bar locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 360 sunset: NOTI Piano Bar Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 sunset: Soul Beach locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 360 sunset: Soul Beach Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 sunset: stacked on mobile",
+      "pass": true,
+      "detail": {
+        "a": {
+          "x": 20,
+          "y": 1536,
+          "w": 320,
+          "h": 189,
+          "bottom": 1725
+        },
+        "b": {
+          "x": 20,
+          "y": 1737,
+          "w": 320,
+          "h": 189,
+          "bottom": 1926
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 sunset: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL EN 360 night: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=night",
+        "current": "/plan?rhythm=night"
+      }
+    },
+    {
+      "name": "URL EN 360 night: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "URL EN 360 night: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 360 night: The Funny Pub locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 360 night: The Funny Pub Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 night: Bedroom Beach Club locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 360 night: Bedroom Beach Club Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 night: stacked on mobile",
+      "pass": true,
+      "detail": {
+        "a": {
+          "x": 20,
+          "y": 1514,
+          "w": 320,
+          "h": 189,
+          "bottom": 1703
+        },
+        "b": {
+          "x": 20,
+          "y": 1715,
+          "w": 320,
+          "h": 221,
+          "bottom": 1936
+        }
+      }
+    },
+    {
+      "name": "URL EN 360 night: no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "URL BG 1440 beach: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=beach",
+        "current": "/plan?rhythm=beach"
+      }
+    },
+    {
+      "name": "URL BG 1440 beach: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "URL BG 1440 beach: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 1440 beach: Palm Beach Bar & Grill locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 beach: Palm Beach Bar & Grill Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Palm Beach Bar & Grill, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 beach: Beach Bar KIMBO locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 beach: Beach Bar KIMBO Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Beach Bar KIMBO, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 beach: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1186
+        },
+        "a": {
+          "x": 73,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        },
+        "b": {
+          "x": 727,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 beach: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL BG 1440 old-town: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=old-town",
+        "current": "/plan?rhythm=old-town"
+      }
+    },
+    {
+      "name": "URL BG 1440 old-town: 1 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Sale Marino"
+      ]
+    },
+    {
+      "name": "URL BG 1440 old-town: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 1440 old-town: Sale Marino locality/address",
+      "pass": true,
+      "detail": {
+        "area": "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 old-town: Sale Marino Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Sale Marino, Стария Несебър",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 old-town: single venue fills the row, no reserved space",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 106,
+          "top": 1241
+        },
+        "item": {
+          "x": 73,
+          "y": 1241,
+          "w": 1280,
+          "h": 106,
+          "bottom": 1348
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 old-town: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL BG 1440 sunset: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=sunset",
+        "current": "/plan?rhythm=sunset"
+      }
+    },
+    {
+      "name": "URL BG 1440 sunset: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "URL BG 1440 sunset: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 1440 sunset: NOTI Piano Bar locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Свети Влас",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 sunset: NOTI Piano Bar Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: NOTI Piano Bar, Свети Влас",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 sunset: Soul Beach locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Свети Влас",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 sunset: Soul Beach Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Soul Beach, Свети Влас",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 sunset: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1152
+        },
+        "a": {
+          "x": 73,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        },
+        "b": {
+          "x": 727,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 sunset: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL BG 1440 night: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=night",
+        "current": "/plan?rhythm=night"
+      }
+    },
+    {
+      "name": "URL BG 1440 night: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "URL BG 1440 night: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL BG 1440 night: The Funny Pub locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 night: The Funny Pub Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: The Funny Pub, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 night: Bedroom Beach Club locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Слънчев бряг",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL BG 1440 night: Bedroom Beach Club Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+        "label": "Отвори в Google Maps — търсене: Bedroom Beach Club, Слънчев бряг",
+        "size": {
+          "w": 172,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 night: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1152
+        },
+        "a": {
+          "x": 73,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        },
+        "b": {
+          "x": 727,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        }
+      }
+    },
+    {
+      "name": "URL BG 1440 night: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL EN 1440 beach: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=beach",
+        "current": "/plan?rhythm=beach"
+      }
+    },
+    {
+      "name": "URL EN 1440 beach: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Palm Beach Bar & Grill",
+        "Beach Bar KIMBO"
+      ]
+    },
+    {
+      "name": "URL EN 1440 beach: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 1440 beach: Palm Beach Bar & Grill locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 1440 beach: Palm Beach Bar & Grill Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Palm%20Beach%20Bar%20%26%20Grill%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 beach: Beach Bar KIMBO locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 1440 beach: Beach Bar KIMBO Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Beach%20Bar%20KIMBO%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 beach: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1131
+        },
+        "a": {
+          "x": 73,
+          "y": 1131,
+          "w": 626,
+          "h": 192,
+          "bottom": 1323
+        },
+        "b": {
+          "x": 727,
+          "y": 1131,
+          "w": 626,
+          "h": 192,
+          "bottom": 1323
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 beach: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL EN 1440 old-town: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=old-town",
+        "current": "/plan?rhythm=old-town"
+      }
+    },
+    {
+      "name": "URL EN 1440 old-town: 1 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "Sale Marino"
+      ]
+    },
+    {
+      "name": "URL EN 1440 old-town: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 1440 old-town: Sale Marino locality/address",
+      "pass": true,
+      "detail": {
+        "area": "ул. „Жана Чимбулева“ 6, Стария Несебър",
+        "lang": "bg"
+      }
+    },
+    {
+      "name": "URL EN 1440 old-town: Sale Marino Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Sale%20Marino%20Old%20Nessebar%20Bulgaria",
+        "label": "Open in Google Maps — search: Sale Marino, Old Nessebar",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 old-town: single venue fills the row, no reserved space",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 106,
+          "top": 1186
+        },
+        "item": {
+          "x": 73,
+          "y": 1186,
+          "w": 1280,
+          "h": 106,
+          "bottom": 1292
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 old-town: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL EN 1440 sunset: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=sunset",
+        "current": "/plan?rhythm=sunset"
+      }
+    },
+    {
+      "name": "URL EN 1440 sunset: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "URL EN 1440 sunset: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 1440 sunset: NOTI Piano Bar locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 1440 sunset: NOTI Piano Bar Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 sunset: Soul Beach locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 1440 sunset: Soul Beach Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 sunset: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1186
+        },
+        "a": {
+          "x": 73,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        },
+        "b": {
+          "x": 727,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 sunset: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "URL EN 1440 night: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=night",
+        "current": "/plan?rhythm=night"
+      }
+    },
+    {
+      "name": "URL EN 1440 night: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "URL EN 1440 night: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "URL EN 1440 night: The Funny Pub locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 1440 night: The Funny Pub Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 night: Bedroom Beach Club locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "URL EN 1440 night: Bedroom Beach Club Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 night: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1152
+        },
+        "a": {
+          "x": 73,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        },
+        "b": {
+          "x": 727,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        }
+      }
+    },
+    {
+      "name": "URL EN 1440 night: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "Unknown rhythm falls back to beach venues",
+      "pass": true
+    },
+    {
+      "name": "Refresh EN 1440 night: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=night",
+        "current": "/plan?rhythm=night"
+      }
+    },
+    {
+      "name": "Refresh EN 1440 night: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "Refresh EN 1440 night: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "Refresh EN 1440 night: The Funny Pub locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "Refresh EN 1440 night: The Funny Pub Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Refresh EN 1440 night: Bedroom Beach Club locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "Refresh EN 1440 night: Bedroom Beach Club Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Refresh EN 1440 night: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1152
+        },
+        "a": {
+          "x": 73,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        },
+        "b": {
+          "x": 727,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        }
+      }
+    },
+    {
+      "name": "Refresh EN 1440 night: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "Back EN 1440 sunset: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=sunset",
+        "current": "/plan?rhythm=sunset"
+      }
+    },
+    {
+      "name": "Back EN 1440 sunset: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "Back EN 1440 sunset: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "Back EN 1440 sunset: NOTI Piano Bar locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "Back EN 1440 sunset: NOTI Piano Bar Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Back EN 1440 sunset: Soul Beach locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "Back EN 1440 sunset: Soul Beach Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Back EN 1440 sunset: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1186
+        },
+        "a": {
+          "x": 73,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        },
+        "b": {
+          "x": 727,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        }
+      }
+    },
+    {
+      "name": "Back EN 1440 sunset: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "Forward EN 1440 night: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=night",
+        "current": "/plan?rhythm=night"
+      }
+    },
+    {
+      "name": "Forward EN 1440 night: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "The Funny Pub",
+        "Bedroom Beach Club"
+      ]
+    },
+    {
+      "name": "Forward EN 1440 night: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "Forward EN 1440 night: The Funny Pub locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "Forward EN 1440 night: The Funny Pub Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=The%20Funny%20Pub%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: The Funny Pub, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Forward EN 1440 night: Bedroom Beach Club locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sunny Beach",
+        "lang": null
+      }
+    },
+    {
+      "name": "Forward EN 1440 night: Bedroom Beach Club Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Bedroom%20Beach%20Club%20Sunny%20Beach%20Bulgaria",
+        "label": "Open in Google Maps — search: Bedroom Beach Club, Sunny Beach",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Forward EN 1440 night: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1152
+        },
+        "a": {
+          "x": 73,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        },
+        "b": {
+          "x": 727,
+          "y": 1152,
+          "w": 626,
+          "h": 192,
+          "bottom": 1344
+        }
+      }
+    },
+    {
+      "name": "Forward EN 1440 night: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "Rapid changes settle on the latest rhythm (one photo, sunset itinerary, all fully opaque)",
+      "pass": true,
+      "detail": {
+        "images": 1,
+        "img": "/assets/coast-marina-1300-DgExj6WS.webp",
+        "title": "Sunset & Dinner Route",
+        "opacity": "1/1/1",
+        "venuesTransform": "none"
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: URL and active tab",
+      "pass": true,
+      "detail": {
+        "url": "/plan?rhythm=sunset",
+        "current": "/plan?rhythm=sunset"
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: 2 venue(s), expected names in order",
+      "pass": true,
+      "detail": [
+        "NOTI Piano Bar",
+        "Soul Beach"
+      ]
+    },
+    {
+      "name": "Rapid EN 1440 sunset: title, note, data-no-translate, placed before coast links",
+      "pass": true
+    },
+    {
+      "name": "Rapid EN 1440 sunset: NOTI Piano Bar locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: NOTI Piano Bar Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=NOTI%20Piano%20Bar%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: NOTI Piano Bar, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: Soul Beach locality/address",
+      "pass": true,
+      "detail": {
+        "area": "Sveti Vlas",
+        "lang": null
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: Soul Beach Maps link",
+      "pass": true,
+      "detail": {
+        "href": "https://www.google.com/maps/search/?api=1&query=Soul%20Beach%20Sveti%20Vlas%20Bulgaria",
+        "label": "Open in Google Maps — search: Soul Beach, Sveti Vlas",
+        "size": {
+          "w": 161,
+          "h": 44
+        }
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: two balanced columns",
+      "pass": true,
+      "detail": {
+        "list": {
+          "w": 1280,
+          "h": 192,
+          "top": 1186
+        },
+        "a": {
+          "x": 73,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        },
+        "b": {
+          "x": 727,
+          "y": 1186,
+          "w": 626,
+          "h": 192,
+          "bottom": 1378
+        }
+      }
+    },
+    {
+      "name": "Rapid EN 1440 sunset: no horizontal overflow",
+      "pass": true,
+      "detail": -15
+    },
+    {
+      "name": "Transition animates yet itinerary and venues never drop below 0.72 opacity, ending at 1",
+      "pass": true,
+      "detail": {
+        "frames": 49,
+        "firstAt": 6,
+        "minVenues": 0.72,
+        "minItinerary": 0.741906,
+        "animatedFrames": 29,
+        "final": {
+          "t": 806,
+          "venues": 1,
+          "itinerary": 1,
+          "venuesTransform": "none"
+        }
+      }
+    },
+    {
+      "name": "Reduced motion: every sampled frame already shows the final state",
+      "pass": true,
+      "detail": {
+        "frames": 49,
+        "firstAt": 16,
+        "minVenues": 1,
+        "minItinerary": 1,
+        "animatedFrames": 0,
+        "final": {
+          "t": 815,
+          "venues": 1,
+          "itinerary": 1,
+          "venuesTransform": "none"
+        }
+      }
+    },
+    {
+      "name": "Keyboard reaches both Maps links in order with a 3px focus-visible outline",
+      "pass": true,
+      "detail": [
+        {
+          "label": "Open in Google Maps — search: Palm Beach Bar & Grill, Sunny Beach",
+          "outline": "solid 3px",
+          "visible": true
+        },
+        {
+          "label": "Open in Google Maps — search: Beach Bar KIMBO, Sunny Beach",
+          "outline": "solid 3px",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "name": "BackToTop 360 beach: no overlap with Maps links or footer controls",
+      "pass": true,
+      "detail": {
+        "shownAtLinks": "4/4",
+        "footer": {
+          "button": true,
+          "overlap": false
+        }
+      }
+    },
+    {
+      "name": "BackToTop 360 old-town: no overlap with Maps links or footer controls",
+      "pass": true,
+      "detail": {
+        "shownAtLinks": "2/2",
+        "footer": {
+          "button": true,
+          "overlap": false
+        }
+      }
+    },
+    {
+      "name": "BackToTop 1440 beach: no overlap with Maps links or footer controls",
+      "pass": true,
+      "detail": {
+        "shownAtLinks": "0/4",
+        "footer": {
+          "button": true,
+          "overlap": false
+        }
+      }
+    },
+    {
+      "name": "BackToTop 1440 old-town: no overlap with Maps links or footer controls",
+      "pass": true,
+      "detail": {
+        "shownAtLinks": "0/2",
+        "footer": {
+          "button": true,
+          "overlap": false
+        }
+      }
+    },
+    {
+      "name": "No KIMBO street/Glarus text, iframe, Maps script or API key in the page",
+      "pass": true,
+      "detail": {
+        "kimboStreet": false,
+        "glarus": false,
+        "iframes": 0,
+        "mapsScript": false,
+        "apiKey": false
+      }
+    },
+    {
+      "name": "BEFORE build (c6d1060) has no venue section",
+      "pass": true
+    }
+  ],
+  "captures": [
+    {
+      "stage": "before",
+      "lang": "en",
+      "width": 1440,
+      "rhythm": "beach",
+      "file": "docs/creative-pass/plan-venues-before-beach-en-1440.jpg",
+      "bytes": 43603,
+      "clipHeight": 333
+    },
+    {
+      "stage": "after",
+      "lang": "en",
+      "width": 1440,
+      "rhythm": "beach",
+      "file": "docs/creative-pass/plan-venues-after-beach-en-1440.jpg",
+      "bytes": 70823,
+      "clipHeight": 694
+    },
+    {
+      "stage": "before",
+      "lang": "en",
+      "width": 1440,
+      "rhythm": "old-town",
+      "file": "docs/creative-pass/plan-venues-before-old-town-en-1440.jpg",
+      "bytes": 37080,
+      "clipHeight": 332
+    },
+    {
+      "stage": "after",
+      "lang": "en",
+      "width": 1440,
+      "rhythm": "old-town",
+      "file": "docs/creative-pass/plan-venues-after-old-town-en-1440.jpg",
+      "bytes": 55455,
+      "clipHeight": 608
+    },
+    {
+      "stage": "before",
+      "lang": "bg",
+      "width": 360,
+      "rhythm": "old-town",
+      "file": "docs/creative-pass/plan-venues-before-old-town-bg-360.jpg",
+      "bytes": 18056,
+      "clipHeight": 397
+    },
+    {
+      "stage": "after",
+      "lang": "bg",
+      "width": 360,
+      "rhythm": "old-town",
+      "file": "docs/creative-pass/plan-venues-after-old-town-bg-360.jpg",
+      "bytes": 33410,
+      "clipHeight": 781
+    },
+    {
+      "stage": "before",
+      "lang": "bg",
+      "width": 360,
+      "rhythm": "night",
+      "file": "docs/creative-pass/plan-venues-before-night-bg-360.jpg",
+      "bytes": 19466,
+      "clipHeight": 397
+    },
+    {
+      "stage": "after",
+      "lang": "bg",
+      "width": 360,
+      "rhythm": "night",
+      "file": "docs/creative-pass/plan-venues-after-night-bg-360.jpg",
+      "bytes": 43912,
+      "clipHeight": 1018
+    }
+  ]
+}

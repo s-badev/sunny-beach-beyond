@@ -1,0 +1,667 @@
+{
+  "checkedAt": "2026-10-02",
+  "settings": {
+    "url": "http://127.0.0.1:4173",
+    "height": 900,
+    "DPR": 1,
+    "throttling": "none"
+  },
+  "expectedGlobalCounts": {
+    "areas": 4,
+    "beaches": 6,
+    "places": 7,
+    "night": 4
+  },
+  "checks": [
+    {
+      "name": "bg/360: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "bg/360: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "bg/360: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/360: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "bg/360: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "bg/360: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "bg/360: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/360: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/360: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/360: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/360: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/360: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/360: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/360: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/360: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "bg/390: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "bg/390: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "bg/390: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/390: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "bg/390: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "bg/390: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "bg/390: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/390: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/390: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/390: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/390: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/390: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/390: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/390: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/390: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "bg/768: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "bg/768: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "bg/768: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/768: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "bg/768: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "bg/768: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "bg/768: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/768: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/768: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/768: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/768: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/768: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/768: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/768: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/768: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "en/360: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "en/360: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "en/360: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en/360: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "en/360: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "en/360: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "en/360: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/360: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/360: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "en/360: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "en/360: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/360: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/360: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "en/360: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "en/360: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "en/390: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "en/390: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "en/390: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en/390: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "en/390: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "en/390: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "en/390: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/390: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/390: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "en/390: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "en/390: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/390: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/390: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "en/390: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "en/390: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "en/768: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "en/768: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "en/768: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en/768: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "en/768: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "en/768: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "en/768: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/768: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/768: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "en/768: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "en/768: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/768: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/768: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "en/768: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "en/768: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "en/1440: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "en/1440: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "en/1440: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1440: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "en/1440: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "en/1440: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "en/1440: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/1440: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/1440: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "en/1440: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "en/1440: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/1440: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/1440: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "en/1440: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "en/1440: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "en/1920: all four primary choices enabled with global totals",
+      "pass": true
+    },
+    {
+      "name": "en/1920: mouse opens Evening and resets area in one push",
+      "pass": true
+    },
+    {
+      "name": "en/1920: Evening has four records and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en/1920: refresh preserves reset Evening URL",
+      "pass": true
+    },
+    {
+      "name": "en/1920: Back restores prior Places/Nessebar entry",
+      "pass": true
+    },
+    {
+      "name": "en/1920: Forward restores Evening/All areas",
+      "pass": true
+    },
+    {
+      "name": "en/1920: keyboard opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/1920: keyboard opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/1920: keyboard opens places",
+      "pass": true
+    },
+    {
+      "name": "en/1920: keyboard opens night",
+      "pass": true
+    },
+    {
+      "name": "en/1920: touch opens areas",
+      "pass": true
+    },
+    {
+      "name": "en/1920: touch opens beaches",
+      "pass": true
+    },
+    {
+      "name": "en/1920: touch opens places",
+      "pass": true
+    },
+    {
+      "name": "en/1920: touch opens night",
+      "pass": true
+    },
+    {
+      "name": "en/1920: zero-result search is preserved and uses existing empty state",
+      "pass": true
+    },
+    {
+      "name": "bg/360: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "bg/390: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "bg/768: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "bg/1440: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "bg/1920: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "en/360: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "en/390: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "en/768: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "en/1440: contextual Plan return keeps closed Evening context",
+      "pass": true
+    },
+    {
+      "name": "en/1920: contextual Plan return keeps closed Evening context",
+      "pass": true
+    }
+  ],
+  "unmeasured": [
+    "physical touch hardware",
+    "screen-reader speech",
+    "non-Chrome engines",
+    "200% zoom",
+    "deployed host"
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "passed": 160,
+  "failed": 0
+}

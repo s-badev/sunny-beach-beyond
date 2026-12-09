@@ -1,0 +1,351 @@
+{
+  "date": "2026-10-04T17:06:14.854Z",
+  "checks": [
+    {
+      "name": "every BG/EN string (52 keys) is verbatim in src/i18n/copy.ts",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "area chapters and facts are verbatim in src/data/areaStories.ts",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "BayMap coastline, relief, route segments, frame and the four anchors are unchanged",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "index.html: no script element or inline event handler",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "index.html: every local file reference exists (15)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "home.html: no script element or inline event handler",
+      "pass": true,
+      "actual": null
+    },
+    {
+      "name": "home.html: every local file reference exists (10)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "minimum rendered text size ≥ 12 px (12)",
+      "pass": true,
+      "actual": 12
+    },
+    {
+      "name": "text contrast ≥ 4.5:1 for every measured text element (613)",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "home.html 1440×900: no horizontal overflow (page 7675px = 8.5 screens)",
+      "pass": true,
+      "actual": {
+        "overflow": -15,
+        "height": 7675
+      }
+    },
+    {
+      "name": "scene: one progress runs −1 → 3.6 while the stage stays pinned under the header",
+      "pass": true,
+      "actual": [
+        {
+          "fraction": 0,
+          "k": -1,
+          "top": 68
+        },
+        {
+          "fraction": 0.25,
+          "k": 0.150691,
+          "top": 68
+        },
+        {
+          "fraction": 0.5,
+          "k": 1.3,
+          "top": 68
+        },
+        {
+          "fraction": 0.75,
+          "k": 2.45069,
+          "top": 68
+        },
+        {
+          "fraction": 1,
+          "k": 3.6,
+          "top": 68
+        }
+      ]
+    },
+    {
+      "name": "reduced motion: no pin, five static stages",
+      "pass": true,
+      "actual": {
+        "pinned": "none",
+        "staticStages": 5
+      }
+    },
+    {
+      "name": "home.html 390×844: no horizontal overflow (page 6951px = 8.2 screens)",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "height": 6951
+      }
+    },
+    {
+      "name": "mobile: no pinned scene, four chapters in flow, portrait hero source",
+      "pass": true,
+      "actual": {
+        "desktopScene": "none",
+        "chapters": 4,
+        "heroImg": [
+          "hero-mobile-640.webp"
+        ]
+      }
+    }
+  ],
+  "perFrame": {
+    "d1": {
+      "minContrast": 13.94,
+      "minSize": 12
+    },
+    "d2": {
+      "minContrast": 4.73,
+      "minSize": 12
+    },
+    "d3": {
+      "minContrast": 6.15,
+      "minSize": 12
+    },
+    "d4": {
+      "minContrast": 6.26,
+      "minSize": 12
+    },
+    "d5": {
+      "minContrast": 6.76,
+      "minSize": 12
+    },
+    "d6": {
+      "minContrast": 6.76,
+      "minSize": 12
+    },
+    "d7": {
+      "minContrast": 6.29,
+      "minSize": 12
+    },
+    "d8": {
+      "minContrast": 5.05,
+      "minSize": 12
+    },
+    "d9": {
+      "minContrast": 6.25,
+      "minSize": 12
+    },
+    "d10": {
+      "minContrast": 4.85,
+      "minSize": 12
+    },
+    "m1": {
+      "minContrast": 13.94,
+      "minSize": 12
+    },
+    "m2": {
+      "minContrast": 5.31,
+      "minSize": 12
+    },
+    "m3": {
+      "minContrast": 6.26,
+      "minSize": 12
+    },
+    "m4": {
+      "minContrast": 6.92,
+      "minSize": 12
+    },
+    "m5": {
+      "minContrast": 8.72,
+      "minSize": 12
+    },
+    "m6": {
+      "minContrast": 6.76,
+      "minSize": 12
+    },
+    "m7": {
+      "minContrast": 6.2,
+      "minSize": 12
+    },
+    "m8": {
+      "minContrast": 6.2,
+      "minSize": 12
+    },
+    "m9": {
+      "minContrast": 6.15,
+      "minSize": 12
+    }
+  },
+  "contrast": {
+    "threshold": 4.5,
+    "method": "text colour vs 5th (dark text) or 95th (light text) percentile background luminance under the element box, text hidden",
+    "measured": 613,
+    "failures": [],
+    "lowest": [
+      {
+        "lang": "en",
+        "frame": "d2",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.73
+      },
+      {
+        "lang": "bg",
+        "frame": "d2",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 135.36,
+        "contrast": 4.85
+      },
+      {
+        "lang": "bg",
+        "frame": "d10",
+        "text": "Когато денят става вечер",
+        "cls": "",
+        "size": 12,
+        "contrast": 4.85
+      },
+      {
+        "lang": "en",
+        "frame": "d10",
+        "text": "As day becomes evening",
+        "cls": "",
+        "size": 12,
+        "contrast": 4.93
+      },
+      {
+        "lang": "bg",
+        "frame": "d8",
+        "text": "Стара планина",
+        "cls": "",
+        "size": 15,
+        "contrast": 5.05
+      },
+      {
+        "lang": "en",
+        "frame": "d8",
+        "text": "Balkan Mountains",
+        "cls": "",
+        "size": 15,
+        "contrast": 5.15
+      },
+      {
+        "lang": "en",
+        "frame": "m2",
+        "text": "beyond",
+        "cls": "sb-acc",
+        "size": 54.6,
+        "contrast": 5.31
+      },
+      {
+        "lang": "bg",
+        "frame": "m2",
+        "text": "отвъд",
+        "cls": "sb-acc",
+        "size": 54.6,
+        "contrast": 5.31
+      },
+      {
+        "lang": "bg",
+        "frame": "d10",
+        "text": "вечерта",
+        "cls": "sb-acc",
+        "size": 95.04,
+        "contrast": 5.44
+      },
+      {
+        "lang": "en",
+        "frame": "d10",
+        "text": "evening",
+        "cls": "sb-acc",
+        "size": 95.04,
+        "contrast": 5.8
+      },
+      {
+        "lang": "en",
+        "frame": "d2",
+        "text": "Discover the coast",
+        "cls": "",
+        "size": 15,
+        "contrast": 6.15
+      },
+      {
+        "lang": "en",
+        "frame": "d3",
+        "text": "Discover the coast",
+        "cls": "",
+        "size": 15,
+        "contrast": 6.15
+      },
+      {
+        "lang": "en",
+        "frame": "d10",
+        "text": "Plan your day",
+        "cls": "",
+        "size": 15,
+        "contrast": 6.15
+      },
+      {
+        "lang": "en",
+        "frame": "d10",
+        "text": "up close.",
+        "cls": "",
+        "size": 41.6,
+        "contrast": 6.15
+      },
+      {
+        "lang": "en",
+        "frame": "m2",
+        "text": "Discover the coast",
+        "cls": "",
+        "size": 15,
+        "contrast": 6.15
+      }
+    ]
+  },
+  "scene": [
+    {
+      "fraction": 0,
+      "k": -1,
+      "top": 68
+    },
+    {
+      "fraction": 0.25,
+      "k": 0.150691,
+      "top": 68
+    },
+    {
+      "fraction": 0.5,
+      "k": 1.3,
+      "top": 68
+    },
+    {
+      "fraction": 0.75,
+      "k": 2.45069,
+      "top": 68
+    },
+    {
+      "fraction": 1,
+      "k": 3.6,
+      "top": 68
+    }
+  ],
+  "browser": "Chrome/154.0.8037.93",
+  "minTextSize": 12
+}

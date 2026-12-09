@@ -1,0 +1,2217 @@
+{
+  "date": "2026-10-03T08:29:27.650Z",
+  "url": "http://127.0.0.1:4173",
+  "checks": [
+    {
+      "name": "bg 1440 pinned distance ≈ 3 viewports",
+      "pass": true,
+      "ratio": 3
+    },
+    {
+      "name": "bg 1440 p=0.02 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        1,
+        1,
+        1
+      ],
+      "segs": [
+        1,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.02 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.2 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        0.293,
+        1,
+        1
+      ],
+      "segs": [
+        0.294,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.2 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.26 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        1,
+        1
+      ],
+      "segs": [
+        0,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.26 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.45 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        0.293,
+        1
+      ],
+      "segs": [
+        0,
+        0.294,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.45 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.52 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        1
+      ],
+      "segs": [
+        0,
+        0,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.52 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.7 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        0.293
+      ],
+      "segs": [
+        0,
+        0,
+        0.294
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.7 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.76 synchronized",
+      "pass": true,
+      "active": 3,
+      "expected": 3,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "segs": [
+        0,
+        0,
+        0
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.76 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.2,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.99 synchronized",
+      "pass": true,
+      "active": 3,
+      "expected": 3,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "segs": [
+        0,
+        0,
+        0
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.99 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.2,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.76 synchronized",
+      "pass": true,
+      "active": 3,
+      "expected": 3,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "segs": [
+        0,
+        0,
+        0
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.76 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.2,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.7 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        0.293
+      ],
+      "segs": [
+        0,
+        0,
+        0.294
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.7 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.52 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        1
+      ],
+      "segs": [
+        0,
+        0,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.52 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.45 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        0.293,
+        1
+      ],
+      "segs": [
+        0,
+        0.294,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.45 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.26 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        1,
+        1
+      ],
+      "segs": [
+        0,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.26 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.2 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        0.293,
+        1,
+        1
+      ],
+      "segs": [
+        0.294,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.2 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "bg 1440 p=0.02 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        1,
+        1,
+        1
+      ],
+      "segs": [
+        1,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bg 1440 p=0.02 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "bg single scene, no legacy chapters",
+      "pass": true
+    },
+    {
+      "name": "bg heading and localized controls",
+      "pass": true,
+      "title": "Четири посоки. Един бряг.",
+      "labels": [
+        "Покажи Слънчев бряг",
+        "Покажи Несебър",
+        "Покажи Свети Влас",
+        "Покажи Елените"
+      ]
+    },
+    {
+      "name": "bg map targets ≥ 44px",
+      "pass": true,
+      "targets": [
+        44,
+        60.796875,
+        44,
+        60.796875
+      ]
+    },
+    {
+      "name": "bg crossfade ≈0.6s with outgoing photo held beneath",
+      "pass": true,
+      "mid": {
+        "t": 265,
+        "photo": [
+          1,
+          0.93
+        ],
+        "body": [
+          0,
+          0.14
+        ],
+        "bg": "rgb(244, 237, 223)"
+      },
+      "last": {
+        "t": 915,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      }
+    },
+    {
+      "name": "bg map selection Elenite",
+      "pass": true,
+      "active": 3,
+      "scrollY": 3810,
+      "target3": 3809.625,
+      "focus": "bay-map__point"
+    },
+    {
+      "name": "bg rapid selection settles on latest",
+      "pass": true,
+      "active": 2,
+      "scrollY": 3135,
+      "target2": 3134.625,
+      "rapid": [
+        3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "bg arrow key selects next location",
+      "pass": true,
+      "active": 1,
+      "arrowFocus": "Покажи Несебър"
+    },
+    {
+      "name": "bg Tab reaches only active panel action",
+      "pass": true,
+      "href": "/discover?view=areas&area=nessebar",
+      "visible": true,
+      "outline": "3px"
+    },
+    {
+      "name": "bg Discover action and Back return",
+      "pass": true,
+      "discover": "/discover?view=areas&area=nessebar",
+      "mode": "pinned"
+    },
+    {
+      "name": "bg no duplicate listeners after route return",
+      "pass": true,
+      "before": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      },
+      "after": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      }
+    },
+    {
+      "name": "en 1440 pinned distance ≈ 3 viewports",
+      "pass": true,
+      "ratio": 3
+    },
+    {
+      "name": "en 1440 p=0.02 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        1,
+        1,
+        1
+      ],
+      "segs": [
+        1,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.02 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.2 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        0.293,
+        1,
+        1
+      ],
+      "segs": [
+        0.294,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.2 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.26 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        1,
+        1
+      ],
+      "segs": [
+        0,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.26 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.45 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        0.293,
+        1
+      ],
+      "segs": [
+        0,
+        0.294,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.45 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.52 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        1
+      ],
+      "segs": [
+        0,
+        0,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.52 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.7 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        0.293
+      ],
+      "segs": [
+        0,
+        0,
+        0.294
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.7 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.76 synchronized",
+      "pass": true,
+      "active": 3,
+      "expected": 3,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "segs": [
+        0,
+        0,
+        0
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "en 1440 p=0.76 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.2,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.99 synchronized",
+      "pass": true,
+      "active": 3,
+      "expected": 3,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "segs": [
+        0,
+        0,
+        0
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "en 1440 p=0.99 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.2,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.76 synchronized",
+      "pass": true,
+      "active": 3,
+      "expected": 3,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "segs": [
+        0,
+        0,
+        0
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "en 1440 p=0.76 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.2,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.7 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        0.293
+      ],
+      "segs": [
+        0,
+        0,
+        0.294
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.7 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.52 synchronized",
+      "pass": true,
+      "active": 2,
+      "expected": 2,
+      "segments": [
+        0,
+        0,
+        1
+      ],
+      "segs": [
+        0,
+        0,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.52 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 6.83,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.45 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        0.293,
+        1
+      ],
+      "segs": [
+        0,
+        0.294,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.45 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.26 synchronized",
+      "pass": true,
+      "active": 1,
+      "expected": 1,
+      "segments": [
+        0,
+        1,
+        1
+      ],
+      "segs": [
+        0,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.26 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 9.33,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.2 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        0.293,
+        1,
+        1
+      ],
+      "segs": [
+        0.294,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.2 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "en 1440 p=0.02 synchronized",
+      "pass": true,
+      "active": 0,
+      "expected": 0,
+      "segments": [
+        1,
+        1,
+        1
+      ],
+      "segs": [
+        1,
+        1,
+        1
+      ],
+      "photoOpacity": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "en 1440 p=0.02 layout",
+      "pass": true,
+      "stageTop": 69,
+      "headerBottom": 69,
+      "bodyBottom": 824,
+      "stageBottom": 900,
+      "minContrast": 10.52,
+      "minFont": 12
+    },
+    {
+      "name": "en single scene, no legacy chapters",
+      "pass": true
+    },
+    {
+      "name": "en heading and localized controls",
+      "pass": true,
+      "title": "Four directions. One coast.",
+      "labels": [
+        "Show Sunny Beach",
+        "Show Nessebar",
+        "Show Sveti Vlas",
+        "Show Elenite"
+      ]
+    },
+    {
+      "name": "en map targets ≥ 44px",
+      "pass": true,
+      "targets": [
+        44,
+        60.796875,
+        44,
+        60.796875
+      ]
+    },
+    {
+      "name": "en crossfade ≈0.6s with outgoing photo held beneath",
+      "pass": true,
+      "mid": {
+        "t": 255,
+        "photo": [
+          1,
+          0.91
+        ],
+        "body": [
+          0,
+          0.07
+        ],
+        "bg": "rgb(244, 238, 224)"
+      },
+      "last": {
+        "t": 905,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      }
+    },
+    {
+      "name": "en map selection Elenite",
+      "pass": true,
+      "active": 3,
+      "scrollY": 3810,
+      "target3": 3809.625,
+      "focus": "bay-map__point"
+    },
+    {
+      "name": "en rapid selection settles on latest",
+      "pass": true,
+      "active": 2,
+      "scrollY": 3135,
+      "target2": 3134.625,
+      "rapid": [
+        3,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "en arrow key selects next location",
+      "pass": true,
+      "active": 1,
+      "arrowFocus": "Show Nessebar"
+    },
+    {
+      "name": "en Tab reaches only active panel action",
+      "pass": true,
+      "href": "/discover?view=areas&area=nessebar",
+      "visible": true,
+      "outline": "3px"
+    },
+    {
+      "name": "en Discover action and Back return",
+      "pass": true,
+      "discover": "/discover?view=areas&area=nessebar",
+      "mode": "pinned"
+    },
+    {
+      "name": "en no duplicate listeners after route return",
+      "pass": true,
+      "before": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      },
+      "after": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      }
+    },
+    {
+      "name": "language switching: labels fresh, listeners unchanged",
+      "pass": true,
+      "before": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      },
+      "after": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      },
+      "labels": [
+        "Покажи Слънчев бряг",
+        "Покажи Несебър",
+        "Покажи Свети Влас",
+        "Покажи Елените"
+      ]
+    },
+    {
+      "name": "resize 1440→768→1440 cleans up",
+      "pass": true,
+      "before": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      },
+      "after": {
+        "scroll": 3,
+        "resize": 3,
+        "wheel": 1
+      },
+      "tabletMode": "flow",
+      "trackTablet": 0
+    },
+    {
+      "name": "bg 390 flow, no pin, one-time reveal",
+      "pass": true,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "track": {
+        "extra": 0,
+        "mapPos": "static",
+        "labelFont": 13
+      }
+    },
+    {
+      "name": "bg 390 legibility and targets",
+      "pass": true,
+      "labelFont": 13,
+      "targets": [
+        44,
+        59.59375,
+        44,
+        59.59375
+      ],
+      "minContrast": 6.2
+    },
+    {
+      "name": "bg 390 selection scrolls with header clearance",
+      "pass": true,
+      "top": 85.328125,
+      "header": 69,
+      "focus": "coast-route-nessebar"
+    },
+    {
+      "name": "en 390 flow, no pin, one-time reveal",
+      "pass": true,
+      "segments": [
+        0,
+        0,
+        0
+      ],
+      "track": {
+        "extra": 0,
+        "mapPos": "static",
+        "labelFont": 13
+      }
+    },
+    {
+      "name": "en 390 legibility and targets",
+      "pass": true,
+      "labelFont": 13,
+      "targets": [
+        44,
+        59.59375,
+        44,
+        59.59375
+      ],
+      "minContrast": 6.2
+    },
+    {
+      "name": "en 390 selection scrolls with header clearance",
+      "pass": true,
+      "top": 85.453125,
+      "header": 69,
+      "focus": "coast-route-nessebar"
+    },
+    {
+      "name": "768 sticky map; selection clears map",
+      "pass": true,
+      "mapPos": "sticky",
+      "landing": {
+        "top": 382.203125,
+        "mapBottom": 376.03125,
+        "focus": "bay-map__point"
+      },
+      "segments": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "768 map follows visible panel",
+      "pass": true,
+      "active": 1,
+      "segments": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "768×640 short tablet uses normal-flow map",
+      "pass": true,
+      "shortPos": "static"
+    },
+    {
+      "name": "360×740 flow: no overflow or clipping",
+      "pass": true,
+      "modes": [
+        "flow",
+        "flow",
+        "flow",
+        "flow"
+      ],
+      "bodyBottom": [
+        914.046875,
+        962.890625,
+        518.890625,
+        533.734375
+      ],
+      "stageBottom": 2842.796875
+    },
+    {
+      "name": "1920×1080 pinned: no overflow or clipping",
+      "pass": true,
+      "modes": [
+        "pinned",
+        "pinned",
+        "pinned",
+        "pinned"
+      ],
+      "bodyBottom": [
+        1004,
+        1004,
+        1004,
+        1004
+      ],
+      "stageBottom": 1080
+    },
+    {
+      "name": "1280×600 pinned: no overflow or clipping",
+      "pass": true,
+      "modes": [
+        "pinned",
+        "pinned",
+        "pinned",
+        "pinned"
+      ],
+      "bodyBottom": [
+        524,
+        524,
+        524,
+        524
+      ],
+      "stageBottom": 600
+    },
+    {
+      "name": "1366×560 flow: no overflow or clipping",
+      "pass": true,
+      "modes": [
+        "flow",
+        "flow",
+        "flow",
+        "flow"
+      ],
+      "bodyBottom": [
+        997.0625,
+        493.0625,
+        535.0625,
+        472.984375
+      ],
+      "stageBottom": 2220.875
+    },
+    {
+      "name": "reduced (live): static layout, all panels, full line",
+      "pass": true,
+      "track": {
+        "extra": 0,
+        "stagePos": "static"
+      },
+      "segments": [
+        null,
+        null,
+        null
+      ],
+      "photoOpacity": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "reduced: selection scrolls immediately, no ring",
+      "pass": true,
+      "top": 84.609375,
+      "header": 69,
+      "focus": "coast-route-sveti-vlas",
+      "ringDisplay": "none"
+    },
+    {
+      "name": "reduced: contrast and text size",
+      "pass": true,
+      "minContrast": 6.2
+    },
+    {
+      "name": "reduced off (live): pinned again",
+      "pass": true,
+      "mode": "pinned"
+    },
+    {
+      "name": "init failure falls back to complete static scene",
+      "pass": true,
+      "mode": "static",
+      "panels": [
+        {
+          "inert": false,
+          "opacity": 1
+        },
+        {
+          "inert": false,
+          "opacity": 1
+        },
+        {
+          "inert": false,
+          "opacity": 1
+        },
+        {
+          "inert": false,
+          "opacity": 1
+        }
+      ],
+      "segments": [
+        "",
+        "",
+        ""
+      ],
+      "extra": 0
+    },
+    {
+      "name": "390 CLS while scrolling the page < 0.1",
+      "pass": true,
+      "lcp": 364,
+      "lcpElement": "IMG.",
+      "cls": 0.0163
+    },
+    {
+      "name": "1440 CLS while scrolling the page < 0.1",
+      "pass": true,
+      "lcp": 380,
+      "lcpElement": "P.",
+      "cls": 0.0016
+    }
+  ],
+  "samples": {
+    "scroll-bg": [
+      {
+        "p": 0.02,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.2,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          0.293,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.26,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.45,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          0.293,
+          1
+        ]
+      },
+      {
+        "p": 0.52,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "p": 0.7,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          0.293
+        ]
+      },
+      {
+        "p": 0.76,
+        "active": 3,
+        "light": "dusk",
+        "segments": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "p": 0.99,
+        "active": 3,
+        "light": "dusk",
+        "segments": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "p": 0.76,
+        "active": 3,
+        "light": "dusk",
+        "segments": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "p": 0.7,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          0.293
+        ]
+      },
+      {
+        "p": 0.52,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "p": 0.45,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          0.293,
+          1
+        ]
+      },
+      {
+        "p": 0.26,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.2,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          0.293,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.02,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "crossfade-bg": [
+      {
+        "t": 0,
+        "photo": [
+          1,
+          0
+        ],
+        "body": [
+          1,
+          0
+        ],
+        "bg": "rgb(250, 247, 239)"
+      },
+      {
+        "t": 65,
+        "photo": [
+          1,
+          0.34
+        ],
+        "body": [
+          0.59,
+          0
+        ],
+        "bg": "rgb(249, 246, 237)"
+      },
+      {
+        "t": 132,
+        "photo": [
+          1,
+          0.66
+        ],
+        "body": [
+          0.13,
+          0
+        ],
+        "bg": "rgb(247, 243, 233)"
+      },
+      {
+        "t": 199,
+        "photo": [
+          1,
+          0.84
+        ],
+        "body": [
+          0,
+          0
+        ],
+        "bg": "rgb(245, 240, 227)"
+      },
+      {
+        "t": 265,
+        "photo": [
+          1,
+          0.93
+        ],
+        "body": [
+          0,
+          0.14
+        ],
+        "bg": "rgb(244, 237, 223)"
+      },
+      {
+        "t": 333,
+        "photo": [
+          1,
+          0.97
+        ],
+        "body": [
+          0,
+          0.5
+        ],
+        "bg": "rgb(243, 235, 221)"
+      },
+      {
+        "t": 399,
+        "photo": [
+          1,
+          0.99
+        ],
+        "body": [
+          0,
+          0.76
+        ],
+        "bg": "rgb(242, 234, 219)"
+      },
+      {
+        "t": 465,
+        "photo": [
+          1,
+          1
+        ],
+        "body": [
+          0,
+          0.9
+        ],
+        "bg": "rgb(241, 234, 218)"
+      },
+      {
+        "t": 533,
+        "photo": [
+          1,
+          1
+        ],
+        "body": [
+          0,
+          0.97
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 598,
+        "photo": [
+          1,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 665,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 732,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 798,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 865,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      }
+    ],
+    "scroll-en": [
+      {
+        "p": 0.02,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.2,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          0.293,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.26,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.45,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          0.293,
+          1
+        ]
+      },
+      {
+        "p": 0.52,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "p": 0.7,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          0.293
+        ]
+      },
+      {
+        "p": 0.76,
+        "active": 3,
+        "light": "dusk",
+        "segments": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "p": 0.99,
+        "active": 3,
+        "light": "dusk",
+        "segments": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "p": 0.76,
+        "active": 3,
+        "light": "dusk",
+        "segments": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "p": 0.7,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          0.293
+        ]
+      },
+      {
+        "p": 0.52,
+        "active": 2,
+        "light": "sunset",
+        "segments": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "p": 0.45,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          0.293,
+          1
+        ]
+      },
+      {
+        "p": 0.26,
+        "active": 1,
+        "light": "afternoon",
+        "segments": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.2,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          0.293,
+          1,
+          1
+        ]
+      },
+      {
+        "p": 0.02,
+        "active": 0,
+        "light": "day",
+        "segments": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "crossfade-en": [
+      {
+        "t": 0,
+        "photo": [
+          1,
+          0
+        ],
+        "body": [
+          1,
+          0
+        ],
+        "bg": "rgb(250, 247, 239)"
+      },
+      {
+        "t": 54,
+        "photo": [
+          1,
+          0.24
+        ],
+        "body": [
+          0.78,
+          0
+        ],
+        "bg": "rgb(250, 246, 238)"
+      },
+      {
+        "t": 122,
+        "photo": [
+          1,
+          0.6
+        ],
+        "body": [
+          0.2,
+          0
+        ],
+        "bg": "rgb(248, 244, 234)"
+      },
+      {
+        "t": 189,
+        "photo": [
+          1,
+          0.8
+        ],
+        "body": [
+          0.02,
+          0
+        ],
+        "bg": "rgb(246, 240, 229)"
+      },
+      {
+        "t": 255,
+        "photo": [
+          1,
+          0.91
+        ],
+        "body": [
+          0,
+          0.07
+        ],
+        "bg": "rgb(244, 238, 224)"
+      },
+      {
+        "t": 321,
+        "photo": [
+          1,
+          0.96
+        ],
+        "body": [
+          0,
+          0.41
+        ],
+        "bg": "rgb(243, 236, 221)"
+      },
+      {
+        "t": 387,
+        "photo": [
+          1,
+          0.99
+        ],
+        "body": [
+          0,
+          0.71
+        ],
+        "bg": "rgb(242, 235, 219)"
+      },
+      {
+        "t": 455,
+        "photo": [
+          1,
+          1
+        ],
+        "body": [
+          0,
+          0.87
+        ],
+        "bg": "rgb(241, 234, 218)"
+      },
+      {
+        "t": 521,
+        "photo": [
+          1,
+          1
+        ],
+        "body": [
+          0,
+          0.96
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 588,
+        "photo": [
+          1,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 654,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 721,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 788,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      },
+      {
+        "t": 855,
+        "photo": [
+          0,
+          1
+        ],
+        "body": [
+          0,
+          1
+        ],
+        "bg": "rgb(241, 233, 217)"
+      }
+    ],
+    "metrics-390": {
+      "lcp": 364,
+      "lcpElement": "IMG.",
+      "cls": 0.0163
+    },
+    "metrics-1440": {
+      "lcp": 380,
+      "lcpElement": "P.",
+      "cls": 0.0016
+    }
+  },
+  "captures": [
+    "coast-route-desktop-bg-1440-sunny-beach.jpg",
+    "coast-route-desktop-en-1440-sveti-vlas.jpg",
+    "coast-route-mobile-bg-390.jpg",
+    "coast-route-reduced-bg-1440.jpg"
+  ],
+  "summary": {
+    "total": 104,
+    "passed": 104,
+    "failures": 0
+  }
+}

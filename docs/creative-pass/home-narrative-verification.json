@@ -1,0 +1,1783 @@
+{
+  "date": "2026-10-03T11:06:18.918Z",
+  "browser": "Chrome/154.0.8037.93",
+  "viewport": "DPR 1; local preview; no throttling",
+  "checks": [
+    {
+      "name": "bg-1440 fresh hero opening and early CTA",
+      "pass": true,
+      "animations": 1,
+      "opacity": 0.949777
+    },
+    {
+      "name": "bg-1440 responsive mode and no overflow",
+      "pass": true,
+      "mode": "active",
+      "overflow": false,
+      "targets": [
+        {
+          "pressed": "true",
+          "h": 100.875
+        },
+        {
+          "pressed": "false",
+          "h": 100.875
+        },
+        {
+          "pressed": "false",
+          "h": 100.875
+        },
+        {
+          "pressed": "false",
+          "h": 100.875
+        }
+      ]
+    },
+    {
+      "name": "bg-1440 header and first boundary",
+      "pass": true,
+      "stage": {
+        "top": 69,
+        "bottom": 901,
+        "height": 832,
+        "left": 0,
+        "right": 1425
+      },
+      "picker": {
+        "top": 901,
+        "bottom": 1745.625,
+        "height": 844.625,
+        "left": 0,
+        "right": 1425
+      },
+      "route": {
+        "top": 1745.625,
+        "bottom": 5276.625,
+        "height": 3531,
+        "left": 0,
+        "right": 1425
+      }
+    },
+    {
+      "name": "bg-1440 one bounded overlap and depth",
+      "pass": true,
+      "stage": {
+        "top": 69,
+        "bottom": 901,
+        "height": 832,
+        "left": 0,
+        "right": 1425
+      },
+      "picker": {
+        "top": 451,
+        "bottom": 1295.625,
+        "height": 844.625,
+        "left": 0,
+        "right": 1425
+      },
+      "scale": "0.9730",
+      "dim": "0.1082"
+    },
+    {
+      "name": "bg-1440 focused hero action stays above sheet",
+      "pass": true,
+      "href": "/discover",
+      "hit": true,
+      "z": "2",
+      "transform": "none",
+      "outline": "3px"
+    },
+    {
+      "name": "bg-1440 rhythm choice 0",
+      "pass": true,
+      "selected": "beach",
+      "pressed": [
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "plan": "/plan?rhythm=beach"
+    },
+    {
+      "name": "bg-1440 rhythm choice 1",
+      "pass": true,
+      "selected": "old-town",
+      "pressed": [
+        "false",
+        "true",
+        "false",
+        "false"
+      ],
+      "plan": "/plan?rhythm=old-town"
+    },
+    {
+      "name": "bg-1440 rhythm choice 2",
+      "pass": true,
+      "selected": "sunset",
+      "pressed": [
+        "false",
+        "false",
+        "true",
+        "false"
+      ],
+      "plan": "/plan?rhythm=sunset"
+    },
+    {
+      "name": "bg-1440 rhythm choice 3",
+      "pass": true,
+      "selected": "night",
+      "pressed": [
+        "false",
+        "false",
+        "false",
+        "true"
+      ],
+      "plan": "/plan?rhythm=night"
+    },
+    {
+      "name": "bg-1440 rhythm arrow key",
+      "pass": true,
+      "selected": "old-town",
+      "focus": "Старият градРазходи се по улиците до морето."
+    },
+    {
+      "name": "bg-1440 CoastRoute forward",
+      "pass": true,
+      "mode": "pinned",
+      "light": "dusk",
+      "pickerBottom": -2037.375,
+      "routeTop": -2037.375
+    },
+    {
+      "name": "bg-1440 CoastRoute reverse",
+      "pass": true,
+      "mode": "pinned",
+      "light": "afternoon",
+      "pickerBottom": -660.375,
+      "routeTop": -660.375
+    },
+    {
+      "name": "bg-1440 CoastRoute end",
+      "pass": true,
+      "mode": "pinned",
+      "light": "dusk",
+      "pickerBottom": -2577.375,
+      "routeTop": -2577.375
+    },
+    {
+      "name": "bg-1440 later atmosphere reads CoastRoute dusk",
+      "pass": true,
+      "edge": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+      "story": "linear-gradient(color(srgb 0.732627 0.762196 0.740627), color(srgb 0.732627 0.762196 0.740627))",
+      "teaser": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)"
+    },
+    {
+      "name": "bg-390 fresh hero opening and early CTA",
+      "pass": true,
+      "animations": 1,
+      "opacity": 0.999991
+    },
+    {
+      "name": "bg-390 responsive mode and no overflow",
+      "pass": true,
+      "mode": "flow",
+      "overflow": false,
+      "targets": [
+        {
+          "pressed": "true",
+          "h": 83.28125
+        },
+        {
+          "pressed": "false",
+          "h": 83.28125
+        },
+        {
+          "pressed": "false",
+          "h": 83.28125
+        },
+        {
+          "pressed": "false",
+          "h": 104.15625
+        }
+      ]
+    },
+    {
+      "name": "bg-390 header and first boundary",
+      "pass": true,
+      "stage": {
+        "top": 69,
+        "bottom": 799,
+        "height": 730,
+        "left": 0,
+        "right": 390
+      },
+      "picker": {
+        "top": 799,
+        "bottom": 1852.796875,
+        "height": 1053.796875,
+        "left": 0,
+        "right": 390
+      },
+      "route": {
+        "top": 1852.796875,
+        "bottom": 5049.21875,
+        "height": 3196.421875,
+        "left": 0,
+        "right": 390
+      }
+    },
+    {
+      "name": "bg-390 mobile normal-flow boundary",
+      "pass": true,
+      "mode": "flow",
+      "stage": {
+        "top": -531,
+        "bottom": 199,
+        "height": 730,
+        "left": 0,
+        "right": 390
+      },
+      "picker": {
+        "top": 199,
+        "bottom": 1252.796875,
+        "height": 1053.796875,
+        "left": 0,
+        "right": 390
+      }
+    },
+    {
+      "name": "bg-390 mobile rhythm 0",
+      "pass": true
+    },
+    {
+      "name": "bg-390 mobile rhythm 1",
+      "pass": true
+    },
+    {
+      "name": "bg-390 mobile rhythm 2",
+      "pass": true
+    },
+    {
+      "name": "bg-390 mobile rhythm 3",
+      "pass": true
+    },
+    {
+      "name": "en-1440 fresh hero opening and early CTA",
+      "pass": true,
+      "animations": 1,
+      "opacity": 0.949729
+    },
+    {
+      "name": "en-1440 responsive mode and no overflow",
+      "pass": true,
+      "mode": "active",
+      "overflow": false,
+      "targets": [
+        {
+          "pressed": "true",
+          "h": 100.875
+        },
+        {
+          "pressed": "false",
+          "h": 100.875
+        },
+        {
+          "pressed": "false",
+          "h": 100.875
+        },
+        {
+          "pressed": "false",
+          "h": 100.875
+        }
+      ]
+    },
+    {
+      "name": "en-1440 header and first boundary",
+      "pass": true,
+      "stage": {
+        "top": 69,
+        "bottom": 901,
+        "height": 832,
+        "left": 0,
+        "right": 1425
+      },
+      "picker": {
+        "top": 901,
+        "bottom": 1745.625,
+        "height": 844.625,
+        "left": 0,
+        "right": 1425
+      },
+      "route": {
+        "top": 1745.625,
+        "bottom": 5276.625,
+        "height": 3531,
+        "left": 0,
+        "right": 1425
+      }
+    },
+    {
+      "name": "en-1440 one bounded overlap and depth",
+      "pass": true,
+      "stage": {
+        "top": 69,
+        "bottom": 901,
+        "height": 832,
+        "left": 0,
+        "right": 1425
+      },
+      "picker": {
+        "top": 451,
+        "bottom": 1295.625,
+        "height": 844.625,
+        "left": 0,
+        "right": 1425
+      },
+      "scale": "0.9730",
+      "dim": "0.1082"
+    },
+    {
+      "name": "en-1440 focused hero action stays above sheet",
+      "pass": true,
+      "href": "/discover",
+      "hit": true,
+      "z": "2",
+      "transform": "none",
+      "outline": "3px"
+    },
+    {
+      "name": "en-1440 rhythm choice 0",
+      "pass": true,
+      "selected": "beach",
+      "pressed": [
+        "true",
+        "false",
+        "false",
+        "false"
+      ],
+      "plan": "/plan?rhythm=beach"
+    },
+    {
+      "name": "en-1440 rhythm choice 1",
+      "pass": true,
+      "selected": "old-town",
+      "pressed": [
+        "false",
+        "true",
+        "false",
+        "false"
+      ],
+      "plan": "/plan?rhythm=old-town"
+    },
+    {
+      "name": "en-1440 rhythm choice 2",
+      "pass": true,
+      "selected": "sunset",
+      "pressed": [
+        "false",
+        "false",
+        "true",
+        "false"
+      ],
+      "plan": "/plan?rhythm=sunset"
+    },
+    {
+      "name": "en-1440 rhythm choice 3",
+      "pass": true,
+      "selected": "night",
+      "pressed": [
+        "false",
+        "false",
+        "false",
+        "true"
+      ],
+      "plan": "/plan?rhythm=night"
+    },
+    {
+      "name": "en-1440 rhythm arrow key",
+      "pass": true,
+      "selected": "old-town",
+      "focus": "Old townWalk the lanes and sea edge."
+    },
+    {
+      "name": "en-1440 CoastRoute forward",
+      "pass": true,
+      "mode": "pinned",
+      "light": "dusk",
+      "pickerBottom": -2037.375,
+      "routeTop": -2037.375
+    },
+    {
+      "name": "en-1440 CoastRoute reverse",
+      "pass": true,
+      "mode": "pinned",
+      "light": "afternoon",
+      "pickerBottom": -660.375,
+      "routeTop": -660.375
+    },
+    {
+      "name": "en-1440 CoastRoute end",
+      "pass": true,
+      "mode": "pinned",
+      "light": "dusk",
+      "pickerBottom": -2577.375,
+      "routeTop": -2577.375
+    },
+    {
+      "name": "en-1440 later atmosphere reads CoastRoute dusk",
+      "pass": true,
+      "edge": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+      "story": "linear-gradient(color(srgb 0.732627 0.762196 0.740627), color(srgb 0.732627 0.762196 0.740627))",
+      "teaser": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)"
+    },
+    {
+      "name": "en-390 fresh hero opening and early CTA",
+      "pass": true,
+      "animations": 1,
+      "opacity": 1
+    },
+    {
+      "name": "en-390 responsive mode and no overflow",
+      "pass": true,
+      "mode": "flow",
+      "overflow": false,
+      "targets": [
+        {
+          "pressed": "true",
+          "h": 83.28125
+        },
+        {
+          "pressed": "false",
+          "h": 83.28125
+        },
+        {
+          "pressed": "false",
+          "h": 83.28125
+        },
+        {
+          "pressed": "false",
+          "h": 83.28125
+        }
+      ]
+    },
+    {
+      "name": "en-390 header and first boundary",
+      "pass": true,
+      "stage": {
+        "top": 69,
+        "bottom": 799,
+        "height": 730,
+        "left": 0,
+        "right": 390
+      },
+      "picker": {
+        "top": 799,
+        "bottom": 1789.375,
+        "height": 990.375,
+        "left": 0,
+        "right": 390
+      },
+      "route": {
+        "top": 1789.375,
+        "bottom": 4951.796875,
+        "height": 3162.421875,
+        "left": 0,
+        "right": 390
+      }
+    },
+    {
+      "name": "en-390 mobile normal-flow boundary",
+      "pass": true,
+      "mode": "flow",
+      "stage": {
+        "top": -531,
+        "bottom": 199,
+        "height": 730,
+        "left": 0,
+        "right": 390
+      },
+      "picker": {
+        "top": 199,
+        "bottom": 1189.375,
+        "height": 990.375,
+        "left": 0,
+        "right": 390
+      }
+    },
+    {
+      "name": "en-390 mobile rhythm 0",
+      "pass": true
+    },
+    {
+      "name": "en-390 mobile rhythm 1",
+      "pass": true
+    },
+    {
+      "name": "en-390 mobile rhythm 2",
+      "pass": true
+    },
+    {
+      "name": "en-390 mobile rhythm 3",
+      "pass": true
+    },
+    {
+      "name": "spot 360x740 mode and full-page access",
+      "pass": true,
+      "mode": "flow",
+      "overflow": false
+    },
+    {
+      "name": "spot 768x1024 mode and full-page access",
+      "pass": true,
+      "mode": "flow",
+      "overflow": false
+    },
+    {
+      "name": "spot 1366x560 mode and full-page access",
+      "pass": true,
+      "mode": "flow",
+      "overflow": false
+    },
+    {
+      "name": "spot 1920x1080 mode and full-page access",
+      "pass": true,
+      "mode": "active",
+      "overflow": false
+    },
+    {
+      "name": "live reduced motion restores normal flow",
+      "pass": true,
+      "before": "active",
+      "after": "flow",
+      "position": "static",
+      "scroll": [
+        450,
+        450
+      ]
+    },
+    {
+      "name": "normal motion returns without duplicate overlap",
+      "pass": true
+    },
+    {
+      "name": "resize to tablet clears overlap",
+      "pass": true
+    },
+    {
+      "name": "resize back restores one overlap",
+      "pass": true
+    },
+    {
+      "name": "language switch retains clean mode",
+      "pass": true
+    },
+    {
+      "name": "rhythm anchor clears header",
+      "pass": true,
+      "hash": "#rhythm",
+      "headingTop": 303.1875,
+      "headerBottom": 69
+    },
+    {
+      "name": "hero CTA and Back return",
+      "pass": true,
+      "destination": "/discover",
+      "returnMode": "active",
+      "scrollY": 0
+    },
+    {
+      "name": "overlap setup failure leaves complete normal flow",
+      "pass": true,
+      "mode": "flow",
+      "stage": {
+        "top": 69,
+        "bottom": 901,
+        "height": 832,
+        "left": 0,
+        "right": 1425
+      },
+      "picker": {
+        "top": 901,
+        "bottom": 1745.625,
+        "height": 844.625,
+        "left": 0,
+        "right": 1425
+      },
+      "overflow": false
+    },
+    {
+      "name": "intermediate gradient contrast >= 4.5",
+      "pass": true,
+      "rhythm": [
+        10.52,
+        9.92,
+        9.33
+      ],
+      "story": [
+        10.52,
+        8.22,
+        6.2
+      ],
+      "teaser": [
+        8.49,
+        10.52,
+        13.94
+      ],
+      "storyEyebrow": [
+        6.2
+      ],
+      "teaserEyebrow": [
+        4.64
+      ]
+    },
+    {
+      "name": "390 stable text surfaces past transition",
+      "pass": true,
+      "storyEyebrow": "rgb(18, 63, 84)",
+      "storyHover": "rgb(8, 42, 60)",
+      "teaserPad": 64,
+      "teaserStop": 24
+    },
+    {
+      "name": "1440 stable text surfaces past transition",
+      "pass": true,
+      "storyEyebrow": "rgb(18, 63, 84)",
+      "storyHover": "rgb(8, 42, 60)",
+      "teaserPad": 100.8,
+      "teaserStop": 72
+    },
+    {
+      "name": "1440 story hover remains legible on dusk",
+      "pass": true,
+      "hoverColor": "rgb(18, 63, 84)"
+    },
+    {
+      "name": "1440 scrolling layout shift sum < 0.1",
+      "pass": true,
+      "shifts": [
+        {
+          "time": 5303.7,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5321.1,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5337.1,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5354,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5370.5,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5387.4,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5405,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5420.7,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5437.6,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5454.4,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5804.2,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5821,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5837.2,
+          "value": 0.0004,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5854.8,
+          "value": 0.0002,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5870.8,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5888.4,
+          "value": 0.0001,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5905.6,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        },
+        {
+          "time": 5920.5,
+          "value": 0,
+          "sources": [
+            {
+              "node": "back-to-top",
+              "previous": {},
+              "current": {}
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "samples": {
+    "bg-1440": {
+      "early": {
+        "lang": "bg",
+        "scrollY": 0,
+        "mode": "active",
+        "stagePosition": "sticky",
+        "stage": {
+          "top": 69,
+          "bottom": 901,
+          "height": 832,
+          "left": 0,
+          "right": 1425
+        },
+        "picker": {
+          "top": 901,
+          "bottom": 1745.625,
+          "height": 844.625,
+          "left": 0,
+          "right": 1425
+        },
+        "route": {
+          "top": 1745.625,
+          "bottom": 5276.625,
+          "height": 3531,
+          "left": 0,
+          "right": 1425
+        },
+        "scale": "1.0000",
+        "dim": "0.0000",
+        "heroActionOpacity": 0,
+        "heroAnimations": 1,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          }
+        ],
+        "light": "day",
+        "routeMode": "pinned",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "atSecond": {
+        "lang": "bg",
+        "scrollY": 0,
+        "mode": "active",
+        "stagePosition": "sticky",
+        "stage": {
+          "top": 69,
+          "bottom": 901,
+          "height": 832,
+          "left": 0,
+          "right": 1425
+        },
+        "picker": {
+          "top": 901,
+          "bottom": 1745.625,
+          "height": 844.625,
+          "left": 0,
+          "right": 1425
+        },
+        "route": {
+          "top": 1745.625,
+          "bottom": 5276.625,
+          "height": 3531,
+          "left": 0,
+          "right": 1425
+        },
+        "scale": "1.0000",
+        "dim": "0.0000",
+        "heroActionOpacity": 0.949777,
+        "heroAnimations": 1,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          }
+        ],
+        "light": "day",
+        "routeMode": "pinned",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "initial": {
+        "lang": "bg",
+        "scrollY": 0,
+        "mode": "active",
+        "stagePosition": "sticky",
+        "stage": {
+          "top": 69,
+          "bottom": 901,
+          "height": 832,
+          "left": 0,
+          "right": 1425
+        },
+        "picker": {
+          "top": 901,
+          "bottom": 1745.625,
+          "height": 844.625,
+          "left": 0,
+          "right": 1425
+        },
+        "route": {
+          "top": 1745.625,
+          "bottom": 5276.625,
+          "height": 3531,
+          "left": 0,
+          "right": 1425
+        },
+        "scale": "1.0000",
+        "dim": "0.0000",
+        "heroActionOpacity": 1,
+        "heroAnimations": 0,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          }
+        ],
+        "light": "day",
+        "routeMode": "pinned",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      }
+    },
+    "bg-390": {
+      "early": {
+        "lang": "bg",
+        "scrollY": 0,
+        "mode": "flow",
+        "stagePosition": "static",
+        "stage": {
+          "top": 69,
+          "bottom": 799,
+          "height": 730,
+          "left": 0,
+          "right": 390
+        },
+        "picker": {
+          "top": 799,
+          "bottom": 1852.796875,
+          "height": 1053.796875,
+          "left": 0,
+          "right": 390
+        },
+        "route": {
+          "top": 1852.796875,
+          "bottom": 5049.21875,
+          "height": 3196.421875,
+          "left": 0,
+          "right": 390
+        },
+        "scale": "",
+        "dim": "",
+        "heroActionOpacity": 0,
+        "heroAnimations": 1,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 104.15625
+          }
+        ],
+        "light": "day",
+        "routeMode": "flow",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 24px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "atSecond": {
+        "lang": "bg",
+        "scrollY": 0,
+        "mode": "flow",
+        "stagePosition": "static",
+        "stage": {
+          "top": 69,
+          "bottom": 799,
+          "height": 730,
+          "left": 0,
+          "right": 390
+        },
+        "picker": {
+          "top": 799,
+          "bottom": 1852.796875,
+          "height": 1053.796875,
+          "left": 0,
+          "right": 390
+        },
+        "route": {
+          "top": 1852.796875,
+          "bottom": 5049.21875,
+          "height": 3196.421875,
+          "left": 0,
+          "right": 390
+        },
+        "scale": "",
+        "dim": "",
+        "heroActionOpacity": 0.999991,
+        "heroAnimations": 0,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 104.15625
+          }
+        ],
+        "light": "day",
+        "routeMode": "flow",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 24px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "initial": {
+        "lang": "bg",
+        "scrollY": 0,
+        "mode": "flow",
+        "stagePosition": "static",
+        "stage": {
+          "top": 69,
+          "bottom": 799,
+          "height": 730,
+          "left": 0,
+          "right": 390
+        },
+        "picker": {
+          "top": 799,
+          "bottom": 1852.796875,
+          "height": 1053.796875,
+          "left": 0,
+          "right": 390
+        },
+        "route": {
+          "top": 1852.796875,
+          "bottom": 5049.21875,
+          "height": 3196.421875,
+          "left": 0,
+          "right": 390
+        },
+        "scale": "",
+        "dim": "",
+        "heroActionOpacity": 1,
+        "heroAnimations": 0,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 104.15625
+          }
+        ],
+        "light": "day",
+        "routeMode": "flow",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 24px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      }
+    },
+    "en-1440": {
+      "early": {
+        "lang": "en",
+        "scrollY": 0,
+        "mode": "active",
+        "stagePosition": "sticky",
+        "stage": {
+          "top": 69,
+          "bottom": 901,
+          "height": 832,
+          "left": 0,
+          "right": 1425
+        },
+        "picker": {
+          "top": 901,
+          "bottom": 1745.625,
+          "height": 844.625,
+          "left": 0,
+          "right": 1425
+        },
+        "route": {
+          "top": 1745.625,
+          "bottom": 5276.625,
+          "height": 3531,
+          "left": 0,
+          "right": 1425
+        },
+        "scale": "1.0000",
+        "dim": "0.0000",
+        "heroActionOpacity": 0,
+        "heroAnimations": 1,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          }
+        ],
+        "light": "day",
+        "routeMode": "pinned",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "atSecond": {
+        "lang": "en",
+        "scrollY": 0,
+        "mode": "active",
+        "stagePosition": "sticky",
+        "stage": {
+          "top": 69,
+          "bottom": 901,
+          "height": 832,
+          "left": 0,
+          "right": 1425
+        },
+        "picker": {
+          "top": 901,
+          "bottom": 1745.625,
+          "height": 844.625,
+          "left": 0,
+          "right": 1425
+        },
+        "route": {
+          "top": 1745.625,
+          "bottom": 5276.625,
+          "height": 3531,
+          "left": 0,
+          "right": 1425
+        },
+        "scale": "1.0000",
+        "dim": "0.0000",
+        "heroActionOpacity": 0.949729,
+        "heroAnimations": 1,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          }
+        ],
+        "light": "day",
+        "routeMode": "pinned",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "initial": {
+        "lang": "en",
+        "scrollY": 0,
+        "mode": "active",
+        "stagePosition": "sticky",
+        "stage": {
+          "top": 69,
+          "bottom": 901,
+          "height": 832,
+          "left": 0,
+          "right": 1425
+        },
+        "picker": {
+          "top": 901,
+          "bottom": 1745.625,
+          "height": 844.625,
+          "left": 0,
+          "right": 1425
+        },
+        "route": {
+          "top": 1745.625,
+          "bottom": 5276.625,
+          "height": 3531,
+          "left": 0,
+          "right": 1425
+        },
+        "scale": "1.0000",
+        "dim": "0.0000",
+        "heroActionOpacity": 1,
+        "heroAnimations": 0,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          },
+          {
+            "pressed": "false",
+            "h": 100.875
+          }
+        ],
+        "light": "day",
+        "routeMode": "pinned",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 72px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      }
+    },
+    "en-390": {
+      "early": {
+        "lang": "en",
+        "scrollY": 0,
+        "mode": "flow",
+        "stagePosition": "static",
+        "stage": {
+          "top": 69,
+          "bottom": 799,
+          "height": 730,
+          "left": 0,
+          "right": 390
+        },
+        "picker": {
+          "top": 799,
+          "bottom": 1789.375,
+          "height": 990.375,
+          "left": 0,
+          "right": 390
+        },
+        "route": {
+          "top": 1789.375,
+          "bottom": 4951.796875,
+          "height": 3162.421875,
+          "left": 0,
+          "right": 390
+        },
+        "scale": "",
+        "dim": "",
+        "heroActionOpacity": 0,
+        "heroAnimations": 1,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          }
+        ],
+        "light": "day",
+        "routeMode": "flow",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 24px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "atSecond": {
+        "lang": "en",
+        "scrollY": 0,
+        "mode": "flow",
+        "stagePosition": "static",
+        "stage": {
+          "top": 69,
+          "bottom": 799,
+          "height": 730,
+          "left": 0,
+          "right": 390
+        },
+        "picker": {
+          "top": 799,
+          "bottom": 1789.375,
+          "height": 990.375,
+          "left": 0,
+          "right": 390
+        },
+        "route": {
+          "top": 1789.375,
+          "bottom": 4951.796875,
+          "height": 3162.421875,
+          "left": 0,
+          "right": 390
+        },
+        "scale": "",
+        "dim": "",
+        "heroActionOpacity": 1,
+        "heroAnimations": 0,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          }
+        ],
+        "light": "day",
+        "routeMode": "flow",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 24px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      },
+      "initial": {
+        "lang": "en",
+        "scrollY": 0,
+        "mode": "flow",
+        "stagePosition": "static",
+        "stage": {
+          "top": 69,
+          "bottom": 799,
+          "height": 730,
+          "left": 0,
+          "right": 390
+        },
+        "picker": {
+          "top": 799,
+          "bottom": 1789.375,
+          "height": 990.375,
+          "left": 0,
+          "right": 390
+        },
+        "route": {
+          "top": 1789.375,
+          "bottom": 4951.796875,
+          "height": 3162.421875,
+          "left": 0,
+          "right": 390
+        },
+        "scale": "",
+        "dim": "",
+        "heroActionOpacity": 1,
+        "heroAnimations": 0,
+        "rhythm": [
+          {
+            "pressed": "true",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          },
+          {
+            "pressed": "false",
+            "h": 83.28125
+          }
+        ],
+        "light": "day",
+        "routeMode": "flow",
+        "sceneEdge": "#faf7ef",
+        "homeDusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+        "storyBackground": "linear-gradient(rgb(250, 247, 239), color(srgb 0.732627 0.762196 0.740627))",
+        "teaserBackground": "linear-gradient(color(srgb 0.732627 0.762196 0.740627) 0px, rgb(18, 63, 84) 24px, rgb(8, 42, 60) 60%)",
+        "overflow": false,
+        "bodyLock": "visible"
+      }
+    },
+    "contrast": {
+      "rhythm": [
+        10.52,
+        9.92,
+        9.33
+      ],
+      "story": [
+        10.52,
+        8.22,
+        6.2
+      ],
+      "teaser": [
+        8.49,
+        10.52,
+        13.94
+      ],
+      "storyEyebrow": [
+        6.2
+      ],
+      "teaserEyebrow": [
+        4.64
+      ]
+    },
+    "layoutShifts": [
+      {
+        "time": 5303.7,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5321.1,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5337.1,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5354,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5370.5,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5387.4,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5405,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5420.7,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5437.6,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5454.4,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5804.2,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5821,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5837.2,
+        "value": 0.0004,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5854.8,
+        "value": 0.0002,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5870.8,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5888.4,
+        "value": 0.0001,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5905.6,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      },
+      {
+        "time": 5920.5,
+        "value": 0,
+        "sources": [
+          {
+            "node": "back-to-top",
+            "previous": {},
+            "current": {}
+          }
+        ]
+      }
+    ]
+  },
+  "captures": [
+    "home-narrative-overlap-bg-1440.jpg",
+    "home-narrative-mobile-boundary-bg-390.jpg",
+    "home-narrative-evening-en-1440.jpg",
+    "home-narrative-reduced-en-1440.jpg"
+  ]
+}

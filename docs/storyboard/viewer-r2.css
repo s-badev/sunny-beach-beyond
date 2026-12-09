@@ -1,0 +1,4 @@
+/* Viewer additions for index-r2.html only (viewer.css is revision 1, unchanged). */
+.vw-frames--m { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.fr--d figcaption h3, .fr--m figcaption h3 { font-size: 1.35rem; }
+.vw b { font-weight: 700; }

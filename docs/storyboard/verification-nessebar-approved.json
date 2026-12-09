@@ -1,0 +1,1350 @@
+{
+ "date": "2026-10-05T14:03:37.062Z",
+ "inputs": {
+  "page": "home-r3.html",
+  "scope": "approved Nessebar interlude only",
+  "ownerDecision": "2026-10-05: final type-only interlude, not whole-homepage approval or implementation authorization",
+  "nessebarGeometry": "no drawing in the live interlude; rejected attempts remain historical evidence only"
+ },
+ "checks": [
+  {
+   "group": "nessebar",
+   "name": "approved type-only interlude: no illustration or outline of any revision (link arrow retained)",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "no reference pixels, raster images, map labels, roads or POIs in the interlude",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "the aerial reference is not in the repository",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "current viewer has neutral interlude labels and explicitly limits approval to this composition",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: exact existing BG/EN copy and unchanged prototype link destination",
+   "status": "fail",
+   "actual": {
+    "label": "ОСТАВИ ВРЕМЕ ЗА РАЗХОДКА",
+    "title": "Несебър пеша.",
+    "body": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+    "action": "Намери места в Несебър",
+    "href": "#"
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: headline dominant within interlude, clear reading hierarchy",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: all visible text at least 12 px, no glyph clipping or horizontal overflow",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: no decorative contour; intended link underline preserved; evening follows",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: rendered dusk text and link contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: keyboard focus ring visible and within viewport",
+   "status": "fail",
+   "actual": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 420.6875,
+    "bottom": 464.6875,
+    "left": 20,
+    "right": 221.96875
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/390: evening heading readable, rendered contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: exact existing BG/EN copy and unchanged prototype link destination",
+   "status": "fail",
+   "actual": {
+    "label": "LEAVE TIME TO WANDER",
+    "title": "Nessebar, on foot.",
+    "body": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+    "action": "Find Nessebar places",
+    "href": "#"
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: headline dominant within interlude, clear reading hierarchy",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: all visible text at least 12 px, no glyph clipping or horizontal overflow",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: no decorative contour; intended link underline preserved; evening follows",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: rendered dusk text and link contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: keyboard focus ring visible and within viewport",
+   "status": "fail",
+   "actual": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 420.6875,
+    "bottom": 464.6875,
+    "left": 20,
+    "right": 189.859375
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "en/390: evening heading readable, rendered contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: exact existing BG/EN copy and unchanged prototype link destination",
+   "status": "fail",
+   "actual": {
+    "label": "ОСТАВИ ВРЕМЕ ЗА РАЗХОДКА",
+    "title": "Несебър пеша.",
+    "body": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+    "action": "Намери места в Несебър",
+    "href": "#"
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: headline dominant within interlude, clear reading hierarchy",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: all visible text at least 12 px, no glyph clipping or horizontal overflow",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: no decorative contour; intended link underline preserved; evening follows",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: rendered dusk text and link contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: keyboard focus ring visible and within viewport",
+   "status": "fail",
+   "actual": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 448.890625,
+    "bottom": 492.890625,
+    "left": 835.1875,
+    "right": 1037.15625
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "bg/1440: evening heading readable, rendered contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: exact existing BG/EN copy and unchanged prototype link destination",
+   "status": "fail",
+   "actual": {
+    "label": "LEAVE TIME TO WANDER",
+    "title": "Nessebar, on foot.",
+    "body": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+    "action": "Find Nessebar places",
+    "href": "#"
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: headline dominant within interlude, clear reading hierarchy",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: all visible text at least 12 px, no glyph clipping or horizontal overflow",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: no decorative contour; intended link underline preserved; evening follows",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: rendered dusk text and link contrast at least 4.5:1",
+   "status": "pass"
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: keyboard focus ring visible and within viewport",
+   "status": "fail",
+   "actual": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 448.890625,
+    "bottom": 492.890625,
+    "left": 835.1875,
+    "right": 1005.046875
+   }
+  },
+  {
+   "group": "nessebar",
+   "name": "en/1440: evening heading readable, rendered contrast at least 4.5:1",
+   "status": "pass"
+  }
+ ],
+ "measurements": {
+  "bg/390": {
+   "viewport": {
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "innerWidth": 390,
+    "scale": 1
+   },
+   "section": {
+    "left": 0,
+    "right": 390,
+    "top": 0.015625,
+    "bottom": 614.6875,
+    "width": 390,
+    "height": 614.671875
+   },
+   "texts": [
+    {
+     "text": "ОСТАВИ ВРЕМЕ ЗА РАЗХОДКА",
+     "fontSize": 12,
+     "lineHeight": "16.8px",
+     "left": 20,
+     "right": 370,
+     "top": 120.015625,
+     "bottom": 136.8125,
+     "width": 350,
+     "height": 16.796875
+    },
+    {
+     "text": "Несебър\nпеша.",
+     "fontSize": 42.9,
+     "lineHeight": "40.755px",
+     "left": 20,
+     "right": 370,
+     "top": 158.8125,
+     "bottom": 240.3125,
+     "width": 350,
+     "height": 81.5
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "fontSize": 16.8,
+     "lineHeight": "26.88px",
+     "left": 20,
+     "right": 370,
+     "top": 270.3125,
+     "bottom": 404.6875,
+     "width": 350,
+     "height": 134.375
+    },
+    {
+     "text": "Намери места в Несебър",
+     "fontSize": 14,
+     "lineHeight": "21px",
+     "left": 20,
+     "right": 221.96875,
+     "top": 420.6875,
+     "bottom": 464.6875,
+     "width": 201.96875,
+     "height": 44
+    }
+   ],
+   "glyphs": [
+    {
+     "text": "Остави време за разходка",
+     "left": 20,
+     "right": 241.078125,
+     "top": 120.015625,
+     "bottom": 135.015625
+    },
+    {
+     "text": "Несебър",
+     "left": 20,
+     "right": 168.53125,
+     "top": 152.8125,
+     "bottom": 204.8125
+    },
+    {
+     "text": ".",
+     "left": 103.109375,
+     "right": 111.875,
+     "top": 193.5625,
+     "bottom": 245.5625
+    },
+    {
+     "text": "пеша",
+     "left": 20,
+     "right": 103.109375,
+     "top": 193.5625,
+     "bottom": 245.5625
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 20,
+     "right": 304.234375,
+     "top": 273.3125,
+     "bottom": 293.3125
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 20,
+     "right": 349.828125,
+     "top": 300.1875,
+     "bottom": 320.1875
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 20,
+     "right": 358.6875,
+     "top": 327.0625,
+     "bottom": 347.0625
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 20,
+     "right": 326.5625,
+     "top": 353.9375,
+     "bottom": 373.9375
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 20,
+     "right": 244.640625,
+     "top": 380.8125,
+     "bottom": 400.8125
+    },
+    {
+     "text": "Намери места в Несебър",
+     "left": 20,
+     "right": 197.96875,
+     "top": 433.6875,
+     "bottom": 450.6875
+    }
+   ],
+   "copy": {
+    "label": "ОСТАВИ ВРЕМЕ ЗА РАЗХОДКА",
+    "title": "Несебър пеша.",
+    "body": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+    "action": "Намери места в Несебър",
+    "href": "#"
+   },
+   "hierarchy": {
+    "headline": 42.9,
+    "paragraph": 16.8,
+    "link": 14,
+    "eyebrow": 120.015625,
+    "title": 158.8125,
+    "body": 270.3125,
+    "action": 420.6875
+   },
+   "underline": {
+    "style": "solid",
+    "width": 1,
+    "color": "rgb(197, 161, 100)"
+   },
+   "drawings": 0,
+   "nextSection": "sb-evening",
+   "background": "linear-gradient(color(srgb 0.648604 0.699624 0.717271) 0px, color(srgb 0.243451 0.334682 0.380078) 150px, color(srgb 0.243451 0.334682 0.380078) calc(100% - 150px), rgb(8, 42, 60) 100%)",
+   "eveningBackground": "rgb(8, 42, 60)",
+   "renderedTextContrast": [
+    {
+     "text": "Остави време за разходка",
+     "contrast": 5.62
+    },
+    {
+     "text": "Несебър",
+     "contrast": 7.33
+    },
+    {
+     "text": ".",
+     "contrast": 7.33
+    },
+    {
+     "text": "пеша",
+     "contrast": 7.24
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.24
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.33
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.24
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.24
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.33
+    },
+    {
+     "text": "Намери места в Несебър",
+     "contrast": 7.24
+    }
+   ],
+   "keyboardFocus": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 420.6875,
+    "bottom": 464.6875,
+    "left": 20,
+    "right": 221.96875
+   },
+   "eveningHeadingContrast": [
+    {
+     "text": "Остани за",
+     "contrast": 13.94
+    },
+    {
+     "text": ".",
+     "contrast": 13.94
+    },
+    {
+     "text": "вечерта",
+     "contrast": 6.15
+    }
+   ]
+  },
+  "en/390": {
+   "viewport": {
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "innerWidth": 390,
+    "scale": 1
+   },
+   "section": {
+    "left": 0,
+    "right": 390,
+    "top": 0.015625,
+    "bottom": 614.6875,
+    "width": 390,
+    "height": 614.671875
+   },
+   "texts": [
+    {
+     "text": "LEAVE TIME TO WANDER",
+     "fontSize": 12,
+     "lineHeight": "16.8px",
+     "left": 20,
+     "right": 370,
+     "top": 120.015625,
+     "bottom": 136.8125,
+     "width": 350,
+     "height": 16.796875
+    },
+    {
+     "text": "Nessebar,\non foot.",
+     "fontSize": 42.9,
+     "lineHeight": "40.755px",
+     "left": 20,
+     "right": 370,
+     "top": 158.8125,
+     "bottom": 240.3125,
+     "width": 350,
+     "height": 81.5
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "fontSize": 16.8,
+     "lineHeight": "26.88px",
+     "left": 20,
+     "right": 370,
+     "top": 270.3125,
+     "bottom": 404.6875,
+     "width": 350,
+     "height": 134.375
+    },
+    {
+     "text": "Find Nessebar places",
+     "fontSize": 14,
+     "lineHeight": "21px",
+     "left": 20,
+     "right": 189.859375,
+     "top": 420.6875,
+     "bottom": 464.6875,
+     "width": 169.859375,
+     "height": 44
+    }
+   ],
+   "glyphs": [
+    {
+     "text": "Leave time to wander",
+     "left": 20,
+     "right": 195.921875,
+     "top": 120.015625,
+     "bottom": 135.015625
+    },
+    {
+     "text": "Nessebar,",
+     "left": 20,
+     "right": 179.71875,
+     "top": 152.8125,
+     "bottom": 204.8125
+    },
+    {
+     "text": "on",
+     "left": 20,
+     "right": 73.328125,
+     "top": 193.5625,
+     "bottom": 245.5625
+    },
+    {
+     "text": ".",
+     "left": 131.296875,
+     "right": 140.0625,
+     "top": 193.5625,
+     "bottom": 245.5625
+    },
+    {
+     "text": "foot",
+     "left": 73.328125,
+     "right": 131.296875,
+     "top": 193.5625,
+     "bottom": 245.5625
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 20,
+     "right": 361.671875,
+     "top": 273.3125,
+     "bottom": 293.3125
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 20,
+     "right": 324.890625,
+     "top": 300.1875,
+     "bottom": 320.1875
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 20,
+     "right": 353.609375,
+     "top": 327.0625,
+     "bottom": 347.0625
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 20,
+     "right": 330.25,
+     "top": 353.9375,
+     "bottom": 373.9375
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 20,
+     "right": 65.625,
+     "top": 380.8125,
+     "bottom": 400.8125
+    },
+    {
+     "text": "Find Nessebar places",
+     "left": 20,
+     "right": 165.859375,
+     "top": 433.6875,
+     "bottom": 450.6875
+    }
+   ],
+   "copy": {
+    "label": "LEAVE TIME TO WANDER",
+    "title": "Nessebar, on foot.",
+    "body": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+    "action": "Find Nessebar places",
+    "href": "#"
+   },
+   "hierarchy": {
+    "headline": 42.9,
+    "paragraph": 16.8,
+    "link": 14,
+    "eyebrow": 120.015625,
+    "title": 158.8125,
+    "body": 270.3125,
+    "action": 420.6875
+   },
+   "underline": {
+    "style": "solid",
+    "width": 1,
+    "color": "rgb(197, 161, 100)"
+   },
+   "drawings": 0,
+   "nextSection": "sb-evening",
+   "background": "linear-gradient(color(srgb 0.648604 0.699624 0.717271) 0px, color(srgb 0.243451 0.334682 0.380078) 150px, color(srgb 0.243451 0.334682 0.380078) calc(100% - 150px), rgb(8, 42, 60) 100%)",
+   "eveningBackground": "rgb(8, 42, 60)",
+   "renderedTextContrast": [
+    {
+     "text": "Leave time to wander",
+     "contrast": 5.62
+    },
+    {
+     "text": "Nessebar,",
+     "contrast": 7.33
+    },
+    {
+     "text": "on",
+     "contrast": 7.24
+    },
+    {
+     "text": ".",
+     "contrast": 7.33
+    },
+    {
+     "text": "foot",
+     "contrast": 7.33
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.24
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.33
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.24
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.24
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.33
+    },
+    {
+     "text": "Find Nessebar places",
+     "contrast": 7.24
+    }
+   ],
+   "keyboardFocus": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 420.6875,
+    "bottom": 464.6875,
+    "left": 20,
+    "right": 189.859375
+   },
+   "eveningHeadingContrast": [
+    {
+     "text": "Stay for the",
+     "contrast": 13.94
+    },
+    {
+     "text": "Stay for the",
+     "contrast": 13.94
+    },
+    {
+     "text": ".",
+     "contrast": 13.94
+    },
+    {
+     "text": "evening",
+     "contrast": 6.15
+    }
+   ],
+   "capture": "frames/nessebar-approved-en-390.jpg"
+  },
+  "bg/1440": {
+   "viewport": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "innerWidth": 1440,
+    "scale": 1
+   },
+   "section": {
+    "left": 0,
+    "right": 1440,
+    "top": 0,
+    "bottom": 810,
+    "width": 1440,
+    "height": 810
+   },
+   "texts": [
+    {
+     "text": "ОСТАВИ ВРЕМЕ ЗА РАЗХОДКА",
+     "fontSize": 12,
+     "lineHeight": "16.8px",
+     "left": 57.59375,
+     "right": 777.59375,
+     "top": 267.09375,
+     "bottom": 283.890625,
+     "width": 720,
+     "height": 16.796875
+    },
+    {
+     "text": "Несебър\nпеша.",
+     "fontSize": 103.68,
+     "lineHeight": "98.496px",
+     "left": 57.59375,
+     "right": 777.59375,
+     "top": 305.890625,
+     "bottom": 502.890625,
+     "width": 720,
+     "height": 197
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "fontSize": 19.2,
+     "lineHeight": "30.72px",
+     "left": 835.1875,
+     "right": 1271.234375,
+     "top": 279.296875,
+     "bottom": 432.890625,
+     "width": 436.046875,
+     "height": 153.59375
+    },
+    {
+     "text": "Намери места в Несебър",
+     "fontSize": 14,
+     "lineHeight": "21px",
+     "left": 835.1875,
+     "right": 1037.15625,
+     "top": 448.890625,
+     "bottom": 492.890625,
+     "width": 201.96875,
+     "height": 44
+    }
+   ],
+   "glyphs": [
+    {
+     "text": "Остави време за разходка",
+     "left": 57.59375,
+     "right": 278.671875,
+     "top": 267.09375,
+     "bottom": 282.09375
+    },
+    {
+     "text": "Несебър",
+     "left": 57.59375,
+     "right": 416.546875,
+     "top": 291.890625,
+     "bottom": 417.890625
+    },
+    {
+     "text": ".",
+     "left": 258.4375,
+     "right": 279.59375,
+     "top": 390.390625,
+     "bottom": 516.390625
+    },
+    {
+     "text": "пеша",
+     "left": 57.59375,
+     "right": 258.4375,
+     "top": 390.390625,
+     "bottom": 516.390625
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 835.1875,
+     "right": 1257.1875,
+     "top": 282.296875,
+     "bottom": 306.296875
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 835.1875,
+     "right": 1216.03125,
+     "top": 313.015625,
+     "bottom": 337.015625
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 835.1875,
+     "right": 1229.21875,
+     "top": 343.734375,
+     "bottom": 367.734375
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 835.1875,
+     "right": 1220.203125,
+     "top": 374.453125,
+     "bottom": 398.453125
+    },
+    {
+     "text": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+     "left": 835.1875,
+     "right": 950.21875,
+     "top": 405.171875,
+     "bottom": 429.171875
+    },
+    {
+     "text": "Намери места в Несебър",
+     "left": 835.1875,
+     "right": 1013.15625,
+     "top": 461.890625,
+     "bottom": 478.890625
+    }
+   ],
+   "copy": {
+    "label": "ОСТАВИ ВРЕМЕ ЗА РАЗХОДКА",
+    "title": "Несебър пеша.",
+    "body": "Върви спокойно из старите улици: забележи каменните детайли и къщите, спри край църква, после потърси гледка към брега. Самата разходка е целта; избери своите отклонения.",
+    "action": "Намери места в Несебър",
+    "href": "#"
+   },
+   "hierarchy": {
+    "headline": 103.68,
+    "paragraph": 19.2,
+    "link": 14,
+    "eyebrow": 267.09375,
+    "title": 305.890625,
+    "body": 279.296875,
+    "action": 448.890625
+   },
+   "underline": {
+    "style": "solid",
+    "width": 1,
+    "color": "rgb(197, 161, 100)"
+   },
+   "drawings": 0,
+   "nextSection": "sb-evening",
+   "background": "linear-gradient(color(srgb 0.648604 0.699624 0.717271) 0px, color(srgb 0.243451 0.334682 0.380078) 150px, color(srgb 0.243451 0.334682 0.380078) calc(100% - 150px), rgb(8, 42, 60) 100%)",
+   "eveningBackground": "rgb(8, 42, 60)",
+   "renderedTextContrast": [
+    {
+     "text": "Остави време за разходка",
+     "contrast": 7.33
+    },
+    {
+     "text": "Несебър",
+     "contrast": 7.33
+    },
+    {
+     "text": ".",
+     "contrast": 7.33
+    },
+    {
+     "text": "пеша",
+     "contrast": 7.22
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.22
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.33
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.33
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.22
+    },
+    {
+     "text": "Върви спокойно из старите улиц",
+     "contrast": 7.33
+    },
+    {
+     "text": "Намери места в Несебър",
+     "contrast": 7.33
+    }
+   ],
+   "keyboardFocus": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 448.890625,
+    "bottom": 492.890625,
+    "left": 835.1875,
+    "right": 1037.15625
+   },
+   "eveningHeadingContrast": [
+    {
+     "text": "Остани за",
+     "contrast": 11.01
+    },
+    {
+     "text": ".",
+     "contrast": 13.51
+    },
+    {
+     "text": "вечерта",
+     "contrast": 5.44
+    }
+   ],
+   "capture": "frames/nessebar-approved-bg-1440.jpg"
+  },
+  "en/1440": {
+   "viewport": {
+    "scrollWidth": 1440,
+    "clientWidth": 1440,
+    "innerWidth": 1440,
+    "scale": 1
+   },
+   "section": {
+    "left": 0,
+    "right": 1440,
+    "top": 0,
+    "bottom": 810,
+    "width": 1440,
+    "height": 810
+   },
+   "texts": [
+    {
+     "text": "LEAVE TIME TO WANDER",
+     "fontSize": 12,
+     "lineHeight": "16.8px",
+     "left": 57.59375,
+     "right": 777.59375,
+     "top": 267.09375,
+     "bottom": 283.890625,
+     "width": 720,
+     "height": 16.796875
+    },
+    {
+     "text": "Nessebar,\non foot.",
+     "fontSize": 103.68,
+     "lineHeight": "98.496px",
+     "left": 57.59375,
+     "right": 777.59375,
+     "top": 305.890625,
+     "bottom": 502.890625,
+     "width": 720,
+     "height": 197
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "fontSize": 19.2,
+     "lineHeight": "30.72px",
+     "left": 835.1875,
+     "right": 1271.234375,
+     "top": 310.015625,
+     "bottom": 432.890625,
+     "width": 436.046875,
+     "height": 122.875
+    },
+    {
+     "text": "Find Nessebar places",
+     "fontSize": 14,
+     "lineHeight": "21px",
+     "left": 835.1875,
+     "right": 1005.046875,
+     "top": 448.890625,
+     "bottom": 492.890625,
+     "width": 169.859375,
+     "height": 44
+    }
+   ],
+   "glyphs": [
+    {
+     "text": "Leave time to wander",
+     "left": 57.59375,
+     "right": 233.515625,
+     "top": 267.09375,
+     "bottom": 282.09375
+    },
+    {
+     "text": "Nessebar,",
+     "left": 57.59375,
+     "right": 443.609375,
+     "top": 291.890625,
+     "bottom": 417.890625
+    },
+    {
+     "text": "on",
+     "left": 57.59375,
+     "right": 186.46875,
+     "top": 390.390625,
+     "bottom": 516.390625
+    },
+    {
+     "text": ".",
+     "left": 326.546875,
+     "right": 347.703125,
+     "top": 390.390625,
+     "bottom": 516.390625
+    },
+    {
+     "text": "foot",
+     "left": 186.46875,
+     "right": 326.546875,
+     "top": 390.390625,
+     "bottom": 516.390625
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 835.1875,
+     "right": 1225.90625,
+     "top": 313.015625,
+     "bottom": 337.015625
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 835.1875,
+     "right": 1257.671875,
+     "top": 343.734375,
+     "bottom": 367.734375
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 835.1875,
+     "right": 1250.453125,
+     "top": 374.453125,
+     "bottom": 398.453125
+    },
+    {
+     "text": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+     "left": 835.1875,
+     "right": 1139.9375,
+     "top": 405.171875,
+     "bottom": 429.171875
+    },
+    {
+     "text": "Find Nessebar places",
+     "left": 835.1875,
+     "right": 981.046875,
+     "top": 461.890625,
+     "bottom": 478.890625
+    }
+   ],
+   "copy": {
+    "label": "LEAVE TIME TO WANDER",
+    "title": "Nessebar, on foot.",
+    "body": "Take your time in the old streets: notice the stonework and old houses, pause by a church, then find a view of the waterfront. The walk is the point; choose your own turns.",
+    "action": "Find Nessebar places",
+    "href": "#"
+   },
+   "hierarchy": {
+    "headline": 103.68,
+    "paragraph": 19.2,
+    "link": 14,
+    "eyebrow": 267.09375,
+    "title": 305.890625,
+    "body": 310.015625,
+    "action": 448.890625
+   },
+   "underline": {
+    "style": "solid",
+    "width": 1,
+    "color": "rgb(197, 161, 100)"
+   },
+   "drawings": 0,
+   "nextSection": "sb-evening",
+   "background": "linear-gradient(color(srgb 0.648604 0.699624 0.717271) 0px, color(srgb 0.243451 0.334682 0.380078) 150px, color(srgb 0.243451 0.334682 0.380078) calc(100% - 150px), rgb(8, 42, 60) 100%)",
+   "eveningBackground": "rgb(8, 42, 60)",
+   "renderedTextContrast": [
+    {
+     "text": "Leave time to wander",
+     "contrast": 7.33
+    },
+    {
+     "text": "Nessebar,",
+     "contrast": 7.33
+    },
+    {
+     "text": "on",
+     "contrast": 7.22
+    },
+    {
+     "text": ".",
+     "contrast": 7.33
+    },
+    {
+     "text": "foot",
+     "contrast": 7.33
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.33
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.33
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.22
+    },
+    {
+     "text": "Take your time in the old stre",
+     "contrast": 7.33
+    },
+    {
+     "text": "Find Nessebar places",
+     "contrast": 7.33
+    }
+   ],
+   "keyboardFocus": {
+    "link": true,
+    "focusVisible": true,
+    "outline": "auto",
+    "width": 1,
+    "color": "rgb(16, 16, 16)",
+    "top": 448.890625,
+    "bottom": 492.890625,
+    "left": 835.1875,
+    "right": 1005.046875
+   },
+   "eveningHeadingContrast": [
+    {
+     "text": "Stay for the",
+     "contrast": 10.82
+    },
+    {
+     "text": "Stay for the",
+     "contrast": 11.95
+    },
+    {
+     "text": ".",
+     "contrast": 14.19
+    },
+    {
+     "text": "evening",
+     "contrast": 5.8
+    }
+   ]
+  }
+ },
+ "samples": {
+  "bg/390": {
+   "positions": {
+    "start": 4938,
+    "boundary": 5553,
+    "eveningCopy": 5882.6875
+   },
+   "scrollTraversal": [
+    {
+     "scrollY": 4938,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5047,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5373,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5677,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5373,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 4938,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    }
+   ],
+   "visualJudgment": "not determined by automated geometry or a row-by-row pixel statistic; inspect the scrollable page",
+   "motionSmoothness": "unmeasured without video"
+  },
+  "en/390": {
+   "positions": {
+    "start": 4920,
+    "boundary": 5535,
+    "eveningCopy": 5864.6875
+   },
+   "scrollTraversal": [
+    {
+     "scrollY": 4920,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5029,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5355,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5633,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 5355,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    },
+    {
+     "scrollY": 4920,
+     "scrollWidth": 390,
+     "clientWidth": 390
+    }
+   ],
+   "visualJudgment": "not determined by automated geometry or a row-by-row pixel statistic; inspect the scrollable page",
+   "motionSmoothness": "unmeasured without video"
+  },
+  "bg/1440": {
+   "positions": {
+    "start": 5894,
+    "boundary": 6704,
+    "eveningCopy": 7025.015625
+   },
+   "scrollTraversal": [
+    {
+     "scrollY": 5894,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6164,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6524,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6838,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6524,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 5894,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    }
+   ],
+   "visualJudgment": "not determined by automated geometry or a row-by-row pixel statistic; inspect the scrollable page",
+   "motionSmoothness": "unmeasured without video"
+  },
+  "en/1440": {
+   "positions": {
+    "start": 5894,
+    "boundary": 6704,
+    "eveningCopy": 7025.015625
+   },
+   "scrollTraversal": [
+    {
+     "scrollY": 5894,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6164,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6524,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6838,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 6524,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    },
+    {
+     "scrollY": 5894,
+     "scrollWidth": 1440,
+     "clientWidth": 1440
+    }
+   ],
+   "visualJudgment": "not determined by automated geometry or a row-by-row pixel statistic; inspect the scrollable page",
+   "motionSmoothness": "unmeasured without video"
+  }
+ },
+ "browser": "Chrome/154.0.8037.93",
+ "settings": {
+  "dpr": 1,
+  "throttling": "none",
+  "viewports": "390x844 mobile:true; 1440x900 mobile:false; CDP exact CSS viewport, scrollbar chrome hidden without hiding overflow",
+  "contrastMethod": "Existing rendered-background screenshot sampler, glyphs hidden; 95th-percentile background luminance beneath light text; not field data",
+  "linkLimitation": "Existing static prototype href=\"#\" is preserved; no application destination is wired by this decision sync"
+ },
+ "summary": {
+  "pass": 24,
+  "fail": 8,
+  "blocked": 0,
+  "total": 32
+ }
+}

@@ -1,0 +1,408 @@
+{
+  "date": "2026-10-03T11:27:04.752Z",
+  "browser": "Chrome/154.0.8037.93",
+  "profile": "production preview :4173; DPR 1; no throttling",
+  "checks": [
+    {
+      "name": "bg-390 opening CTA and normal flow",
+      "pass": true,
+      "opacity": 1,
+      "hero": "relative",
+      "picker": "static",
+      "overflow": false
+    },
+    {
+      "name": "bg-390 cream photo fade only",
+      "pass": true,
+      "gradient": "linear-gradient(rgba(0, 0, 0, 0), rgb(250, 247, 239))",
+      "height": 36
+    },
+    {
+      "name": "bg-390 direct boundary without modal treatment",
+      "pass": true,
+      "heroBottom": 464,
+      "pickerTop": 464,
+      "radius": "0px",
+      "shadow": "none"
+    },
+    {
+      "name": "bg-390 E02 photo parallax ownership",
+      "pass": true,
+      "transform": "none"
+    },
+    {
+      "name": "bg-390 bidirectional native scroll",
+      "pass": true,
+      "first": -266,
+      "down": -486,
+      "up": -86
+    },
+    {
+      "name": "bg-390 rhythm 0",
+      "pass": true
+    },
+    {
+      "name": "bg-390 rhythm 1",
+      "pass": true
+    },
+    {
+      "name": "bg-390 rhythm 2",
+      "pass": true
+    },
+    {
+      "name": "bg-390 rhythm 3",
+      "pass": true
+    },
+    {
+      "name": "bg-390 rhythm keyboard",
+      "pass": true
+    },
+    {
+      "name": "bg-390 hero keyboard focus",
+      "pass": true,
+      "href": "/plan",
+      "visible": true,
+      "outline": "3px"
+    },
+    {
+      "name": "bg-390 live reduced motion no jump",
+      "pass": true,
+      "before": 335,
+      "after": 335,
+      "hero": "relative"
+    },
+    {
+      "name": "bg-390 normal preference still flow",
+      "pass": true
+    },
+    {
+      "name": "bg-390 CTA /discover",
+      "pass": true
+    },
+    {
+      "name": "bg-390 CTA /plan",
+      "pass": true
+    },
+    {
+      "name": "bg-390 mobile CoastRoute remains flow",
+      "pass": true
+    },
+    {
+      "name": "bg-390 CoastRoute map selection",
+      "pass": true,
+      "active": 3,
+      "current": "true"
+    },
+    {
+      "name": "bg-390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 opening CTA and normal flow",
+      "pass": true,
+      "opacity": 0.949791,
+      "hero": "relative",
+      "picker": "static",
+      "overflow": false
+    },
+    {
+      "name": "bg-1440 cream photo fade only",
+      "pass": true,
+      "gradient": "linear-gradient(rgba(0, 0, 0, 0), rgb(250, 247, 239))",
+      "height": 112
+    },
+    {
+      "name": "bg-1440 direct boundary without modal treatment",
+      "pass": true,
+      "heroBottom": 495,
+      "pickerTop": 495,
+      "radius": "0px",
+      "shadow": "none"
+    },
+    {
+      "name": "bg-1440 E02 photo parallax ownership",
+      "pass": true,
+      "transform": "matrix(1, 0, 0, 1, 0, 17)"
+    },
+    {
+      "name": "bg-1440 bidirectional native scroll",
+      "pass": true,
+      "first": -337,
+      "down": -557,
+      "up": -157
+    },
+    {
+      "name": "bg-1440 rhythm 0",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 rhythm 1",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 rhythm 2",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 rhythm 3",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 rhythm keyboard",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 hero keyboard focus",
+      "pass": true,
+      "href": "/plan",
+      "visible": true,
+      "outline": "3px"
+    },
+    {
+      "name": "bg-1440 live reduced motion no jump",
+      "pass": true,
+      "before": 408,
+      "after": 408,
+      "hero": "relative"
+    },
+    {
+      "name": "bg-1440 normal preference still flow",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 CTA /discover",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 CTA /plan",
+      "pass": true
+    },
+    {
+      "name": "bg-1440 E04 scene forward and reverse",
+      "pass": true,
+      "forward": "sunset",
+      "reverse": "day"
+    },
+    {
+      "name": "bg-1440 CoastRoute map selection",
+      "pass": true,
+      "active": 3,
+      "current": "true"
+    },
+    {
+      "name": "bg-1440 E04 dusk continues beyond scene",
+      "pass": true,
+      "edge": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+      "dusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)"
+    },
+    {
+      "name": "bg-1440 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en-390 opening CTA and normal flow",
+      "pass": true,
+      "opacity": 1,
+      "hero": "relative",
+      "picker": "static",
+      "overflow": false
+    },
+    {
+      "name": "en-390 cream photo fade only",
+      "pass": true,
+      "gradient": "linear-gradient(rgba(0, 0, 0, 0), rgb(250, 247, 239))",
+      "height": 36
+    },
+    {
+      "name": "en-390 direct boundary without modal treatment",
+      "pass": true,
+      "heroBottom": 464,
+      "pickerTop": 464,
+      "radius": "0px",
+      "shadow": "none"
+    },
+    {
+      "name": "en-390 E02 photo parallax ownership",
+      "pass": true,
+      "transform": "none"
+    },
+    {
+      "name": "en-390 bidirectional native scroll",
+      "pass": true,
+      "first": -266,
+      "down": -486,
+      "up": -86
+    },
+    {
+      "name": "en-390 rhythm 0",
+      "pass": true
+    },
+    {
+      "name": "en-390 rhythm 1",
+      "pass": true
+    },
+    {
+      "name": "en-390 rhythm 2",
+      "pass": true
+    },
+    {
+      "name": "en-390 rhythm 3",
+      "pass": true
+    },
+    {
+      "name": "en-390 rhythm keyboard",
+      "pass": true
+    },
+    {
+      "name": "en-390 hero keyboard focus",
+      "pass": true,
+      "href": "/plan",
+      "visible": true,
+      "outline": "3px"
+    },
+    {
+      "name": "en-390 live reduced motion no jump",
+      "pass": true,
+      "before": 335,
+      "after": 335,
+      "hero": "relative"
+    },
+    {
+      "name": "en-390 normal preference still flow",
+      "pass": true
+    },
+    {
+      "name": "en-390 CTA /discover",
+      "pass": true
+    },
+    {
+      "name": "en-390 CTA /plan",
+      "pass": true
+    },
+    {
+      "name": "en-390 mobile CoastRoute remains flow",
+      "pass": true
+    },
+    {
+      "name": "en-390 CoastRoute map selection",
+      "pass": true,
+      "active": 3,
+      "current": "true"
+    },
+    {
+      "name": "en-390 no horizontal overflow",
+      "pass": true
+    },
+    {
+      "name": "en-1440 opening CTA and normal flow",
+      "pass": true,
+      "opacity": 0.949725,
+      "hero": "relative",
+      "picker": "static",
+      "overflow": false
+    },
+    {
+      "name": "en-1440 cream photo fade only",
+      "pass": true,
+      "gradient": "linear-gradient(rgba(0, 0, 0, 0), rgb(250, 247, 239))",
+      "height": 112
+    },
+    {
+      "name": "en-1440 direct boundary without modal treatment",
+      "pass": true,
+      "heroBottom": 495,
+      "pickerTop": 495,
+      "radius": "0px",
+      "shadow": "none"
+    },
+    {
+      "name": "en-1440 E02 photo parallax ownership",
+      "pass": true,
+      "transform": "matrix(1, 0, 0, 1, 0, 17)"
+    },
+    {
+      "name": "en-1440 bidirectional native scroll",
+      "pass": true,
+      "first": -337,
+      "down": -557,
+      "up": -157
+    },
+    {
+      "name": "en-1440 rhythm 0",
+      "pass": true
+    },
+    {
+      "name": "en-1440 rhythm 1",
+      "pass": true
+    },
+    {
+      "name": "en-1440 rhythm 2",
+      "pass": true
+    },
+    {
+      "name": "en-1440 rhythm 3",
+      "pass": true
+    },
+    {
+      "name": "en-1440 rhythm keyboard",
+      "pass": true
+    },
+    {
+      "name": "en-1440 hero keyboard focus",
+      "pass": true,
+      "href": "/plan",
+      "visible": true,
+      "outline": "3px"
+    },
+    {
+      "name": "en-1440 live reduced motion no jump",
+      "pass": true,
+      "before": 406,
+      "after": 406,
+      "hero": "relative"
+    },
+    {
+      "name": "en-1440 normal preference still flow",
+      "pass": true
+    },
+    {
+      "name": "en-1440 CTA /discover",
+      "pass": true
+    },
+    {
+      "name": "en-1440 CTA /plan",
+      "pass": true
+    },
+    {
+      "name": "en-1440 E04 scene forward and reverse",
+      "pass": true,
+      "forward": "sunset",
+      "reverse": "day"
+    },
+    {
+      "name": "en-1440 CoastRoute map selection",
+      "pass": true,
+      "active": 3,
+      "current": "true"
+    },
+    {
+      "name": "en-1440 E04 dusk continues beyond scene",
+      "pass": true,
+      "edge": "color-mix(in srgb, #f1e9d9 58%, #708d96)",
+      "dusk": "color-mix(in srgb, #f1e9d9 58%, #708d96)"
+    },
+    {
+      "name": "en-1440 no horizontal overflow",
+      "pass": true
+    }
+  ],
+  "captures": [
+    "home-boundary-normal-bg-390.jpg",
+    "home-boundary-normal-bg-1440.jpg"
+  ],
+  "summary": {
+    "total": 74,
+    "passed": 74,
+    "failed": 0
+  }
+}

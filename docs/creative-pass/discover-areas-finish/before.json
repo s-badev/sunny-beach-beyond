@@ -1,0 +1,1046 @@
+{
+  "phase": "before",
+  "base": "http://127.0.0.1:4174",
+  "date": "2026-10-06",
+  "profile": "Chrome headless, production preview, DPR 2, settled (reduced motion), no throttling",
+  "rows": [
+    {
+      "lang": "bg",
+      "width": 390,
+      "area": "sveti-vlas",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          66.8,
+          370.7,
+          323.2,
+          182
+        ],
+        "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.083,
+        "devicePixelOrigin": [
+          0.59,
+          0.44
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          66.8,
+          370.7,
+          390,
+          552.7
+        ],
+        "chapter": [
+          306.7,
+          782
+        ],
+        "container": [
+          20,
+          370
+        ],
+        "viewport": 390,
+        "maskLayers": [
+          "100% 50%",
+          "50% 0px"
+        ],
+        "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": true,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.6,
+        "right": "bleeds past viewport",
+        "top": 47,
+        "bottom": 4.5
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "area": "elenite",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          0,
+          363,
+          390,
+          197.3
+        ],
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.538,
+        "devicePixelOrigin": [
+          0,
+          0.91
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          0,
+          363,
+          390,
+          560.2
+        ],
+        "chapter": [
+          267,
+          855.1
+        ],
+        "container": [
+          20,
+          370
+        ],
+        "viewport": 390,
+        "maskLayers": [
+          "50% 100%",
+          "50% 0px"
+        ],
+        "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) ",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": true,
+        "leftAtViewport": true
+      },
+      "edgeJump": {
+        "left": "bleeds past viewport",
+        "right": "bleeds past viewport",
+        "top": 7.5,
+        "bottom": 0.4
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 390,
+      "area": "nessebar",
+      "where": "detail",
+      "photo": {
+        "bounds": [
+          0,
+          60,
+          390,
+          219.4
+        ],
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.466,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "rendering": {
+        "layers": [],
+        "sizes": "(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw",
+        "animations": [
+          "coast-rise",
+          "coast-fade"
+        ]
+      }
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "area": "sveti-vlas",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          66.8,
+          370.7,
+          323.2,
+          182
+        ],
+        "currentSrc": "coast-marina-700-BSd0OzfG.webp",
+        "natural": [
+          700,
+          394
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.083,
+        "devicePixelOrigin": [
+          0.59,
+          0.44
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          66.8,
+          370.7,
+          390,
+          552.7
+        ],
+        "chapter": [
+          306.7,
+          807.5
+        ],
+        "container": [
+          20,
+          370
+        ],
+        "viewport": 390,
+        "maskLayers": [
+          "100% 50%",
+          "50% 0px"
+        ],
+        "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": true,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.6,
+        "right": "bleeds past viewport",
+        "top": 47,
+        "bottom": 4.5
+      }
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "area": "elenite",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          0,
+          363.5,
+          390,
+          197.3
+        ],
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 1.538,
+        "devicePixelOrigin": [
+          0,
+          0.09
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          0,
+          363.5,
+          390,
+          560.8
+        ],
+        "chapter": [
+          267.5,
+          855.7
+        ],
+        "container": [
+          20,
+          370
+        ],
+        "viewport": 390,
+        "maskLayers": [
+          "50% 100%",
+          "50% 0px"
+        ],
+        "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) ",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": true,
+        "leftAtViewport": true
+      },
+      "edgeJump": {
+        "left": "bleeds past viewport",
+        "right": "bleeds past viewport",
+        "top": 8.3,
+        "bottom": 0.7
+      }
+    },
+    {
+      "lang": "en",
+      "width": 390,
+      "area": "nessebar",
+      "where": "detail",
+      "photo": {
+        "bounds": [
+          0,
+          60,
+          390,
+          219.4
+        ],
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          0.76,
+          1
+        ],
+        "sourcePerPhysical": 1.466,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "rendering": {
+        "layers": [],
+        "sizes": "(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw",
+        "animations": [
+          "coast-rise",
+          "coast-fade"
+        ]
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "area": "sveti-vlas",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          630.5,
+          286.6,
+          722,
+          406.5
+        ],
+        "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0,
+          0.19
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          630.5,
+          286.6,
+          1352.5,
+          693.1
+        ],
+        "chapter": [
+          62.6,
+          813.1
+        ],
+        "container": [
+          72.5,
+          1352.5
+        ],
+        "viewport": 1425,
+        "maskLayers": [
+          "50% 100%",
+          "100% 50%"
+        ],
+        "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1)",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.2,
+        "right": 233.1,
+        "top": 1,
+        "bottom": 195.1
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "area": "elenite",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          379,
+          321.3,
+          667,
+          337.4
+        ],
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0,
+          0.5
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          379,
+          321.3,
+          1046,
+          658.6
+        ],
+        "chapter": [
+          -24.9,
+          878.4
+        ],
+        "container": [
+          72.5,
+          1352.5
+        ],
+        "viewport": 1425,
+        "maskLayers": [
+          "50% 50%",
+          "50% 50%"
+        ],
+        "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4) 9%, rgb(0, 0, 0) 22%, rgb(0, 0, 0) 78%, rgba(0, 0, 0, 0.4) 91%, rgba(0, 0, 0, 0)), linear-gradient(r",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.8,
+        "right": 2.8,
+        "top": 7.5,
+        "bottom": 1.5
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1440,
+      "area": "nessebar",
+      "where": "detail",
+      "photo": {
+        "bounds": [
+          520,
+          100,
+          805,
+          345.1
+        ],
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.932,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "rendering": {
+        "layers": [],
+        "sizes": "(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw",
+        "animations": [
+          "coast-rise",
+          "coast-fade"
+        ]
+      }
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "area": "sveti-vlas",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          630.5,
+          287,
+          722,
+          406.5
+        ],
+        "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          630.5,
+          287,
+          1352.5,
+          693.5
+        ],
+        "chapter": [
+          63,
+          813.5
+        ],
+        "container": [
+          72.5,
+          1352.5
+        ],
+        "viewport": 1425,
+        "maskLayers": [
+          "50% 100%",
+          "100% 50%"
+        ],
+        "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1)",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.1,
+        "right": 232.5,
+        "top": 1.3,
+        "bottom": 194.4
+      }
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "area": "elenite",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          379,
+          321.7,
+          667,
+          337.4
+        ],
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0,
+          0.31
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          379,
+          321.7,
+          1046,
+          659
+        ],
+        "chapter": [
+          -24.5,
+          878.8
+        ],
+        "container": [
+          72.5,
+          1352.5
+        ],
+        "viewport": 1425,
+        "maskLayers": [
+          "50% 50%",
+          "50% 50%"
+        ],
+        "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4) 9%, rgb(0, 0, 0) 22%, rgb(0, 0, 0) 78%, rgba(0, 0, 0, 0.4) 91%, rgba(0, 0, 0, 0)), linear-gradient(r",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.8,
+        "right": 2.9,
+        "top": 5.4,
+        "bottom": 0.4
+      }
+    },
+    {
+      "lang": "en",
+      "width": 1440,
+      "area": "nessebar",
+      "where": "detail",
+      "photo": {
+        "bounds": [
+          520,
+          100,
+          805,
+          345.1
+        ],
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.932,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "rendering": {
+        "layers": [],
+        "sizes": "(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw",
+        "animations": [
+          "coast-rise",
+          "coast-fade"
+        ]
+      }
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "area": "sveti-vlas",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          30.7,
+          357.6,
+          691.5,
+          389.4
+        ],
+        "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.94,
+        "devicePixelOrigin": [
+          0.44,
+          0.28
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          30.7,
+          357.6,
+          722.3,
+          747
+        ],
+        "chapter": [
+          269.6,
+          1025.2
+        ],
+        "container": [
+          30.7,
+          722.3
+        ],
+        "viewport": 753,
+        "maskLayers": [
+          "100% 50%",
+          "50% 0px"
+        ],
+        "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 0.6,
+        "right": 230.9,
+        "top": 44.8,
+        "bottom": 2.2
+      }
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "area": "elenite",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          43,
+          374.2,
+          667,
+          337.4
+        ],
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0.97,
+          0.31
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          43,
+          374.2,
+          710,
+          711.5
+        ],
+        "chapter": [
+          254.2,
+          1005.7
+        ],
+        "container": [
+          30.7,
+          722.3
+        ],
+        "viewport": 753,
+        "maskLayers": [
+          "50% 100%",
+          "50% 0px"
+        ],
+        "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(0deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) ",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 47.9,
+        "right": 136.3,
+        "top": 6.4,
+        "bottom": 1.2
+      }
+    },
+    {
+      "lang": "en",
+      "width": 768,
+      "area": "nessebar",
+      "where": "detail",
+      "photo": {
+        "bounds": [
+          0,
+          60,
+          753,
+          322.8
+        ],
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.996,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "rendering": {
+        "layers": [],
+        "sizes": "(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw",
+        "animations": [
+          "coast-rise",
+          "coast-fade"
+        ]
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1920,
+      "area": "sveti-vlas",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          870.5,
+          376.8,
+          722,
+          406.5
+        ],
+        "currentSrc": "coast-marina-1300-DgExj6WS.webp",
+        "natural": [
+          1300,
+          732
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0,
+          0.5
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          870.5,
+          376.8,
+          1592.5,
+          783.3
+        ],
+        "chapter": [
+          152.8,
+          903.3
+        ],
+        "container": [
+          312.5,
+          1592.5
+        ],
+        "viewport": 1905,
+        "maskLayers": [
+          "50% 100%",
+          "100% 50%"
+        ],
+        "maskImage": "linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1) 9%, rgba(0, 0, 0, 0.45) 21%, rgb(0, 0, 0) 38%), linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.1)",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.2,
+        "right": 233.1,
+        "top": 1,
+        "bottom": 195.1
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1920,
+      "area": "elenite",
+      "where": "chapter",
+      "photo": {
+        "bounds": [
+          619,
+          411.7,
+          667,
+          337.4
+        ],
+        "currentSrc": "coast-elenite-1200-Ctmo_do1.webp",
+        "natural": [
+          1200,
+          607
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.9,
+        "devicePixelOrigin": [
+          0,
+          0.41
+        ]
+      },
+      "anatomy": {
+        "slot": [
+          619,
+          411.7,
+          1286,
+          749.1
+        ],
+        "chapter": [
+          54.3,
+          968.9
+        ],
+        "container": [
+          312.5,
+          1592.5
+        ],
+        "viewport": 1905,
+        "maskLayers": [
+          "50% 50%",
+          "50% 50%"
+        ],
+        "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4) 9%, rgb(0, 0, 0) 22%, rgb(0, 0, 0) 78%, rgba(0, 0, 0, 0.4) 91%, rgba(0, 0, 0, 0)), linear-gradient(r",
+        "wrapperClip": "inset(0% 0px 0px)",
+        "clippingAncestors": [
+          {
+            "el": "discover-result__media",
+            "overflow": "visible",
+            "clipPath": "inset(0% 0px 0px)"
+          }
+        ],
+        "fieldOverflowX": "clip",
+        "rightAtViewport": false,
+        "leftAtViewport": false
+      },
+      "edgeJump": {
+        "left": 1.8,
+        "right": 2.8,
+        "top": 5.5,
+        "bottom": 0.4
+      }
+    },
+    {
+      "lang": "bg",
+      "width": 1920,
+      "area": "nessebar",
+      "where": "detail",
+      "photo": {
+        "bounds": [
+          760,
+          190,
+          805,
+          345.1
+        ],
+        "currentSrc": "coast-nessebar-1500-oJ6hZiVT.webp",
+        "natural": [
+          1500,
+          643
+        ],
+        "fit": "cover",
+        "visibleShare": [
+          1,
+          1
+        ],
+        "sourcePerPhysical": 0.932,
+        "devicePixelOrigin": [
+          0,
+          0
+        ]
+      },
+      "rendering": {
+        "layers": [],
+        "sizes": "(min-width: 1024px) and (min-height: 680px) min(833px, calc(92vw - 435px)), (min-width: 768px) 833px, 131vw",
+        "animations": [
+          "coast-rise",
+          "coast-fade"
+        ]
+      }
+    }
+  ]
+}

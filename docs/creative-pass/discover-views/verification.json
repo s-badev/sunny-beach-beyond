@@ -1,0 +1,7368 @@
+{
+  "checkedAt": "2026-10-06T14:36:59.786Z",
+  "profile": "Chrome headless (new), production preview, no throttling",
+  "checks": [
+    {
+      "name": "bg/390 beaches: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/390 beaches: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/390 beaches: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390 places: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/390 places: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/390 places: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390 night: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "auto",
+          "scrollWidth": 891,
+          "clientWidth": 390
+        }
+      }
+    },
+    {
+      "name": "bg/390 night: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "auto",
+          "scrollWidth": 891,
+          "clientWidth": 390
+        }
+      }
+    },
+    {
+      "name": "bg/390 night: programme is a native swipe strip on mobile, a row from 768",
+      "pass": true,
+      "actual": {
+        "scroll": "auto",
+        "scrollWidth": 891,
+        "clientWidth": 390
+      }
+    },
+    {
+      "name": "bg/390 night: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/390 beach-elenite: compact detail in its view's light (beaches)",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 beach-elenite: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 beach-elenite: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/390 place-pier: compact detail in its view's light (places)",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 place-pier: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 place-pier: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/390 night-cocktails: compact detail in its view's light (night)",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 night-cocktails: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/390 night-cocktails: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/390 beaches: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/390 beaches: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/390 beaches: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390 places: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/390 places: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/390 places: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390 night: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "auto",
+          "scrollWidth": 891,
+          "clientWidth": 390
+        }
+      }
+    },
+    {
+      "name": "en/390 night: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "auto",
+          "scrollWidth": 891,
+          "clientWidth": 390
+        }
+      }
+    },
+    {
+      "name": "en/390 night: programme is a native swipe strip on mobile, a row from 768",
+      "pass": true,
+      "actual": {
+        "scroll": "auto",
+        "scrollWidth": 891,
+        "clientWidth": 390
+      }
+    },
+    {
+      "name": "en/390 night: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/390 beach-elenite: compact detail in its view's light (beaches)",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 beach-elenite: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 beach-elenite: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/390 place-pier: compact detail in its view's light (places)",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 place-pier: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 place-pier: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/390 night-cocktails: compact detail in its view's light (night)",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 night-cocktails: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 358,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/390 night-cocktails: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1440 beaches: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1440 beaches: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1440 beaches: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440 places: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1440 places: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1440 places: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440 night: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        }
+      }
+    },
+    {
+      "name": "bg/1440 night: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        }
+      }
+    },
+    {
+      "name": "bg/1440 night: programme is a native swipe strip on mobile, a row from 768",
+      "pass": true,
+      "actual": {
+        "scroll": "visible",
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "name": "bg/1440 night: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1440 beach-elenite: compact detail in its view's light (beaches)",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 beach-elenite: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 beach-elenite: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1440 place-pier: compact detail in its view's light (places)",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 place-pier: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 place-pier: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1440 night-cocktails: compact detail in its view's light (night)",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 night-cocktails: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1440 night-cocktails: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/1440 beaches: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/1440 beaches: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/1440 beaches: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440 places: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/1440 places: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/1440 places: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440 night: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        }
+      }
+    },
+    {
+      "name": "en/1440 night: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        }
+      }
+    },
+    {
+      "name": "en/1440 night: programme is a native swipe strip on mobile, a row from 768",
+      "pass": true,
+      "actual": {
+        "scroll": "visible",
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "name": "en/1440 night: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/1440 beach-elenite: compact detail in its view's light (beaches)",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 beach-elenite: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 beach-elenite: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/1440 place-pier: compact detail in its view's light (places)",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 place-pier: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 place-pier: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/1440 night-cocktails: compact detail in its view's light (night)",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 night-cocktails: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/1440 night-cocktails: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/768 beaches: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/768 beaches: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/768 beaches: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768 places: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/768 places: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "en/768 places: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768 night: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 692,
+          "clientWidth": 692
+        }
+      }
+    },
+    {
+      "name": "en/768 night: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 692,
+          "clientWidth": 692
+        }
+      }
+    },
+    {
+      "name": "en/768 night: programme is a native swipe strip on mobile, a row from 768",
+      "pass": true,
+      "actual": {
+        "scroll": "visible",
+        "scrollWidth": 692,
+        "clientWidth": 692
+      }
+    },
+    {
+      "name": "en/768 night: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "en/768 beach-elenite: compact detail in its view's light (beaches)",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768 beach-elenite: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768 beach-elenite: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/768 place-pier: compact detail in its view's light (places)",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768 place-pier: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768 place-pier: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "en/768 night-cocktails: compact detail in its view's light (night)",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768 night-cocktails: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "en/768 night-cocktails: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1920 beaches: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1920 beaches: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 6,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 0,
+        "illustrative": 0,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1920 beaches: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920 places: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1920 places: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 7,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 2,
+        "illustrative": 2,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": null
+      }
+    },
+    {
+      "name": "bg/1920 places: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920 night: no page overflow; text >= 12 px; result targets >= 44 px",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        }
+      }
+    },
+    {
+      "name": "bg/1920 night: every illustrative photo keeps its label, in full",
+      "pass": true,
+      "actual": {
+        "overflow": 0,
+        "count": 4,
+        "minFont": 12,
+        "smallTargets": 0,
+        "actions": [
+          44,
+          44,
+          44,
+          44
+        ],
+        "chips": 4,
+        "illustrative": 4,
+        "truncatedChips": [],
+        "placeholdersShowing": 0,
+        "strip": {
+          "scroll": "visible",
+          "scrollWidth": 1280,
+          "clientWidth": 1280
+        }
+      }
+    },
+    {
+      "name": "bg/1920 night: programme is a native swipe strip on mobile, a row from 768",
+      "pass": true,
+      "actual": {
+        "scroll": "visible",
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "name": "bg/1920 night: results show a 3 px solid focus ring",
+      "pass": true,
+      "actual": 0
+    },
+    {
+      "name": "bg/1920 beach-elenite: compact detail in its view's light (beaches)",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920 beach-elenite: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "beaches",
+        "presentation": "compact",
+        "panel": "color(srgb 0.907137 0.851608 0.750039)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 13,
+        "mask": true,
+        "chip": null,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920 beach-elenite: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1920 place-pier: compact detail in its view's light (places)",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920 place-pier: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "places",
+        "presentation": "compact",
+        "panel": "rgb(241, 233, 217)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920 place-pier: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "bg/1920 night-cocktails: compact detail in its view's light (night)",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920 night-cocktails: controls >= 44 px and visible, text >= 12 px, label whole, no overflow",
+      "pass": true,
+      "actual": {
+        "light": "night",
+        "presentation": "compact",
+        "panel": "color(srgb 0.0884706 0.219059 0.284706)",
+        "width": 620,
+        "modal": true,
+        "focus": "discover-dialog__close",
+        "closeVisible": true,
+        "planVisible": true,
+        "minTarget": 44,
+        "minFont": 12,
+        "mask": true,
+        "chip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "name": "bg/1920 night-cocktails: every dialog stop has a 3 px ring",
+      "pass": true,
+      "actual": [
+        true,
+        true
+      ]
+    },
+    {
+      "name": "DPR 2 1440 beaches: every photograph at >= .9 source px per physical px",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "DPR 2 1440 places: every photograph at >= .9 source px per physical px",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "DPR 2 1440 night: every photograph at >= .9 source px per physical px",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "DPR 2 390 beaches: every photograph at >= .9 source px per physical px",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "DPR 2 390 places: every photograph at >= .9 source px per physical px",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "DPR 2 390 night: every photograph at >= .9 source px per physical px",
+      "pass": true,
+      "actual": []
+    },
+    {
+      "name": "/discover?view=night&area=nessebar @390: 0 result(s) in the empty layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "empty",
+        "count": 0,
+        "overflow": 0,
+        "emptyActions": [
+          "Show all areas · 4 results",
+          "Areas · 4 results",
+          "Beaches · 6 results",
+          "Places · 7 results"
+        ],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=night&area=nessebar @1440: 0 result(s) in the empty layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "empty",
+        "count": 0,
+        "overflow": 0,
+        "emptyActions": [
+          "Show all areas · 4 results",
+          "Areas · 4 results",
+          "Beaches · 6 results",
+          "Places · 7 results"
+        ],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=night&area=sveti-vlas @390: 1 result(s) in the night layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "count": 1,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=night&area=sveti-vlas @1440: 1 result(s) in the night layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "count": 1,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=night&area=sunny-beach @390: 2 result(s) in the night layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "count": 2,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": "auto",
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=night&area=sunny-beach @1440: 2 result(s) in the night layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "count": 2,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": "2",
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=night @390: 4 result(s) in the night layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "count": 4,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 4
+      }
+    },
+    {
+      "name": "/discover?view=night @1440: 4 result(s) in the night layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "night",
+        "count": 4,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 4
+      }
+    },
+    {
+      "name": "/discover?view=beaches&area=sunny-beach @390: 3 result(s) in the beaches layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "beaches",
+        "count": 3,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=beaches&area=sunny-beach @1440: 3 result(s) in the beaches layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "beaches",
+        "count": 3,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=beaches&area=elenite @390: 1 result(s) in the beaches layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "beaches",
+        "count": 1,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=beaches&area=elenite @1440: 1 result(s) in the beaches layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "beaches",
+        "count": 1,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=places&area=nessebar @390: 2 result(s) in the places layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "places",
+        "count": 2,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 1,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?view=places&area=nessebar @1440: 2 result(s) in the places layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "places",
+        "count": 2,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 1,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?q=zzzzqq @390: 0 result(s) in the empty layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "empty",
+        "count": 0,
+        "overflow": 0,
+        "emptyActions": [
+          "Clear search"
+        ],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?q=zzzzqq @1440: 0 result(s) in the empty layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "empty",
+        "count": 0,
+        "overflow": 0,
+        "emptyActions": [
+          "Clear search"
+        ],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 0
+      }
+    },
+    {
+      "name": "/discover?q=Live%20music @390: 1 result(s) in the search layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "search",
+        "count": 1,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 1
+      }
+    },
+    {
+      "name": "/discover?q=Live%20music @1440: 1 result(s) in the search layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "search",
+        "count": 1,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 1
+      }
+    },
+    {
+      "name": "/discover?q=beach @390: many result(s) in the search layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "search",
+        "count": 11,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 11
+      }
+    },
+    {
+      "name": "/discover?q=beach @1440: many result(s) in the search layout, no overflow",
+      "pass": true,
+      "actual": {
+        "view": "search",
+        "count": 11,
+        "overflow": 0,
+        "emptyActions": [],
+        "groups": 0,
+        "onlyColumn": null,
+        "labels": 11
+      }
+    },
+    {
+      "name": "rapid view changes settle on the last view with no running result animation",
+      "pass": true
+    },
+    {
+      "name": "1440 beach-north: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 2,
+        "surfaceFrom": "color-mix(in srgb, color(srgb 0.907137 0.851608 0.750039) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "1440 beach-north: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "1440 beach-north: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "1440 place-nessebar: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 2,
+        "surfaceFrom": "color-mix(in srgb, rgb(241, 233, 217) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "1440 place-nessebar: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "1440 place-nessebar: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "1440 night-clubs: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 3,
+        "surfaceFrom": "color-mix(in srgb, color(srgb 0.0884706 0.219059 0.284706) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "1440 night-clubs: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "1440 night-clubs: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "1440 night-live-music: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 2,
+        "surfaceFrom": "color-mix(in srgb, color(srgb 0.0884706 0.219059 0.284706) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "1440 night-live-music: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "1440 night-live-music: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "390 beach-vlas: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 2,
+        "surfaceFrom": "color-mix(in srgb, color(srgb 0.907137 0.851608 0.750039) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "390 beach-vlas: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "390 beach-vlas: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "390 place-simple-food: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 2,
+        "surfaceFrom": "color-mix(in srgb, rgb(241, 233, 217) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "390 place-simple-food: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "390 place-simple-food: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "390 night-clubs: opening travels from the card, carrying its soft edge into the detail's",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "flight": true,
+        "edge": true,
+        "maskLayers": 2,
+        "surfaceFrom": "color-mix(in srgb, color(srgb 0.0884706 0.219059 0.284706) 85%, transparent 15%)"
+      }
+    },
+    {
+      "name": "390 night-clubs: opening settles cleanly",
+      "pass": true
+    },
+    {
+      "name": "390 night-clubs: Back/Forward reopen; closing returns the photo to the card with its edge; focus, scroll and URL restored",
+      "pass": true,
+      "actual": {
+        "mode": "travel",
+        "edge": true
+      }
+    },
+    {
+      "name": "direct URL opens the compact detail with the local reveal (no travel)",
+      "pass": true
+    },
+    {
+      "name": "direct-URL close replaces the entry (no dangling ?detail=)",
+      "pass": true
+    },
+    {
+      "name": "reduced motion: the compact detail is complete immediately, without travel",
+      "pass": true
+    },
+    {
+      "name": "missing image (night-late-food): placeholder surface on the card and in the detail, local reveal, no flight",
+      "pass": true,
+      "actual": {
+        "surface": {
+          "placeholder": "visible",
+          "bg": "rgb(18, 63, 84)",
+          "icon": true
+        },
+        "opened": {
+          "mode": "reveal",
+          "flight": false,
+          "placeholder": "visible"
+        }
+      }
+    },
+    {
+      "name": "missing image (place-marina): placeholder surface on the card and in the detail, local reveal, no flight",
+      "pass": true,
+      "actual": {
+        "surface": {
+          "placeholder": "visible",
+          "bg": "color(srgb 0.881137 0.861294 0.807882)",
+          "icon": true
+        },
+        "opened": {
+          "mode": "reveal",
+          "flight": false,
+          "placeholder": "visible"
+        }
+      }
+    },
+    {
+      "name": "all sampled text >= 4.5:1 against rendered pixels",
+      "pass": true,
+      "actual": []
+    }
+  ],
+  "contrast": [
+    {
+      "where": "bg/390 beaches @523",
+      "name": "eyebrow",
+      "color": "rgb(18, 63, 84)",
+      "font": 12,
+      "min": 7.99
+    },
+    {
+      "where": "bg/390 beaches @523",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 42.9,
+      "min": 10.72
+    },
+    {
+      "where": "bg/390 beaches @523",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 16,
+      "min": 8.08
+    },
+    {
+      "where": "bg/390 beaches @523",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 10.72
+    },
+    {
+      "where": "bg/390 beaches @523",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 8.08
+    },
+    {
+      "where": "bg/390 beaches @1223",
+      "name": "eyebrow#1",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/390 beaches @1223",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @1223",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 16,
+      "min": 8.08
+    },
+    {
+      "where": "bg/390 beaches @1223",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @1223",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 10.72
+    },
+    {
+      "where": "bg/390 beaches @1223",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "eyebrow#3",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @1923",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @2623",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @3323",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/390 beaches @3323",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @3323",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @3323",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "bg/390 beaches @3323",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 beaches @3323",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/390 places @523",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @523",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @523",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @523",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @523",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.21
+    },
+    {
+      "where": "bg/390 places @523",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1223",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @1923",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.72
+    },
+    {
+      "where": "bg/390 places @2623",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @2623",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @2623",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @2623",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @2623",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @3323",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @3323",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 places @3323",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 places @3323",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 night @523",
+      "name": "eyebrow",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 5.41
+    },
+    {
+      "where": "bg/390 night @523",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 42.9,
+      "min": 13.1
+    },
+    {
+      "where": "bg/390 night @523",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 night @523",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @523",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.64
+    },
+    {
+      "where": "bg/390 night @523",
+      "name": "count",
+      "color": "rgb(241, 233, 217)",
+      "font": 13,
+      "min": 11.75
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.4
+    },
+    {
+      "where": "bg/390 night @1223",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.51
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.4
+    },
+    {
+      "where": "bg/390 night @1923",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.51
+    },
+    {
+      "where": "bg/390 detail beach-elenite",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 32,
+      "min": 10.72
+    },
+    {
+      "where": "bg/390 detail beach-elenite",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 10.72
+    },
+    {
+      "where": "bg/390 detail beach-elenite",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.08
+    },
+    {
+      "where": "bg/390 detail beach-elenite",
+      "name": "plan",
+      "color": "color(srgb 0.907137 0.851608 0.750039)",
+      "font": 14,
+      "min": 10.74
+    },
+    {
+      "where": "bg/390 detail beach-elenite",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.38
+    },
+    {
+      "where": "bg/390 detail place-pier",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 32,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 detail place-pier",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 detail place-pier",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/390 detail place-pier",
+      "name": "plan",
+      "color": "rgb(241, 233, 217)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/390 detail place-pier",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.17
+    },
+    {
+      "where": "bg/390 detail place-pier",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 12.4
+    },
+    {
+      "where": "bg/390 detail night-cocktails",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 32,
+      "min": 11.55
+    },
+    {
+      "where": "bg/390 detail night-cocktails",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "font": 17,
+      "min": 11.55
+    },
+    {
+      "where": "bg/390 detail night-cocktails",
+      "name": "text",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 10.24
+    },
+    {
+      "where": "bg/390 detail night-cocktails",
+      "name": "plan",
+      "color": "color(srgb 0.0884706 0.219059 0.284706)",
+      "font": 14,
+      "min": 11.58
+    },
+    {
+      "where": "bg/390 detail night-cocktails",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "bg/390 detail night-cocktails",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.06
+    },
+    {
+      "where": "en/390 beaches @523",
+      "name": "eyebrow",
+      "color": "rgb(18, 63, 84)",
+      "font": 12,
+      "min": 7.99
+    },
+    {
+      "where": "en/390 beaches @523",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 42.9,
+      "min": 10.72
+    },
+    {
+      "where": "en/390 beaches @523",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 16,
+      "min": 8.08
+    },
+    {
+      "where": "en/390 beaches @523",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 10.72
+    },
+    {
+      "where": "en/390 beaches @523",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 8.08
+    },
+    {
+      "where": "en/390 beaches @1223",
+      "name": "eyebrow#1",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @1223",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @1223",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @1223",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @1223",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "eyebrow#3",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @1923",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @2623",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @3323",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/390 beaches @3323",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 28.86,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @3323",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @3323",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.36
+    },
+    {
+      "where": "en/390 beaches @3323",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 beaches @3323",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/390 places @523",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @523",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @523",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @523",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @523",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.21
+    },
+    {
+      "where": "en/390 places @523",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1223",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @1923",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.72
+    },
+    {
+      "where": "en/390 places @2623",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @2623",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @2623",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @2623",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @2623",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @2623",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @3323",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 35.1,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @3323",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 places @3323",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 places @3323",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 night @523",
+      "name": "eyebrow",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 5.41
+    },
+    {
+      "where": "en/390 night @523",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 42.9,
+      "min": 13.1
+    },
+    {
+      "where": "en/390 night @523",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 night @523",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/390 night @523",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.64
+    },
+    {
+      "where": "en/390 night @523",
+      "name": "count",
+      "color": "rgb(241, 233, 217)",
+      "font": 13,
+      "min": 11.75
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.4
+    },
+    {
+      "where": "en/390 night @1223",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.51
+    },
+    {
+      "where": "en/390 detail beach-elenite",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 32,
+      "min": 10.72
+    },
+    {
+      "where": "en/390 detail beach-elenite",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 10.72
+    },
+    {
+      "where": "en/390 detail beach-elenite",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.08
+    },
+    {
+      "where": "en/390 detail beach-elenite",
+      "name": "plan",
+      "color": "color(srgb 0.907137 0.851608 0.750039)",
+      "font": 14,
+      "min": 10.74
+    },
+    {
+      "where": "en/390 detail beach-elenite",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.24
+    },
+    {
+      "where": "en/390 detail place-pier",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 32,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 detail place-pier",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 detail place-pier",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/390 detail place-pier",
+      "name": "plan",
+      "color": "rgb(241, 233, 217)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/390 detail place-pier",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.17
+    },
+    {
+      "where": "en/390 detail place-pier",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 12.4
+    },
+    {
+      "where": "en/390 detail night-cocktails",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 32,
+      "min": 11.55
+    },
+    {
+      "where": "en/390 detail night-cocktails",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "font": 17,
+      "min": 11.55
+    },
+    {
+      "where": "en/390 detail night-cocktails",
+      "name": "text",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 10.24
+    },
+    {
+      "where": "en/390 detail night-cocktails",
+      "name": "plan",
+      "color": "color(srgb 0.0884706 0.219059 0.284706)",
+      "font": 14,
+      "min": 11.58
+    },
+    {
+      "where": "en/390 detail night-cocktails",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "en/390 detail night-cocktails",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @482",
+      "name": "eyebrow",
+      "color": "rgb(18, 63, 84)",
+      "font": 12,
+      "min": 7.12
+    },
+    {
+      "where": "bg/1440 beaches @482",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 74.88,
+      "min": 8.71
+    },
+    {
+      "where": "bg/1440 beaches @482",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 18,
+      "min": 6.78
+    },
+    {
+      "where": "bg/1440 beaches @482",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 9.2
+    },
+    {
+      "where": "bg/1440 beaches @482",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 8.08
+    },
+    {
+      "where": "bg/1440 beaches @1242",
+      "name": "eyebrow#1",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1440 beaches @1242",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @1242",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1440 beaches @1242",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "eyebrow#3",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2002",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 beaches @2762",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 27.36,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.21
+    },
+    {
+      "where": "bg/1440 places @482",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 27.36,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 27.36,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @1242",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.62
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2002",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 places @2762",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 night @482",
+      "name": "eyebrow",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 5.53
+    },
+    {
+      "where": "bg/1440 night @482",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 72,
+      "min": 10.08
+    },
+    {
+      "where": "bg/1440 night @482",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 18,
+      "min": 11.25
+    },
+    {
+      "where": "bg/1440 night @482",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.24
+    },
+    {
+      "where": "bg/1440 night @482",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.66
+    },
+    {
+      "where": "bg/1440 night @482",
+      "name": "count",
+      "color": "rgb(241, 233, 217)",
+      "font": 13,
+      "min": 11.77
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "eyebrow#3",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 31.68,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 31.68,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "title#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 31.68,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "summary#3",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "action#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.16
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.49
+    },
+    {
+      "where": "bg/1440 night @1242",
+      "name": "chip#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.38
+    },
+    {
+      "where": "bg/1440 detail beach-elenite",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 10.72
+    },
+    {
+      "where": "bg/1440 detail beach-elenite",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 10.72
+    },
+    {
+      "where": "bg/1440 detail beach-elenite",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.08
+    },
+    {
+      "where": "bg/1440 detail beach-elenite",
+      "name": "plan",
+      "color": "color(srgb 0.907137 0.851608 0.750039)",
+      "font": 14,
+      "min": 10.74
+    },
+    {
+      "where": "bg/1440 detail beach-elenite",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.39
+    },
+    {
+      "where": "bg/1440 detail place-pier",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 detail place-pier",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 detail place-pier",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1440 detail place-pier",
+      "name": "plan",
+      "color": "rgb(241, 233, 217)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1440 detail place-pier",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.01
+    },
+    {
+      "where": "bg/1440 detail place-pier",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 12.39
+    },
+    {
+      "where": "bg/1440 detail night-cocktails",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 48,
+      "min": 11.55
+    },
+    {
+      "where": "bg/1440 detail night-cocktails",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "font": 17,
+      "min": 11.55
+    },
+    {
+      "where": "bg/1440 detail night-cocktails",
+      "name": "text",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 10.24
+    },
+    {
+      "where": "bg/1440 detail night-cocktails",
+      "name": "plan",
+      "color": "color(srgb 0.0884706 0.219059 0.284706)",
+      "font": 14,
+      "min": 11.58
+    },
+    {
+      "where": "bg/1440 detail night-cocktails",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "bg/1440 detail night-cocktails",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.22
+    },
+    {
+      "where": "en/1440 beaches @457",
+      "name": "eyebrow",
+      "color": "rgb(18, 63, 84)",
+      "font": 12,
+      "min": 7.29
+    },
+    {
+      "where": "en/1440 beaches @457",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 74.88,
+      "min": 8.73
+    },
+    {
+      "where": "en/1440 beaches @457",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 18,
+      "min": 6.8
+    },
+    {
+      "where": "en/1440 beaches @457",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 8.99
+    },
+    {
+      "where": "en/1440 beaches @457",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 8.08
+    },
+    {
+      "where": "en/1440 beaches @1217",
+      "name": "eyebrow#1",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/1440 beaches @1217",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @1217",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/1440 beaches @1217",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "eyebrow#3",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @1977",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 beaches @2737",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 27.36,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.21
+    },
+    {
+      "where": "en/1440 places @457",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 27.36,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 27.36,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1217",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.62
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @1977",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 46.08,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 places @2737",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 37.44,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 night @457",
+      "name": "eyebrow",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 5.55
+    },
+    {
+      "where": "en/1440 night @457",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 72,
+      "min": 10.1
+    },
+    {
+      "where": "en/1440 night @457",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 18,
+      "min": 11.25
+    },
+    {
+      "where": "en/1440 night @457",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.24
+    },
+    {
+      "where": "en/1440 night @457",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.7
+    },
+    {
+      "where": "en/1440 night @457",
+      "name": "count",
+      "color": "rgb(241, 233, 217)",
+      "font": 13,
+      "min": 11.77
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "eyebrow#3",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 31.68,
+      "min": 13.94
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 31.68,
+      "min": 13.94
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "title#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 31.68,
+      "min": 13.94
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "summary#3",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "action#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.16
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.61
+    },
+    {
+      "where": "en/1440 night @1217",
+      "name": "chip#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.72
+    },
+    {
+      "where": "en/1440 detail beach-elenite",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 10.72
+    },
+    {
+      "where": "en/1440 detail beach-elenite",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 10.72
+    },
+    {
+      "where": "en/1440 detail beach-elenite",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.08
+    },
+    {
+      "where": "en/1440 detail beach-elenite",
+      "name": "plan",
+      "color": "color(srgb 0.907137 0.851608 0.750039)",
+      "font": 14,
+      "min": 10.74
+    },
+    {
+      "where": "en/1440 detail beach-elenite",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.39
+    },
+    {
+      "where": "en/1440 detail place-pier",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 detail place-pier",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 detail place-pier",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/1440 detail place-pier",
+      "name": "plan",
+      "color": "rgb(241, 233, 217)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/1440 detail place-pier",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.61
+    },
+    {
+      "where": "en/1440 detail place-pier",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 12.39
+    },
+    {
+      "where": "en/1440 detail night-cocktails",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 48,
+      "min": 11.55
+    },
+    {
+      "where": "en/1440 detail night-cocktails",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "font": 17,
+      "min": 11.55
+    },
+    {
+      "where": "en/1440 detail night-cocktails",
+      "name": "text",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 10.24
+    },
+    {
+      "where": "en/1440 detail night-cocktails",
+      "name": "plan",
+      "color": "color(srgb 0.0884706 0.219059 0.284706)",
+      "font": 14,
+      "min": 11.58
+    },
+    {
+      "where": "en/1440 detail night-cocktails",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "en/1440 detail night-cocktails",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.22
+    },
+    {
+      "where": "en/768 beaches @516",
+      "name": "eyebrow",
+      "color": "rgb(18, 63, 84)",
+      "font": 12,
+      "min": 8.01
+    },
+    {
+      "where": "en/768 beaches @516",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 51.2,
+      "min": 10.72
+    },
+    {
+      "where": "en/768 beaches @516",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 16,
+      "min": 8.08
+    },
+    {
+      "where": "en/768 beaches @516",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 10.72
+    },
+    {
+      "where": "en/768 beaches @516",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 8.08
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "eyebrow#1",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 10.72
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @1276",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "eyebrow#3",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2036",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 30.4,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 beaches @2796",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.21
+    },
+    {
+      "where": "en/768 places @516",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 24,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @1276",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.72
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2036",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2796",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2796",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @2796",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 places @2796",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2796",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 places @2796",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 30,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 night @516",
+      "name": "eyebrow",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 5.42
+    },
+    {
+      "where": "en/768 night @516",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 51.2,
+      "min": 13.25
+    },
+    {
+      "where": "en/768 night @516",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.21
+    },
+    {
+      "where": "en/768 night @516",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @516",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.97
+    },
+    {
+      "where": "en/768 night @516",
+      "name": "count",
+      "color": "rgb(241, 233, 217)",
+      "font": 13,
+      "min": 11.75
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "eyebrow#3",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "title#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 30,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.21
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "summary#3",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "action#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.39
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "en/768 night @1276",
+      "name": "chip#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.26
+    },
+    {
+      "where": "en/768 detail beach-elenite",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 10.72
+    },
+    {
+      "where": "en/768 detail beach-elenite",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 10.72
+    },
+    {
+      "where": "en/768 detail beach-elenite",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.08
+    },
+    {
+      "where": "en/768 detail beach-elenite",
+      "name": "plan",
+      "color": "color(srgb 0.907137 0.851608 0.750039)",
+      "font": 14,
+      "min": 10.74
+    },
+    {
+      "where": "en/768 detail beach-elenite",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.4
+    },
+    {
+      "where": "en/768 detail place-pier",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 38.4,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 detail place-pier",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 detail place-pier",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "en/768 detail place-pier",
+      "name": "plan",
+      "color": "rgb(241, 233, 217)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "en/768 detail place-pier",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.61
+    },
+    {
+      "where": "en/768 detail place-pier",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 12.39
+    },
+    {
+      "where": "en/768 detail night-cocktails",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 38.4,
+      "min": 11.55
+    },
+    {
+      "where": "en/768 detail night-cocktails",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "font": 17,
+      "min": 11.55
+    },
+    {
+      "where": "en/768 detail night-cocktails",
+      "name": "text",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 10.24
+    },
+    {
+      "where": "en/768 detail night-cocktails",
+      "name": "plan",
+      "color": "color(srgb 0.0884706 0.219059 0.284706)",
+      "font": 14,
+      "min": 11.58
+    },
+    {
+      "where": "en/768 detail night-cocktails",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "en/768 detail night-cocktails",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.22
+    },
+    {
+      "where": "bg/1920 beaches @494",
+      "name": "eyebrow",
+      "color": "rgb(18, 63, 84)",
+      "font": 12,
+      "min": 7.06
+    },
+    {
+      "where": "bg/1920 beaches @494",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 86.4,
+      "min": 8.73
+    },
+    {
+      "where": "bg/1920 beaches @494",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 18,
+      "min": 6.78
+    },
+    {
+      "where": "bg/1920 beaches @494",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 9.45
+    },
+    {
+      "where": "bg/1920 beaches @494",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 8.08
+    },
+    {
+      "where": "bg/1920 beaches @1254",
+      "name": "eyebrow#1",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1920 beaches @1254",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @1254",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1920 beaches @1254",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "eyebrow#2",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "eyebrow#3",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2014",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "eyebrow#4",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "eyebrow#5",
+      "color": "rgb(121, 85, 31)",
+      "font": 12,
+      "min": 4.98
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 8.36
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 beaches @2774",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 11.08
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "title#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 28,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "summary",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "summary#1",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "action",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "action#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.21
+    },
+    {
+      "where": "bg/1920 places @494",
+      "name": "count",
+      "color": "rgb(18, 63, 84)",
+      "font": 13,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "title#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 28,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "title#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "title#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 28,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "summary#2",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "summary#3",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "summary#4",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "action#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "action#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "action#4",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "area",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @1254",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.62
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "title#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "area#1",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2014",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "title#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "summary#5",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "summary#6",
+      "color": "rgb(18, 63, 84)",
+      "font": 17,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "action#5",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "action#6",
+      "color": "rgb(8, 42, 60)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "area#2",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 places @2774",
+      "name": "area#3",
+      "color": "rgb(8, 42, 60)",
+      "font": 40,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 night @494",
+      "name": "eyebrow",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 5.49
+    },
+    {
+      "where": "bg/1920 night @494",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 80,
+      "min": 10.18
+    },
+    {
+      "where": "bg/1920 night @494",
+      "name": "summary",
+      "color": "rgb(241, 233, 217)",
+      "font": 18,
+      "min": 11.25
+    },
+    {
+      "where": "bg/1920 night @494",
+      "name": "action",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.23
+    },
+    {
+      "where": "bg/1920 night @494",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.66
+    },
+    {
+      "where": "bg/1920 night @494",
+      "name": "count",
+      "color": "rgb(241, 233, 217)",
+      "font": 13,
+      "min": 11.77
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "eyebrow#1",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "eyebrow#2",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "eyebrow#3",
+      "color": "rgb(197, 161, 100)",
+      "font": 12,
+      "min": 6.15
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "title#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 33.6,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "title#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 33.6,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "title#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 33.6,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "summary#1",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "summary#2",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "summary#3",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "action#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "action#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "action#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 14,
+      "min": 13.94
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "chip#1",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.16
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "chip#2",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.49
+    },
+    {
+      "where": "bg/1920 night @1254",
+      "name": "chip#3",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 8.38
+    },
+    {
+      "where": "bg/1920 detail beach-elenite",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 10.72
+    },
+    {
+      "where": "bg/1920 detail beach-elenite",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 10.72
+    },
+    {
+      "where": "bg/1920 detail beach-elenite",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 8.08
+    },
+    {
+      "where": "bg/1920 detail beach-elenite",
+      "name": "plan",
+      "color": "color(srgb 0.907137 0.851608 0.750039)",
+      "font": 14,
+      "min": 10.74
+    },
+    {
+      "where": "bg/1920 detail beach-elenite",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.39
+    },
+    {
+      "where": "bg/1920 detail place-pier",
+      "name": "title",
+      "color": "rgb(8, 42, 60)",
+      "font": 48,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 detail place-pier",
+      "name": "lead",
+      "color": "rgb(8, 42, 60)",
+      "font": 17,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 detail place-pier",
+      "name": "text",
+      "color": "rgb(18, 63, 84)",
+      "font": 15,
+      "min": 9.33
+    },
+    {
+      "where": "bg/1920 detail place-pier",
+      "name": "plan",
+      "color": "rgb(241, 233, 217)",
+      "font": 14,
+      "min": 12.37
+    },
+    {
+      "where": "bg/1920 detail place-pier",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 9.01
+    },
+    {
+      "where": "bg/1920 detail place-pier",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 12.39
+    },
+    {
+      "where": "bg/1920 detail night-cocktails",
+      "name": "title",
+      "color": "rgb(250, 247, 239)",
+      "font": 48,
+      "min": 11.55
+    },
+    {
+      "where": "bg/1920 detail night-cocktails",
+      "name": "lead",
+      "color": "rgb(250, 247, 239)",
+      "font": 17,
+      "min": 11.55
+    },
+    {
+      "where": "bg/1920 detail night-cocktails",
+      "name": "text",
+      "color": "rgb(241, 233, 217)",
+      "font": 15,
+      "min": 10.24
+    },
+    {
+      "where": "bg/1920 detail night-cocktails",
+      "name": "plan",
+      "color": "color(srgb 0.0884706 0.219059 0.284706)",
+      "font": 14,
+      "min": 11.58
+    },
+    {
+      "where": "bg/1920 detail night-cocktails",
+      "name": "chip",
+      "color": "rgb(250, 247, 239)",
+      "font": 12,
+      "min": 7.5
+    },
+    {
+      "where": "bg/1920 detail night-cocktails",
+      "name": "bar",
+      "color": "rgb(250, 247, 239)",
+      "font": 13,
+      "min": 11.22
+    }
+  ],
+  "densities": [
+    {
+      "width": 1440,
+      "view": "beaches",
+      "rows": [
+        {
+          "id": "beach-central",
+          "frame": [
+            845,
+            476
+          ],
+          "src": "hero-desktop-1672-Ga_X95RI.webp",
+          "natural": [
+            1672,
+            941
+          ],
+          "sourcePerPhysical": 0.99
+        },
+        {
+          "id": "beach-north",
+          "frame": [
+            582,
+            437
+          ],
+          "src": "coast-day-1200-C2_pWoCN.webp",
+          "natural": [
+            1200,
+            900
+          ],
+          "sourcePerPhysical": 1.03
+        },
+        {
+          "id": "beach-south",
+          "frame": [
+            582,
+            437
+          ],
+          "src": "coast-beach-1200-vIY9mrOk.webp",
+          "natural": [
+            1200,
+            900
+          ],
+          "sourcePerPhysical": 1.03
+        },
+        {
+          "id": "beach-nessebar",
+          "frame": [
+            582,
+            388
+          ],
+          "src": "beach-nessebar-commons-1200-D1IFljPZ.webp",
+          "natural": [
+            1200,
+            800
+          ],
+          "sourcePerPhysical": 1.03
+        },
+        {
+          "id": "beach-vlas",
+          "frame": [
+            582,
+            388
+          ],
+          "src": "beach-vlas-commons-1200-7Z3MaXUo.webp",
+          "natural": [
+            1200,
+            800
+          ],
+          "sourcePerPhysical": 1.03
+        },
+        {
+          "id": "beach-elenite",
+          "frame": [
+            582,
+            295
+          ],
+          "src": "coast-elenite-1200-Ctmo_do1.webp",
+          "natural": [
+            1200,
+            607
+          ],
+          "sourcePerPhysical": 1.03
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "view": "places",
+      "rows": [
+        {
+          "id": "place-simple-food",
+          "frame": [
+            400,
+            300
+          ],
+          "src": "place-central-budget-food-window-308da5625d3e-1280-B2t1NUSO.webp",
+          "natural": [
+            1280,
+            853
+          ],
+          "sourcePerPhysical": 1.42
+        },
+        {
+          "id": "place-north",
+          "frame": [
+            220,
+            147
+          ],
+          "src": "coast-day-1200-C2_pWoCN.webp",
+          "natural": [
+            1200,
+            900
+          ],
+          "sourcePerPhysical": 2.73
+        },
+        {
+          "id": "place-central",
+          "frame": [
+            220,
+            147
+          ],
+          "src": "hero-desktop-1672-Ga_X95RI.webp",
+          "natural": [
+            1672,
+            941
+          ],
+          "sourcePerPhysical": 3.21
+        },
+        {
+          "id": "place-nessebar",
+          "frame": [
+            400,
+            300
+          ],
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "sourcePerPhysical": 1.07
+        },
+        {
+          "id": "place-pier",
+          "frame": [
+            220,
+            147
+          ],
+          "src": "place-nessebar-old-town-pier-0f831a64dce8-960-BeBLkFxU.webp",
+          "natural": [
+            960,
+            640
+          ],
+          "sourcePerPhysical": 2.18
+        },
+        {
+          "id": "place-marina",
+          "frame": [
+            400,
+            300
+          ],
+          "src": "coast-marina-1300-DgExj6WS.webp",
+          "natural": [
+            1300,
+            732
+          ],
+          "sourcePerPhysical": 1.22
+        },
+        {
+          "id": "place-elenite",
+          "frame": [
+            400,
+            300
+          ],
+          "src": "coast-elenite-1200-Ctmo_do1.webp",
+          "natural": [
+            1200,
+            607
+          ],
+          "sourcePerPhysical": 1.01
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "view": "night",
+      "rows": [
+        {
+          "id": "night-clubs",
+          "frame": [
+            737,
+            491
+          ],
+          "src": "evening-night-clubs-f648955f9ed8-1600-C7BOyRSm.webp",
+          "natural": [
+            1600,
+            1067
+          ],
+          "sourcePerPhysical": 1.09
+        },
+        {
+          "id": "night-late-food",
+          "frame": [
+            395,
+            263
+          ],
+          "src": "evening-late-night-food-c4cc0bd44067-960-C9Nhzgpr.webp",
+          "natural": [
+            960,
+            640
+          ],
+          "sourcePerPhysical": 1.22
+        },
+        {
+          "id": "night-cocktails",
+          "frame": [
+            395,
+            263
+          ],
+          "src": "evening-chill-cocktail-bars-333b115a0344-960-DFN3qpGx.webp",
+          "natural": [
+            960,
+            640
+          ],
+          "sourcePerPhysical": 1.22
+        },
+        {
+          "id": "night-live-music",
+          "frame": [
+            395,
+            263
+          ],
+          "src": "evening-live-music-f67f0a122ae9-960-Cv6ACUma.webp",
+          "natural": [
+            960,
+            640
+          ],
+          "sourcePerPhysical": 1.22
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "view": "beaches",
+      "rows": [
+        {
+          "id": "beach-central",
+          "frame": [
+            390,
+            219
+          ],
+          "src": "hero-desktop-1672-Ga_X95RI.webp",
+          "natural": [
+            1672,
+            941
+          ],
+          "sourcePerPhysical": 2.14
+        },
+        {
+          "id": "beach-north",
+          "frame": [
+            294,
+            221
+          ],
+          "src": "coast-day-700-DzHAKNVW.webp",
+          "natural": [
+            700,
+            525
+          ],
+          "sourcePerPhysical": 1.19
+        },
+        {
+          "id": "beach-south",
+          "frame": [
+            294,
+            221
+          ],
+          "src": "coast-beach-700-9j1p07LA.webp",
+          "natural": [
+            700,
+            525
+          ],
+          "sourcePerPhysical": 1.19
+        },
+        {
+          "id": "beach-nessebar",
+          "frame": [
+            294,
+            196
+          ],
+          "src": "beach-nessebar-commons-600-DWwTFSNq.webp",
+          "natural": [
+            600,
+            400
+          ],
+          "sourcePerPhysical": 1.02
+        },
+        {
+          "id": "beach-vlas",
+          "frame": [
+            294,
+            196
+          ],
+          "src": "beach-vlas-commons-600-D-QChz4c.webp",
+          "natural": [
+            600,
+            400
+          ],
+          "sourcePerPhysical": 1.02
+        },
+        {
+          "id": "beach-elenite",
+          "frame": [
+            294,
+            149
+          ],
+          "src": "coast-elenite-640-iRtXrSen.webp",
+          "natural": [
+            640,
+            480
+          ],
+          "sourcePerPhysical": 1.09
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "view": "places",
+      "rows": [
+        {
+          "id": "place-simple-food",
+          "frame": [
+            350,
+            263
+          ],
+          "src": "place-central-budget-food-window-308da5625d3e-960-DKoolw4D.webp",
+          "natural": [
+            960,
+            640
+          ],
+          "sourcePerPhysical": 1.22
+        },
+        {
+          "id": "place-north",
+          "frame": [
+            156,
+            117
+          ],
+          "src": "coast-day-700-DzHAKNVW.webp",
+          "natural": [
+            700,
+            525
+          ],
+          "sourcePerPhysical": 2.24
+        },
+        {
+          "id": "place-central",
+          "frame": [
+            156,
+            117
+          ],
+          "src": "hero-desktop-1672-Ga_X95RI.webp",
+          "natural": [
+            1672,
+            941
+          ],
+          "sourcePerPhysical": 4.02
+        },
+        {
+          "id": "place-nessebar",
+          "frame": [
+            350,
+            263
+          ],
+          "src": "coast-nessebar-1500-oJ6hZiVT.webp",
+          "natural": [
+            1500,
+            643
+          ],
+          "sourcePerPhysical": 1.22
+        },
+        {
+          "id": "place-pier",
+          "frame": [
+            156,
+            117
+          ],
+          "src": "place-nessebar-old-town-pier-0f831a64dce8-640-CDBZSgWj.webp",
+          "natural": [
+            640,
+            427
+          ],
+          "sourcePerPhysical": 1.82
+        },
+        {
+          "id": "place-marina",
+          "frame": [
+            350,
+            263
+          ],
+          "src": "coast-marina-1300-DgExj6WS.webp",
+          "natural": [
+            1300,
+            732
+          ],
+          "sourcePerPhysical": 1.39
+        },
+        {
+          "id": "place-elenite",
+          "frame": [
+            350,
+            263
+          ],
+          "src": "coast-elenite-1200-Ctmo_do1.webp",
+          "natural": [
+            1200,
+            607
+          ],
+          "sourcePerPhysical": 1.16
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "view": "night",
+      "rows": [
+        {
+          "id": "night-clubs",
+          "frame": [
+            390,
+            260
+          ],
+          "src": "evening-night-clubs-f648955f9ed8-960-Czhv99Ua.webp",
+          "natural": [
+            960,
+            640
+          ],
+          "sourcePerPhysical": 1.23
+        },
+        {
+          "id": "night-late-food",
+          "frame": [
+            273,
+            182
+          ],
+          "src": "evening-late-night-food-c4cc0bd44067-640-iOiDpQqY.webp",
+          "natural": [
+            640,
+            427
+          ],
+          "sourcePerPhysical": 1.17
+        },
+        {
+          "id": "night-cocktails",
+          "frame": [
+            273,
+            182
+          ],
+          "src": "evening-chill-cocktail-bars-333b115a0344-640-B2Sbhf-K.webp",
+          "natural": [
+            640,
+            427
+          ],
+          "sourcePerPhysical": 1.17
+        },
+        {
+          "id": "night-live-music",
+          "frame": [
+            273,
+            182
+          ],
+          "src": "evening-live-music-f67f0a122ae9-640-B32ZJbVO.webp",
+          "natural": [
+            640,
+            427
+          ],
+          "sourcePerPhysical": 1.17
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "tag": "evening open+close recorded",
+      "count": 74,
+      "ms": [
+        0,
+        22,
+        31,
+        47,
+        65,
+        80,
+        97,
+        114,
+        130,
+        147,
+        164,
+        180,
+        197,
+        213,
+        230,
+        247,
+        263,
+        280,
+        297,
+        314,
+        329,
+        347,
+        363,
+        380,
+        397,
+        414,
+        430,
+        447,
+        463,
+        480,
+        497,
+        513,
+        529,
+        545,
+        563,
+        579,
+        598,
+        615,
+        920,
+        933,
+        950,
+        969,
+        985,
+        1001,
+        1018,
+        1035,
+        1049,
+        1068,
+        1084,
+        1099,
+        1117,
+        1135,
+        1150,
+        1166,
+        1183,
+        1200,
+        1217,
+        1233,
+        1248,
+        1274,
+        1281,
+        1294,
+        1311,
+        1327,
+        1345,
+        1362,
+        1377,
+        1394,
+        1411,
+        1427,
+        1449,
+        1462,
+        1478,
+        1495
+      ]
+    }
+  ],
+  "summary": {
+    "passed": 168,
+    "total": 168,
+    "lowestContrast": [
+      {
+        "where": "bg/390 beaches @1223",
+        "name": "eyebrow#1",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "bg/390 beaches @1923",
+        "name": "eyebrow#2",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "bg/390 beaches @1923",
+        "name": "eyebrow#3",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "bg/390 beaches @2623",
+        "name": "eyebrow#4",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "bg/390 beaches @2623",
+        "name": "eyebrow#5",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "bg/390 beaches @3323",
+        "name": "eyebrow#5",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "en/390 beaches @1223",
+        "name": "eyebrow#1",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      },
+      {
+        "where": "en/390 beaches @1223",
+        "name": "eyebrow#2",
+        "color": "rgb(121, 85, 31)",
+        "font": 12,
+        "min": 4.98
+      }
+    ]
+  }
+}

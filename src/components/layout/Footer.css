@@ -1,0 +1,45 @@
+.coast-footer {
+  border-top: 1px solid var(--navy-800);
+  background: var(--navy-950);
+  color: var(--cream-50);
+}
+
+.coast-footer__inner {
+  display: grid;
+  gap: 24px;
+  padding-block: 36px 24px;
+}
+.coast-footer__lower { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px 32px; border-top: 1px solid color-mix(in srgb, var(--cream-50) 18%, transparent); padding-top: 16px; }
+.coast-footer__identity { min-width: 0; }
+.coast-footer p.coast-footer__signoff {
+  margin: 0;
+  color: var(--cream-50);
+  font: 600 clamp(2.25rem, 3.3vw, 3.5rem)/1.05 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.coast-footer__brand {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.coast-footer p:not(.coast-footer__signoff),
+.coast-footer small {
+  margin: 0;
+  color: var(--cream-100);
+  font-size: .8rem;
+}
+
+.coast-footer small { justify-self: end; }
+.coast-footer :where(a):focus-visible {
+  outline: 3px solid var(--gold-500);
+  outline-offset: 4px;
+}
+@media (max-width: 767px) {
+  .coast-footer__inner { gap: 20px; padding-block: 28px 24px; }
+  .coast-footer__lower { grid-template-columns: 1fr; gap: 12px; }
+  .coast-footer small { justify-self: start; }
+}
