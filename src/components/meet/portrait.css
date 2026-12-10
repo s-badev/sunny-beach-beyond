@@ -1,0 +1,3 @@
+/* The round avatar shows the face part of the 4:5 portrait; CharacterInitial sets left and top. */
+.meet-face { position: relative; overflow: hidden; }
+.meet-face img { position: absolute; width: 220%; max-width: none; height: auto; }

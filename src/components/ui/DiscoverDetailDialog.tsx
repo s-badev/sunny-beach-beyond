@@ -11,7 +11,8 @@ import { useCopy } from '../../i18n/useCopy'
 import { SavedLiveRegion } from '../../saved/SavedLiveRegion'
 import { SaveButton } from '../../saved/SaveButton'
 import { useLanguage } from '../../i18n/useLanguage'
-import { characterInitial, charactersForEntry, characterUrl } from '../../lib/meet'
+import { charactersForEntry, characterUrl } from '../../lib/meet'
+import { CharacterInitial } from '../meet/CharacterPortrait'
 import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpening'
 import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetailMotion'
@@ -194,7 +195,7 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
             <p>{localize(visibleEntry.detail, language)}</p>
             {characters.length > 0 && <div className="discover-dialog__meet">
               <span>{text('meet.talkTo')}</span>
-              {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><i aria-hidden="true">{characterInitial(character, language)}</i>{character.name[language]}</Link>)}
+              {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><CharacterInitial character={character} />{character.name[language]}</Link>)}
             </div>}
           </>}
         </div>
