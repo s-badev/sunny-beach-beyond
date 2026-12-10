@@ -7,8 +7,8 @@
 .discover-dialog__backdrop { position: absolute; inset: 0; background: color-mix(in srgb, var(--navy-950) 72%, transparent); }
 .discover-dialog__panel { position: relative; display: flex; flex-direction: column; width: 100%; min-height: 0; max-height: 100%; margin: 0; background: var(--cream-50); color: var(--navy-950); font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
 .discover-dialog__bar { position: relative; z-index: 3; flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: calc(4px + env(safe-area-inset-top, 0px)) 20px 4px; border-bottom: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; color: inherit; }
-.discover-dialog__bar > span { font-size: .75rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
-.discover-dialog__close { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 8px 0 8px 8px; border: 0; background: transparent; color: inherit; font: inherit; font-size: .875rem; cursor: pointer; }
+.discover-dialog__bar > span { font-size: .875rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.discover-dialog__close { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; padding: 8px 0 8px 8px; border: 0; background: transparent; color: inherit; font: inherit; font-size: 1rem; cursor: pointer; }
 .discover-dialog__close svg { flex: 0 0 auto; }
 .discover-dialog__desktop-close { display: inline-flex; align-items: center; gap: 10px; }
 .discover-dialog__return { display: none; }
@@ -16,10 +16,8 @@
 .discover-dialog__media { margin: 0; }
 .discover-dialog__media:has(.media-slot[data-unavailable="true"]) { display: none; }
 .discover-dialog__media .media-slot { aspect-ratio: var(--ratio, 3 / 2); height: auto; background: color-mix(in srgb, var(--navy-950) 6%, var(--cream-50)); }
-.discover-dialog__credit { display: block; padding: 10px 0 0; color: var(--navy-800); font-size: .75rem; line-height: 1.6; }
-.discover-dialog__credit > span { display: block; }
-.discover-dialog__credit a { display: inline-flex; align-items: center; min-height: 44px; max-width: 100%; color: inherit; text-underline-offset: 3px; }
 .discover-dialog__copy h2 { margin: 0 0 18px; font: 500 clamp(2rem, 8vw, 2.4rem)/1.08 "Cormorant Garamond", Georgia, serif; color: inherit; overflow-wrap: break-word; }
+.discover-dialog__copy h2:focus { outline: none; }
 .discover-dialog__copy h3 { margin: 28px 0 10px; font: 500 1.6rem/1.15 "Cormorant Garamond", Georgia, serif; }
 .discover-dialog__copy p, .discover-dialog__copy li { font-size: 1rem; line-height: 1.7; }
 .discover-dialog__copy p { margin: 0 0 16px; }
@@ -27,13 +25,13 @@
 .discover-dialog__copy li { margin: 6px 0; }
 .discover-dialog__copy p:last-child { margin-bottom: 0; }
 .discover-dialog__meet { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; padding-top: 14px; border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent); }
-.discover-dialog__meet > span { color: inherit; font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; opacity: .78; }
-.discover-dialog__meet a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 8px; border: 1px solid currentColor; border-radius: 999px; color: inherit; font-size: .90625rem; font-weight: 600; text-decoration: none; }
+.discover-dialog__meet > span { color: inherit; font-size: .875rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.discover-dialog__meet a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px 0 8px; border: 1px solid currentColor; border-radius: 999px; color: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; }
 .discover-dialog__meet a:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
 .discover-dialog__meet i { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; background: var(--navy-950); color: var(--gold-500); font: normal 1.125rem/1 "Cormorant Garamond", Georgia, serif; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--gold-500) 45%, transparent); }
 .discover-dialog__lead { font-size: 1.0625rem !important; }
 .discover-dialog__footer { position: relative; z-index: 3; display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 12px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; }
-.discover-dialog__plan { display: flex; flex: 1 1 200px; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: .9375rem; font-weight: 600; }
+.discover-dialog__plan { display: flex; flex: 1 1 200px; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: 1rem; font-weight: 600; }
 .discover-dialog :is(a, button):focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
 .discover-dialog__plan:focus-visible { outline-offset: 4px; }
 
@@ -61,14 +59,12 @@
 .discover-dialog[data-presentation="compact"] .discover-dialog__panel { width: min(620px, 100%); height: auto; overflow: hidden; box-shadow: 0 24px 64px color-mix(in srgb, var(--navy-950) 32%, transparent); }
 /* The photograph at its own proportions, cropped only past 420 px tall. */
 .discover-dialog[data-presentation="compact"] .discover-dialog__media .media-slot { max-height: 420px; }
-.discover-dialog[data-presentation="compact"] .media-slot__kind { top: 10px; left: 10px; padding: 4px 8px; background: var(--navy-950); color: var(--cream-50); }
-.discover-dialog[data-presentation="compact"] .discover-dialog__credit { padding-inline: 20px; }
+.discover-dialog[data-presentation="compact"] .media-slot__kind { top: 10px; left: 10px; padding: 4px 10px; background: var(--navy-950); color: var(--cream-50); font-size: .875rem; }
 .discover-dialog[data-presentation="compact"] .discover-dialog__copy { padding: 22px 20px 24px; }
 /* Evening: the same card on raised navy. */
 .discover-dialog[data-mood="night"] .discover-dialog__panel { background: var(--navy-800); color: var(--cream-50); box-shadow: 0 0 0 1px color-mix(in srgb, var(--cream-50) 16%, transparent), 0 24px 64px color-mix(in srgb, #000 40%, transparent); }
 .discover-dialog[data-mood="night"] :is(.discover-dialog__bar, .discover-dialog__footer) { border-color: color-mix(in srgb, var(--cream-50) 18%, transparent); }
 .discover-dialog[data-mood="night"] .discover-dialog__media .media-slot { background: var(--navy-950); }
-.discover-dialog[data-mood="night"] .discover-dialog__credit { color: var(--cream-100); }
 .discover-dialog[data-mood="night"] .discover-dialog__plan { background: var(--cream-50); color: var(--navy-950); }
 .discover-dialog[data-mood="night"] :is(a, button):focus-visible { outline-color: var(--gold-500); }
 
@@ -89,7 +85,6 @@
   .discover-dialog[data-presentation="drawer"] .discover-area__facts > div + div { border-top: 0; }
   .discover-dialog[data-presentation="drawer"] .discover-area__facts dd { order: -1; font-size: 1.75rem; }
   .discover-dialog[data-presentation="drawer"] .discover-area__facts dt { max-width: none; }
-  .discover-dialog[data-presentation="compact"] .discover-dialog__credit { padding-inline: 28px; }
   .discover-dialog[data-presentation="compact"] .discover-dialog__copy { padding: 28px; }
   .discover-dialog[data-presentation="compact"] .discover-dialog__copy h2 { font-size: 2.4rem; }
 }

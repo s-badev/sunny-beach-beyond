@@ -327,15 +327,18 @@ export function DiscoverPage() {
               setQuery(String(new FormData(event.currentTarget).get('q') ?? '').trim())
             }}>
               <label className="discover-sr-only" htmlFor="guide-search-input">{text('discover.searchLabel')}</label>
-              <Search size={18} aria-hidden="true" />
+              <Search size={20} aria-hidden="true" />
               <input id="guide-search-input" name="q" type="search" value={searchDraft} onChange={event => setSearchState({ external: query, draft: event.currentTarget.value })}
                 placeholder={text('discover.searchHint')} autoComplete="off" />
-              <button type="submit" aria-label={text('discover.searchButton')}><ArrowRight size={20} aria-hidden="true" /></button>
+              <button type="submit" aria-label={text('discover.searchButton')}><ArrowRight size={22} aria-hidden="true" /></button>
             </form>
             <div className="discover-examples">
-              {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} replace to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
+              {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => {
+                const label = text(key)
+                const active = query.toLocaleLowerCase() === label.toLocaleLowerCase()
+                return <Link key={key} className="choice-chip choice-chip--dark" replace to={'/discover?q=' + encodeURIComponent(label)} aria-current={active ? 'true' : undefined}>{label}</Link>
+              })}
             </div>
-            <Link className="discover-meet" to="/guess">{text('nav.guess')} <ArrowRight size={14} aria-hidden="true" /></Link>
           </div>
         </div>
       </header>
@@ -343,7 +346,7 @@ export function DiscoverPage() {
         <div className="coast-container">
           <div className="discover-controls__heading"><h2>{text('discover.viewLabel')}</h2><Link to="/plan" onClick={event => {
             if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); goToPlan('/plan') }
-          }}>{text('discover.toPlan')} <ArrowRight size={17} aria-hidden="true" /></Link></div>
+          }}>{text('discover.toPlan')} <ArrowRight size={18} aria-hidden="true" /></Link></div>
           <nav className="discover-views" aria-label={text('discover.viewLabel')} onKeyDown={onViewKey}>
             {discoverViews.map(choice => <Link key={choice} className="discover-view" data-view={choice} to={discoverViewUrl(choice, query)} state={{ discoverViewEntry: true }}
               aria-current={!query && view === choice ? 'page' : undefined}>

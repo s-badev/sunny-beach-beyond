@@ -29,6 +29,8 @@ export function MediaSlot({ media, slotId, sizes = '(min-width: 1200px) 31vw, (m
           return { source, attempt: current === 0 && failed !== base ? 1 : 2 }
         })
       }} />}
-    {valid && !unavailable && media.kind === 'illustrative' && <span className="media-slot__kind">{text('discover.photoIllustrative')}</span>}
+    {valid && !unavailable && (media.kind === 'illustrative' || media.kind === 'ai-generated') && (
+      <span className="media-slot__kind">{text(media.kind === 'ai-generated' ? 'plan.placeBadge' : 'discover.photoIllustrative')}</span>
+    )}
   </span>
 }

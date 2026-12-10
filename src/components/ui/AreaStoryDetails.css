@@ -1,7 +1,7 @@
 .discover-area__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); margin: 24px 0; border-block: 1px solid color-mix(in srgb, var(--navy-950) 20%, transparent); padding-block: 18px 12px; }
 .discover-area__facts > div { display: flex; min-width: 0; flex-direction: column; }
 .discover-area__facts dd { order: -1; min-height: 2.2em; margin: 0; color: var(--navy-950); font: 600 clamp(1.75rem, 5vw, 2.75rem)/1.1 "Cormorant Garamond", Georgia, serif; overflow-wrap: anywhere; }
-.discover-area__facts dt { color: var(--navy-800); font-size: .75rem; line-height: 1.45; text-transform: uppercase; }
+.discover-area__facts dt { color: var(--navy-800); font-size: .875rem; line-height: 1.45; text-transform: uppercase; }
 .discover-area__facts a { display: inline-flex; min-height: 44px; align-items: center; color: inherit; text-decoration-color: var(--gold-700); text-underline-offset: 3px; }
 .discover-area__history { list-style: disc; }
 .discover-area__history li { padding-bottom: 4px; }

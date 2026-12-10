@@ -67,7 +67,6 @@ export type Place = {
     x: string
     y: string
   }
-  googleMapsUrl: string
 }
 
 export type LocalRoute = {

@@ -10,7 +10,6 @@ export const places: Place[] = [
     description: 'A well-known southern Sunny Beach zone associated with beach clubs and louder summer nights.',
     bestFor: 'Party routes and late beach-bar plans',
     position: { x: '42%', y: '62%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Cacao+Beach+Sunny+Beach+Bulgaria',
   },
   {
     id: 'central-sunny-beach',
@@ -21,7 +20,6 @@ export const places: Place[] = [
     description: 'The most direct resort beach zone, useful for first-time visitors and easy daytime logistics.',
     bestFor: 'A simple beach day with everything close by',
     position: { x: '35%', y: '46%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Central+Sunny+Beach+Bulgaria',
   },
   {
     id: 'north-beach',
@@ -32,7 +30,6 @@ export const places: Place[] = [
     description: 'A less intense part of the resort strip, still practical but usually softer than the center.',
     bestFor: 'A calmer Sunny Beach base',
     position: { x: '31%', y: '34%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=North+Sunny+Beach+Bulgaria',
   },
   {
     id: 'south-beach',
@@ -43,7 +40,6 @@ export const places: Place[] = [
     description: 'The Sunny Beach end closest to Nessebar, with a more social feel and useful route connections.',
     bestFor: 'Beach bars and moving toward Nessebar',
     position: { x: '39%', y: '57%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=South+Sunny+Beach+Bulgaria',
   },
   {
     id: 'old-nessebar',
@@ -54,7 +50,6 @@ export const places: Place[] = [
     description: 'The historic peninsula with stone streets, churches, sea views, and heavy visitor flow in summer.',
     bestFor: 'History walks and golden-hour photos',
     position: { x: '55%', y: '72%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Old+Nessebar+Bulgaria',
   },
   {
     id: 'nessebar-old-town-pier',
@@ -65,7 +60,6 @@ export const places: Place[] = [
     description: 'A useful edge-of-town stop for sea views, boats, and a short pause before or after the old streets.',
     bestFor: 'Photos and a breather near the water',
     position: { x: '58%', y: '76%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Nessebar+Old+Town+Pier+Bulgaria',
   },
   {
     id: 'marina-dinevi',
@@ -76,7 +70,6 @@ export const places: Place[] = [
     description: 'A polished marina area with restaurants, boats, and a slower evening rhythm than central Sunny Beach.',
     bestFor: 'Dinner, sunset walks, and marina views',
     position: { x: '24%', y: '23%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Marina+Dinevi+Sveti+Vlas+Bulgaria',
   },
   {
     id: 'sveti-vlas-viewpoint',
@@ -87,7 +80,6 @@ export const places: Place[] = [
     description: 'A higher-feeling coastal stop where the bay shape and Sunny Beach lights become easier to read.',
     bestFor: 'Views back across the coast',
     position: { x: '21%', y: '19%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Sveti+Vlas+viewpoint+Bulgaria',
   },
   {
     id: 'elenite-bay',
@@ -98,7 +90,6 @@ export const places: Place[] = [
     description: 'A quieter bay-side area at the northern edge of this guide, best treated as a planned stop.',
     bestFor: 'Slow beach time and a break from the main resort strip',
     position: { x: '14%', y: '13%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=Elenite+Bay+Bulgaria',
   },
   {
     id: 'road-to-nessebar-parking',
@@ -109,6 +100,5 @@ export const places: Place[] = [
     description: 'A practical reminder point: the approach to Nessebar can slow down and parking should not be an afterthought.',
     bestFor: 'Planning a less stressful old-town visit',
     position: { x: '51%', y: '68%' },
-    googleMapsUrl: 'https://www.google.com/maps/search/?api=1&query=parking+near+Old+Nessebar+Bulgaria',
   },
 ]

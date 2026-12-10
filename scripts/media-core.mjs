@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url'
 import sharp from 'sharp'
 import { observe, sha256, completeProvenance, legacyPublished, sourceCandidates, relative } from './media-provenance.mjs'
 sharp.cache(false)
-export const { mediaSlots } = await import('../src/data/mediaSlots.ts')
+export const { mediaSlots, approvedAiIllustrationSlots } = await import('../src/data/mediaSlots.ts')
 export const root = fileURLToPath(new URL('../',import.meta.url))
 export const inbox=path.join(root,'media-src/inbox'), originals=path.join(root,'media-src/originals'), photos=path.join(root,'src/assets/photos')
 export const csvPath=path.join(root,'media-src/credits.csv'), manifestPath=path.join(root,'src/data/mediaManifest.generated.ts')
@@ -57,14 +57,17 @@ export function invalid(credit){
 export const slotFor=(file,credit)=>mediaSlots.find(s=>s.id===(credit?.slot_id||path.parse(file).name.toLowerCase()))
 export const aiIllustrativeSlots=mediaSlots.filter(s=>s.scope==='venue-type'&&s.expectedKind==='illustrative').map(s=>s.id)
 export function intakeRule(slot,row,observation){
-  if(row?.kind==='ai-generated')return ['area','beach','place','venue'].includes(slot.scope)
-    ?{status:'rejected',reason:'Declared ai-generated is rejected from every named-place slot'}
-    :{status:'held',reason:'All ai-generated files are HELD pending a separate BG/EN UI labeling/alt task',futureIllustrativeSlot:aiIllustrativeSlots.includes(slot.id)}
+  if(row?.kind==='ai-generated'){
+    if(approvedAiIllustrationSlots.has(slot.id))return {status:'eligible'}
+    return ['area','beach','place','venue'].includes(slot.scope)
+      ?{status:'rejected',reason:'Declared ai-generated is rejected from every named-place slot'}
+      :{status:'held',reason:'All ai-generated files are HELD pending a separate BG/EN UI labeling/alt task',futureIllustrativeSlot:aiIllustrativeSlots.includes(slot.id)}
+  }
   if(observation.aiOriginDeclaration==='found')return {status:'held',reason:'AI-origin declaration found; owner review required; provenance_note never changes this HOLD'}
   return {status:'eligible'}
 }
 export function altFor(credit,slot){
-  const prefix=credit.kind==='regional'?{bg:'Регионална крайбрежна снимка за ',en:'Regional coastal photograph for '}:credit.kind==='illustrative'?{bg:'Илюстративна снимка за ',en:'Illustrative photograph for '}:{bg:'',en:''}
+  const prefix=credit.kind==='regional'?{bg:'Регионална крайбрежна снимка за ',en:'Regional coastal photograph for '}:credit.kind==='illustrative'?{bg:'Илюстративна снимка за ',en:'Illustrative photograph for '}:credit.kind==='ai-generated'?{bg:'Илюстрация за ',en:'Illustration for '}:{bg:'',en:''}
   return {bg:credit.alt_bg||prefix.bg+slot.label.bg,en:credit.alt_en||prefix.en+slot.label.en}
 }
 function requiredCredit(credit,slot,checkedAt,changes){
@@ -98,9 +101,9 @@ export async function check(manifest,credits,{release=false,stagedFiles=new Map(
     if(!slot||item.slotId!==id||!row||invalid(row)||row.kind!==item.kind||row.author!==item.author||row.license!==item.license||row.source_url!==item.sourceUrl||!item.alt.bg||!item.alt.en||
       (row.rights_status||undefined)!==item.rightsStatus||(row.source_platform||undefined)!==item.sourcePlatform||(row.intended_scope||undefined)!==item.intendedScope)errors.push(id+': invalid slot/credits/alt/kind/rights')
     if(slot&&row&&JSON.stringify(altFor(row,slot))!==JSON.stringify(item.alt))errors.push(id+': alt does not match credits')
-    if(item.kind==='ai-generated'||row?.kind==='ai-generated')errors.push(id+': published declared kind ai-generated is forbidden pending UI integration')
-    if(p?.aiOriginDeclaration==='found')errors.push(id+': published AI-origin declaration found')
-    else if(bound.candidate[id]?.provenance?.aiOriginDeclaration==='found')errors.push(id+': published AI-origin declaration found in hash-matched recorded original')
+    if(!approvedAiIllustrationSlots.has(id)&&(item.kind==='ai-generated'||row?.kind==='ai-generated'))errors.push(id+': published declared kind ai-generated is forbidden pending UI integration')
+    if(!approvedAiIllustrationSlots.has(id)&&p?.aiOriginDeclaration==='found')errors.push(id+': published AI-origin declaration found')
+    else if(!approvedAiIllustrationSlots.has(id)&&bound.candidate[id]?.provenance?.aiOriginDeclaration==='found')errors.push(id+': published AI-origin declaration found in hash-matched recorded original')
     if(item.intakeVersion===2&&!completeProvenance(p))errors.push(id+': media:sync version2 publication lacks complete provenance fields')
     if(item.intakeVersion===2&&item.sourceSha256!==p?.sourceSha256)errors.push(id+': recorded original source hash fields disagree')
     if(p?.signatureValidation&&p.signatureValidation!=='not-performed')errors.push(id+': signatureValidation must be not-performed')

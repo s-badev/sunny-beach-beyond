@@ -124,15 +124,31 @@ export function PlanPage() {
     }
   }, [])
 
+  const planHero = areaMedia['sveti-vlas']
+
   return (
     <div ref={rootRef} className="guide-page guide-page--plan" data-page-path="/plan" data-no-translate>
-      <BackLink />
-      <header className="guide-page__intro">
-        <div className="coast-container guide-page__intro-layout">
-          <div>
-            <p className="guide-page__eyebrow">{text('plan.eyebrow')}</p>
-            <h1 key={text('plan.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('plan.title')} word={text('plan.accentWord')} /></h1>
-            <p>{text('plan.intro')}</p>
+      <header className="page-hero page-hero--plan">
+        <div className="page-hero__media">
+          <img
+            src={planHero.small}
+            srcSet={`${planHero.small} ${planHero.smallWidth}w, ${planHero.large} ${planHero.width}w`}
+            sizes="(max-width: 767px) 150vw, 100vw"
+            width={planHero.width}
+            height={planHero.height}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            fetchPriority="high"
+          />
+        </div>
+        <div className="page-hero__shade" aria-hidden="true" />
+        <div className="coast-container page-hero__grid">
+          <BackLink variant="hero" />
+          <div className="page-hero__text">
+            <p className="page-hero__eyebrow">{text('plan.eyebrow')}</p>
+            <h1 key={text('plan.title')} className="motion-rise" style={{ animationDelay: '70ms' }}><AccentText value={text('plan.title')} word={text('plan.accentWord')} tone="dark" /></h1>
+            <p className="page-hero__lead">{text('plan.intro')}</p>
           </div>
         </div>
       </header>
@@ -167,7 +183,7 @@ export function PlanPage() {
             <nav id="rhythm" tabIndex={-1} role="tablist" className="guide-page__tabs guide-page__tabs--rhythm" aria-label={text('plan.rhythmLabel')}>
               {planRhythms.map((choice, index) => (
                 <Link key={choice} id={`plan-rhythm-${choice}`} role="tab" aria-selected={choice === rhythm} aria-controls="routes"
-                  tabIndex={choice === rhythm ? 0 : -1} className="guide-page__tab" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}
+                  tabIndex={choice === rhythm ? 0 : -1} className="choice-chip choice-chip--dark" to={`/plan?rhythm=${choice}`} replace state={location.state} aria-current={choice === rhythm ? 'page' : undefined}
                   onKeyDown={event => {
                     const step = event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0
                     const next = event.key === 'Home' ? 0 : event.key === 'End' ? planRhythms.length - 1 : step ? (index + step + planRhythms.length) % planRhythms.length : null

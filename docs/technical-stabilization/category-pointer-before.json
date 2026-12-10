@@ -1,0 +1,5726 @@
+{
+  "phase": "before",
+  "date": "2026-10-07T15:09:10.550Z",
+  "cases": [
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 103.3,
+        "y": 703,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2076.640625,
+            "width": 171.296875,
+            "height": 47.515625,
+            "top": 2076.640625,
+            "right": 867.796875,
+            "bottom": 2124.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1975.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1975.359375,
+            "right": 1352.5,
+            "bottom": 2338.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 226.5,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 349.7,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 427.3,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 550.5,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 673.7,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 751.3,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 874.5,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 997.7,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 1075.3,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 1198.5,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 1321.7,
+        "y": 700,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2073.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 2073.640625,
+            "right": 853.703125,
+            "bottom": 2121.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1972.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1972.359375,
+            "right": 1352.5,
+            "bottom": 2335.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 550.5,
+        "y": 565,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1938.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 1938.640625,
+            "right": 853.703125,
+            "bottom": 1986.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1837.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1837.359375,
+            "right": 1352.5,
+            "bottom": 2200.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 197.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1768.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1768.921875,
+            "right": 140.015625,
+            "bottom": 1805.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1549.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1549.890625,
+            "right": 370,
+            "bottom": 1946.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 200.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SMALL",
+            "id": "",
+            "classes": "",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 200.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 200.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 200.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 200.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 251.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 251.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SMALL",
+            "id": "",
+            "classes": "",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 251.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 251.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 251.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 251.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1771.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1771.921875,
+            "right": 140.015625,
+            "bottom": 1808.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1552.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1552.890625,
+            "right": 370,
+            "bottom": 1949.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 287.5,
+        "y": 50.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "",
+          "classes": "",
+          "parent": "coast-nav__languages"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "",
+            "classes": "",
+            "parent": "coast-nav__languages"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-nav__languages",
+            "parent": "coast-container coast-nav__bar"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container coast-nav__bar",
+            "parent": "coast-nav"
+          },
+          {
+            "tag": "HEADER",
+            "id": "",
+            "classes": "coast-nav",
+            "parent": ""
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1621.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1621.921875,
+            "right": 140.015625,
+            "bottom": 1658.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1402.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1402.890625,
+            "right": 370,
+            "bottom": 1799.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 103.3,
+        "y": 691,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2064.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2064.640625,
+            "right": 817.640625,
+            "bottom": 2112.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1963.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1963.359375,
+            "right": 1352.5,
+            "bottom": 2326.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 226.5,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 349.7,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 427.3,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 550.5,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 673.7,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 751.3,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 874.5,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 997.7,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 1075.3,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 1198.5,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 1321.7,
+        "y": 688,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 2061.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 2061.640625,
+            "right": 817.640625,
+            "bottom": 2109.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1960.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1960.359375,
+            "right": 1352.5,
+            "bottom": 2323.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 550.5,
+        "y": 552,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1925.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1925.640625,
+            "right": 817.640625,
+            "bottom": 1973.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1824.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1824.359375,
+            "right": 1352.5,
+            "bottom": 2187.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 187.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1784.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1784.515625,
+            "right": 112.484375,
+            "bottom": 1820.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1565.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1565.484375,
+            "right": 370,
+            "bottom": 1961.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 190.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 190.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 190.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 190.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 190.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 241.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 241.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 241.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 241.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 241.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 241.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1787.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1787.515625,
+            "right": 112.484375,
+            "bottom": 1823.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1568.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1568.484375,
+            "right": 370,
+            "bottom": 1964.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 287.5,
+        "y": 102.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "BUTTON",
+          "id": "guide-trigger-area-elenite",
+          "classes": "discover-result__trigger",
+          "parent": "discover-result__title"
+        },
+        "stack": [
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-elenite",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sveti-vlas",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-nessebar",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "BUTTON",
+            "id": "guide-trigger-area-sunny-beach",
+            "classes": "discover-result__trigger",
+            "parent": "discover-result__title"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1699.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 1699.515625,
+            "right": 112.484375,
+            "bottom": 1735.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1480.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1480.484375,
+            "right": 370,
+            "bottom": 1876.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": false
+    }
+  ]
+}

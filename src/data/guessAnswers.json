@@ -1,0 +1,2548 @@
+{
+  "characters": [
+    {
+      "id": "dancho",
+      "sort_order": 1
+    },
+    {
+      "id": "ruska",
+      "sort_order": 2
+    },
+    {
+      "id": "mitko",
+      "sort_order": 3
+    },
+    {
+      "id": "krasi",
+      "sort_order": 4
+    },
+    {
+      "id": "zhoro",
+      "sort_order": 5
+    },
+    {
+      "id": "kolyo",
+      "sort_order": 6
+    },
+    {
+      "id": "iveta",
+      "sort_order": 7
+    },
+    {
+      "id": "vladi",
+      "sort_order": 8
+    },
+    {
+      "id": "stoyan",
+      "sort_order": 9
+    },
+    {
+      "id": "mariana",
+      "sort_order": 10
+    },
+    {
+      "id": "sashko",
+      "sort_order": 11
+    },
+    {
+      "id": "neli",
+      "sort_order": 12
+    },
+    {
+      "id": "pepi",
+      "sort_order": 13
+    },
+    {
+      "id": "borko",
+      "sort_order": 14
+    },
+    {
+      "id": "petko",
+      "sort_order": 15
+    },
+    {
+      "id": "valya",
+      "sort_order": 16
+    },
+    {
+      "id": "diana",
+      "sort_order": 17
+    },
+    {
+      "id": "yavor",
+      "sort_order": 18
+    },
+    {
+      "id": "niki",
+      "sort_order": 19
+    },
+    {
+      "id": "david",
+      "sort_order": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": "borko-1",
+      "kind": "character",
+      "character_id": "borko",
+      "sort_order": 1,
+      "bg": "Колко струва джет или банан?",
+      "en": "How much is a jet ski or a banana boat?"
+    },
+    {
+      "id": "borko-2",
+      "kind": "character",
+      "character_id": "borko",
+      "sort_order": 2,
+      "bg": "Какъв депозит се иска?",
+      "en": "What deposit is asked?"
+    },
+    {
+      "id": "borko-3",
+      "kind": "character",
+      "character_id": "borko",
+      "sort_order": 3,
+      "bg": "Нужен ли е документ?",
+      "en": "Do I need an ID?"
+    },
+    {
+      "id": "borko-4",
+      "kind": "character",
+      "character_id": "borko",
+      "sort_order": 4,
+      "bg": "Какво да проверя, преди да подпиша?",
+      "en": "What should I check before signing?"
+    },
+    {
+      "id": "borko-5",
+      "kind": "character",
+      "character_id": "borko",
+      "sort_order": 5,
+      "bg": "Какво трябва, за да карам?",
+      "en": "What do I need to ride?"
+    },
+    {
+      "id": "borko-6",
+      "kind": "character",
+      "character_id": "borko",
+      "sort_order": 6,
+      "bg": "Кога е най-безопасно?",
+      "en": "When is it safest?"
+    },
+    {
+      "id": "dancho-1",
+      "kind": "character",
+      "character_id": "dancho",
+      "sort_order": 1,
+      "bg": "Какво значат флаговете?",
+      "en": "What do the flags mean?"
+    },
+    {
+      "id": "dancho-2",
+      "kind": "character",
+      "character_id": "dancho",
+      "sort_order": 2,
+      "bg": "Къде е най-безопасно за плуване?",
+      "en": "Where is it safest to swim?"
+    },
+    {
+      "id": "dancho-3",
+      "kind": "character",
+      "character_id": "dancho",
+      "sort_order": 3,
+      "bg": "Кога е най-натоварено на плажа?",
+      "en": "When is the beach busiest?"
+    },
+    {
+      "id": "dancho-4",
+      "kind": "character",
+      "character_id": "dancho",
+      "sort_order": 4,
+      "bg": "Как да наглеждам деца във водата?",
+      "en": "How do I keep an eye on kids in the water?"
+    },
+    {
+      "id": "dancho-5",
+      "kind": "character",
+      "character_id": "dancho",
+      "sort_order": 5,
+      "bg": "Какво да направя, ако някой е в беда във водата?",
+      "en": "What do I do if someone is in trouble in the water?"
+    },
+    {
+      "id": "dancho-6",
+      "kind": "character",
+      "character_id": "dancho",
+      "sort_order": 6,
+      "bg": "Кога е най-хубаво за плуване?",
+      "en": "When is the best time for a swim?"
+    },
+    {
+      "id": "david-1",
+      "kind": "character",
+      "character_id": "david",
+      "sort_order": 1,
+      "bg": "Как изглежда курортът през май?",
+      "en": "What is the resort like in May?"
+    },
+    {
+      "id": "david-2",
+      "kind": "character",
+      "character_id": "david",
+      "sort_order": 2,
+      "bg": "А през октомври?",
+      "en": "And in October?"
+    },
+    {
+      "id": "david-3",
+      "kind": "character",
+      "character_id": "david",
+      "sort_order": 3,
+      "bg": "Какво работи извън сезона?",
+      "en": "What is open off-season?"
+    },
+    {
+      "id": "david-4",
+      "kind": "character",
+      "character_id": "david",
+      "sort_order": 4,
+      "bg": "Защо остана тук?",
+      "en": "Why did you stay here?"
+    },
+    {
+      "id": "david-5",
+      "kind": "character",
+      "character_id": "david",
+      "sort_order": 5,
+      "bg": "Къде се пие кафе през зимата?",
+      "en": "Where do I get coffee in winter?"
+    },
+    {
+      "id": "david-6",
+      "kind": "character",
+      "character_id": "david",
+      "sort_order": 6,
+      "bg": "Кой е най-добрият месец?",
+      "en": "What is the best month?"
+    },
+    {
+      "id": "diana-1",
+      "kind": "character",
+      "character_id": "diana",
+      "sort_order": 1,
+      "bg": "Какво да нося срещу слънце?",
+      "en": "What should I carry against the sun?"
+    },
+    {
+      "id": "diana-2",
+      "kind": "character",
+      "character_id": "diana",
+      "sort_order": 2,
+      "bg": "Какво при стомашни неразположения?",
+      "en": "What for stomach upsets?"
+    },
+    {
+      "id": "diana-3",
+      "kind": "character",
+      "character_id": "diana",
+      "sort_order": 3,
+      "bg": "Къде има помощ нощем?",
+      "en": "Where can I get help at night?"
+    },
+    {
+      "id": "diana-4",
+      "kind": "character",
+      "character_id": "diana",
+      "sort_order": 4,
+      "bg": "Кога се звъни на 112?",
+      "en": "When do I call 112?"
+    },
+    {
+      "id": "diana-5",
+      "kind": "character",
+      "character_id": "diana",
+      "sort_order": 5,
+      "bg": "Какво да сложа в плажната чанта?",
+      "en": "What goes in a beach bag?"
+    },
+    {
+      "id": "diana-6",
+      "kind": "character",
+      "character_id": "diana",
+      "sort_order": 6,
+      "bg": "Как да се пазя от комари и ухапвания?",
+      "en": "How do I avoid mosquitoes and bites?"
+    },
+    {
+      "id": "iveta-1",
+      "kind": "character",
+      "character_id": "iveta",
+      "sort_order": 1,
+      "bg": "Кога почва вечерта на плажа?",
+      "en": "When does the evening start on the beach?"
+    },
+    {
+      "id": "iveta-2",
+      "kind": "character",
+      "character_id": "iveta",
+      "sort_order": 2,
+      "bg": "Какво да облека?",
+      "en": "What should I wear?"
+    },
+    {
+      "id": "iveta-3",
+      "kind": "character",
+      "character_id": "iveta",
+      "sort_order": 3,
+      "bg": "Безопасно ли е на плажа късно?",
+      "en": "Is the beach safe late at night?"
+    },
+    {
+      "id": "iveta-4",
+      "kind": "character",
+      "character_id": "iveta",
+      "sort_order": 4,
+      "bg": "Как да се прибера след бара?",
+      "en": "How do I get home after the bar?"
+    },
+    {
+      "id": "iveta-5",
+      "kind": "character",
+      "character_id": "iveta",
+      "sort_order": 5,
+      "bg": "Колко трае вечерта?",
+      "en": "How long does the evening last?"
+    },
+    {
+      "id": "iveta-6",
+      "kind": "character",
+      "character_id": "iveta",
+      "sort_order": 6,
+      "bg": "Как да избера бар на плажа?",
+      "en": "How do I pick a beach bar?"
+    },
+    {
+      "id": "kolyo-1",
+      "kind": "character",
+      "character_id": "kolyo",
+      "sort_order": 1,
+      "bg": "Какво значи „влез при нас“?",
+      "en": "What does “come in” really mean?"
+    },
+    {
+      "id": "kolyo-2",
+      "kind": "character",
+      "character_id": "kolyo",
+      "sort_order": 2,
+      "bg": "Как да не се хвана на менюто със снимки?",
+      "en": "How do I avoid the photo-menu trap?"
+    },
+    {
+      "id": "kolyo-3",
+      "kind": "character",
+      "character_id": "kolyo",
+      "sort_order": 3,
+      "bg": "Как да откажа учтиво?",
+      "en": "How do I say no politely?"
+    },
+    {
+      "id": "kolyo-4",
+      "kind": "character",
+      "character_id": "kolyo",
+      "sort_order": 4,
+      "bg": "Кога се вика най-много?",
+      "en": "When is the shouting loudest?"
+    },
+    {
+      "id": "kolyo-5",
+      "kind": "character",
+      "character_id": "kolyo",
+      "sort_order": 5,
+      "bg": "Как да избера заведение?",
+      "en": "How do I pick a place?"
+    },
+    {
+      "id": "kolyo-6",
+      "kind": "character",
+      "character_id": "kolyo",
+      "sort_order": 6,
+      "bg": "Какво да питам за цената, преди да седна?",
+      "en": "What do I ask about prices before sitting?"
+    },
+    {
+      "id": "krasi-1",
+      "kind": "character",
+      "character_id": "krasi",
+      "sort_order": 1,
+      "bg": "Докъде стига влакчето?",
+      "en": "How far does the train go?"
+    },
+    {
+      "id": "krasi-2",
+      "kind": "character",
+      "character_id": "krasi",
+      "sort_order": 2,
+      "bg": "Колко струва и как се плаща?",
+      "en": "How much is it and how do I pay?"
+    },
+    {
+      "id": "krasi-3",
+      "kind": "character",
+      "character_id": "krasi",
+      "sort_order": 3,
+      "bg": "Удобно ли е с малки деца?",
+      "en": "Is it good with small kids?"
+    },
+    {
+      "id": "krasi-4",
+      "kind": "character",
+      "character_id": "krasi",
+      "sort_order": 4,
+      "bg": "Кога е най-малко чакане?",
+      "en": "When is there the least waiting?"
+    },
+    {
+      "id": "krasi-5",
+      "kind": "character",
+      "character_id": "krasi",
+      "sort_order": 5,
+      "bg": "Къде се качвам и къде слизам?",
+      "en": "Where do I get on and off?"
+    },
+    {
+      "id": "krasi-6",
+      "kind": "character",
+      "character_id": "krasi",
+      "sort_order": 6,
+      "bg": "Какво се вижда по пътя?",
+      "en": "What can I see on the way?"
+    },
+    {
+      "id": "mariana-1",
+      "kind": "character",
+      "character_id": "mariana",
+      "sort_order": 1,
+      "bg": "Колко време ми трябва за Стария Несебър?",
+      "en": "How much time do I need for Old Nessebar?"
+    },
+    {
+      "id": "mariana-2",
+      "kind": "character",
+      "character_id": "mariana",
+      "sort_order": 2,
+      "bg": "Кое си струва най-много?",
+      "en": "What is worth seeing the most?"
+    },
+    {
+      "id": "mariana-3",
+      "kind": "character",
+      "character_id": "mariana",
+      "sort_order": 3,
+      "bg": "Кога няма тълпа?",
+      "en": "When is it not crowded?"
+    },
+    {
+      "id": "mariana-4",
+      "kind": "character",
+      "character_id": "mariana",
+      "sort_order": 4,
+      "bg": "Какво да облека за разходка?",
+      "en": "What should I wear for the walk?"
+    },
+    {
+      "id": "mariana-5",
+      "kind": "character",
+      "character_id": "mariana",
+      "sort_order": 5,
+      "bg": "Къде да паркирам?",
+      "en": "Where do I park?"
+    },
+    {
+      "id": "mariana-6",
+      "kind": "character",
+      "character_id": "mariana",
+      "sort_order": 6,
+      "bg": "Има ли нещо за деца?",
+      "en": "Is there anything for kids?"
+    },
+    {
+      "id": "mitko-1",
+      "kind": "character",
+      "character_id": "mitko",
+      "sort_order": 1,
+      "bg": "Колко струва такси до Несебър?",
+      "en": "How much is a taxi to Nessebar?"
+    },
+    {
+      "id": "mitko-2",
+      "kind": "character",
+      "character_id": "mitko",
+      "sort_order": 2,
+      "bg": "На какво да внимавам в таксито?",
+      "en": "What should I watch for in a taxi?"
+    },
+    {
+      "id": "mitko-3",
+      "kind": "character",
+      "character_id": "mitko",
+      "sort_order": 3,
+      "bg": "Как да се прибера нощем?",
+      "en": "How do I get home at night?"
+    },
+    {
+      "id": "mitko-4",
+      "kind": "character",
+      "character_id": "mitko",
+      "sort_order": 4,
+      "bg": "Кога е трудно да хванеш такси?",
+      "en": "When is a taxi hard to get?"
+    },
+    {
+      "id": "mitko-5",
+      "kind": "character",
+      "character_id": "mitko",
+      "sort_order": 5,
+      "bg": "По-добре такси или влакче?",
+      "en": "Taxi or tourist train?"
+    },
+    {
+      "id": "mitko-6",
+      "kind": "character",
+      "character_id": "mitko",
+      "sort_order": 6,
+      "bg": "По таксиметър или с пазарене?",
+      "en": "By meter or by haggling?"
+    },
+    {
+      "id": "neli-1",
+      "kind": "character",
+      "character_id": "neli",
+      "sort_order": 1,
+      "bg": "Къде се храни персоналът?",
+      "en": "Where does the staff eat?"
+    },
+    {
+      "id": "neli-2",
+      "kind": "character",
+      "character_id": "neli",
+      "sort_order": 2,
+      "bg": "Как да позная истинско място?",
+      "en": "How do I spot a genuine place?"
+    },
+    {
+      "id": "neli-3",
+      "kind": "character",
+      "character_id": "neli",
+      "sort_order": 3,
+      "bg": "Колко бакшиш да оставя?",
+      "en": "How much should I tip?"
+    },
+    {
+      "id": "neli-4",
+      "kind": "character",
+      "character_id": "neli",
+      "sort_order": 4,
+      "bg": "В кой час е най-спокойно?",
+      "en": "At what time is it calmest?"
+    },
+    {
+      "id": "neli-5",
+      "kind": "character",
+      "character_id": "neli",
+      "sort_order": 5,
+      "bg": "Как да не чакам дълго за храна?",
+      "en": "How do I avoid long waits for food?"
+    },
+    {
+      "id": "neli-6",
+      "kind": "character",
+      "character_id": "neli",
+      "sort_order": 6,
+      "bg": "Как е да работиш тук през лятото?",
+      "en": "What is it like to work here in summer?"
+    },
+    {
+      "id": "niki-1",
+      "kind": "character",
+      "character_id": "niki",
+      "sort_order": 1,
+      "bg": "Може ли да си направя татуировка в средата на ваканцията?",
+      "en": "Can I get a tattoo in the middle of my holiday?"
+    },
+    {
+      "id": "niki-2",
+      "kind": "character",
+      "character_id": "niki",
+      "sort_order": 2,
+      "bg": "Как да избера студио, на което да се доверя?",
+      "en": "How do I choose a studio I can trust?"
+    },
+    {
+      "id": "niki-3",
+      "kind": "character",
+      "character_id": "niki",
+      "sort_order": 3,
+      "bg": "Колко боли и колко струва?",
+      "en": "How much does it hurt and cost?"
+    },
+    {
+      "id": "niki-4",
+      "kind": "character",
+      "character_id": "niki",
+      "sort_order": 4,
+      "bg": "Какво да правя със слънцето и морето след татуировка?",
+      "en": "What do I do about sun and sea after a tattoo?"
+    },
+    {
+      "id": "niki-5",
+      "kind": "character",
+      "character_id": "niki",
+      "sort_order": 5,
+      "bg": "Има ли смисъл от временна татуировка или къна на плажа?",
+      "en": "Is a temporary tattoo or henna on the beach worth it?"
+    },
+    {
+      "id": "niki-6",
+      "kind": "character",
+      "character_id": "niki",
+      "sort_order": 6,
+      "bg": "Коя е най-странната татуировка, която си правил?",
+      "en": "What is the strangest tattoo you've done?"
+    },
+    {
+      "id": "pepi-1",
+      "kind": "character",
+      "character_id": "pepi",
+      "sort_order": 1,
+      "bg": "Как работи „снимка с папагал“?",
+      "en": "How does “a photo with a parrot” work?"
+    },
+    {
+      "id": "pepi-2",
+      "kind": "character",
+      "character_id": "pepi",
+      "sort_order": 2,
+      "bg": "Колко струва и кога се казва цената?",
+      "en": "How much is it and when is the price said?"
+    },
+    {
+      "id": "pepi-3",
+      "kind": "character",
+      "character_id": "pepi",
+      "sort_order": 3,
+      "bg": "Как да откажа учтиво?",
+      "en": "How do I decline politely?"
+    },
+    {
+      "id": "pepi-4",
+      "kind": "character",
+      "character_id": "pepi",
+      "sort_order": 4,
+      "bg": "Добре ли е за птицата?",
+      "en": "Is it good for the bird?"
+    },
+    {
+      "id": "pepi-5",
+      "kind": "character",
+      "character_id": "pepi",
+      "sort_order": 5,
+      "bg": "Къде се снимам най-хубаво?",
+      "en": "Where is the best photo spot?"
+    },
+    {
+      "id": "pepi-6",
+      "kind": "character",
+      "character_id": "pepi",
+      "sort_order": 6,
+      "bg": "Мога ли да снимам със собствения си телефон?",
+      "en": "Can I use my own phone?"
+    },
+    {
+      "id": "petko-1",
+      "kind": "character",
+      "character_id": "petko",
+      "sort_order": 1,
+      "bg": "Какво включва закуската?",
+      "en": "What does breakfast include?"
+    },
+    {
+      "id": "petko-2",
+      "kind": "character",
+      "character_id": "petko",
+      "sort_order": 2,
+      "bg": "Как да резервирам директно?",
+      "en": "How do I book directly?"
+    },
+    {
+      "id": "petko-3",
+      "kind": "character",
+      "character_id": "petko",
+      "sort_order": 3,
+      "bg": "Има ли паркинг?",
+      "en": "Is there parking?"
+    },
+    {
+      "id": "petko-4",
+      "kind": "character",
+      "character_id": "petko",
+      "sort_order": 4,
+      "bg": "Колко е тихо вечер?",
+      "en": "How quiet is it at night?"
+    },
+    {
+      "id": "petko-5",
+      "kind": "character",
+      "character_id": "petko",
+      "sort_order": 5,
+      "bg": "Какво да питам, преди да резервирам?",
+      "en": "What should I ask before booking?"
+    },
+    {
+      "id": "petko-6",
+      "kind": "character",
+      "character_id": "petko",
+      "sort_order": 6,
+      "bg": "Мога ли да се настаня късно?",
+      "en": "Can I check in late?"
+    },
+    {
+      "id": "ruska-1",
+      "kind": "character",
+      "character_id": "ruska",
+      "sort_order": 1,
+      "bg": "Как да избера частна стая?",
+      "en": "How do I choose a private room?"
+    },
+    {
+      "id": "ruska-2",
+      "kind": "character",
+      "character_id": "ruska",
+      "sort_order": 2,
+      "bg": "Какво да питам, преди да платя?",
+      "en": "What should I ask before paying?"
+    },
+    {
+      "id": "ruska-3",
+      "kind": "character",
+      "character_id": "ruska",
+      "sort_order": 3,
+      "bg": "Колко е нормална предплатата?",
+      "en": "How much deposit is normal?"
+    },
+    {
+      "id": "ruska-4",
+      "kind": "character",
+      "character_id": "ruska",
+      "sort_order": 4,
+      "bg": "Как да разбера дали стаята е свястна?",
+      "en": "How can I tell the room is decent?"
+    },
+    {
+      "id": "ruska-5",
+      "kind": "character",
+      "character_id": "ruska",
+      "sort_order": 5,
+      "bg": "Какво е било тук преди?",
+      "en": "What was this place like before?"
+    },
+    {
+      "id": "ruska-6",
+      "kind": "character",
+      "character_id": "ruska",
+      "sort_order": 6,
+      "bg": "Къде е тихо за спане?",
+      "en": "Where is it quiet to sleep?"
+    },
+    {
+      "id": "sashko-1",
+      "kind": "character",
+      "character_id": "sashko",
+      "sort_order": 1,
+      "bg": "Колко струват чадър и шезлонг?",
+      "en": "How much do an umbrella and a sunbed cost?"
+    },
+    {
+      "id": "sashko-2",
+      "kind": "character",
+      "character_id": "sashko",
+      "sort_order": 2,
+      "bg": "Къде е зоната без наем?",
+      "en": "Where is the zone with no rental?"
+    },
+    {
+      "id": "sashko-3",
+      "kind": "character",
+      "character_id": "sashko",
+      "sort_order": 3,
+      "bg": "Кога се освобождават места?",
+      "en": "When do spots free up?"
+    },
+    {
+      "id": "sashko-4",
+      "kind": "character",
+      "character_id": "sashko",
+      "sort_order": 4,
+      "bg": "Какво да взема от вкъщи?",
+      "en": "What should I bring from home?"
+    },
+    {
+      "id": "sashko-5",
+      "kind": "character",
+      "character_id": "sashko",
+      "sort_order": 5,
+      "bg": "Как да не ме хванат на цената?",
+      "en": "How do I avoid being overcharged?"
+    },
+    {
+      "id": "sashko-6",
+      "kind": "character",
+      "character_id": "sashko",
+      "sort_order": 6,
+      "bg": "Къде има най-много сянка?",
+      "en": "Where is there the most shade?"
+    },
+    {
+      "id": "stoyan-1",
+      "kind": "character",
+      "character_id": "stoyan",
+      "sort_order": 1,
+      "bg": "Колко трае пътуването до Несебър?",
+      "en": "How long is the trip to Nessebar?"
+    },
+    {
+      "id": "stoyan-2",
+      "kind": "character",
+      "character_id": "stoyan",
+      "sort_order": 2,
+      "bg": "Какво става, ако духа вятър?",
+      "en": "What happens when it is windy?"
+    },
+    {
+      "id": "stoyan-3",
+      "kind": "character",
+      "character_id": "stoyan",
+      "sort_order": 3,
+      "bg": "Как да се върна?",
+      "en": "How do I get back?"
+    },
+    {
+      "id": "stoyan-4",
+      "kind": "character",
+      "character_id": "stoyan",
+      "sort_order": 4,
+      "bg": "Кога е най-красиво?",
+      "en": "When is it most beautiful?"
+    },
+    {
+      "id": "stoyan-5",
+      "kind": "character",
+      "character_id": "stoyan",
+      "sort_order": 5,
+      "bg": "Безопасно ли е с деца?",
+      "en": "Is it safe with children?"
+    },
+    {
+      "id": "stoyan-6",
+      "kind": "character",
+      "character_id": "stoyan",
+      "sort_order": 6,
+      "bg": "Къде се взема билет?",
+      "en": "Where do I get a ticket?"
+    },
+    {
+      "id": "valya-1",
+      "kind": "character",
+      "character_id": "valya",
+      "sort_order": 1,
+      "bg": "Колко е различно Елените от Слънчев бряг?",
+      "en": "How is Elenite different from Sunny Beach?"
+    },
+    {
+      "id": "valya-2",
+      "kind": "character",
+      "character_id": "valya",
+      "sort_order": 2,
+      "bg": "Как се стига до Елените?",
+      "en": "How do I get to Elenite?"
+    },
+    {
+      "id": "valya-3",
+      "kind": "character",
+      "character_id": "valya",
+      "sort_order": 3,
+      "bg": "Какво има за правене?",
+      "en": "What is there to do?"
+    },
+    {
+      "id": "valya-4",
+      "kind": "character",
+      "character_id": "valya",
+      "sort_order": 4,
+      "bg": "За кого е подходящо?",
+      "en": "Who is it for?"
+    },
+    {
+      "id": "valya-5",
+      "kind": "character",
+      "character_id": "valya",
+      "sort_order": 5,
+      "bg": "Къде да ям?",
+      "en": "Where do I eat?"
+    },
+    {
+      "id": "valya-6",
+      "kind": "character",
+      "character_id": "valya",
+      "sort_order": 6,
+      "bg": "Колко е тихо?",
+      "en": "How quiet is it?"
+    },
+    {
+      "id": "vladi-1",
+      "kind": "character",
+      "character_id": "vladi",
+      "sort_order": 1,
+      "bg": "Как да избера бар?",
+      "en": "How do I pick a bar?"
+    },
+    {
+      "id": "vladi-2",
+      "kind": "character",
+      "character_id": "vladi",
+      "sort_order": 2,
+      "bg": "Къде е по-тихо?",
+      "en": "Where is it quieter?"
+    },
+    {
+      "id": "vladi-3",
+      "kind": "character",
+      "character_id": "vladi",
+      "sort_order": 3,
+      "bg": "Какво да поръчам, ако не пия много?",
+      "en": "What do I order if I do not drink much?"
+    },
+    {
+      "id": "vladi-4",
+      "kind": "character",
+      "character_id": "vladi",
+      "sort_order": 4,
+      "bg": "Как се чете менюто с цени?",
+      "en": "How do I read a drinks menu and prices?"
+    },
+    {
+      "id": "vladi-5",
+      "kind": "character",
+      "character_id": "vladi",
+      "sort_order": 5,
+      "bg": "Кога е най-добре да дойда?",
+      "en": "When is the best time to come?"
+    },
+    {
+      "id": "vladi-6",
+      "kind": "character",
+      "character_id": "vladi",
+      "sort_order": 6,
+      "bg": "Как да се наслаждавам и да се прибера нормално?",
+      "en": "How do I enjoy the night and get home fine?"
+    },
+    {
+      "id": "yavor-1",
+      "kind": "character",
+      "character_id": "yavor",
+      "sort_order": 1,
+      "bg": "Колко трае рисунката?",
+      "en": "How long does a drawing take?"
+    },
+    {
+      "id": "yavor-2",
+      "kind": "character",
+      "character_id": "yavor",
+      "sort_order": 2,
+      "bg": "Колко струва?",
+      "en": "How much does it cost?"
+    },
+    {
+      "id": "yavor-3",
+      "kind": "character",
+      "character_id": "yavor",
+      "sort_order": 3,
+      "bg": "Кога е най-малко чакане?",
+      "en": "When is the queue shortest?"
+    },
+    {
+      "id": "yavor-4",
+      "kind": "character",
+      "character_id": "yavor",
+      "sort_order": 4,
+      "bg": "Може ли за двама?",
+      "en": "Can you draw two people?"
+    },
+    {
+      "id": "yavor-5",
+      "kind": "character",
+      "character_id": "yavor",
+      "sort_order": 5,
+      "bg": "Какво прави една карикатура добра?",
+      "en": "What makes a caricature good?"
+    },
+    {
+      "id": "yavor-6",
+      "kind": "character",
+      "character_id": "yavor",
+      "sort_order": 6,
+      "bg": "Как да занеса рисунката вкъщи?",
+      "en": "How do I carry the drawing home?"
+    },
+    {
+      "id": "zhoro-1",
+      "kind": "character",
+      "character_id": "zhoro",
+      "sort_order": 1,
+      "bg": "Какво е отворено нощем?",
+      "en": "What is open at night?"
+    },
+    {
+      "id": "zhoro-2",
+      "kind": "character",
+      "character_id": "zhoro",
+      "sort_order": 2,
+      "bg": "Как да позная свеж дюнер?",
+      "en": "How can I tell a fresh döner?"
+    },
+    {
+      "id": "zhoro-3",
+      "kind": "character",
+      "character_id": "zhoro",
+      "sort_order": 3,
+      "bg": "Колко да очаквам да платя?",
+      "en": "What should I expect to pay?"
+    },
+    {
+      "id": "zhoro-4",
+      "kind": "character",
+      "character_id": "zhoro",
+      "sort_order": 4,
+      "bg": "Какво да хапна след купон?",
+      "en": "What should I eat after a night out?"
+    },
+    {
+      "id": "zhoro-5",
+      "kind": "character",
+      "character_id": "zhoro",
+      "sort_order": 5,
+      "bg": "Има ли нещо за вегетарианци?",
+      "en": "Is there anything for vegetarians?"
+    },
+    {
+      "id": "zhoro-6",
+      "kind": "character",
+      "character_id": "zhoro",
+      "sort_order": 6,
+      "bg": "Кога е най-голямата опашка?",
+      "en": "When is the longest queue?"
+    },
+    {
+      "id": "g1",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 1,
+      "bg": "Къде да вечерям?",
+      "en": "Where should I have dinner?"
+    },
+    {
+      "id": "g2",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 2,
+      "bg": "Как да се прибера нощем?",
+      "en": "How do I get home at night?"
+    },
+    {
+      "id": "g3",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 3,
+      "bg": "Колко пари да заделя за ден?",
+      "en": "How much should I budget per day?"
+    },
+    {
+      "id": "g4",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 4,
+      "bg": "Кога е най-тихо?",
+      "en": "When is it quietest?"
+    },
+    {
+      "id": "g5",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 5,
+      "bg": "Плаж или Несебър?",
+      "en": "Beach or Nessebar?"
+    },
+    {
+      "id": "g6",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 6,
+      "bg": "Как да не ме излъжат?",
+      "en": "How do I avoid being ripped off?"
+    },
+    {
+      "id": "g7",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 7,
+      "bg": "Какво да правя с деца?",
+      "en": "What do I do with kids?"
+    },
+    {
+      "id": "g8",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 8,
+      "bg": "Къде да нощувам?",
+      "en": "Where should I stay?"
+    },
+    {
+      "id": "g9",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 9,
+      "bg": "Какво да правя, ако вали?",
+      "en": "What if it rains?"
+    },
+    {
+      "id": "g10",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 10,
+      "bg": "Къде е най-красивият залез?",
+      "en": "Where is the best sunset?"
+    },
+    {
+      "id": "g11",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 11,
+      "bg": "Какво да нося на плажа?",
+      "en": "What should I bring to the beach?"
+    },
+    {
+      "id": "g12",
+      "kind": "general",
+      "character_id": null,
+      "sort_order": 12,
+      "bg": "Как се избира бар?",
+      "en": "How do I pick a bar?"
+    }
+  ],
+  "answers": [
+    {
+      "id": 79,
+      "question_id": "borko-1",
+      "character_id": "borko",
+      "bg": "Не казвам числа, защото се менят със сезона и времето. Питай за цената, колко минути включва и дали има допълнителни такси. Така после няма изненади, а моторът не обича изненади.",
+      "bg_tip": "Питай за цената, колко време включва и дали има такси.",
+      "en": "I don't quote numbers because they change with season and weather. Ask for the price, how many minutes it includes and whether there are extra fees. That way there are no surprises, and an engine doesn't like surprises.",
+      "en_tip": "Ask the price, how long it includes and whether there are extra fees."
+    },
+    {
+      "id": 80,
+      "question_id": "borko-2",
+      "character_id": "borko",
+      "bg": "Зависи от услугата и мястото. Важното е да знаеш какво оставяш, защо и кога го получаваш обратно. Поискай разписка. Сериозната работа е ясна работа.",
+      "bg_tip": "Питай какъв е депозитът, кога се връща и поискай разписка.",
+      "en": "It depends on the service and place. What matters is knowing what you leave, why and when you get it back. Ask for a receipt. Serious work is clear work.",
+      "en_tip": "Ask what the deposit is, when it's returned and get a receipt."
+    },
+    {
+      "id": 81,
+      "question_id": "borko-3",
+      "character_id": "borko",
+      "bg": "Често да, и за самоличността, и за правилата. Носи документ или питай предварително какво се изисква. Така не губиш час, а аз не губя вятъра.",
+      "bg_tip": "Питай предварително какви документи се изискват.",
+      "en": "Often yes, both for identity and for the rules. Bring an ID or ask beforehand what's required. That way you don't lose an hour, and I don't lose the wind.",
+      "en_tip": "Ask in advance which documents are required."
+    },
+    {
+      "id": 82,
+      "question_id": "borko-4",
+      "character_id": "borko",
+      "bg": "Прочети какво подписваш: застраховка, отговорност при повреда, времето, зоната, и екипировката. Спасителна жилетка е задължителна. Ако нещо не ти е ясно, питай, не подписвай „на доверие“.",
+      "bg_tip": "Прочети условията, провери застраховката и отговорността при повреда и носи жилетка.",
+      "en": "Read what you sign: insurance, liability for damage, the time, the zone and the equipment. A life jacket is a must. If something is unclear, ask, don't sign \"on trust\".",
+      "en_tip": "Read the terms, check insurance and liability for damage and wear a life jacket."
+    },
+    {
+      "id": 83,
+      "question_id": "borko-5",
+      "character_id": "borko",
+      "bg": "Жилетка, кратък инструктаж и желание да слушаш. Изискванията за възраст и документи се различават, затова питай на място. Не е надпревара, а удоволствие, и най-добре с глава на раменете.",
+      "bg_tip": "Жилетка, инструктаж и спазване на правилата. Питай за изискванията за възраст и документи.",
+      "en": "A life jacket, a short briefing and the will to listen. Age and document requirements differ, so ask on the spot. It isn't a race but a pleasure, best with a clear head.",
+      "en_tip": "Life jacket, briefing and following the rules. Ask about age and document requirements."
+    },
+    {
+      "id": 84,
+      "question_id": "borko-6",
+      "character_id": "borko",
+      "bg": "През деня, при спокойно море и зелен флаг. Когато вятърът се усили или се стъмва, оставям машините на сушата. Морето не се оплаква, просто не прощава.",
+      "bg_tip": "Карай през деня, при спокойно море и зелен флаг. При вятър или мрак не излизай.",
+      "en": "In daylight, calm sea and a green flag. When the wind picks up or it gets dark, I keep the machines on land. The sea doesn't complain, it just doesn't forgive.",
+      "en_tip": "Ride in daylight, calm sea and a green flag. Stay out in wind or dark."
+    },
+    {
+      "id": 1,
+      "question_id": "dancho-1",
+      "character_id": "dancho",
+      "bg": "Зеленият флаг е „плувай спокойно“. Жълтият е „внимавай, морето е в настроение“. Червеният е „морето е на смяна, ти си в почивка“. Не се пазаря с вълните, и ти не го прави.",
+      "bg_tip": "При червен флаг не се влиза във водата, колкото и хубаво да изглежда.",
+      "en": "Green means swim in peace. Yellow means careful, the sea is in a mood. Red means the sea is on shift and you are on holiday. I don't haggle with waves, and neither should you.",
+      "en_tip": "On a red flag, stay out of the water, however nice it looks."
+    },
+    {
+      "id": 2,
+      "question_id": "dancho-2",
+      "character_id": "dancho",
+      "bg": "Там, където ме виждаш. Близо до спасителната кула, между флаговете, където има други хора. Ако си сам на километър пясък, значи си намерил или рая, или проблем.",
+      "bg_tip": "Плувай в наглеждана зона, близо до кулата, и не се отдалечавай много от брега.",
+      "en": "Where you can see me. Near the lifeguard tower, between the flags, with other people around. If you are alone on a kilometre of sand, you have found either paradise or trouble.",
+      "en_tip": "Swim in a supervised zone near the tower and do not go far from shore."
+    },
+    {
+      "id": 3,
+      "question_id": "dancho-3",
+      "character_id": "dancho",
+      "bg": "Обед, в сезона, особено през уикенда. Тогава плажът прилича на паркинг с хавлии. Аз го виждам отгоре и ти казвам: сутринта е друг свят.",
+      "bg_tip": "Ако искаш място и спокойствие, ела сутрин или късно следобед.",
+      "en": "Midday in season, especially at weekends. The beach then looks like a car park with towels. From my tower I can tell you: morning is a different world.",
+      "en_tip": "For space and calm, come in the morning or late afternoon."
+    },
+    {
+      "id": 4,
+      "question_id": "dancho-4",
+      "character_id": "dancho",
+      "bg": "С очи, не със слухове. Детето във водата е на една ръка разстояние от теб, не „ей там, виждам го“. Шамандурите и надуваемите пояси са играчки, не спасители, и телефонът си остава в чантата.",
+      "bg_tip": "Постоянно наблюдение на една ръка разстояние. Надуваемите играчки не заместват възрастен.",
+      "en": "With your eyes, not with hope. A child in the water is an arm's length from you, not \"over there, I can see them\". Inflatables are toys, not lifeguards, and the phone stays in the bag.",
+      "en_tip": "Stay within arm's reach at all times. Inflatable toys do not replace an adult."
+    },
+    {
+      "id": 5,
+      "question_id": "dancho-5",
+      "character_id": "dancho",
+      "bg": "Първо викай, не се хвърляй. Кажи на спасителя и звънни на 112. Хвърли нещо плаващо: пояс, топка, дъска. Смелите, които скачат без обучение, ми дават най-много работа, но ги обичам.",
+      "bg_tip": "Викай за помощ, обади се на 112 и хвърли нещо плаващо. Не влизай сам, ако не си обучен.",
+      "en": "Shout first, don't dive in. Tell a lifeguard and call 112. Throw something that floats: a ring, a ball, a board. The brave ones who jump in untrained give me the most work, but I love them.",
+      "en_tip": "Call for help, dial 112, throw something that floats. Do not enter alone if untrained."
+    },
+    {
+      "id": 6,
+      "question_id": "dancho-6",
+      "character_id": "dancho",
+      "bg": "Сутрин, когато морето още не е станало, и следобед, когато се успокои. Важното е да има спасители и зелен флаг. Късно вечер морето е красиво, но аз съм си вкъщи.",
+      "bg_tip": "Плувай, когато има спасители на пост. Без наблюдение не се влиза.",
+      "en": "Morning, when the sea has not woken up yet, and afternoon, when it calms down. What matters is lifeguards on duty and a green flag. Late at night the sea is beautiful, but I'm at home.",
+      "en_tip": "Swim when lifeguards are on duty. No supervision, no swimming."
+    },
+    {
+      "id": 109,
+      "question_id": "david-1",
+      "character_id": "david",
+      "bg": "Тих и свеж, като любезно утро. Морето още е хладно, някои места тепърва отварят, но всичко е спокойно. Идеално, ако искаш разходки и без тълпи. Англичанин съм, нямам нищо против хладното.",
+      "bg_tip": "През май е тихо и по-хладно. Някои заведения още се подготвят за сезона.",
+      "en": "Quiet and fresh, like a polite morning. The sea is still cool, some places are only starting to open, but it's all calm. Ideal if you want walks without crowds. I'm English, I don't mind a bit of cool.",
+      "en_tip": "May is quiet and cooler. Some venues are still preparing for the season."
+    },
+    {
+      "id": 110,
+      "question_id": "david-2",
+      "character_id": "david",
+      "bg": "Златно и спокойно. Дните са още приятни, тълпите са си заминали, а светлината е мека. Не всичко работи, но това, което работи, е истинско. Октомври е месецът на тези, които обичат тишината.",
+      "bg_tip": "През октомври е спокойно и меко. Част от заведенията вече са затворени.",
+      "en": "Golden and calm. Days are still pleasant, the crowds are gone and the light is soft. Not everything is open, but what is, is genuine. October is for those who love quiet.",
+      "en_tip": "October is calm and mild. Some venues are already closed."
+    },
+    {
+      "id": 111,
+      "question_id": "david-3",
+      "character_id": "david",
+      "bg": "Хотели и заведения, които живеят и през зимата, малки магазини и кафенета, често в по-големите селища като Несебър. Много неща са затворени, затова питай на място преди да тръгнеш. Тишината е включена в цената.",
+      "bg_tip": "Извън сезона много места са затворени. Провери предварително какво работи.",
+      "en": "Hotels and places that live through winter, small shops and cafés, often in larger towns like Nessebar. Many things are closed, so ask on the spot before you go. The quiet is included in the price.",
+      "en_tip": "Off-season many places are closed. Check beforehand what is open."
+    },
+    {
+      "id": 112,
+      "question_id": "david-4",
+      "character_id": "david",
+      "bg": "Заради морето, хората и бавния темп. Дойдох за една ваканция и забравих да се върна. Тук времето върви по-мило, а чаят… е добре, но кафето е още по-добро.",
+      "bg_tip": "Тук се живее по-бавно. Хората и морето правят мястото.",
+      "en": "For the sea, the people and the slow pace. I came for a holiday and forgot to go back. Time moves more kindly here, and tea... is fine, but the coffee is even better.",
+      "en_tip": "Life is slower here. People and sea make the place."
+    },
+    {
+      "id": 113,
+      "question_id": "david-5",
+      "character_id": "david",
+      "bg": "В малките кафенета в градовете, които работят и през зимата. Питай местните, те винаги знаят кое е отворено. Една чаша топло кафе с поглед към празния плаж е почти поезия.",
+      "bg_tip": "Питай местните или хотела кои кафенета работят през зимата.",
+      "en": "In the small cafés in the towns that stay open all winter. Ask locals, they always know what's open. A cup of hot coffee with a view of an empty beach is almost poetry.",
+      "en_tip": "Ask locals or your hotel which cafés are open in winter."
+    },
+    {
+      "id": 114,
+      "question_id": "david-6",
+      "character_id": "david",
+      "bg": "Зависи какво търсиш. За топло море и живот: юли и август. За спокойствие и добро време: юни и септември. Аз обичам септември, но не казвайте на юли.",
+      "bg_tip": "Юли и август за жега и живот. Юни и септември за по-спокойно и меко време.",
+      "en": "Depends what you seek. For warm sea and life: July and August. For calm and good weather: June and September. I love September, but don't tell July.",
+      "en_tip": "July and August for heat and buzz. June and September for calmer, milder weather."
+    },
+    {
+      "id": 97,
+      "question_id": "diana-1",
+      "character_id": "diana",
+      "bg": "Слънцезащитен крем с висок фактор, шапка, очила и вода. Кремът се нанася повторно след плуване, не само сутрин. Слънцето е безплатно, но сметката му идва към вечерта, в червено.",
+      "bg_tip": "Крем с висок фактор, шапка, очила, вода и сянка в най-силните часове.",
+      "en": "High-factor sunscreen, a hat, sunglasses and water. Reapply the cream after swimming, not just in the morning. The sun is free, but its bill arrives in the evening, in red.",
+      "en_tip": "High-factor cream, hat, sunglasses, water and shade during the strongest hours."
+    },
+    {
+      "id": 98,
+      "question_id": "diana-2",
+      "character_id": "diana",
+      "bg": "Първо почивка и много течности, малки глътки вода, лека храна. Не изпробвай нови подвизи в ресторанта. Ако не минава, има висока температура или е силно, питай фармацевт или лекар.",
+      "bg_tip": "Почивка, течности и лека храна. При силни или продължителни оплаквания потърси лекар.",
+      "en": "First rest and plenty of fluids, small sips of water, light food. Don't attempt new culinary adventures. If it doesn't pass, or comes with high fever or is severe, ask a pharmacist or a doctor.",
+      "en_tip": "Rest, fluids and light food. For severe or lasting symptoms see a doctor."
+    },
+    {
+      "id": 99,
+      "question_id": "diana-3",
+      "character_id": "diana",
+      "bg": "Има дежурни аптеки, но кои са тази вечер, питай хотела или виж на вратата на най-близката аптека. При спешно се обаждай на 112, не чакай сутринта. Аз спя, но колегите ми дежурят.",
+      "bg_tip": "Дежурната аптека питай в хотела. При спешен случай набери 112.",
+      "en": "There are duty pharmacies, but which tonight, ask your hotel or check the door of the nearest pharmacy. In an emergency call 112, don't wait for morning. I sleep, but my colleagues are on duty.",
+      "en_tip": "Ask your hotel about the duty pharmacy. In an emergency dial 112."
+    },
+    {
+      "id": 100,
+      "question_id": "diana-4",
+      "character_id": "diana",
+      "bg": "Когато става въпрос за живот и здраве: човек е в безсъзнание, не диша добре, силна болка в гърдите, голямо кървене, удавяне, тежка алергична реакция. Не пестим разговора, по-добре обадено напразно, отколкото не обадено.",
+      "bg_tip": "112 при безсъзнание, затруднено дишане, болка в гърдите, силно кървене, удавяне или тежка алергия.",
+      "en": "When life and health are at stake: someone is unconscious, not breathing well, severe chest pain, heavy bleeding, drowning, severe allergic reaction. We don't save on the call, better called in vain than not called.",
+      "en_tip": "Call 112 for unconsciousness, breathing trouble, chest pain, heavy bleeding, drowning or severe allergy."
+    },
+    {
+      "id": 101,
+      "question_id": "diana-5",
+      "character_id": "diana",
+      "bg": "Слънцезащитен крем, шапка, вода, пластири, лични лекарства, средство срещу комари и нещо след слънце. И хавлия, но тя се подразбира. Малката аптечка тежи по-малко от разочарованието.",
+      "bg_tip": "Крем, шапка, вода, пластири, лични лекарства, репелент и крем за след слънце.",
+      "en": "Sunscreen, a hat, water, plasters, personal medication, mosquito repellent and something for after sun. And a towel, but that goes without saying. A small kit weighs less than disappointment.",
+      "en_tip": "Sunscreen, hat, water, plasters, personal medication, repellent and after-sun cream."
+    },
+    {
+      "id": 102,
+      "question_id": "diana-6",
+      "character_id": "diana",
+      "bg": "Репелент вечер, дълги ръкави при залез и затворени прозорци, ако няма мрежа. Ако те ухапят, не чеши, а сложи студен компрес. При подуване, много силна реакция или затруднено дишане, потърси помощ.",
+      "bg_tip": "Репелент вечер и покрита кожа. Не чеши, а охлаждай. При силна реакция потърси лекар.",
+      "en": "Repellent in the evening, long sleeves at sunset and closed windows if there is no net. If bitten, don't scratch, use a cool compress. For swelling, a strong reaction or breathing trouble, seek help.",
+      "en_tip": "Repellent in the evening and covered skin. Don't scratch, cool it. For a strong reaction see a doctor."
+    },
+    {
+      "id": 121,
+      "question_id": "g1",
+      "character_id": "neli",
+      "bg": "Там, където има местни и кратко меню. Дойди преди тълпата, и ще ядеш по-бързо и по-спокойно.",
+      "bg_tip": "Кратко меню, местни гости, видими цени.",
+      "en": "Where there are locals and a short menu. Come before the crowd and you'll eat faster and calmer.",
+      "en_tip": "Short menu, local guests, visible prices."
+    },
+    {
+      "id": 122,
+      "question_id": "g1",
+      "character_id": "kolyo",
+      "bg": "Там, където чинията прилича на снимката, а цената е на таблото. Ако ме питаш мен, ще ти кажа „влез“, но ти погледни първо масите.",
+      "bg_tip": "Сравни снимката с чиниите на съседните маси.",
+      "en": "Where the plate looks like the photo and the price is on the board. If you ask me, I'll say \"come in\", but you look at the tables first.",
+      "en_tip": "Compare the photo with the plates on nearby tables."
+    },
+    {
+      "id": 123,
+      "question_id": "g1",
+      "character_id": "zhoro",
+      "bg": "Ако искаш нещо бързо, вкусно и честно, дюнер. Ако искаш масичка и свещ, избери друго, но моето заведение е с най-късно отворена кухня.",
+      "bg_tip": "Късно вечер дюнерът е сигурен избор. Виж цените на таблото.",
+      "en": "If you want something fast, tasty and honest, döner. If you want a table and a candle, pick something else, but my kitchen stays open latest.",
+      "en_tip": "Late at night döner is a safe choice. Check the prices on the board."
+    },
+    {
+      "id": 148,
+      "question_id": "g10",
+      "character_id": "stoyan",
+      "bg": "От водата. Лодката привечер е най-хубавото място за залез, но не забравяй да питаш за последния курс.",
+      "bg_tip": "Залез от лодка е специално преживяване. Научи часа на последния курс.",
+      "en": "From the water. A boat in the evening is the best spot for sunset, but don't forget to ask about the last trip.",
+      "en_tip": "A sunset from a boat is special. Learn the time of the last trip."
+    },
+    {
+      "id": 149,
+      "question_id": "g10",
+      "character_id": "vladi",
+      "bg": "От бар на плажа с тераса към морето. Дойди по-рано за хубаво място, поръчай нещо и гледай как небето се преобразява.",
+      "bg_tip": "Заеми място в бар с гледка към морето по-рано.",
+      "en": "From a beach bar with a terrace facing the sea. Come early for a good seat, order something and watch the sky transform.",
+      "en_tip": "Grab a seat in a bar facing the sea early."
+    },
+    {
+      "id": 150,
+      "question_id": "g10",
+      "character_id": "iveta",
+      "bg": "От самия плаж, с боси крака. Залезът е най-добрата музика, преди да се включи моята.",
+      "bg_tip": "Залез на плажа е безплатен и красив. Пази се от тъмното след това.",
+      "en": "From the beach itself, barefoot. The sunset is the best music before mine begins.",
+      "en_tip": "A beach sunset is free and beautiful. Be careful in the dark afterwards."
+    },
+    {
+      "id": 151,
+      "question_id": "g11",
+      "character_id": "diana",
+      "bg": "Крем с висок фактор, шапка, вода, пластири, лични лекарства и репелент. Малката аптечка е по-леко бреме от неприятностите.",
+      "bg_tip": "Крем, шапка, вода, пластири и репелент.",
+      "en": "High-factor sunscreen, a hat, water, plasters, personal medication and repellent. A small kit is a lighter burden than trouble.",
+      "en_tip": "Sunscreen, hat, water, plasters and repellent."
+    },
+    {
+      "id": 152,
+      "question_id": "g11",
+      "character_id": "sashko",
+      "bg": "Хавлия, шапка и малко дребни за чадър и вода. Ако искаш сянка, дойди рано. Аз наглеждам местата, но най-добрите отиват първи.",
+      "bg_tip": "Хавлия, шапка, дребни пари и ранно идване за сянка.",
+      "en": "A towel, a hat and some small change for an umbrella and water. If you want shade, come early. I watch over the spots, but the best go first.",
+      "en_tip": "Towel, hat, small change and an early arrival for shade."
+    },
+    {
+      "id": 153,
+      "question_id": "g11",
+      "character_id": "dancho",
+      "bg": "Телефон в чантата, а очите към водата. Вземи вода, шапка и много търпение за вълните. Безопасно плуване е най-важното в чантата.",
+      "bg_tip": "Вода, шапка, и мисли за безопасното плуване.",
+      "en": "Phone in the bag, eyes on the water. Bring water, a hat and plenty of patience for the waves. Safe swimming is the most important thing in the bag.",
+      "en_tip": "Water, a hat, and think of safe swimming."
+    },
+    {
+      "id": 154,
+      "question_id": "g12",
+      "character_id": "vladi",
+      "bg": "Чисти чаши, подреден бар и ясно меню с цени. Добрият бар се усеща още от първата минута, като добрата песен.",
+      "bg_tip": "Чистота, подредба и ясни цени.",
+      "en": "Clean glasses, a tidy bar and a clear menu with prices. A good bar is felt from the first minute, like a good song.",
+      "en_tip": "Cleanliness, tidiness and clear prices."
+    },
+    {
+      "id": 155,
+      "question_id": "g12",
+      "character_id": "iveta",
+      "bg": "Слушай музиката, виж дали можеш да говориш и дали персоналът се усмихва. Ако ти е добре на стола, значи е твоето място.",
+      "bg_tip": "Музика, спокоен разговор и усмихнат персонал.",
+      "en": "Listen to the music, see if you can talk and whether the staff smile. If you feel good in the chair, it's your place.",
+      "en_tip": "Music, easy conversation and friendly staff."
+    },
+    {
+      "id": 156,
+      "question_id": "g12",
+      "character_id": "kolyo",
+      "bg": "Менюто с цените, гостите на масите и без да се впечатляваш само от силния глас, макар и моя. Ако е пълно с доволни хора, значи е добре.",
+      "bg_tip": "Виж цените и доволните гости, не само шума.",
+      "en": "The price menu, the guests at the tables, and don't be impressed only by the loud voice, even mine. If it's full of happy people, it's good.",
+      "en_tip": "Look at the prices and happy guests, not just the noise."
+    },
+    {
+      "id": 124,
+      "question_id": "g2",
+      "character_id": "mitko",
+      "bg": "С такси, което си поръчал сам, не със случайна кола. Тарифа на стъклото, включен таксиметър. И кажи на приятел къде отиваш.",
+      "bg_tip": "Поръчай такси по телефон или приложение и виж тарифата на стъклото.",
+      "en": "By a taxi you ordered yourself, not a random car. Tariff on the window, meter on. And tell a friend where you're going.",
+      "en_tip": "Order a taxi by phone or app and check the tariff on the window."
+    },
+    {
+      "id": 125,
+      "question_id": "g2",
+      "character_id": "iveta",
+      "bg": "Заедно с приятели и по осветена улица, не по тъмния плаж. Измисли прибирането още преди да започнеш да танцуваш.",
+      "bg_tip": "Планирай прибирането предварително и не върви сам по тъмния плаж.",
+      "en": "With friends and along a lit street, not the dark beach. Plan your way home before you start dancing.",
+      "en_tip": "Plan your way home in advance and don't walk alone on the dark beach."
+    },
+    {
+      "id": 126,
+      "question_id": "g2",
+      "character_id": "vladi",
+      "bg": "Водата между две напитки и ясна глава за прибирането. Който пие умно, прибира се лесно.",
+      "bg_tip": "Пий вода между напитките и определи си лимит.",
+      "en": "Water between two drinks and a clear head for the way home. Whoever drinks smart gets home easy.",
+      "en_tip": "Drink water between drinks and set yourself a limit."
+    },
+    {
+      "id": 127,
+      "question_id": "g3",
+      "character_id": "sashko",
+      "bg": "Не казвам число, защото зависи как си почиваш. Прави бюджет по категории: настаняване, храна, плаж, транспорт, и остави малко резерва. Шезлонгът е една малка част.",
+      "bg_tip": "Раздели бюджета на категории и остави резерв за изненади.",
+      "en": "I won't give a number, because it depends how you holiday. Budget by category: accommodation, food, beach, transport, and leave a little reserve. The sunbed is one small part.",
+      "en_tip": "Split the budget into categories and leave a reserve for surprises."
+    },
+    {
+      "id": 128,
+      "question_id": "g3",
+      "character_id": "neli",
+      "bg": "Най-много отива за храна и напитки, така че там внимавай. Ядеш ли в местата с кратко меню и видими цени, сметката е по-приятна.",
+      "bg_tip": "Следи най-вече разходите за храна и напитки.",
+      "en": "Most goes on food and drinks, so watch that. Eat at places with short menus and visible prices and the bill is friendlier.",
+      "en_tip": "Watch food and drink spending most."
+    },
+    {
+      "id": 129,
+      "question_id": "g3",
+      "character_id": "ruska",
+      "bg": "Първо знай какво плащаш за стая, миличък, а после пресмятай останалото. Питай какво е включено, и тогава няма да се чудиш накрая.",
+      "bg_tip": "Разбери пълната цена на настаняването, после планирай останалото.",
+      "en": "First know what you pay for the room, dear, then count the rest. Ask what's included and you won't wonder at the end.",
+      "en_tip": "Learn the full accommodation price first, then plan the rest."
+    },
+    {
+      "id": 130,
+      "question_id": "g4",
+      "character_id": "petko",
+      "bg": "Сутрин и през работните дни, както и в края и началото на сезона. Питай за стая встрани от улицата, ако искаш наистина тихо.",
+      "bg_tip": "Сутрин, в началото и края на сезона. Поискай стая встрани от улицата.",
+      "en": "Mornings and weekdays, and at the start and end of the season. Ask for a room away from the street if you want true quiet.",
+      "en_tip": "Mornings, and early or late season. Ask for a room away from the street."
+    },
+    {
+      "id": 131,
+      "question_id": "g4",
+      "character_id": "david",
+      "bg": "Май, юни, септември и октомври. Тогава курортът диша спокойно и човек чува морето. Моят съвет е септември.",
+      "bg_tip": "Извън най-горещите месеци е най-тихо.",
+      "en": "May, June, September and October. Then the resort breathes calmly and you can hear the sea. My advice is September.",
+      "en_tip": "Outside the hottest months it's quietest."
+    },
+    {
+      "id": 132,
+      "question_id": "g4",
+      "character_id": "valya",
+      "bg": "В Елените е тихо по принцип, особено вечер. Ако искаш още по-спокойно, избери ранен час и по-малко оживените алеи.",
+      "bg_tip": "В Елените е тихо през по-голямата част от деня. Ранните часове са най-спокойни.",
+      "en": "Elenite is quiet by nature, especially in the evening. For even more calm, choose early hours and less busy paths.",
+      "en_tip": "Elenite is quiet most of the day. Early hours are the calmest."
+    },
+    {
+      "id": 133,
+      "question_id": "g5",
+      "character_id": "dancho",
+      "bg": "Плажът е за водата и слънцето, а при мен трябва само да си внимателен. Сутринта е плаж, а следобедът може да е друго.",
+      "bg_tip": "Плаж за вода и слънце, и винаги там, където има спасители.",
+      "en": "The beach is for water and sun, and with me you just need to be careful. Morning is beach, afternoon can be something else.",
+      "en_tip": "Beach for water and sun, always where lifeguards are on duty."
+    },
+    {
+      "id": 134,
+      "question_id": "g5",
+      "character_id": "mariana",
+      "bg": "Несебър е за история и разходка. Ако имаш един ден, раздели го: плаж сутрин, Старият град привечер, когато светлината е най-хубава и има по-малко хора.",
+      "bg_tip": "Плаж сутрин, Старият Несебър привечер.",
+      "en": "Nessebar is for history and a stroll. If you have one day, split it: beach in the morning, the Old Town at dusk when the light is best and there are fewer people.",
+      "en_tip": "Beach in the morning, Old Nessebar at dusk."
+    },
+    {
+      "id": 135,
+      "question_id": "g5",
+      "character_id": "stoyan",
+      "bg": "Най-хубаво е да ги съчетаеш. Поеми с лодката към Несебър и върни се в красива светлина. Морето е вече част от пътуването.",
+      "bg_tip": "Не избирай, ако може и двете. Лодката е част от преживяването.",
+      "en": "Best to combine them. Take the boat to Nessebar and come back in beautiful light. The sea is already part of the journey.",
+      "en_tip": "Don't choose if you can do both. The boat is part of the experience."
+    },
+    {
+      "id": 136,
+      "question_id": "g6",
+      "character_id": "kolyo",
+      "bg": "Питай за цената преди да седнеш, виж менюто и не се срамувай да кажеш „не, благодаря“. Честното място няма какво да скрие.",
+      "bg_tip": "Питай за цена преди да седнеш и при съмнение просто си тръгни.",
+      "en": "Ask for the price before sitting, check the menu and don't be shy to say \"no, thank you\". An honest place has nothing to hide.",
+      "en_tip": "Ask for the price before sitting and if in doubt just walk away."
+    },
+    {
+      "id": 137,
+      "question_id": "g6",
+      "character_id": "pepi",
+      "bg": "Цената се казва преди да щракна. Ако някой не иска да я каже, снимката не става. Това важи за всичко, не само за папагали.",
+      "bg_tip": "Никога не започвай услуга, без да знаеш цената.",
+      "en": "The price is said before I click. If someone won't say it, there's no photo. This goes for everything, not only parrots.",
+      "en_tip": "Never start a service without knowing the price."
+    },
+    {
+      "id": 138,
+      "question_id": "g6",
+      "character_id": "borko",
+      "bg": "Прочети какво подписваш и поискай разписка за депозита. Сериозната работа е ясна работа.",
+      "bg_tip": "Чети договора, поискай разписка и питай за всяка такса.",
+      "en": "Read what you sign and ask for a receipt for the deposit. Serious work is clear work.",
+      "en_tip": "Read the contract, ask for a receipt and ask about every fee."
+    },
+    {
+      "id": 139,
+      "question_id": "g7",
+      "character_id": "krasi",
+      "bg": "Влакчето е за разходка, деца го обожават. Държи се за ръка, седим, гледаме и махаме на всички.",
+      "bg_tip": "Влакчето е лесна и забавна разходка с деца.",
+      "en": "The train is for a stroll, kids adore it. Hold hands, we sit, we look and we wave to everyone.",
+      "en_tip": "The tourist train is an easy, fun outing with kids."
+    },
+    {
+      "id": 140,
+      "question_id": "g7",
+      "character_id": "dancho",
+      "bg": "Плуват на една ръка разстояние от теб, до кулата и между флаговете. Надуваемите играчки не са спасители.",
+      "bg_tip": "Деца във водата само под постоянно наблюдение и в наглеждана зона.",
+      "en": "They swim an arm's length from you, near the tower and between the flags. Inflatables are not lifeguards.",
+      "en_tip": "Children in the water only under constant watch and in a supervised zone."
+    },
+    {
+      "id": 141,
+      "question_id": "g7",
+      "character_id": "petko",
+      "bg": "Питай хотела за стая със семейни условия, закуска, която харесват децата, и тих час за дрямка. Малките обичат режим, а ние сме добри в това.",
+      "bg_tip": "Избери семейно настаняване и питай за удобства за деца.",
+      "en": "Ask the hotel for a family room, a breakfast kids like and a quiet nap time. Little ones love routine, and we're good at that.",
+      "en_tip": "Choose family accommodation and ask about child-friendly facilities."
+    },
+    {
+      "id": 142,
+      "question_id": "g8",
+      "character_id": "ruska",
+      "bg": "Частна стая, ако искаш домашен уют, но огледай и питай всичко преди да платиш. Чисто, тихо, с ясна цена, и е хубаво.",
+      "bg_tip": "При частна стая провери снимки, адрес, цена и шум.",
+      "en": "A private room if you want homely comfort, but look and ask everything before paying. Clean, quiet, with a clear price, and it's lovely.",
+      "en_tip": "For a private room check photos, address, price and noise."
+    },
+    {
+      "id": 143,
+      "question_id": "g8",
+      "character_id": "petko",
+      "bg": "Семеен хотел е с лична грижа и закуска, а можеш да питаш за паркинг и късно настаняване. Резервирай директно и поискай потвърждение писмено.",
+      "bg_tip": "Хотел с лична грижа. Резервирай директно и пази потвърждението.",
+      "en": "A family hotel has personal care and breakfast, and you can ask about parking and late check-in. Book directly and get the confirmation in writing.",
+      "en_tip": "A hotel with personal care. Book directly and keep the confirmation."
+    },
+    {
+      "id": 144,
+      "question_id": "g8",
+      "character_id": "valya",
+      "bg": "Ако искаш спокойствие и зеленина, Елените е добър избор. Тук е тихо, подредено и подходящо за семейства и двойки.",
+      "bg_tip": "За тишина и зеленина избери Елените.",
+      "en": "If you want peace and greenery, Elenite is a good choice. It's quiet, tidy and suits families and couples.",
+      "en_tip": "For quiet and greenery choose Elenite."
+    },
+    {
+      "id": 145,
+      "question_id": "g9",
+      "character_id": "mariana",
+      "bg": "Дъждът прави Несебър по-красив. Влез в музей или църква, пий кафе под навес и се върни за разходка след като спре.",
+      "bg_tip": "Музеи, църкви и кафенета са хубав план за дъждовен ден.",
+      "en": "Rain makes Nessebar more beautiful. Step into a museum or a church, have coffee under an awning and return for a walk after it stops.",
+      "en_tip": "Museums, churches and cafés make a good rainy-day plan."
+    },
+    {
+      "id": 146,
+      "question_id": "g9",
+      "character_id": "david",
+      "bg": "Англичанин съм, дъждът ми е роден брат. Чаша кафе, книга и поглед към мокрото море, и денят е хубав. Вземи чадър, но не бързай.",
+      "bg_tip": "Дъждът е повод за бавен ден. Вземи чадър и не бързай.",
+      "en": "I'm English, rain is my brother. A cup of coffee, a book and a view of the wet sea, and the day is lovely. Take an umbrella, but don't hurry.",
+      "en_tip": "Rain is a reason for a slow day. Take an umbrella and don't rush."
+    },
+    {
+      "id": 147,
+      "question_id": "g9",
+      "character_id": "vladi",
+      "bg": "Дъждовният ден е за бар с тераса и покрив и топла напитка. Питай за закрити места, а аз ще ти препоръчам нещо за настроение.",
+      "bg_tip": "Потърси бар или място с покрив и топла напитка.",
+      "en": "A rainy day is for a bar with a covered terrace and a warm drink. Ask about covered places, and I'll suggest something for the mood.",
+      "en_tip": "Look for a bar or place with a roof and a warm drink."
+    },
+    {
+      "id": 37,
+      "question_id": "iveta-1",
+      "character_id": "iveta",
+      "bg": "Когато слънцето започне да се уморява, тоест към залеза. Тогава лампичките светват, музиката се усилва и аз се събуждам. Привечер е най-хубавото време, преди да е станало шумно.",
+      "bg_tip": "Вечерта почва около залез. Ако искаш по-спокойно, дойди малко по-рано.",
+      "en": "When the sun starts getting tired, so around sunset. The little lights come on, the music grows and I wake up. Dusk is the best time, before it gets loud.",
+      "en_tip": "The evening starts around sunset. For calmer, come a bit earlier."
+    },
+    {
+      "id": 38,
+      "question_id": "iveta-2",
+      "character_id": "iveta",
+      "bg": "Лека и удобна дреха, обувки, които не се боят от пясък, и нещо тънко за вятъра. Аз танцувам цяла вечер, затова избирам удобното пред модното. Но блестящото е добре дошло, никой не се оплаква.",
+      "bg_tip": "Лек и удобен тоалет, обувки за пясък и тънка връхна дреха за вечерния вятър.",
+      "en": "Light, comfortable clothes, shoes that aren't afraid of sand and something thin for the wind. I dance all evening, so I choose comfort over fashion. But sparkle is welcome, nobody complains.",
+      "en_tip": "Light and comfy outfit, sand-friendly shoes and a thin layer for the evening breeze."
+    },
+    {
+      "id": 39,
+      "question_id": "iveta-3",
+      "character_id": "iveta",
+      "bg": "Там, където има светлини и хора, да. По тъмните краища, където няма никой, не. Не плувай нощем, не оставяй чантата си без надзор и стой с приятелите си. Танцуваме заедно, и се прибираме заедно.",
+      "bg_tip": "Стой на осветени места с хора, не плувай нощем и дръж вещите си при теб.",
+      "en": "Where there are lights and people, yes. On the dark edges with nobody around, no. Don't swim at night, don't leave your bag unattended and stay with friends. We dance together, and we go home together.",
+      "en_tip": "Stay in lit places with people, don't swim at night and keep your belongings with you."
+    },
+    {
+      "id": 40,
+      "question_id": "iveta-4",
+      "character_id": "iveta",
+      "bg": "Не по тъмния плаж сам, обещавам ти. Поръчай такси по телефон или приложение, или тръгни с приятели по осветената улица. Аз винаги си знам как ще се прибера, преди да започна да танцувам.",
+      "bg_tip": "Измисли прибирането предварително: такси или осветен път с приятели.",
+      "en": "Not alone along the dark beach, I promise you. Order a taxi by phone or app, or head off with friends along the lit street. I always know how I'm getting home before I start dancing.",
+      "en_tip": "Plan your way home in advance: a taxi or a lit road with friends."
+    },
+    {
+      "id": 41,
+      "question_id": "iveta-5",
+      "character_id": "iveta",
+      "bg": "Докато има музика и настроение. Често до късно след полунощ, а часът зависи от заведението и деня. Най-добре е да питаш в самия бар, там знаят точно.",
+      "bg_tip": "Работното време е различно за всеки бар. Питай на място.",
+      "en": "As long as there is music and mood. Often until well after midnight, but the hour depends on the venue and the day. Best to ask at the bar itself, they know exactly.",
+      "en_tip": "Opening hours differ from bar to bar. Ask on the spot."
+    },
+    {
+      "id": 42,
+      "question_id": "iveta-6",
+      "character_id": "iveta",
+      "bg": "Първо слушай: ако музиката ти харесва и можеш да си говориш, ок е. После виж менюто с цените, чистотата и дали персоналът се усмихва. И дали се чувстваш добре, щом седнеш. Ако танцувам там, знай, че шумът е безплатен.",
+      "bg_tip": "Избери по музика, чистота, ясни цени и усмихнат персонал.",
+      "en": "First listen: if you like the music and can still talk, it's fine. Then check the menu with prices, cleanliness and whether the staff smile. And whether you feel good once you sit. If I'm dancing there, the noise is free.",
+      "en_tip": "Choose by music, cleanliness, clear prices and friendly staff."
+    },
+    {
+      "id": 31,
+      "question_id": "kolyo-1",
+      "character_id": "kolyo",
+      "bg": "На моя език значи: „имаме свободна маса, добро настроение и много надежда“. Викам по цял ден и вечер, така че гласът ми е по-добре трениран от краката ми. Влизаш ли, добре дошъл. Не влизаш ли, пак ти махам.",
+      "bg_tip": "„Влез при нас“ е покана, не задължение. Може да поогледаш и да решиш.",
+      "en": "In my language it means: \"we have a free table, good mood and a lot of hope\". I shout all day and evening, so my voice is better trained than my legs. If you come in, welcome. If you don't, I'll still wave.",
+      "en_tip": "\"Come in\" is an invitation, not an obligation. You can look around and decide."
+    },
+    {
+      "id": 32,
+      "question_id": "kolyo-2",
+      "character_id": "kolyo",
+      "bg": "Снимките винаги са в най-добрата си светлина, като мен на паспортна снимка. Затова гледай какво минава край теб на масите: ако чинията реално прилича на снимката, значи е ок. Ако няма как да сравниш, това е знакът.",
+      "bg_tip": "Сравни снимката с реалните чинии на съседните маси, а не само с менюто.",
+      "en": "Photos are always in their best light, like me in a passport picture. So look at what actually passes you on the tables: if the real plate looks like the photo, you're fine. If you can't compare, that's your sign.",
+      "en_tip": "Compare the photo with real plates on nearby tables, not just with the menu."
+    },
+    {
+      "id": 33,
+      "question_id": "kolyo-3",
+      "character_id": "kolyo",
+      "bg": "Усмивка, махване с ръка и „не, благодаря“. Работата ми е да питам, не да се обиждам. Чувал съм хиляди „не“ и всяко ми е като лек вятър. Само не казвай „може би“, защото аз ще чуя „да“.",
+      "bg_tip": "Ясно „не, благодаря“ с усмивка е напълно достатъчно. Не е нужно да даваш обяснения.",
+      "en": "A smile, a wave and \"no, thank you\". My job is to ask, not to take offence. I've heard thousands of \"no\" and each is like a light breeze. Just don't say \"maybe\", because I'll hear \"yes\".",
+      "en_tip": "A clear, smiling \"no, thank you\" is enough. No explanation needed."
+    },
+    {
+      "id": 34,
+      "question_id": "kolyo-4",
+      "character_id": "kolyo",
+      "bg": "Вечер, когато хората излизат на разходка и всички гледат къде да седнат. Тогава гласът ми работи на пълни обороти. Сутрин съм тих, като вулкан преди ден.",
+      "bg_tip": "Най-оживено е вечер. Ако искаш по-малко покани, мини по-рано или по-късно.",
+      "en": "In the evening, when people go for a walk and everyone is looking for a place to sit. Then my voice works at full power. In the morning I'm quiet, like a volcano before its day.",
+      "en_tip": "It's liveliest in the evening. For fewer invitations, pass by earlier or later."
+    },
+    {
+      "id": 35,
+      "question_id": "kolyo-5",
+      "character_id": "kolyo",
+      "bg": "Първо цената на таблото, после хората на масите, после чинията. Ако има местни, добре. Ако масите са пълни и сервитьорите се усмихват, още по-добре. И не избирай само по най-силния глас, аз бих си го позволил за себе си.",
+      "bg_tip": "Виж менюто с цените, наблюдавай гостите и избери там, където е спокойно и чисто.",
+      "en": "First the price on the board, then the people at the tables, then the plate. If there are locals, good. If the tables are full and waiters smile, even better. And don't choose only by the loudest voice, I'd say that about myself.",
+      "en_tip": "Check the price list, watch the guests and choose where it's calm and clean."
+    },
+    {
+      "id": 36,
+      "question_id": "kolyo-6",
+      "character_id": "kolyo",
+      "bg": "Питай за менюто с цените, за размера на порциите и дали има сервизна такса. Кажи го с усмивка, не се стеснявай, добрият сервитьор ще ти го каже без проблем. Така после вечерята е приятна, а сметката не е изненада.",
+      "bg_tip": "Питай за цени, порции и такса за обслужване още преди да седнеш.",
+      "en": "Ask for the menu with prices, portion sizes and whether there is a service charge. Say it with a smile, don't be shy, a good waiter will tell you without trouble. Then dinner is pleasant and the bill is no surprise.",
+      "en_tip": "Ask about prices, portions and service charge before sitting down."
+    },
+    {
+      "id": 19,
+      "question_id": "krasi-1",
+      "character_id": "krasi",
+      "bg": "Не стига до края на света, но стига до повечето места, които туристът иска да види. Маршрутът е на табелата на спирката: там е по-подробен от мен, но аз съм по-симпатичен.",
+      "bg_tip": "Виж маршрута на спирката или питай шофьора, преди да се качиш.",
+      "en": "It doesn't reach the end of the world, but it reaches most places a tourist wants to see. The route is on the sign at the stop. It's more detailed than me, but I'm friendlier.",
+      "en_tip": "Check the route at the stop or ask the driver before boarding."
+    },
+    {
+      "id": 20,
+      "question_id": "krasi-2",
+      "character_id": "krasi",
+      "bg": "Цената е на спирката, а не в главата ми, защото я променят. Носи малко дребни: влакчето е бързо, но не чак колкото банкомат.",
+      "bg_tip": "Провери цената на спирката и носи дребни пари.",
+      "en": "The price is at the stop, not in my head, because they change it. Bring some small change: the train is quick, but it's no ATM.",
+      "en_tip": "Check the price at the stop and bring small change."
+    },
+    {
+      "id": 21,
+      "question_id": "krasi-3",
+      "character_id": "krasi",
+      "bg": "Деца обичат влакчето повече от мен, а аз го карам! Седят, гледат, махат. Само дръж малките за ръка, не да скачат, докато се движим, и ми е най-милото.",
+      "bg_tip": "Дръж децата седнали и за ръка, докато влакчето се движи.",
+      "en": "Kids love the train more than I do, and I drive it! They sit, look, wave. Just hold the little ones by the hand, no jumping around while we move, and I'm happy.",
+      "en_tip": "Keep children seated and held while the train is moving."
+    },
+    {
+      "id": 22,
+      "question_id": "krasi-4",
+      "character_id": "krasi",
+      "bg": "Сутринта и в ранния следобед, когато всички още са на плажа или в леглото. Вечерта опашката е като на баница в неделя.",
+      "bg_tip": "Качвай се извън пиковите часове: сутрин или рано следобед.",
+      "en": "Morning and early afternoon, when everyone is still on the beach or in bed. In the evening the queue is like a Sunday bakery.",
+      "en_tip": "Ride off-peak: morning or early afternoon."
+    },
+    {
+      "id": 23,
+      "question_id": "krasi-5",
+      "character_id": "krasi",
+      "bg": "От маркираните спирки, не от средата на пътя, дори да ми махаш ентусиазирано. Слизането е същото. Кажи на шофьора, ако не си сигурен къде слизаш.",
+      "bg_tip": "Качвай и слизай само на обозначени спирки.",
+      "en": "From the marked stops, not from the middle of the road, even if you wave at me enthusiastically. Getting off is the same. Tell the driver if you're not sure where to get off.",
+      "en_tip": "Board and leave only at marked stops."
+    },
+    {
+      "id": 24,
+      "question_id": "krasi-6",
+      "character_id": "krasi",
+      "bg": "Курорта такъв, какъвто е: хотели, шарени магазини, хора с надуваеми фламинго. Не е екскурзия, но е най-евтиният начин да разбереш къде какво има, без да ходиш пеша.",
+      "bg_tip": "Влакчето е добър първи оглед на курорта. Слез там, където нещо ти хареса.",
+      "en": "The resort as it is: hotels, colourful shops, people with inflatable flamingos. Not a guided tour, but the cheapest way to learn what's where without walking.",
+      "en_tip": "The train is a good first look at the resort. Get off where something catches your eye."
+    },
+    {
+      "id": 55,
+      "question_id": "mariana-1",
+      "character_id": "mariana",
+      "bg": "За разходка и снимки стига половин ден. Ако искаш църкви, музеи и обяд с изглед, вземи цял ден. Градът е малък, но има какво да ти покаже, и аз не бързам.",
+      "bg_tip": "Половин ден за разходка, цял ден ако искаш и музеи, и обяд.",
+      "en": "For a walk and photos, half a day is enough. If you want churches, museums and a lunch with a view, take the whole day. The town is small but has plenty to show, and I'm never in a hurry.",
+      "en_tip": "Half a day for a stroll, a full day for museums and lunch."
+    },
+    {
+      "id": 56,
+      "question_id": "mariana-2",
+      "character_id": "mariana",
+      "bg": "Старите църкви, калдъръмените улички, къщите с дърво и камък и разходката до пристанището. Старият Несебър е в списъка на ЮНЕСКО, и има защо. Върви бавно, всяка уличка разказва нещо.",
+      "bg_tip": "Църкви, стари къщи, улички и пристанището. Върви бавно и гледай нагоре.",
+      "en": "The old churches, cobbled lanes, houses of wood and stone, and a walk to the harbour. Old Nessebar is on the UNESCO list, and for good reason. Walk slowly, every lane tells something.",
+      "en_tip": "Churches, old houses, lanes and the harbour. Walk slowly and look up."
+    },
+    {
+      "id": 57,
+      "question_id": "mariana-3",
+      "character_id": "mariana",
+      "bg": "Рано сутрин и привечер. Обед в сезона е най-оживено, като на панаир. Ако дойдеш в тихите часове, ще чуеш и чайките, и камъните.",
+      "bg_tip": "За по-малко хора: рано сутрин или привечер.",
+      "en": "Early morning and evening. Midday in season is liveliest, like a fair. Come in the quiet hours and you'll hear both the gulls and the stones.",
+      "en_tip": "For fewer people: early morning or evening."
+    },
+    {
+      "id": 58,
+      "question_id": "mariana-4",
+      "character_id": "mariana",
+      "bg": "Удобни обувки преди всичко, защото калдъръмът е хубав, но не е нежен към подметките. Шапка, вода и тънка дреха. За църквите вземи нещо, което покрива раменете.",
+      "bg_tip": "Удобни обувки, шапка, вода и дреха за раменете за църквите.",
+      "en": "Comfortable shoes first, because the cobbles are lovely but not gentle on soles. A hat, water and a light layer. For churches bring something that covers the shoulders.",
+      "en_tip": "Comfortable shoes, hat, water and a shoulder cover for churches."
+    },
+    {
+      "id": 59,
+      "question_id": "mariana-5",
+      "character_id": "mariana",
+      "bg": "Старият град е тесен и за пешеходци, затова остави колата в паркинга при входа и продължи пеша. Така няма да търсиш място между къщите. И ще видиш повече.",
+      "bg_tip": "Паркирай на паркинг извън старата част и влез пеша.",
+      "en": "The old town is narrow and for pedestrians, so leave the car in the car park near the entrance and continue on foot. That way you won't hunt for space among the houses. And you'll see more.",
+      "en_tip": "Park in a car park outside the old part and walk in."
+    },
+    {
+      "id": 60,
+      "question_id": "mariana-6",
+      "character_id": "mariana",
+      "bg": "Да. Тесните улички са като приказка, пристанището е с лодки, а морето е на всяка крачка. Разкажи им историята като приключение. Децата помнят най-добре онова, което са пипнали и видели.",
+      "bg_tip": "Разходка по пристанището, малки приключения и кратки истории за децата.",
+      "en": "Yes. The narrow lanes are like a fairy tale, the harbour has boats and the sea is at every step. Tell them the story as an adventure. Children remember best what they touched and saw.",
+      "en_tip": "A harbour walk, small adventures and short stories for children."
+    },
+    {
+      "id": 13,
+      "question_id": "mitko-1",
+      "character_id": "mitko",
+      "bg": "Всяко истинско такси си има тарифа, залепена на стъклото, и там е цената на километър. Не ти пея числа, защото тарифите се менят, затова чети стикера. Ако няма тарифа, това не е такси, а човек с кола и големи надежди.",
+      "bg_tip": "Виж тарифата на стъклото, преди да се качиш. Няма тарифа, няма такси.",
+      "en": "Every real taxi has a tariff stuck on the window, with the price per kilometre. I won't sing you numbers because tariffs change, so read the sticker. If there is no tariff, it's not a taxi, it's a man with a car and big hopes.",
+      "en_tip": "Check the tariff on the window before getting in. No tariff, no taxi."
+    },
+    {
+      "id": 14,
+      "question_id": "mitko-2",
+      "character_id": "mitko",
+      "bg": "Таксито трябва да е като чинията при баба: чисто, с ясна цена. Има стикер с тарифата, номер на колата, работещ таксиметър. Ако нещо липсва, аз не съм виновен, но ти си свободен да слезеш.",
+      "bg_tip": "Тарифа на стикера, включен таксиметър, видим номер. Ако липсва, не се качвай.",
+      "en": "A taxi should be like grandma's plate: clean, with a clear price. A tariff sticker, a plate number, a working meter. If something is missing, it isn't my fault, but you are free to step out.",
+      "en_tip": "Tariff sticker, meter on, visible plate number. If any is missing, don't get in."
+    },
+    {
+      "id": 15,
+      "question_id": "mitko-3",
+      "character_id": "mitko",
+      "bg": "Не се прибира сам, който е пил, и не си прибира сам телефона. Обади се на такси по телефон или приложение, кажи къде си и къде отиваш. Аз съм ти като такси на мама: знам къде си и кой те кара.",
+      "bg_tip": "Поръчай такси по телефон или приложение, не се качвай в случайна кола и кажи на приятел къде отиваш.",
+      "en": "Whoever has been drinking doesn't go home alone and doesn't carry his phone alone either. Call a taxi by phone or app, say where you are and where you're going. I'm like your mother's taxi: I know where you are and who's driving.",
+      "en_tip": "Order a taxi by phone or app, never take a random car, and tell a friend where you're going."
+    },
+    {
+      "id": 16,
+      "question_id": "mitko-4",
+      "character_id": "mitko",
+      "bg": "Когато всички искат едно и също: след купон, при дъжд, в пиковите вечери през лятото. Тогава таксито е като мач на финал: всички искат билет, а ние сме по-малко.",
+      "bg_tip": "Не чакай последния момент. Поръчай по-рано или тръгни преди тълпата.",
+      "en": "When everybody wants the same thing: after a party, in rain, on peak summer evenings. Then a taxi is like a cup final: everyone wants a ticket and there are fewer of us.",
+      "en_tip": "Don't wait until the last minute. Order earlier or leave before the crowd."
+    },
+    {
+      "id": 17,
+      "question_id": "mitko-5",
+      "character_id": "mitko",
+      "bg": "Влакчето е за разходка и деца, а аз съм за „трябва да стигна до там сега“. Ако просто се разхождаш из курорта, влакчето ще ти хареса. Ако бързаш или е късно, аз съм насреща.",
+      "bg_tip": "Влакче за разходка през деня, такси за разстояние, багаж или късно вечер.",
+      "en": "The train is for strolling and kids. I'm for \"I need to be there now\". If you're just strolling the resort, you'll love the train. If you're in a hurry or it's late, I'm right here.",
+      "en_tip": "Train for daytime strolls, taxi for distance, luggage or late nights."
+    },
+    {
+      "id": 18,
+      "question_id": "mitko-6",
+      "character_id": "mitko",
+      "bg": "По таксиметър, винаги. Пазаренето е за пазара, не за таксито. Ако няма таксиметър, договаряш цената за цялото пътуване още преди да запалим мотора, не по пътя.",
+      "bg_tip": "Предпочитай таксиметър. Ако не е възможно, договори общата цена предварително.",
+      "en": "By meter, always. Haggling is for the market, not the taxi. If there's no meter, you agree the price for the whole trip before the engine starts, not on the road.",
+      "en_tip": "Prefer the meter. If impossible, agree the total price beforehand."
+    },
+    {
+      "id": 67,
+      "question_id": "neli-1",
+      "character_id": "neli",
+      "bg": "На бързо, прави, между две маси, и често от домашно. Ако искаш истинска храна, търси малките места встрани от главната, където сервитьорите си купуват обяд. Аз съм изяла повече салати прави, отколкото седнала.",
+      "bg_tip": "Малките заведения встрани от главната улица често са по-домашни и по-честни. Питай хората, които работят там.",
+      "en": "Quickly, standing, between two tables, and often from home. If you want real food, look for the small places off the main street where waiters buy their own lunch. I've eaten more salads standing than sitting.",
+      "en_tip": "Small places off the main street are often homier and more honest. Ask people who work there."
+    },
+    {
+      "id": 68,
+      "question_id": "neli-2",
+      "character_id": "neli",
+      "bg": "Кратко меню, ясни цени, хора от квартала на масите и сервитьор, който не те дърпа за ръкава. Ако менюто е с двайсет страници и снимки на всичко, там кухнята е май по-заета с печатането.",
+      "bg_tip": "Кратко меню, видими цени, местни гости и спокоен персонал са добър знак.",
+      "en": "A short menu, clear prices, locals at the tables and a waiter who doesn't tug your sleeve. If the menu has twenty pages and photos of everything, the kitchen is probably busier with printing.",
+      "en_tip": "A short menu, visible prices, local guests and calm staff are a good sign."
+    },
+    {
+      "id": 69,
+      "question_id": "neli-3",
+      "character_id": "neli",
+      "bg": "Колкото ти е приятно, ако си доволен. Бакшишът е усмивка в пари, не е задължение. Само виж в сметката дали вече няма включена такса за обслужване, за да не го броиш два пъти.",
+      "bg_tip": "Бакшишът е по желание при добро обслужване. Провери дали не е включена такса в сметката.",
+      "en": "As much as feels nice, if you were happy. A tip is a smile in money, not an obligation. Just check the bill for a service charge so you don't count it twice.",
+      "en_tip": "Tipping is optional for good service. Check the bill for an included service charge."
+    },
+    {
+      "id": 70,
+      "question_id": "neli-4",
+      "character_id": "neli",
+      "bg": "Следобед между обяда и вечерята, когато кухнята си поема въздух, а ние сядаме да пием вода. Тогава храната идва бързо, сервитьорите са усмихнати, а аз почти ставам човек.",
+      "bg_tip": "Най-спокойно е в късния следобед между обяда и вечерята.",
+      "en": "In the afternoon between lunch and dinner, when the kitchen takes a breath and we sit down for a glass of water. Then food comes fast, the waiters are smiling and I almost turn human.",
+      "en_tip": "It is calmest in the late afternoon between lunch and dinner."
+    },
+    {
+      "id": 71,
+      "question_id": "neli-5",
+      "character_id": "neli",
+      "bg": "Дойди преди тълпата, поръчай нещо просто и не се плаши да попиташ колко ще отнеме. Така кухнята знае какво я чака, а ти не гледаш часовника. Лесните ястия излизат най-бързо.",
+      "bg_tip": "Идвай преди пика, поръчвай по-прости ястия и питай колко ще се чака.",
+      "en": "Arrive before the crowd, order something simple and don't be afraid to ask how long it'll take. That way the kitchen knows what's coming and you aren't watching the clock. Easy dishes come out fastest.",
+      "en_tip": "Come before the peak, order simpler dishes and ask about the wait."
+    },
+    {
+      "id": 72,
+      "question_id": "neli-6",
+      "character_id": "neli",
+      "bg": "Дълги дни, слънце, много усмивки и крака, които пишат оплаквания. Научих повече езици на „моля“ и „благодаря“ отколкото в училище. Уморително е, но вечер морето ми връща силите.",
+      "bg_tip": "Сезонните работници работят дълго. Усмивка и „благодаря“ правят деня им.",
+      "en": "Long days, sun, lots of smiles and feet that file complaints. I've learned more languages of \"please\" and \"thank you\" than at school. It's tiring, but in the evening the sea gives me my strength back.",
+      "en_tip": "Seasonal workers put in long days. A smile and a \"thank you\" make their day."
+    },
+    {
+      "id": 115,
+      "question_id": "niki-1",
+      "character_id": "niki",
+      "bg": "Може, но не е най-умният момент. Пресната татуировка не обича слънце, море, басейн и пясък, а това е точно менюто на ваканцията ти. По-добре в края на престоя или у дома, когато кожата ще е спокойна.",
+      "bg_tip": "Прясната татуировка се пази от слънце, море и басейн. Най-добре я направи към края на ваканцията или след нея.",
+      "en": "You can, but it isn't the smartest moment. A fresh tattoo dislikes sun, sea, pools and sand, which is exactly your holiday menu. Better at the end of the stay or at home, when your skin can rest.",
+      "en_tip": "A fresh tattoo must stay away from sun, sea and pools. Best get it near the end of the holiday or after."
+    },
+    {
+      "id": 116,
+      "question_id": "niki-2",
+      "character_id": "niki",
+      "bg": "Чисто място, нови игли, отворени пред теб, ръкавици и майстор, който те пита, а не те пришпорва. Виж портфолио и питай как се стерилизира. Ако ти кажат „няма проблем, ела веднага“, мисли два пъти.",
+      "bg_tip": "Чисто студио, нови игли, ръкавици, портфолио и без напрежение. Не се татуирай под алкохол.",
+      "en": "A clean place, new needles opened in front of you, gloves and an artist who asks you, not rushes you. Check a portfolio and ask how things are sterilised. If they say \"no problem, come right now\", think twice.",
+      "en_tip": "Clean studio, new needles, gloves, a portfolio and no pressure. Don't get a tattoo after drinking."
+    },
+    {
+      "id": 117,
+      "question_id": "niki-3",
+      "character_id": "niki",
+      "bg": "Боли различно на различните места, нещо като дълго и настойчиво боцкане. Цената зависи от размера и сложността, затова не казвам число. Питай за оферта преди да седнеш на стола, така няма изненади.",
+      "bg_tip": "Болката и цената зависят от място и размер. Поискай оферта още преди да започне.",
+      "en": "It hurts differently in different places, a bit like a long, persistent poke. The price depends on size and complexity, so I don't quote a number. Ask for an estimate before you sit in the chair, so there are no surprises.",
+      "en_tip": "Pain and price depend on place and size. Ask for an estimate before starting."
+    },
+    {
+      "id": 118,
+      "question_id": "niki-4",
+      "character_id": "niki",
+      "bg": "Нищо: пази се от тях. Без плуване, без директно слънце, без пясък върху нея, докато заздравее. Следвай указанията на майстора, той знае как реагира кожата. Морето ще те изчака.",
+      "bg_tip": "След татуировка няма плуване, слънце и пясък, докато заздравее. Следвай инструкциите на майстора.",
+      "en": "Nothing: stay away from them. No swimming, no direct sun, no sand on it until it heals. Follow your artist's instructions, he knows how skin reacts. The sea will wait.",
+      "en_tip": "After a tattoo no swimming, sun or sand until it heals. Follow the artist's instructions."
+    },
+    {
+      "id": 119,
+      "question_id": "niki-5",
+      "character_id": "niki",
+      "bg": "Временната татуировка е добра идея, но внимавай с „черната къна“, защото може да даде тежка алергична реакция. Натуралната къна е кафява или оранжева, не черна. Ако се колебаеш, питай какво има в нея.",
+      "bg_tip": "Избягвай „черна къна“, може да предизвика алергия. Питай за състава или избери стикер.",
+      "en": "A temporary tattoo is a good idea, but beware of \"black henna\", which can cause a serious allergic reaction. Natural henna is brown or orange, not black. If in doubt, ask what's in it.",
+      "en_tip": "Avoid \"black henna\", it can cause allergy. Ask about the ingredients or choose a sticker."
+    },
+    {
+      "id": 120,
+      "question_id": "niki-6",
+      "character_id": "niki",
+      "bg": "Един клиент поиска рецептата на баба си. Направихме я малка: само съставките, без начина на приготвяне. Сега ходи с тайна под ризата и никой не може да му я открадне.",
+      "bg_tip": "Най-хубавите татуировки имат история. Помисли какво искаш да разказва твоята.",
+      "en": "A client once wanted his grandmother's recipe. We made it small: ingredients only, no method. Now he walks around with a secret under his shirt and nobody can steal it.",
+      "en_tip": "The best tattoos have a story. Think about what yours should tell."
+    },
+    {
+      "id": 73,
+      "question_id": "pepi-1",
+      "character_id": "pepi",
+      "bg": "Папагалът сяда на ръката или рамото ти, аз щракам, и всички са щастливи, особено папагалът, ако получи семка. Не се притеснявай, той е свикнал, а аз имам повече снимки с птици, отколкото с хора.",
+      "bg_tip": "Птицата сяда на ръката или рамото ти. Следвай указанията на фотографа и не прави резки движения.",
+      "en": "The parrot sits on your arm or shoulder, I click, and everyone is happy, especially the parrot if he gets a seed. Don't worry, he's used to it, and I have more photos with birds than with people.",
+      "en_tip": "The bird sits on your arm or shoulder. Follow the photographer's guidance and avoid sudden moves."
+    },
+    {
+      "id": 74,
+      "question_id": "pepi-2",
+      "character_id": "pepi",
+      "bg": "Цената се казва преди да щракна, не след това, това е мое правило. Питай без притеснение. Аз няма да се обидя, а папагалът не разбира от пари.",
+      "bg_tip": "Питай за цената преди снимката и се договори ясно. Не се снимай, ако цената не е ясна.",
+      "en": "The price is said before I click, not after, that's my rule. Ask without worry. I won't be offended, and the parrot knows nothing about money.",
+      "en_tip": "Ask the price before the photo and agree clearly. Do not take the photo if the price isn't clear."
+    },
+    {
+      "id": 75,
+      "question_id": "pepi-3",
+      "character_id": "pepi",
+      "bg": "С усмивка и „не, благодаря“. Аз така и така ходя цял ден с птица на рамо, свикнал съм на отказите. Папагалът само понякога се обижда, но му минава със семка.",
+      "bg_tip": "Усмихнато „не, благодаря“ е напълно достатъчно, не са нужни обяснения.",
+      "en": "With a smile and \"no, thank you\". I walk around all day with a bird on my shoulder, I'm used to refusals. The parrot only sometimes sulks, but a seed fixes it.",
+      "en_tip": "A smiling \"no, thank you\" is enough, no explanation needed."
+    },
+    {
+      "id": 76,
+      "question_id": "pepi-4",
+      "character_id": "pepi",
+      "bg": "Честният отговор е: зависи от грижата. Птицата трябва да има сянка, вода, почивки и да не е принуждавана. Ако виждаш, че изглежда уморена или стресирана, откажи. Моят си има сянка, и повече почивки от мен.",
+      "bg_tip": "Птицата трябва да има сянка, вода и почивки. Ако изглежда стресирана, откажи.",
+      "en": "The honest answer is: it depends on the care. The bird needs shade, water, breaks and shouldn't be forced. If it looks tired or stressed, say no. Mine has shade, and more breaks than I do.",
+      "en_tip": "The bird must have shade, water and breaks. If it looks stressed, decline."
+    },
+    {
+      "id": 77,
+      "question_id": "pepi-5",
+      "character_id": "pepi",
+      "bg": "Когато слънцето е ниско, сутрин или към залез, светлината е мека и всички изглеждат по-добре, дори аз. Морето отзад, слънцето зад мен, и готово. Обедното слънце прави лицата на присвити очи.",
+      "bg_tip": "Снимай сутрин или привечер, когато светлината е мека. Слънцето да е зад фотографа.",
+      "en": "When the sun is low, in the morning or near sunset, the light is soft and everyone looks better, even me. Sea behind, sun behind me, done. Midday sun makes everyone squint.",
+      "en_tip": "Shoot in the morning or at dusk when the light is soft. Keep the sun behind the photographer."
+    },
+    {
+      "id": 78,
+      "question_id": "pepi-6",
+      "character_id": "pepi",
+      "bg": "Питай ме, повечето пъти няма проблем. Някои колеги предпочитат само своя фотоапарат, защото от това живеят. Аз съм по-свободен: щракай, но първо уговори, и после бъди мил с птицата.",
+      "bg_tip": "Питай фотографа дали може със собствен телефон, и се разберете преди снимката.",
+      "en": "Ask me, most times it's no problem. Some colleagues prefer only their own camera, because that's how they earn their living. I'm more relaxed: click away, but agree first, and then be kind to the bird.",
+      "en_tip": "Ask the photographer if you can use your own phone and agree before the shot."
+    },
+    {
+      "id": 85,
+      "question_id": "petko-1",
+      "character_id": "petko",
+      "bg": "При нас е домашно и обилно, но във всеки хотел е различно, затова питай какво точно е включено: бюфет или сервирана, часове, специални диети. Жена ми казва, че закуската е най-важното ястие, и не спори с нея.",
+      "bg_tip": "Питай какво включва закуската, в кои часове е и има ли варианти за диети.",
+      "en": "Ours is homemade and generous, but every hotel differs, so ask exactly what's included: buffet or served, hours, special diets. My wife says breakfast is the most important meal, and I don't argue with her.",
+      "en_tip": "Ask what breakfast includes, what hours and whether there are diet options."
+    },
+    {
+      "id": 86,
+      "question_id": "petko-2",
+      "character_id": "petko",
+      "bg": "Обади се или пиши на хотела, на сайта му или на телефона. Поискай потвърждение с цялата информация, написана на хартия или по имейл. Директно значи по-лично, а аз обичам да знам кой идва.",
+      "bg_tip": "Свържи се с хотела и поискай писмено потвърждение на резервацията.",
+      "en": "Call or write to the hotel, via its website or phone. Ask for a confirmation with all the details in writing or by email. Direct means more personal, and I like to know who's coming.",
+      "en_tip": "Contact the hotel and ask for written confirmation of the booking."
+    },
+    {
+      "id": 87,
+      "question_id": "petko-3",
+      "character_id": "petko",
+      "bg": "При някои хотели има, при други не, затова питай, преди да резервираш. Питай дали е включен, колко места има и дали е охраняван. Колата също иска къде да спи.",
+      "bg_tip": "Питай за паркинг, дали е включен и дали е охраняван, преди да резервираш.",
+      "en": "Some hotels have it, others don't, so ask before booking. Ask if it's included, how many spots and whether it's guarded. The car also wants somewhere to sleep.",
+      "en_tip": "Ask about parking, whether it's included and guarded, before booking."
+    },
+    {
+      "id": 88,
+      "question_id": "petko-4",
+      "character_id": "petko",
+      "bg": "Зависи къде е хотелът и коя стая ти дават. Питай стая далеч от улицата и баровете, на горен етаж. Така няма да знаеш кой пее до късно, а аз ще си мисля, че всички спят.",
+      "bg_tip": "Питай за тиха стая далеч от улицата и баровете.",
+      "en": "It depends where the hotel is and which room you get. Ask for a room away from the street and bars, on an upper floor. That way you won't know who sings late, and I'll think everyone sleeps.",
+      "en_tip": "Ask for a quiet room away from the street and bars."
+    },
+    {
+      "id": 89,
+      "question_id": "petko-5",
+      "character_id": "petko",
+      "bg": "Колко е общо, има ли такси, колко е до плажа, какво е включено, как се отменя и има ли предплата. По-добре сто въпроса сега, отколкото един неприятен в пристигането.",
+      "bg_tip": "Питай за пълната цена, таксите, разстоянието до плажа, отмяната и предплатата.",
+      "en": "What's the total, are there fees, how far is the beach, what's included, how do you cancel and is there a deposit. Better a hundred questions now than one unpleasant one on arrival.",
+      "en_tip": "Ask about total price, fees, beach distance, cancellation and deposit."
+    },
+    {
+      "id": 90,
+      "question_id": "petko-6",
+      "character_id": "petko",
+      "bg": "Най-често да, но предупреди ни. Обади се или пиши предварително и кажи кога приблизително пристигаш. Ние ще чакаме с ключа и усмивка, а не със заспали очи.",
+      "bg_tip": "Предупреди хотела за късно пристигане и кажи приблизителния час.",
+      "en": "Most often yes, but warn us. Call or write in advance and say roughly when you arrive. We'll wait with the key and a smile, not with sleepy eyes.",
+      "en_tip": "Tell the hotel about a late arrival and give an approximate time."
+    },
+    {
+      "id": 7,
+      "question_id": "ruska-1",
+      "character_id": "ruska",
+      "bg": "Като за зет, миличък: гледай внимателно. Поискай снимки, виж къде точно е, питай колко е до морето. Ако хазяинът говори много, а показва малко, замисли се.",
+      "bg_tip": "Поискай снимки и точен адрес, а ако може, огледай преди да платиш.",
+      "en": "The way you'd pick a son-in-law, dear: look carefully. Ask for photos, ask exactly where it is, ask how far the sea is. If the host talks a lot and shows little, think twice.",
+      "en_tip": "Ask for photos and the exact address, and view the room before paying if you can."
+    },
+    {
+      "id": 8,
+      "question_id": "ruska-2",
+      "character_id": "ruska",
+      "bg": "Всичко, миличък: питането е безплатно, а изненадите излизат скъпо. Колко е общо, има ли климатик, спално бельо, интернет, туристически данък, кога е напускането. По-добре да питаш сега, отколкото да се чудиш в петък.",
+      "bg_tip": "Питай за пълната цена и какво е включено. Не плащай, преди да си наясно.",
+      "en": "Everything, dear: asking is free, surprises are expensive. What is the total, is there air conditioning, linen, wifi, tourist tax, when is check-out. Better to ask now than to wonder on Friday.",
+      "en_tip": "Ask for the full price and what is included. Do not pay until it is clear."
+    },
+    {
+      "id": 9,
+      "question_id": "ruska-3",
+      "character_id": "ruska",
+      "bg": "Малка част, не всичко. Който иска всичките пари предварително на непознат банков номер, ми прилича на човек, който бърза. Аз съм хазяйка 40 години и никога не съм бързала.",
+      "bg_tip": "Предплатата е част от сумата. Искай потвърждение и разписка, а не плащай цялото напред на непознати.",
+      "en": "A small part, not everything. Someone asking for all the money upfront into an unknown account looks like someone in a hurry. I've been a landlady for forty years and have never hurried.",
+      "en_tip": "A deposit is a part of the price. Get a confirmation and receipt and do not prepay everything to strangers."
+    },
+    {
+      "id": 10,
+      "question_id": "ruska-4",
+      "character_id": "ruska",
+      "bg": "С носа, с ръцете и с краката. Мирише ли на влага? Работи ли климатикът? Тече ли водата? Чисти ли са чаршафите? Не се стеснявай да отвориш гардероба, не го правя за обида.",
+      "bg_tip": "Провери мирис, климатик, вода, чистота и шум, преди да се нанесеш.",
+      "en": "With nose, hands and feet. Does it smell damp? Does the air conditioning work? Does the water run? Are the sheets clean? Don't be shy to open the wardrobe, nobody takes offence.",
+      "en_tip": "Check smell, air conditioning, water, cleanliness and noise before moving in."
+    },
+    {
+      "id": 11,
+      "question_id": "ruska-5",
+      "character_id": "ruska",
+      "bg": "Ох, миличък, да знаеше... Преди тук имаше пясък, дюни и тишина, а сега имаш бар на всяка крачка. Аз го помня и ми е мило, но не се оплаквам: хората идват, стаите се пълнят.",
+      "bg_tip": "Курортът е млад и расте бързо. Нещата се променят, затова провери актуалното, не старите спомени.",
+      "en": "Oh dear, if you only knew... There used to be sand, dunes and quiet, and now there's a bar at every step. I remember it fondly but I don't complain: people come, the rooms fill.",
+      "en_tip": "The resort is young and grows fast. Things change, so check what is current, not old memories."
+    },
+    {
+      "id": 12,
+      "question_id": "ruska-6",
+      "character_id": "ruska",
+      "bg": "Далеч от главната улица и от баровете. Стая към вътрешния двор, на горен етаж, е по-добра от тази „на първа линия“ с музика до четири сутринта. Питай ме и ще ти кажа кои са тихи.",
+      "bg_tip": "Питай хазяина за шум. Избери стая към двора или по-далеч от баровете.",
+      "en": "Away from the main street and the bars. A room facing the courtyard on an upper floor beats the \"front line\" with music until four a.m. Ask me and I'll tell you which streets are quiet.",
+      "en_tip": "Ask the host about noise. Choose a room facing the courtyard or farther from the bars."
+    },
+    {
+      "id": 61,
+      "question_id": "sashko-1",
+      "character_id": "sashko",
+      "bg": "Цената е на таблото при мен, и тя е за комплект или за част от деня, затова я прочети. Не казвам числа, защото се менят и зависят от плажа. Питай и аз ще ти кажа без заобикалки.",
+      "bg_tip": "Виж ценоразписа на плажа и питай какво включва цената.",
+      "en": "The price is on the board at my spot, and it's per set or part of the day, so read it. I don't quote numbers because they change and depend on the beach. Ask and I'll tell you straight.",
+      "en_tip": "Check the price list on the beach and ask what the price includes."
+    },
+    {
+      "id": 62,
+      "question_id": "sashko-2",
+      "character_id": "sashko",
+      "bg": "На плажа има зона, където можеш да постелеш хавлията си безплатно, без чадър и шезлонг. Виж табелите или питай спасителите. Хавлията е най-честният плажен мебел, и аз я уважавам.",
+      "bg_tip": "На плажа има зона без наем. Питай или виж табелите.",
+      "en": "On the beach there's a zone where you can spread your towel for free, with no umbrella or sunbed. Look at the signs or ask the lifeguards. The towel is the most honest beach furniture, and I respect it.",
+      "en_tip": "The beach has a no-rental zone. Ask or look at the signs."
+    },
+    {
+      "id": 63,
+      "question_id": "sashko-3",
+      "character_id": "sashko",
+      "bg": "Следобед, когато част от хората си тръгват за обяд, дрямка или душ. Късно следобед често има хубави места със сянка и по-малко хора. Най-добрите места обаче заминават рано сутрин.",
+      "bg_tip": "За хубаво място ела рано. За спокойно място ела късно следобед.",
+      "en": "In the afternoon, when some people leave for lunch, a nap or a shower. Late afternoon often has nice shaded spots and fewer people. But the best spots go early in the morning.",
+      "en_tip": "For a good spot come early. For a quiet spot come late afternoon."
+    },
+    {
+      "id": 64,
+      "question_id": "sashko-4",
+      "character_id": "sashko",
+      "bg": "Хавлия, шапка, крем, вода и нещо за четене. Ако искаш да спестиш от наема, вземи свой сенник, ако е позволено на плажа. Аз не се обиждам, а ти ще имаш повече сянка.",
+      "bg_tip": "Хавлия, шапка, крем и вода. Питай дали можеш да ползваш собствен сенник.",
+      "en": "A towel, a hat, sunscreen, water and something to read. If you want to save on rental, bring your own parasol, if it's allowed on that beach. I won't be offended, and you'll have more shade.",
+      "en_tip": "Towel, hat, sunscreen and water. Ask whether you may use your own parasol."
+    },
+    {
+      "id": 65,
+      "question_id": "sashko-5",
+      "character_id": "sashko",
+      "bg": "Питай за цената, преди да седнеш, и виж ценоразписа. Попитай дали е за целия ден, и дали чадърът е включен в шезлонга. Честният плажен работник няма какво да крие, а аз си имам таблото.",
+      "bg_tip": "Питай за цената преди да седнеш и виж ценоразписа.",
+      "en": "Ask the price before you sit and check the price list. Ask whether it's for the whole day and whether the umbrella is included with the sunbed. An honest beach worker has nothing to hide, and I have my board.",
+      "en_tip": "Ask the price before sitting and check the price list."
+    },
+    {
+      "id": 66,
+      "question_id": "sashko-6",
+      "character_id": "sashko",
+      "bg": "Сянката е най-скъпоценна по обед, затова най-добре е да вземеш чадър или да дойдеш сутрин. Някои части на плажа имат повече дървета или сгради. Питай на място, ще ти кажем.",
+      "bg_tip": "Заеми сянка рано или вземи чадър. Питай на място къде е сянка.",
+      "en": "Shade is most precious at midday, so best take an umbrella or come in the morning. Some parts of the beach have more trees or buildings. Ask on the spot, we'll tell you.",
+      "en_tip": "Claim shade early or take an umbrella. Ask on the spot where the shade is."
+    },
+    {
+      "id": 49,
+      "question_id": "stoyan-1",
+      "character_id": "stoyan",
+      "bg": "Не е дълго, колкото да се насладиш на морето и да не ти омръзне. Точното време зависи от маршрута и деня, затова питай на пристана. Аз не бързам, морето не обича припряни хора.",
+      "bg_tip": "Точното време и разписание питай на пристана.",
+      "en": "Not long, enough to enjoy the sea without getting bored. The exact time depends on the route and the day, so ask at the pier. I'm in no hurry, the sea doesn't like hurried people.",
+      "en_tip": "Ask at the pier for the exact time and schedule."
+    },
+    {
+      "id": 50,
+      "question_id": "stoyan-2",
+      "character_id": "stoyan",
+      "bg": "Тогава слушам морето, не си налагам мнението. Ако е неспокойно, рейсовете могат да се отложат или да не излязат. Безопасността е на първо място, а Несебър ще те изчака.",
+      "bg_tip": "При силен вятър курсовете могат да бъдат отменени. Провери на пристана.",
+      "en": "Then I listen to the sea instead of imposing my opinion. If it's rough, trips can be postponed or cancelled. Safety comes first, and Nessebar will wait for you.",
+      "en_tip": "In strong wind trips can be cancelled. Check at the pier."
+    },
+    {
+      "id": 51,
+      "question_id": "stoyan-3",
+      "character_id": "stoyan",
+      "bg": "Най-добре питай за последния курс още преди да тръгнеш, за да не останеш на другия бряг. Ако има промяна, такси или автобус пак те връщат. Но по-приятно е да се върнеш с лодката при залез.",
+      "bg_tip": "Научи часа на последния курс и имай резервен план: автобус или такси.",
+      "en": "Best to ask about the last trip before you leave so you're not stuck on the other shore. If something changes, a taxi or bus will still bring you back. But it's nicer to return by boat at sunset.",
+      "en_tip": "Find out the last trip time and have a backup plan: bus or taxi."
+    },
+    {
+      "id": 52,
+      "question_id": "stoyan-4",
+      "character_id": "stoyan",
+      "bg": "На залез и рано сутрин, когато светлината е мека и морето е спокойно. Но и в обяд водата сияе. Аз не избирам любимо време, обичам всички.",
+      "bg_tip": "Най-хубава е светлината сутрин и привечер.",
+      "en": "At sunset and early morning, when the light is soft and the sea calm. But at midday the water shines too. I don't pick a favourite time, I love them all.",
+      "en_tip": "The light is best in the morning and at dusk."
+    },
+    {
+      "id": 53,
+      "question_id": "stoyan-5",
+      "character_id": "stoyan",
+      "bg": "Да, ако слушат екипажа и стоят на мястото си. Спасителните жилетки са за това, дръж ги при себе си. Малките вървят за ръка, а на борда не тичаме. Морето е добро с тези, които го уважават.",
+      "bg_tip": "Деца с жилетки, за ръка, седнали и под погледа на възрастен.",
+      "en": "Yes, if they listen to the crew and stay in their seats. Life jackets are there for a reason, keep them close. Little ones hold hands, and we don't run on board. The sea is kind to those who respect it.",
+      "en_tip": "Children in life jackets, held by the hand, seated and watched by an adult."
+    },
+    {
+      "id": 54,
+      "question_id": "stoyan-6",
+      "character_id": "stoyan",
+      "bg": "На пристана, на касата или при екипажа. Не се купува от случайни хора по пътя. Питай за цената, часа и дали има резервация. Аз само карам лодката, не продавам билети.",
+      "bg_tip": "Билет се купува на пристана или от екипажа, не от случайни хора.",
+      "en": "At the pier, at the ticket booth or from the crew. Not from random people on the way. Ask about the price, the time and whether there's a booking. I only drive the boat, I don't sell tickets.",
+      "en_tip": "Buy tickets at the pier or from the crew, not from random people."
+    },
+    {
+      "id": 91,
+      "question_id": "valya-1",
+      "character_id": "valya",
+      "bg": "По-тихо, по-подредено, с повече зеленина и по-малко музика, която те събужда в три. Тук хората идват да си починат, не да се надвикват. Но Слънчев бряг е близо, ако ти липсва енергия.",
+      "bg_tip": "Елените е по-спокойно и по-зелено. Ако искаш купон, той е наблизо.",
+      "en": "Quieter, tidier, more greenery and less music that wakes you at three. Here people come to rest, not to shout over each other. But Sunny Beach is close if you miss the energy.",
+      "en_tip": "Elenite is calmer and greener. If you want a party, it's nearby."
+    },
+    {
+      "id": 92,
+      "question_id": "valya-2",
+      "character_id": "valya",
+      "bg": "С кола, такси или автобус, според това откъде идваш. Най-добре провери маршрута и разписанието преди да тръгнеш. Ако не си сигурен, питай хотела, ние обичаме да обясняваме пътя.",
+      "bg_tip": "Провери маршрута и разписанието или попитай хотела как се стига.",
+      "en": "By car, taxi or bus, depending on where you come from. Best to check the route and schedule before leaving. If unsure, ask your hotel, we love explaining the way.",
+      "en_tip": "Check the route and schedule or ask the hotel how to get there."
+    },
+    {
+      "id": 93,
+      "question_id": "valya-3",
+      "character_id": "valya",
+      "bg": "Разходки, море, спокойни вечери и книга на терасата. Не е място за много програма, а за хубаво дишане. Ако искаш повече, една разходка до околните места е на ръка разстояние.",
+      "bg_tip": "Тук се идва за почивка и разходки. Повече развлечения има в околните курорти.",
+      "en": "Walks, sea, calm evenings and a book on the terrace. Not a place for a heavy programme, but for good breathing. If you want more, a trip to nearby places is within reach.",
+      "en_tip": "You come here to rest and walk. More entertainment is in the nearby resorts."
+    },
+    {
+      "id": 94,
+      "question_id": "valya-4",
+      "character_id": "valya",
+      "bg": "За семейства, двойки и всеки, който иска спокойствие. Децата тук се гонят по алеите, а възрастните четат. Ако искаш нощен живот, ще ти трябва друг курорт.",
+      "bg_tip": "За спокойна почивка със семейство или двойка. Не е за нощен живот.",
+      "en": "For families, couples and anyone who wants peace. Kids chase each other along the paths while grown-ups read. If you want nightlife, you'll need another resort.",
+      "en_tip": "For a calm holiday with family or as a couple. Not for nightlife."
+    },
+    {
+      "id": 95,
+      "question_id": "valya-5",
+      "character_id": "valya",
+      "bg": "В ресторантите в района, по домашните кухни, а ако не си сигурен, питай нас, домакините. Ние знаем къде се готви истинско. Винаги провери менюто с цените преди да седнеш.",
+      "bg_tip": "Питай домакина къде се яде добре и виж цените преди да седнеш.",
+      "en": "In the local restaurants, at the homey kitchens, and if unsure, ask us, the hosts. We know where real cooking happens. Always check the menu with prices before sitting.",
+      "en_tip": "Ask your host where to eat well and check the prices before sitting."
+    },
+    {
+      "id": 96,
+      "question_id": "valya-6",
+      "character_id": "valya",
+      "bg": "Тихо е, така че чуваш морето вечер. Понякога и чайките, но те са по-тактични от баровете. Ако имаш чувствителен сън, питай за стая встрани от пътя.",
+      "bg_tip": "Тихо е, но за най-добър сън поискай стая встрани от пътя.",
+      "en": "It's quiet, so you hear the sea at night. Sometimes the gulls too, but they are more tactful than bars. If you're a light sleeper, ask for a room away from the road.",
+      "en_tip": "It's quiet, but for the best sleep ask for a room away from the road."
+    },
+    {
+      "id": 43,
+      "question_id": "vladi-1",
+      "character_id": "vladi",
+      "bg": "Погледни зад бара: чисти чаши, подредени бутилки и барман, който не бърза да те отпрати. После менюто с цените. Добрият бар е като добрата песен: усеща се още от първата минута.",
+      "bg_tip": "Чистота, подреден бар и ясни цени са знак за добро заведение.",
+      "en": "Look behind the bar: clean glasses, tidy bottles and a bartender who isn't rushing you off. Then the menu with prices. A good bar is like a good song: you feel it from the first minute.",
+      "en_tip": "Cleanliness, a tidy bar and clear prices mark a good place."
+    },
+    {
+      "id": 44,
+      "question_id": "vladi-2",
+      "character_id": "vladi",
+      "bg": "Далече от главната улица и от големите колони, обикновено на тераси или по-малки заведения встрани. Рано вечер е още по-тихо, преди хората да са излезли. Питай бармана, ние знаем кой има тихо кътче.",
+      "bg_tip": "Търси тераси и малки заведения встрани от главната улица, и ела по-рано.",
+      "en": "Away from the main street and the big speakers, usually terraces or smaller places off to the side. Early evening is quieter still, before people go out. Ask the bartender, we know who has a quiet corner.",
+      "en_tip": "Look for terraces and small places off the main street, and come earlier."
+    },
+    {
+      "id": 45,
+      "question_id": "vladi-3",
+      "character_id": "vladi",
+      "bg": "Безалкохолните коктейли са истински занаят, не са наказание. Лимонада със свежи билки, газирана вода с лайм, фреш. Аз ги правя с същата любов като другите. Никой няма да те гледа накриво.",
+      "bg_tip": "Безалкохолни коктейли, лимонада, фреш или вода с лайм са напълно нормален избор.",
+      "en": "Non-alcoholic cocktails are a real craft, not a punishment. Lemonade with fresh herbs, sparkling water with lime, fresh juice. I make them with the same love as the others. Nobody will look at you sideways.",
+      "en_tip": "Mocktails, lemonade, fresh juice or lime soda are a perfectly normal choice."
+    },
+    {
+      "id": 46,
+      "question_id": "vladi-4",
+      "character_id": "vladi",
+      "bg": "Виж колко милилитра е напитката, дали цената е за чаша или за бутилка и има ли такса обслужване. Коктейлите са с различна сила. Не се колебай да питаш бармана, обичам този въпрос.",
+      "bg_tip": "Провери количеството, дали цената е за чаша, и има ли такса обслужване.",
+      "en": "Check how many millilitres the drink is, whether the price is per glass or bottle and if there is a service charge. Cocktails vary in strength. Don't hesitate to ask the bartender, I love this question.",
+      "en_tip": "Check the volume, whether the price is per glass, and if there is a service charge."
+    },
+    {
+      "id": 47,
+      "question_id": "vladi-5",
+      "character_id": "vladi",
+      "bg": "Привечер, около залез, когато барът още диша спокойно, а музиката още е мила. После идва тълпата и аз ставам скоростен барман. Ранното идване значи по-добро място и по-спокоен разговор.",
+      "bg_tip": "За спокойствие дойди привечер. Късно вечер е по-шумно и по-претъпкано.",
+      "en": "Around sunset, when the bar still breathes calmly and the music is still gentle. Then the crowd comes and I become a speed bartender. Coming early means a better seat and calmer conversation.",
+      "en_tip": "For calm, come around dusk. Late evening is louder and more crowded."
+    },
+    {
+      "id": 48,
+      "question_id": "vladi-6",
+      "character_id": "vladi",
+      "bg": "Една чаша вода между две напитки е най-добрият ми трик. Хапни нещо, избери си лимит и измисли прибирането още преди първата поръчка. Така на сутринта ще се събудиш усмихнат.",
+      "bg_tip": "Пий вода между напитките, яж, определи си лимит и планирай прибирането предварително.",
+      "en": "A glass of water between drinks is my best trick. Eat something, set yourself a limit and plan your way home before the first order. That way you wake up smiling in the morning.",
+      "en_tip": "Drink water between drinks, eat, set a limit and plan the trip home in advance."
+    },
+    {
+      "id": 103,
+      "question_id": "yavor-1",
+      "character_id": "yavor",
+      "bg": "Кратко, колкото да не ти се схване усмивката. Рисувам бързо, но с внимание, защото носът ти е важен. Седни, поглеждай към морето и не мърдай много, а аз ще свърша останалото.",
+      "bg_tip": "Рисунката се прави за кратко време. Седни спокойно и не се движи много.",
+      "en": "Briefly, just before your smile gets stiff. I draw fast, but carefully, because your nose matters. Sit, look at the sea, don't move much, and I'll do the rest.",
+      "en_tip": "The drawing takes a short time. Sit calmly and don't move too much."
+    },
+    {
+      "id": 104,
+      "question_id": "yavor-2",
+      "character_id": "yavor",
+      "bg": "Цената се казва преди да започна, не след като съм нарисувал носа ти. Питай и се разберем. Аз вземам пари за рисунката, не за гордостта ти.",
+      "bg_tip": "Питай цената преди да започне рисуването.",
+      "en": "The price is said before I start, not after I've drawn your nose. Ask and we'll agree. I charge for the drawing, not for your pride.",
+      "en_tip": "Ask the price before drawing starts."
+    },
+    {
+      "id": 105,
+      "question_id": "yavor-3",
+      "character_id": "yavor",
+      "bg": "Сутрин и по-рано вечер, когато туристите са още на плажа или на вечеря. По обяд и в най-оживеното време има опашка и молив, който пише по-бързо от нормалното.",
+      "bg_tip": "За по-малко чакане дойди сутрин или рано вечер.",
+      "en": "Mornings and earlier in the evening, when tourists are still at the beach or at dinner. At midday and in the liveliest hours there's a queue and a pencil that writes faster than normal.",
+      "en_tip": "For less waiting, come in the morning or early evening."
+    },
+    {
+      "id": 106,
+      "question_id": "yavor-4",
+      "character_id": "yavor",
+      "bg": "Да, и за двама, и за семейство, и за куче, ако седи спокойно. Само ме предупреди предварително, за да сметна колко листа ми трябват. Двойките са най-интересни, особено като спорят кой има по-голям нос.",
+      "bg_tip": "Може за двама или за семейство. Кажи предварително колко сте.",
+      "en": "Yes, for two, for a family, even for a dog if he sits still. Just tell me in advance so I can plan the paper. Couples are most interesting, especially when they argue who has the bigger nose.",
+      "en_tip": "It works for two or a family. Say in advance how many you are."
+    },
+    {
+      "id": 107,
+      "question_id": "yavor-5",
+      "character_id": "yavor",
+      "bg": "Една усмивка в повече и един нос в повече. Хубавата карикатура преувеличава с обич, не с обида. Ако се смееш най-първо ти, значи е добра. Ако не, нарисувах носа ти твърде вярно.",
+      "bg_tip": "Добрата карикатура преувеличава с добро чувство. Ако се засмееш, значи работи.",
+      "en": "One smile too many and one nose too big. A good caricature exaggerates with love, not insult. If you laugh first, it's good. If not, I drew your nose too accurately.",
+      "en_tip": "A good caricature exaggerates kindly. If you laugh, it works."
+    },
+    {
+      "id": 108,
+      "question_id": "yavor-6",
+      "character_id": "yavor",
+      "bg": "Не я мачкай и не я пъхай в джоба. Помоли за тубус или картон, пази я от слънце и влага. Така носът ти ще стигне вкъщи в същата форма, в която го нарисувах.",
+      "bg_tip": "Носи я в тубус или картон, далеч от слънце и влага. Не я сгъвай.",
+      "en": "Don't crumple it or shove it in a pocket. Ask for a tube or cardboard, keep it from sun and damp. That way your nose will arrive home in the same shape I drew it.",
+      "en_tip": "Carry it in a tube or cardboard, away from sun and damp. Don't fold it."
+    },
+    {
+      "id": 25,
+      "question_id": "zhoro-1",
+      "character_id": "zhoro",
+      "bg": "Аз. И още няколко като мен. Часовете се менят със сезона, затова гледай за светлина и опашка: светлото място с хора вътре обикновено значи, че кухнята работи.",
+      "bg_tip": "Часовете са различни през сезона. Търси осветено място с хора и провери на място.",
+      "en": "Me. And a few others like me. Hours change with the season, so look for light and a queue: a bright place with people inside usually means the kitchen is working.",
+      "en_tip": "Hours vary by season. Look for a lit place with people and check on the spot."
+    },
+    {
+      "id": 26,
+      "question_id": "zhoro-2",
+      "character_id": "zhoro",
+      "bg": "Месото се върти и се реже на място, не седи сухо и сиво. Зеленчуците хрускат, хлябът е топъл, а човекът отзад не гледа телефона. Свежото ухае, не мирише.",
+      "bg_tip": "Месо, което се реже на място, хрупкави зеленчуци и топъл хляб. Ако е сухо и сиво, мини нататък.",
+      "en": "The meat turns and gets cut fresh, not sitting dry and grey. Vegetables crunch, the bread is warm, and the man behind the counter isn't on his phone. Fresh smells nice, it doesn't just smell.",
+      "en_tip": "Freshly sliced meat, crunchy vegetables, warm bread. If it's dry and grey, walk on."
+    },
+    {
+      "id": 27,
+      "question_id": "zhoro-3",
+      "character_id": "zhoro",
+      "bg": "Цената е на таблото, а то е най-честният колега в заведението. Не казвам цифри, защото се менят по-бързо от настроението ми. Хвърли едно око на цената и размера и ще знаеш точно какво идва в ръцете ти.",
+      "bg_tip": "Виж менюто с цени, преди да поръчаш, и питай за размер.",
+      "en": "The price is on the board, the most honest colleague in the place. I don't quote numbers because they change faster than my mood. Glance at the price and size and you'll know exactly what's coming your way.",
+      "en_tip": "Check the price list before ordering and ask about size."
+    },
+    {
+      "id": 28,
+      "question_id": "zhoro-4",
+      "character_id": "zhoro",
+      "bg": "Нещо истинско: дюнер, пита, много вода. Не още един шот, ако ще се събудиш утре. Моят дюнер е най-добрият лекар в 2 през нощта, но водата е асистентът му.",
+      "bg_tip": "Хапни нещо засищащо и пий вода преди сън.",
+      "en": "Something real: döner, pita, lots of water. Not another shot if you want to wake up tomorrow. My döner is the best doctor at 2 a.m., but water is his assistant.",
+      "en_tip": "Eat something filling and drink water before sleeping."
+    },
+    {
+      "id": 29,
+      "question_id": "zhoro-5",
+      "character_id": "zhoro",
+      "bg": "Разбира се! Салата, дюнер със сирене, понякога фалафел. Не всяко място го има, затова питай. Менюто ми е като сърцето ми: широко и с място за всички.",
+      "bg_tip": "Питай за вегетариански вариант. Не всяко място го има.",
+      "en": "Of course! Salad, a cheese döner, sometimes falafel. Not every place has it, so ask. My menu is like my heart: wide, with room for everyone.",
+      "en_tip": "Ask for a vegetarian option. Not every place has one."
+    },
+    {
+      "id": 30,
+      "question_id": "zhoro-6",
+      "character_id": "zhoro",
+      "bg": "След полунощ, когато клубовете затварят и всички изведнъж са гладни. Тогава опашката е по-дълга от разказите на дядо ми. Дойди по-рано или имай търпение, храната си струва.",
+      "bg_tip": "Най-натоварено е нощем след затваряне на клубове. Ела по-рано или бъди готов да чакаш.",
+      "en": "After midnight, when the clubs close and everyone is suddenly hungry. Then the queue is longer than my grandfather's stories. Come earlier or be patient, the food is worth it.",
+      "en_tip": "It is busiest at night after clubs close. Come earlier or be ready to wait."
+    }
+  ]
+}

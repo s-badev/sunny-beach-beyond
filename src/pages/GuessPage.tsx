@@ -6,11 +6,13 @@ import { CharacterDialog } from '../components/meet/CharacterDialog'
 import { CharacterInitial } from '../components/meet/CharacterPortrait'
 import { BackLink } from '../components/navigation/BackLink'
 import { AccentText } from '../components/ui/AccentText'
-import { generalQuestions, type MeetCharacter } from '../data/meetCharacters'
+import { getGeneralQuestionAnswers, getGeneralQuestions, useGuessData } from '../data/guessData'
+import type { MeetCharacter } from '../data/meetCharacters'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, type AreaId } from '../lib/guideContent'
 import { charactersInArea, findCharacter, findGeneralQuestion, readGuessArea, readGuessTab, type GuessTab } from '../lib/meet'
+import { areaMedia } from './guideMedia'
 import './GuidePages.css'
 import '../components/meet/meet.css'
 
@@ -35,10 +37,12 @@ export function GuessPage() {
   const navigate = useNavigate()
   const { language } = useLanguage()
   const text = useCopy()
+  const { data, isSlowLoading } = useGuessData()
   const tab = readGuessTab(searchParams.get('tab'))
   const area = readGuessArea(searchParams.get('area'))
   const character = findCharacter(searchParams.get('char'))
-  const question = tab === 'all' && !character ? findGeneralQuestion(searchParams.get('q')) : null
+  const generalQuestions = getGeneralQuestions(data)
+  const question = tab === 'all' && !character ? findGeneralQuestion(searchParams.get('q'), data) : null
   const opener = useRef<string | null>(null)
   const closing = useRef(false)
 
@@ -81,27 +85,45 @@ export function GuessPage() {
   const restoreFocus = () => (opener.current ? document.getElementById(opener.current) : undefined)
   const characters = charactersInArea(area)
   const areaCount = (choice: AreaId | 'all') => charactersInArea(choice).length
+  const guessHero = areaMedia['sunny-beach']
 
   return (
-    <div className="guide-page guide-page--meet" data-page-path="/guess" data-no-translate>
-      <BackLink />
-      <header className="guide-page__intro">
-        <div className="coast-container guide-page__intro-layout">
-          <div>
-            <p className="guide-page__eyebrow">{text('meet.kicker')}</p>
+    <div className="guide-page guide-page--meet" data-page-path="/guess" data-no-translate aria-busy={isSlowLoading || undefined}>
+      <header className="page-hero page-hero--guess">
+        <div className="page-hero__media">
+          <img
+            src={guessHero.small}
+            srcSet={`${guessHero.small} ${guessHero.smallWidth}w, ${guessHero.large} ${guessHero.width}w`}
+            sizes="(max-width: 767px) 150vw, 100vw"
+            width={guessHero.width}
+            height={guessHero.height}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            fetchPriority="high"
+          />
+        </div>
+        <div className="page-hero__shade" aria-hidden="true" />
+        <div className="coast-container page-hero__grid">
+          <BackLink variant="hero" />
+          <div className="page-hero__text">
+            <p className="page-hero__eyebrow">{text('meet.kicker')}</p>
             <h1 key={text('meet.titleLead')} className="motion-rise" style={{ animationDelay: '70ms' }}>
-              <AccentText value={`${text('meet.titleLead')} ${text('meet.titleAccent')}`} word={text('meet.titleAccent')} />
+              <AccentText value={`${text('meet.titleLead')} ${text('meet.titleAccent')}`} word={text('meet.titleAccent')} tone="dark" />
             </h1>
-            <p>{text('meet.intro')}</p>
-            <p className="meet-note">{text('meet.note')}</p>
+            <p className="page-hero__lead">{text('meet.intro')}</p>
+            <p className="page-hero__note">{text('meet.note')}</p>
           </div>
         </div>
       </header>
       <div className="coast-container meet-body">
-        <nav className="meet-tabs" aria-label={`${text('meet.titleLead')} ${text('meet.titleAccent')}`}>
-          <Link replace to={guessUrl('characters', area)} aria-current={tab === 'characters' ? 'page' : undefined}>{text('meet.tabCharacters')}</Link>
-          <Link replace to={guessUrl('all', area)} aria-current={tab === 'all' ? 'page' : undefined}>{text('meet.tabAll')}</Link>
-        </nav>
+        <div className="meet-tabs-row">
+          <nav className="choice-group" aria-label={`${text('meet.titleLead')} ${text('meet.titleAccent')}`}>
+            <Link className="choice-chip" replace to={guessUrl('characters', area)} aria-current={tab === 'characters' ? 'page' : undefined}>{text('meet.tabCharacters')}</Link>
+            <Link className="choice-chip" replace to={guessUrl('all', area)} aria-current={tab === 'all' ? 'page' : undefined}>{text('meet.tabAll')}</Link>
+          </nav>
+          <span className="meet-loading" role="status" aria-live="polite">{isSlowLoading ? text('meet.loading') : ''}</span>
+        </div>
         {tab === 'characters' ? <>
           <nav className="meet-areas" aria-label={text('discover.areaLabel')}>
             {(['all', ...areaIds] as const).map(choice => <Link key={choice} replace to={guessUrl(tab, choice)} aria-current={area === choice ? 'page' : undefined}>
@@ -117,22 +139,25 @@ export function GuessPage() {
           <h2 id="meet-all-title">{text('meet.allTitle')}</h2>
           <p>{text('meet.allIntro')}</p>
           <ul className="meet-all__list">
-            {generalQuestions.map(item => <li key={item.id}>
-              <Link id={`meet-question-${item.id}`} className="meet-all__row" to={`/guess?tab=all&q=${item.id}`} aria-haspopup="dialog"
-                onClick={event => {
-                  if (!isPlainClick(event)) return
-                  event.preventDefault()
-                  openDialog(params => { params.set('tab', 'all'); params.set('q', item.id) }, event.currentTarget.id)
-                }}>
-                <b>{item.text[language]}</b>
-                <span className="meet-all__avatars">{item.characterIds.map(id => { const c = findCharacter(id); return c ? <CharacterInitial key={id} character={c} /> : null })}</span>
-              </Link>
-            </li>)}
+            {generalQuestions.map(item => {
+              const respondents = getGeneralQuestionAnswers(item.id, data)
+              return <li key={item.id}>
+                <Link id={`meet-question-${item.id}`} className="meet-all__row" to={`/guess?tab=all&q=${item.id}`} aria-haspopup="dialog"
+                  onClick={event => {
+                    if (!isPlainClick(event)) return
+                    event.preventDefault()
+                    openDialog(params => { params.set('tab', 'all'); params.set('q', item.id) }, event.currentTarget.id)
+                  }}>
+                  <b>{item[language]}</b>
+                  <span className="meet-all__avatars">{respondents.map(ans => { const c = findCharacter(ans.character_id); return c ? <CharacterInitial key={ans.character_id} character={c} /> : null })}</span>
+                </Link>
+              </li>
+            })}
           </ul>
         </section>}
       </div>
-      {character && <CharacterDialog key={character.id} character={character} onClose={closeDialog} restoreFocus={restoreFocus} />}
-      {question && <AskAllDialog key={question.id} question={question} onClose={closeDialog} restoreFocus={restoreFocus} onOpenCharacter={openCharacter} />}
+      {character && <CharacterDialog key={character.id} character={character} data={data} isSlowLoading={isSlowLoading} onClose={closeDialog} restoreFocus={restoreFocus} />}
+      {question && <AskAllDialog key={question.id} question={question} data={data} isSlowLoading={isSlowLoading} onClose={closeDialog} restoreFocus={restoreFocus} onOpenCharacter={openCharacter} />}
     </div>
   )
 }

@@ -1,0 +1,6572 @@
+{
+  "phase": "after",
+  "date": "2026-10-07T15:16:53.630Z",
+  "cases": [
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 103.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 171.296875,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 867.796875,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 226.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 853.703125,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 349.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 853.703125,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 427.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 853.703125,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 550.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 673.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 751.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 874.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 997.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 1075.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 1198.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 1321.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 550.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 853.703125,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1982.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1982.921875,
+            "right": 140.015625,
+            "bottom": 2019.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1763.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1763.890625,
+            "right": 370,
+            "bottom": 2160.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SMALL",
+          "id": "",
+          "classes": "",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SMALL",
+            "id": "",
+            "classes": "",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1982.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1982.921875,
+            "right": 140.015625,
+            "bottom": 2019.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1763.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1763.890625,
+            "right": 370,
+            "bottom": 2160.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1982.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1982.921875,
+            "right": 140.015625,
+            "bottom": 2019.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1763.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1763.890625,
+            "right": 370,
+            "bottom": 2160.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1982.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1982.921875,
+            "right": 140.015625,
+            "bottom": 2019.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1763.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1763.890625,
+            "right": 370,
+            "bottom": 2160.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SMALL",
+          "id": "",
+          "classes": "",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SMALL",
+            "id": "",
+            "classes": "",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 287.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1982.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1982.921875,
+            "right": 140.015625,
+            "bottom": 2019.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1763.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1763.890625,
+            "right": 370,
+            "bottom": 2160.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 103.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 817.640625,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 226.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 817.640625,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 349.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 817.640625,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 427.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 817.640625,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 550.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 673.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 751.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 874.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 997.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 1075.3,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 1198.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 1321.7,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 550.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 817.640625,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 2008.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 2008.515625,
+            "right": 112.484375,
+            "bottom": 2044.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1789.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1789.484375,
+            "right": 370,
+            "bottom": 2185.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 2008.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 2008.515625,
+            "right": 112.484375,
+            "bottom": 2044.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1789.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1789.484375,
+            "right": 370,
+            "bottom": 2185.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "areas",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 2008.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 2008.515625,
+            "right": 112.484375,
+            "bottom": 2044.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1789.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1789.484375,
+            "right": 370,
+            "bottom": 2185.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 2008.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 2008.515625,
+            "right": 112.484375,
+            "bottom": 2044.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1789.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1789.484375,
+            "right": 370,
+            "bottom": 2185.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "places",
+      "edge": 0.1,
+      "point": {
+        "x": 36.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "places",
+      "edge": 0.5,
+      "point": {
+        "x": 102.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "places",
+      "edge": 0.9,
+      "point": {
+        "x": 168.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "night",
+      "edge": 0.1,
+      "point": {
+        "x": 221.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "SPAN",
+          "id": "",
+          "classes": "discover-view__name",
+          "parent": "discover-view"
+        },
+        "stack": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "classes": "discover-view__name",
+            "parent": "discover-view"
+          },
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "night",
+      "edge": 0.5,
+      "point": {
+        "x": 287.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "night",
+      "edge": 0.9,
+      "point": {
+        "x": 353.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": null
+      },
+      "before": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "view": "beaches",
+      "edge": "after-elenite-scroll",
+      "point": {
+        "x": 287.5,
+        "y": 411.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 2008.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 2008.515625,
+            "right": 112.484375,
+            "bottom": 2044.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1789.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1789.484375,
+            "right": 370,
+            "bottom": 2185.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "before": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "after": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    }
+  ],
+  "flows": [
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-sunny-beach",
+      "card": {
+        "x": 712.5,
+        "y": 490,
+        "target": "guide-trigger-area-sunny-beach",
+        "card": {
+          "x": 72.5,
+          "y": 256,
+          "width": 1280,
+          "height": 468,
+          "top": 256,
+          "right": 1352.5,
+          "bottom": 724,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sunny-beach",
+        "selected": "areas",
+        "dialog": "Слънчев бряг",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-sunny-beach",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-nessebar",
+      "card": {
+        "x": 712.5,
+        "y": 490.0234375,
+        "target": "guide-trigger-area-nessebar",
+        "card": {
+          "x": 72.5,
+          "y": 330,
+          "width": 1280,
+          "height": 320.046875,
+          "top": 330,
+          "right": 1352.5,
+          "bottom": 650.046875,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-nessebar",
+        "selected": "areas",
+        "dialog": "Несебър",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-nessebar",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-sveti-vlas",
+      "card": {
+        "x": 712.5,
+        "y": 489.703125,
+        "target": "guide-trigger-area-sveti-vlas",
+        "card": {
+          "x": 72.5,
+          "y": 292.046875,
+          "width": 1280,
+          "height": 395.3125,
+          "top": 292.046875,
+          "right": 1352.5,
+          "bottom": 687.359375,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sveti-vlas",
+        "selected": "areas",
+        "dialog": "Свети Влас",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-sveti-vlas",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-elenite",
+      "card": {
+        "x": 712.5,
+        "y": 489.9921875,
+        "target": "guide-trigger-area-elenite",
+        "card": {
+          "x": 72.5,
+          "y": 308.359375,
+          "width": 1280,
+          "height": 363.265625,
+          "top": 308.359375,
+          "right": 1352.5,
+          "bottom": 671.625,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-elenite",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "category after Elenite close",
+      "next": {
+        "x": 1198.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 157.203125,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 853.703125,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "pointerLog": [
+        {
+          "type": "pointerdown",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 213
+        },
+        {
+          "type": "click",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 213
+        }
+      ],
+      "switched": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "rapid categories",
+      "rapid": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "Back/Forward",
+      "back": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "forward": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 1440,
+      "kind": "keyboard Enter",
+      "keyboard": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-sunny-beach",
+      "card": {
+        "x": 195,
+        "y": 490.46875,
+        "target": "guide-trigger-area-sunny-beach",
+        "card": {
+          "x": 20,
+          "y": 259.484375,
+          "width": 350,
+          "height": 461.96875,
+          "top": 259.484375,
+          "right": 370,
+          "bottom": 721.453125,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sunny-beach",
+        "selected": "areas",
+        "dialog": "Слънчев бряг",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-sunny-beach",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-nessebar",
+      "card": {
+        "x": 195,
+        "y": 490.203125,
+        "target": "guide-trigger-area-nessebar",
+        "card": {
+          "x": 20,
+          "y": 305.453125,
+          "width": 350,
+          "height": 369.5,
+          "top": 305.453125,
+          "right": 370,
+          "bottom": 674.953125,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-nessebar",
+        "selected": "areas",
+        "dialog": "Несебър",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-nessebar",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-sveti-vlas",
+      "card": {
+        "x": 195,
+        "y": 490.421875,
+        "target": "guide-trigger-area-sveti-vlas",
+        "card": {
+          "x": 20,
+          "y": 294.953125,
+          "width": 350,
+          "height": 390.9375,
+          "top": 294.953125,
+          "right": 370,
+          "bottom": 685.890625,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sveti-vlas",
+        "selected": "areas",
+        "dialog": "Свети Влас",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-sveti-vlas",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-elenite",
+      "card": {
+        "x": 195,
+        "y": 490.140625,
+        "target": "guide-trigger-area-elenite",
+        "card": {
+          "x": 20,
+          "y": 291.890625,
+          "width": 350,
+          "height": 396.5,
+          "top": 291.890625,
+          "right": 370,
+          "bottom": 688.390625,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Елените",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-elenite",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "category after Elenite close",
+      "next": {
+        "x": 287.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 1982.921875,
+            "width": 120.015625,
+            "height": 36.28125,
+            "top": 1982.921875,
+            "right": 140.015625,
+            "bottom": 2019.203125,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1763.890625,
+            "width": 350,
+            "height": 396.5,
+            "top": 1763.890625,
+            "right": 370,
+            "bottom": 2160.390625,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "pointerLog": [
+        {
+          "type": "pointerdown",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 0
+        },
+        {
+          "type": "click",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 0
+        }
+      ],
+      "switched": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "rapid categories",
+      "rapid": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "Back/Forward",
+      "back": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "forward": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "bg",
+      "width": 390,
+      "kind": "keyboard Enter",
+      "keyboard": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-sunny-beach",
+      "card": {
+        "x": 712.5,
+        "y": 490,
+        "target": "guide-trigger-area-sunny-beach",
+        "card": {
+          "x": 72.5,
+          "y": 256,
+          "width": 1280,
+          "height": 468,
+          "top": 256,
+          "right": 1352.5,
+          "bottom": 724,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sunny-beach",
+        "selected": "areas",
+        "dialog": "Sunny Beach",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-sunny-beach",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-nessebar",
+      "card": {
+        "x": 712.5,
+        "y": 490.0234375,
+        "target": "guide-trigger-area-nessebar",
+        "card": {
+          "x": 72.5,
+          "y": 330,
+          "width": 1280,
+          "height": 320.046875,
+          "top": 330,
+          "right": 1352.5,
+          "bottom": 650.046875,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-nessebar",
+        "selected": "areas",
+        "dialog": "Nessebar",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-nessebar",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-sveti-vlas",
+      "card": {
+        "x": 712.5,
+        "y": 489.703125,
+        "target": "guide-trigger-area-sveti-vlas",
+        "card": {
+          "x": 72.5,
+          "y": 292.046875,
+          "width": 1280,
+          "height": 395.3125,
+          "top": 292.046875,
+          "right": 1352.5,
+          "bottom": 687.359375,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sveti-vlas",
+        "selected": "areas",
+        "dialog": "Sveti Vlas",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-sveti-vlas",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "area card pointer",
+      "id": "area-elenite",
+      "card": {
+        "x": 712.5,
+        "y": 489.9921875,
+        "target": "guide-trigger-area-elenite",
+        "card": {
+          "x": 72.5,
+          "y": 308.359375,
+          "width": 1280,
+          "height": 363.265625,
+          "top": 308.359375,
+          "right": 1352.5,
+          "bottom": 671.625,
+          "left": 72.5
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "Escape and cleanup",
+      "id": "area-elenite",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "category after Elenite close",
+      "next": {
+        "x": 1198.5,
+        "y": 490,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 696.5,
+            "y": 1863.640625,
+            "width": 121.140625,
+            "height": 47.515625,
+            "top": 1863.640625,
+            "right": 817.640625,
+            "bottom": 1911.15625,
+            "left": 696.5
+          },
+          "card": {
+            "x": 72.5,
+            "y": 1762.359375,
+            "width": 1280,
+            "height": 363.265625,
+            "top": 1762.359375,
+            "right": 1352.5,
+            "bottom": 2125.625,
+            "left": 72.5
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "pointerLog": [
+        {
+          "type": "pointerdown",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 213
+        },
+        {
+          "type": "click",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 213
+        }
+      ],
+      "switched": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "rapid categories",
+      "rapid": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "Back/Forward",
+      "back": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "forward": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 1440,
+      "kind": "keyboard Enter",
+      "keyboard": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-elenite",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-nessebar"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-sunny-beach",
+      "card": {
+        "x": 195,
+        "y": 490.46875,
+        "target": "guide-trigger-area-sunny-beach",
+        "card": {
+          "x": 20,
+          "y": 259.484375,
+          "width": 350,
+          "height": 461.96875,
+          "top": 259.484375,
+          "right": 370,
+          "bottom": 721.453125,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sunny-beach",
+        "selected": "areas",
+        "dialog": "Sunny Beach",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-sunny-beach",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-nessebar",
+      "card": {
+        "x": 195,
+        "y": 490.203125,
+        "target": "guide-trigger-area-nessebar",
+        "card": {
+          "x": 20,
+          "y": 305.453125,
+          "width": 350,
+          "height": 369.5,
+          "top": 305.453125,
+          "right": 370,
+          "bottom": 674.953125,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-nessebar",
+        "selected": "areas",
+        "dialog": "Nessebar",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-nessebar",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-sveti-vlas",
+      "card": {
+        "x": 195,
+        "y": 490.21875,
+        "target": "guide-trigger-area-sveti-vlas",
+        "card": {
+          "x": 20,
+          "y": 281.953125,
+          "width": 350,
+          "height": 416.53125,
+          "top": 281.953125,
+          "right": 370,
+          "bottom": 698.484375,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-sveti-vlas",
+        "selected": "areas",
+        "dialog": "Sveti Vlas",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-sveti-vlas",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "area card pointer",
+      "id": "area-elenite",
+      "card": {
+        "x": 195,
+        "y": 489.734375,
+        "target": "guide-trigger-area-elenite",
+        "card": {
+          "x": 20,
+          "y": 291.484375,
+          "width": 350,
+          "height": 396.5,
+          "top": 291.484375,
+          "right": 370,
+          "bottom": 687.984375,
+          "left": 20
+        }
+      },
+      "opened": {
+        "url": "/discover?view=areas&detail=area-elenite",
+        "selected": "areas",
+        "dialog": "Elenite",
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "Escape and cleanup",
+      "id": "area-elenite",
+      "closed": {
+        "url": "/discover?view=areas",
+        "selected": "areas",
+        "dialog": null,
+        "results": [
+          "guide-trigger-area-sunny-beach",
+          "guide-trigger-area-nessebar",
+          "guide-trigger-area-sveti-vlas",
+          "guide-trigger-area-elenite"
+        ]
+      },
+      "layers": 0,
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "category after Elenite close",
+      "next": {
+        "x": 287.5,
+        "y": 462.484375,
+        "intended": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "target": {
+          "tag": "A",
+          "id": "",
+          "classes": "discover-view",
+          "parent": "discover-views"
+        },
+        "stack": [
+          {
+            "tag": "A",
+            "id": "",
+            "classes": "discover-view",
+            "parent": "discover-views"
+          },
+          {
+            "tag": "NAV",
+            "id": "",
+            "classes": "discover-views",
+            "parent": "coast-container"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "coast-container",
+            "parent": "discover-switch"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "discover-switch",
+            "parent": "guide-page guide-page--discover"
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "guide-page guide-page--discover",
+            "parent": ""
+          },
+          {
+            "tag": "DIV",
+            "id": "",
+            "classes": "",
+            "parent": ""
+          }
+        ],
+        "elenite": {
+          "trigger": {
+            "x": 20,
+            "y": 2008.515625,
+            "width": 92.484375,
+            "height": 36.28125,
+            "top": 2008.515625,
+            "right": 112.484375,
+            "bottom": 2044.796875,
+            "left": 20
+          },
+          "card": {
+            "x": 20,
+            "y": 1789.484375,
+            "width": 350,
+            "height": 396.5,
+            "top": 1789.484375,
+            "right": 370,
+            "bottom": 2185.984375,
+            "left": 20
+          },
+          "after": {
+            "position": "absolute",
+            "inset": "0px",
+            "pointerEvents": "auto"
+          }
+        }
+      },
+      "pointerLog": [
+        {
+          "type": "pointerdown",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 0
+        },
+        {
+          "type": "click",
+          "target": "discover-view",
+          "url": "/discover?view=areas",
+          "scrollY": 0
+        }
+      ],
+      "switched": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "rapid categories",
+      "rapid": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "Back/Forward",
+      "back": {
+        "url": "/discover?view=places",
+        "selected": "places",
+        "dialog": null,
+        "results": [
+          "guide-trigger-place-simple-food",
+          "guide-trigger-place-north",
+          "guide-trigger-place-central",
+          "guide-trigger-place-nessebar",
+          "guide-trigger-place-pier",
+          "guide-trigger-place-marina",
+          "guide-trigger-place-elenite"
+        ]
+      },
+      "forward": {
+        "url": "/discover?view=night",
+        "selected": "night",
+        "dialog": null,
+        "results": [
+          "guide-trigger-night-clubs",
+          "guide-trigger-night-late-food",
+          "guide-trigger-night-cocktails",
+          "guide-trigger-night-live-music"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "kind": "keyboard Enter",
+      "keyboard": {
+        "url": "/discover?view=beaches",
+        "selected": "beaches",
+        "dialog": null,
+        "results": [
+          "guide-trigger-beach-nessebar",
+          "guide-trigger-beach-south",
+          "guide-trigger-beach-central",
+          "guide-trigger-beach-north",
+          "guide-trigger-beach-vlas",
+          "guide-trigger-beach-elenite"
+        ]
+      },
+      "pass": true
+    }
+  ]
+}

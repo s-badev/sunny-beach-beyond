@@ -11,7 +11,8 @@ import { useCopy } from '../../i18n/useCopy'
 import { SavedLiveRegion } from '../../saved/SavedLiveRegion'
 import { SaveButton } from '../../saved/SaveButton'
 import { useLanguage } from '../../i18n/useLanguage'
-import { characterInitial, charactersForEntry, characterUrl } from '../../lib/meet'
+import { charactersForEntry, characterUrl } from '../../lib/meet'
+import { CharacterInitial } from '../meet/CharacterPortrait'
 import { entryTitle, localize, type DiscoverEntry, type DiscoverView } from '../../lib/guideContent'
 import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpening'
 import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetailMotion'
@@ -185,16 +186,15 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         <div className="discover-dialog__content" style={frame}>
         {visibleEntry && media && <figure className="discover-dialog__media">
           <MediaSlot media={media} slotId={slotIdForEntry(visibleEntry)} sizes={photoSizes} />
-          {media?.credit && <figcaption className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a><span>{text('discover.photoEdited')}</span></figcaption>}
         </figure>}
         <div className="discover-dialog__copy">
-          <h2 id="discover-dialog-title">{title}</h2>
+          <h2 id="discover-dialog-title" tabIndex={-1}>{title}</h2>
           {visibleEntry?.areaStory ? <AreaStoryDetails key={visibleEntry.id} story={visibleEntry.areaStory} active={!!entry} /> : visibleEntry && <>
             {visibleEntry.id !== 'night-late-food' && <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>}
             <p>{localize(visibleEntry.detail, language)}</p>
             {characters.length > 0 && <div className="discover-dialog__meet">
               <span>{text('meet.talkTo')}</span>
-              {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><i aria-hidden="true">{characterInitial(character, language)}</i>{character.name[language]}</Link>)}
+              {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><CharacterInitial character={character} />{character.name[language]}</Link>)}
             </div>}
           </>}
         </div>

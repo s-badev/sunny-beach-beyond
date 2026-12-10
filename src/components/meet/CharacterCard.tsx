@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import type { MeetCharacter } from '../../data/meetCharacters'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
-import { characterUrl } from '../../lib/meet'
+import { characterToneKey, characterUrl } from '../../lib/meet'
 import { CharacterPortrait } from './CharacterPortrait'
 
 type Props = {
@@ -22,7 +22,7 @@ export function CharacterCard({ character, context, headingLevel, onOpen }: Prop
   return (
     <Link id={`meet-card-${context}-${character.id}`} className="meet-card" to={characterUrl(character.id)} aria-haspopup="dialog"
       onClick={onOpen ? event => onOpen(event, character) : undefined}>
-      <span className="meet-card__tone">{text(`meet.tone.${character.tone}`)}</span>
+      <span className="meet-card__tone">{text(characterToneKey(character))}</span>
       <CharacterPortrait character={character} />
       <span className="meet-card__text">
         <Heading>{character.name[language]}</Heading>

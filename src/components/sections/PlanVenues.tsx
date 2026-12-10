@@ -1,71 +1,71 @@
-import { Beer, MapPin, Martini, Music, Umbrella, Utensils, Wine } from 'lucide-react'
-import type { DiscoverMedia } from '../../data/discoverMedia'
-import { mediaManifest } from '../../data/mediaManifest.generated'
-import type { PlanVenue } from '../../data/planVenues'
+import { Image as ImageIcon, Martini } from 'lucide-react'
+import { placeTypeImages, placeTypeSrcSets, type PlaceType } from '../../data/placeTypes'
+import type { PlanCard } from '../../data/planVenues'
 import type { CopyKey } from '../../i18n/copy'
 import { useCopy } from '../../i18n/useCopy'
-import { useLanguage } from '../../i18n/useLanguage'
-import { localize, type PlanRhythm } from '../../lib/guideContent'
-import { MediaSlot } from '../ui/MediaSlot'
+import type { PlanRhythm } from '../../lib/guideContent'
 import './PlanVenues.css'
 
-const typeIcon = { 'beach-bar': Martini, 'cocktail-bar': Martini, 'gastro-bar': Wine, restaurant: Utensils, 'piano-bar': Music, pub: Beer, 'beach-club': Umbrella } as const
-
-// Only a published manifest entry is eligible. Illustrative media never proves the appearance of the named venue.
-function publishedTypeMedia(slotId: string): DiscoverMedia | null {
-  const published = mediaManifest[slotId]
-  if (!published || !published.variants.length || published.kind === 'ai-generated' || published.provenance?.aiOriginDeclaration === 'found') return null
-  const first = published.variants[0]
-  const last = published.variants[published.variants.length - 1]
-  return { small: first.src, large: last.src, smallWidth: first.width, width: last.width, height: last.height,
-    alt: published.alt, kind: published.kind, rights: published.license, locationStatus: 'owner declaration',
-    variants: published.variants, namedVenue: published.kind === 'illustrative' }
+const placeSummaryKey: Partial<Record<PlaceType, CopyKey>> = {
+  'beach-club-pool': 'plan.place.beach-club-pool.summary',
+  'nessebar-courtyard': 'plan.place.nessebar-courtyard.summary',
+  'fish-harbor': 'plan.place.fish-harbor.summary',
+  'night-beach-bar': 'plan.place.night-beach-bar.summary',
+  'beach-breakfast': 'plan.place.beach-breakfast.summary',
+  'vine-tavern': 'plan.place.vine-tavern.summary',
+  'main-street-grill': 'plan.place.main-street-grill.summary',
+  'sea-view-cafe': 'plan.place.sea-view-cafe.summary',
+  'crepes-waffles': 'plan.place.crepes-waffles.summary',
+  'icecream-promenade': 'plan.place.icecream-promenade.summary',
+  'old-town-lane-cafe': 'plan.place.old-town-lane-cafe.summary',
+  'old-town-sea-terrace': 'plan.place.old-town-sea-terrace.summary',
+  'beach-sunset-dinner': 'plan.place.beach-sunset-dinner.summary',
+  'night-cocktail-neon': 'plan.place.night-cocktail-neon.summary',
+  'beach-dj-party': 'plan.place.beach-dj-party.summary',
 }
 
-export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: readonly PlanVenue[] }) {
-  const { language } = useLanguage()
+export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: readonly PlanCard[] }) {
   const text = useCopy()
   if (venues.length === 0) return null
-  // The same image never appears twice inside one rhythm: the first card keeps it.
-  const cards = venues.map((venue, index) => {
-    const repeated = venues.findIndex(other => other.photoSlot === venue.photoSlot) !== index
-    return { venue, media: repeated ? null : publishedTypeMedia(venue.photoSlot) }
-  })
 
   return (
     <section className="guide-page__section guide-venues" data-rhythm={rhythm} aria-labelledby="plan-venues-title" data-no-translate>
       <p className="guide-venues__eyebrow"><Martini size={18} aria-hidden="true" />{text('plan.venuesEyebrow')}</p>
       <h2 id="plan-venues-title">{text('plan.venuesTitle')}</h2>
       {/* Keyed by rhythm so only the latest selection's cards exist. */}
-      <ul key={rhythm} className="guide-venues__list" data-count={cards.length}>
-        {cards.map(({ venue, media }, index) => {
-          const area = localize(venue.area, language)
-          const TypeIcon = typeIcon[venue.type]
-          const mapsLabel = `${text('plan.openMaps')} — ${text(venue.mapsKind === 'place' ? 'plan.mapsPlace' : 'plan.mapsSearch')}: ${venue.name}, ${area}`
+      <ul key={rhythm} className="guide-venues__list" data-count={venues.length}>
+        {venues.map((venue, index) => {
+          const delay = { animationDelay: `${320 + index * 45}ms` }
+          const summaryKey = placeSummaryKey[venue.place]
+          const srcSet = placeTypeSrcSets[venue.place]
           return (
-            <li className="guide-venues__item" key={venue.name} style={{ animationDelay: `${320 + index * 45}ms` }}>
-              <article className="venue-card" data-has-image={media ? 'true' : 'false'}>
-                {media && <div className="venue-card__media">
-                  <MediaSlot media={media} slotId={venue.photoSlot}
-                    sizes="(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 72px)" />
-                </div>}
+            <li className="guide-venues__item" key={venue.place} style={delay}>
+              <article className="venue-card venue-card--place" data-has-image="true">
+                <div className="venue-card__media">
+                  <span className="media-slot">
+                    <img
+                      src={placeTypeImages[venue.place]}
+                      srcSet={srcSet}
+                      sizes={srcSet ? '(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 40px)' : undefined}
+                      width={1200}
+                      height={800}
+                      alt={text(`plan.place.${venue.place}.alt`)}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                </div>
                 <div className="venue-card__body">
-                  <p className="venue-card__type"><TypeIcon size={14} aria-hidden="true" />{text(`plan.venueType.${venue.type}` as CopyKey)}</p>
-                  <h3>{venue.name}</h3>
-                  <p className="venue-card__area" lang={venue.address && language !== 'bg' ? 'bg' : undefined}><MapPin size={14} aria-hidden="true" />{venue.address ?? area}</p>
-                  <p className="venue-card__description">{localize(venue.description, language)}</p>
-                  <div className="venue-card__actions">
-                    <a className="venue-card__maps" href={venue.mapsUrl} data-maps-kind={venue.mapsKind} aria-label={mapsLabel}>
-                      <MapPin size={16} aria-hidden="true" />{text('plan.openMaps')}
-                    </a>
-                  </div>
+                  <p className="venue-card__type"><ImageIcon size={14} aria-hidden="true" />{text('plan.placeBadge')}</p>
+                  <h3>{text(`plan.place.${venue.place}.title`)}</h3>
+                  {summaryKey && <p className="venue-card__summary">{text(summaryKey)}</p>}
+                  <p className="venue-card__description">{text('plan.placeCaption')}</p>
                 </div>
               </article>
             </li>
           )
         })}
       </ul>
-      <p className="guide-venues__note">{text('plan.venuesNote')}</p>
     </section>
   )
 }

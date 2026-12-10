@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "./styles/tokens.css";
 @import "./styles/base.css";
+@import "./styles/choiceChip.css";
 
 :root {
   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
@@ -60,6 +61,16 @@ select {
 
 .skip-link:focus {
   transform: translateY(0);
+}
+
+/* Programmatic focus targets (headings, dialog containers, landmarks) never show an outline. */
+:where([tabindex="-1"], dialog):is(:focus, :focus-visible) {
+  outline: none;
+}
+
+/* Mouse and touch interactions suppress focus rings on Discover, dialogs, Plan, and Guess; Tab restores :focus-visible. */
+html[data-input-modality="pointer"] :is(.guide-page--discover, .discover-dialog, .meet-dialog, .saved-panel, .guide-page--plan, .guide-page--meet) :is(a, button, input, [role="tab"], [tabindex]):is(:focus, :focus-visible) {
+  outline: none;
 }
 
 ::selection {
