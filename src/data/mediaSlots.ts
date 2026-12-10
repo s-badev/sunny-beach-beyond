@@ -14,12 +14,27 @@ const venueTypes = [
   ['piano-bar', 'Пиано бар', 'Piano bar'], ['pub', 'Пъб', 'Pub'], ['beach-club', 'Плажен клуб', 'Beach club'],
 ] as const
 
+const placeIllustrationSlots = [
+  ['place-beach-breakfast', 'Закуска на плажа', 'Beach breakfast'],
+  ['place-vine-tavern', 'Механа с асма', 'Vine-covered tavern'],
+  ['place-main-street-grill', 'Скара на открито', 'Open-air grill'],
+  ['place-sea-view-cafe', 'Кафе с морски изглед', 'Café with a sea view'],
+  ['place-crepes-waffles', 'Палачинки и гофрети', 'Crêpes and waffles'],
+  ['place-icecream-promenade', 'Сладолед по алеята', 'Ice cream on the promenade'],
+] as const
+
 export const approvedAiIllustrationSlots = new Set<string>([
   'beach-sveti-vlas-beach',
   'beach-nessebar-beach',
   'evening-night-clubs',
   'evening-late-night-food',
   'evening-chill-cocktail-bars',
+  'place-beach-breakfast',
+  'place-vine-tavern',
+  'place-main-street-grill',
+  'place-sea-view-cafe',
+  'place-crepes-waffles',
+  'place-icecream-promenade',
 ])
 
 export const mediaSlots: readonly MediaSlot[] = [
@@ -27,4 +42,5 @@ export const mediaSlots: readonly MediaSlot[] = [
     label: { bg: entryTitle(entry, 'bg'), en: entryTitle(entry, 'en') }, expectedKind: (entry.view === 'areas' || entry.view === 'beaches' && !['beach-vlas', 'beach-nessebar'].includes(entry.id) ? 'regional' : 'actual') as MediaKind,
     legacyReady: entry.view === 'areas' || entry.view === 'beaches' || legacyPlaces.has(entry.id) })),
   ...venueTypes.map(([type, bg, en]) => ({ ...base, id: `venue-type-${type}-1`, scope: 'venue-type' as const, recordId: type + '-1', label: { bg, en }, expectedKind: 'illustrative' as const, legacyReady: false })),
+  ...placeIllustrationSlots.map(([id, bg, en]) => ({ ...base, id, scope: 'venue-type' as const, recordId: id, label: { bg, en }, expectedKind: 'illustrative' as const, legacyReady: false })),
 ]

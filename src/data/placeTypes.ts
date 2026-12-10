@@ -7,6 +7,17 @@ import harborTerrace from '../assets/illustrations/place-harbor-terrace.webp'
 import nessebarCourtyard from '../assets/illustrations/place-nessebar-courtyard.webp'
 import nightBeachBar from '../assets/illustrations/place-night-beach-bar.webp'
 import pub from '../assets/illustrations/place-pub.webp'
+import { mediaManifest } from './mediaManifest.generated'
+
+const manifestSrc = (slotId: string) => {
+  const variants = mediaManifest[slotId]?.variants
+  return variants?.[variants.length - 1]?.src ?? ''
+}
+
+const manifestSrcSet = (slotId: string) => {
+  const variants = mediaManifest[slotId]?.variants
+  return variants?.length ? variants.map(v => `${v.src} ${v.width}w`).join(', ') : undefined
+}
 
 // Illustrations of typical places (3:2). Titles, summaries and alt texts are the 'plan.place.<type>.*' keys.
 export const placeTypeImages = {
@@ -19,6 +30,21 @@ export const placeTypeImages = {
   'nessebar-courtyard': nessebarCourtyard,
   'fish-harbor': fishHarbor,
   'night-beach-bar': nightBeachBar,
+  'beach-breakfast': manifestSrc('place-beach-breakfast'),
+  'vine-tavern': manifestSrc('place-vine-tavern'),
+  'main-street-grill': manifestSrc('place-main-street-grill'),
+  'sea-view-cafe': manifestSrc('place-sea-view-cafe'),
+  'crepes-waffles': manifestSrc('place-crepes-waffles'),
+  'icecream-promenade': manifestSrc('place-icecream-promenade'),
 } as const
 
 export type PlaceType = keyof typeof placeTypeImages
+
+export const placeTypeSrcSets: Partial<Record<PlaceType, string>> = {
+  'beach-breakfast': manifestSrcSet('place-beach-breakfast'),
+  'vine-tavern': manifestSrcSet('place-vine-tavern'),
+  'main-street-grill': manifestSrcSet('place-main-street-grill'),
+  'sea-view-cafe': manifestSrcSet('place-sea-view-cafe'),
+  'crepes-waffles': manifestSrcSet('place-crepes-waffles'),
+  'icecream-promenade': manifestSrcSet('place-icecream-promenade'),
+}

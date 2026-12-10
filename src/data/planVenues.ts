@@ -7,23 +7,35 @@ export type PlanCard = PlaceTypeCard
 
 export const planVenues: Record<PlanRhythm, readonly PlanCard[]> = {
   beach: [
+    { place: 'beach-breakfast' },
     { place: 'beach-bar' },
     { place: 'beach-club-pool' },
+    { place: 'sea-view-cafe' },
+    { place: 'icecream-promenade' },
     { place: 'cocktail-bar' },
   ],
   'old-town': [
     { place: 'nessebar-courtyard' },
     { place: 'harbor-tavern' },
     { place: 'fish-harbor' },
+    { place: 'vine-tavern' },
+    { place: 'sea-view-cafe' },
+    { place: 'icecream-promenade' },
   ],
   sunset: [
     { place: 'harbor-terrace' },
     { place: 'cocktail-bar' },
     { place: 'fish-harbor' },
+    { place: 'main-street-grill' },
+    { place: 'vine-tavern' },
+    { place: 'beach-bar' },
   ],
   night: [
     { place: 'night-beach-bar' },
     { place: 'pub' },
     { place: 'beach-club-pool' },
+    { place: 'main-street-grill' },
+    { place: 'crepes-waffles' },
+    { place: 'icecream-promenade' },
   ],
 }

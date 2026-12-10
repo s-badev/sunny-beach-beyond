@@ -32,7 +32,7 @@
 .venue-card[data-has-image="true"]:focus-within .media-slot > img { transform: scale(1.025); }
 
 @media (min-width: 1024px) {
-  .guide-venues__list[data-count="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .guide-venues__list:is([data-count="3"], [data-count="6"]) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 /* A lone card, or the tablet orphan of three, becomes one full-width horizontal row. */
 @media (min-width: 768px) {
