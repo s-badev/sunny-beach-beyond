@@ -6,7 +6,7 @@ import type { MeetCharacter } from '../../data/meetCharacters'
 import { fill } from '../../i18n/fill'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
-import { characterUrl, findCharacter } from '../../lib/meet'
+import { characterSeeKey, characterUrl, findCharacter } from '../../lib/meet'
 import { useModalDialog } from '../ui/useModalDialog'
 import { CharacterInitial } from './CharacterPortrait'
 
@@ -61,7 +61,7 @@ export function AskAllDialog({ question, data, isSlowLoading, onClose, restoreFo
                 </> : fill(text('meet.answerPlaceholder'), { n: character.name[language] })}
               </div>
               <Link className="meet-link" to={characterUrl(character.id)} onClick={event => onOpenCharacter(event, character)}>
-                {text('meet.seeCharacter')} <ArrowRight size={14} aria-hidden="true" />
+                {text(characterSeeKey(character))} <ArrowRight size={14} aria-hidden="true" />
               </Link>
             </div>)}
           </div>

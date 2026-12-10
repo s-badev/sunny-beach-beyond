@@ -8,6 +8,7 @@ import {
   type GuessQuestionRow,
 } from '../data/guessData'
 import { meetCharacters, type MeetCharacter } from '../data/meetCharacters'
+import type { CopyKey } from '../i18n/copy'
 import type { Language } from '../i18n/translations'
 import { areaIds, discoverEntries, type AreaId, type DiscoverEntry } from './guideContent'
 
@@ -50,6 +51,13 @@ export const readGuessTab = (value: string | null): GuessTab => (value === 'all'
 export const readGuessArea = (value: string | null): AreaId | 'all' => (areaIds.includes(value as AreaId) ? (value as AreaId) : 'all')
 
 export const characterUrl = (id: string) => `/guess?char=${id}`
+
+export const characterToneKey = (character: MeetCharacter): CopyKey =>
+  character.gender === 'f' ? `meet.tone.${character.tone}.f` : `meet.tone.${character.tone}`
+export const characterWhereKey = (character: MeetCharacter): CopyKey =>
+  character.gender === 'f' ? 'meet.where.f' : 'meet.where'
+export const characterSeeKey = (character: MeetCharacter): CopyKey =>
+  character.gender === 'f' ? 'meet.seeCharacter.f' : 'meet.seeCharacter'
 
 const honorifics = /^(Баба |Бай |Капитан |Granny |Bai |Captain )/
 /** The letter on a portrait tile: the first letter of the name without its title. */
