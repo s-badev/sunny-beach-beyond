@@ -80,7 +80,7 @@
 .meet-question:hover { border-color: var(--navy-950); }
 .meet-question svg { flex: none; }
 .meet-answer__question { margin: 4px 0 14px; font: 500 1.75rem/1.15 "Cormorant Garamond", Georgia, serif; }
-.meet-answer__question:focus-visible { outline: 3px solid var(--gold-700); outline-offset: 4px; }
+.meet-answer__question:focus, .meet-answer__question:focus-visible { outline: none; }
 
 .meet-ask__head { padding: 22px 24px 8px; }
 .meet-ask__kicker { margin: 0; color: var(--gold-700); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }

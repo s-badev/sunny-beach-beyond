@@ -21,7 +21,6 @@ export type DiscoverMedia = GuideMedia & {
   locationStatus: 'unverified' | 'uploader identification' | 'owner declaration'
   credit?: MediaCredit
   variants?: { src: string; width: number; height: number }[]
-  namedVenue?: boolean
 }
 
 function regional(media: GuideMedia, beach = true): DiscoverMedia {

@@ -186,10 +186,9 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         <div className="discover-dialog__content" style={frame}>
         {visibleEntry && media && <figure className="discover-dialog__media">
           <MediaSlot media={media} slotId={slotIdForEntry(visibleEntry)} sizes={photoSizes} />
-          {media?.credit && <figcaption className="discover-dialog__credit">{media.credit.author} · <a href={media.credit.sourceUrl}>{media.credit.title}</a> · <a href={media.credit.licenseUrl}>{media.credit.license}</a><span>{text('discover.photoEdited')}</span></figcaption>}
         </figure>}
         <div className="discover-dialog__copy">
-          <h2 id="discover-dialog-title">{title}</h2>
+          <h2 id="discover-dialog-title" tabIndex={-1}>{title}</h2>
           {visibleEntry?.areaStory ? <AreaStoryDetails key={visibleEntry.id} story={visibleEntry.areaStory} active={!!entry} /> : visibleEntry && <>
             {visibleEntry.id !== 'night-late-food' && <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>}
             <p>{localize(visibleEntry.detail, language)}</p>
@@ -198,6 +197,16 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
               {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><CharacterInitial character={character} />{character.name[language]}</Link>)}
             </div>}
           </>}
+          {media?.credit && (
+            <p className="discover-dialog__credit">
+              {text('discover.photoCreditLabel')}{' '}
+              <a href={media.credit.sourceUrl}>{media.credit.author}</a>
+              {' · '}
+              <a href={media.credit.licenseUrl}>{media.credit.license}</a>
+              {' · '}
+              {text('discover.photoCreditEdited')}
+            </p>
+          )}
         </div>
         </div>
         {visibleEntry && <footer className="discover-dialog__footer">
