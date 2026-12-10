@@ -18,7 +18,7 @@ const entryIndex = new Map(discoverEntries.map(entry => [entry.id, entry]))
 // The data is hand-written, so fail loudly (like guideContent's recordById) if it drifts from the guide.
 for (const character of meetCharacters) {
   if (!entryIndex.has(character.entryId)) throw new Error(`Character ${character.id} points at a missing guide record: ${character.entryId}`)
-  if (character.questions.length !== 6) throw new Error(`Character ${character.id} needs exactly six questions`)
+  if (character.questions.length !== 0 && character.questions.length !== 6) throw new Error(`Character ${character.id} needs zero or six questions`)
 }
 for (const question of generalQuestions) {
   for (const id of question.characterIds) if (!characterIndex.has(id)) throw new Error(`General question ${question.id} names a missing character: ${id}`)

@@ -14,6 +14,14 @@ const venueTypes = [
   ['piano-bar', 'Пиано бар', 'Piano bar'], ['pub', 'Пъб', 'Pub'], ['beach-club', 'Плажен клуб', 'Beach club'],
 ] as const
 
+export const approvedAiIllustrationSlots = new Set<string>([
+  'beach-sveti-vlas-beach',
+  'beach-nessebar-beach',
+  'evening-night-clubs',
+  'evening-late-night-food',
+  'evening-chill-cocktail-bars',
+])
+
 export const mediaSlots: readonly MediaSlot[] = [
   ...discoverEntries.map(entry => ({ ...base, id: slotIdForEntry(entry), scope: scopeFor[entry.view], recordId: entry.source.id,
     label: { bg: entryTitle(entry, 'bg'), en: entryTitle(entry, 'en') }, expectedKind: (entry.view === 'areas' || entry.view === 'beaches' && !['beach-vlas', 'beach-nessebar'].includes(entry.id) ? 'regional' : 'actual') as MediaKind,

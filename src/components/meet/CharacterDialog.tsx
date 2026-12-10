@@ -35,6 +35,8 @@ function CharacterQuestions({ character }: { character: MeetCharacter }) {
     else answerHeading.current?.focus()
   }, [selected])
 
+  if (character.questions.length === 0) return null
+
   if (selected === null) {
     return <>
       <h3 className="meet-dialog__label">{fill(text('meet.ask'), { n: name })} · {text('meet.sixQuestions')}</h3>

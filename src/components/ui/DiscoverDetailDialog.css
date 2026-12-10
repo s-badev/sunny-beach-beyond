@@ -16,8 +16,6 @@
 .discover-dialog__media { margin: 0; }
 .discover-dialog__media:has(.media-slot[data-unavailable="true"]) { display: none; }
 .discover-dialog__media .media-slot { aspect-ratio: var(--ratio, 3 / 2); height: auto; background: color-mix(in srgb, var(--navy-950) 6%, var(--cream-50)); }
-.discover-dialog__copy p.discover-dialog__credit { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); color: var(--navy-800); font-size: .875rem; line-height: 1.55; }
-.discover-dialog__copy p.discover-dialog__credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .discover-dialog__copy h2 { margin: 0 0 18px; font: 500 clamp(2rem, 8vw, 2.4rem)/1.08 "Cormorant Garamond", Georgia, serif; color: inherit; overflow-wrap: break-word; }
 .discover-dialog__copy h2:focus { outline: none; }
 .discover-dialog__copy h3 { margin: 28px 0 10px; font: 500 1.6rem/1.15 "Cormorant Garamond", Georgia, serif; }
@@ -67,7 +65,6 @@
 .discover-dialog[data-mood="night"] .discover-dialog__panel { background: var(--navy-800); color: var(--cream-50); box-shadow: 0 0 0 1px color-mix(in srgb, var(--cream-50) 16%, transparent), 0 24px 64px color-mix(in srgb, #000 40%, transparent); }
 .discover-dialog[data-mood="night"] :is(.discover-dialog__bar, .discover-dialog__footer) { border-color: color-mix(in srgb, var(--cream-50) 18%, transparent); }
 .discover-dialog[data-mood="night"] .discover-dialog__media .media-slot { background: var(--navy-950); }
-.discover-dialog[data-mood="night"] .discover-dialog__copy p.discover-dialog__credit { color: var(--cream-100); }
 .discover-dialog[data-mood="night"] .discover-dialog__plan { background: var(--cream-50); color: var(--navy-950); }
 .discover-dialog[data-mood="night"] :is(a, button):focus-visible { outline-color: var(--gold-500); }
 

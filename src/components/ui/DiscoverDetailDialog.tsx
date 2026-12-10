@@ -197,16 +197,6 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
               {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><CharacterInitial character={character} />{character.name[language]}</Link>)}
             </div>}
           </>}
-          {media?.credit && (
-            <p className="discover-dialog__credit">
-              {text('discover.photoCreditLabel')}{' '}
-              <a href={media.credit.sourceUrl}>{media.credit.author}</a>
-              {' · '}
-              <a href={media.credit.licenseUrl}>{media.credit.license}</a>
-              {' · '}
-              {text('discover.photoCreditEdited')}
-            </p>
-          )}
         </div>
         </div>
         {visibleEntry && <footer className="discover-dialog__footer">
