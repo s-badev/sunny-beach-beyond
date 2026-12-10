@@ -21,6 +21,11 @@ const placeIllustrationSlots = [
   ['place-sea-view-cafe', 'Кафе с морски изглед', 'Café with a sea view'],
   ['place-crepes-waffles', 'Палачинки и гофрети', 'Crêpes and waffles'],
   ['place-icecream-promenade', 'Сладолед по алеята', 'Ice cream on the promenade'],
+  ['place-old-town-lane-cafe', 'Кафе на калдъръмена уличка', 'Café on a cobbled lane'],
+  ['place-old-town-sea-terrace', 'Тераса над морето в Стария град', 'Terrace above the sea in the old town'],
+  ['place-beach-sunset-dinner', 'Вечеря на плажа на залез', 'Beach dinner at sunset'],
+  ['place-night-cocktail-neon', 'Нощен коктейл бар с неонови светлини', 'Neon cocktail bar at night'],
+  ['place-beach-dj-party', 'Парти на плажа с DJ', 'Beach party with a DJ'],
 ] as const
 
 export const approvedAiIllustrationSlots = new Set<string>([
@@ -35,6 +40,11 @@ export const approvedAiIllustrationSlots = new Set<string>([
   'place-sea-view-cafe',
   'place-crepes-waffles',
   'place-icecream-promenade',
+  'place-old-town-lane-cafe',
+  'place-old-town-sea-terrace',
+  'place-beach-sunset-dinner',
+  'place-night-cocktail-neon',
+  'place-beach-dj-party',
 ])
 
 export const mediaSlots: readonly MediaSlot[] = [
