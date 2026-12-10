@@ -804,10 +804,7 @@
 .guide-itinerary__caption .guide-page__label { margin-bottom: 12px; }
 .guide-itinerary__content { min-width: 0; padding: clamp(28px, 3.2vw, 48px); }
 .guide-itinerary .guide-page__tabs--rhythm { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0 0 28px; }
-.guide-itinerary .guide-page__tab { min-height: 44px; justify-content: center; border: 1px solid color-mix(in srgb, var(--cream-50) 22%, transparent); border-radius: 8px; padding: 8px 6px; background: transparent; color: var(--cream-50); font-family: Inter, sans-serif; font-size: .875rem; line-height: 1.3; text-align: center; transition: background-color var(--motion-fast) var(--ease-out), border-color var(--motion-fast) var(--ease-out); }
-.guide-itinerary .guide-page__tab { position: relative; }
-.guide-itinerary .guide-page__tab[aria-selected="true"] { border-color: color-mix(in srgb, var(--gold-500) 55%, transparent); background: var(--navy-800); color: var(--cream-50); }
-.guide-itinerary .guide-page__tab:hover:not([aria-selected="true"]) { border-color: color-mix(in srgb, var(--cream-50) 55%, transparent); background: color-mix(in srgb, var(--cream-50) 7%, transparent); }
+.guide-itinerary .guide-page__tabs--rhythm .choice-chip { padding-inline: 10px; }
 .guide-page__tab-indicator { position: absolute; right: 12px; bottom: 5px; left: 12px; height: 2px; border-radius: 1px; background: var(--gold-500); pointer-events: none; }
 .guide-itinerary :where(a, [tabindex="0"]):focus-visible { outline: 3px solid var(--gold-500); outline-offset: 4px; }
 .guide-itinerary .guide-page__label { color: var(--gold-500); }
@@ -907,6 +904,6 @@
   .guide-itinerary h2 { font-size: clamp(2.5rem, 10vw, 3.4rem); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .guide-page__tabs--rhythm .guide-page__tab, .guide-map-note__areas a { transition: none; }
+  .guide-map-note__areas a { transition: none; }
   .guide-page--plan[data-plan-animating] :is(.guide-itinerary__caption, .guide-itinerary__summary, .guide-itinerary__route-content > h3, .guide-route-list li, .guide-route-list__line) { animation: none; }
 }

@@ -333,7 +333,11 @@ export function DiscoverPage() {
               <button type="submit" aria-label={text('discover.searchButton')}><ArrowRight size={22} aria-hidden="true" /></button>
             </form>
             <div className="discover-examples">
-              {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => <Link key={key} replace to={'/discover?q=' + encodeURIComponent(text(key))}>{text(key)}</Link>)}
+              {(['discover.exampleQuiet', 'discover.exampleOldTown', 'discover.exampleEvening'] as const).map(key => {
+                const label = text(key)
+                const active = query.toLocaleLowerCase() === label.toLocaleLowerCase()
+                return <Link key={key} className="choice-chip choice-chip--dark" replace to={'/discover?q=' + encodeURIComponent(label)} aria-current={active ? 'true' : undefined}>{label}</Link>
+              })}
             </div>
           </div>
         </div>

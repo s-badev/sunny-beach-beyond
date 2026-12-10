@@ -38,8 +38,6 @@
 .discover-search input::placeholder { color: var(--cream-100); opacity: 1; }
 .discover-search button { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; border: 0; background: transparent; color: var(--cream-50); cursor: pointer; }
 .discover-examples { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-.discover-examples a { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 16px; border: 1px solid color-mix(in srgb, var(--gold-500) 65%, transparent); border-radius: 999px; background: color-mix(in srgb, var(--navy-950) 76%, transparent); color: var(--cream-50); font-size: 1rem; font-weight: 500; line-height: 1.25; text-decoration: none; transition: background-color var(--motion-fast) var(--ease-out), border-color var(--motion-fast) var(--ease-out); }
-.discover-examples a:hover { border-color: var(--gold-500); background: var(--navy-800); color: var(--cream-50); }
 
 /* ---------- View controls (alternative A, text-led) ---------- */
 .discover-switch { padding-top: 8px; background: var(--field); color: var(--field-ink); }

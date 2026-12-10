@@ -1,0 +1,113 @@
+/* Unified choice control: search chips (/discover), rhythm tabs (/plan), and segmented toggle (/guess). */
+.choice-chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 9px 16px;
+  border: 1.5px solid color-mix(in srgb, var(--navy-950) 28%, transparent);
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--navy-950);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+}
+
+.choice-chip:hover:not([aria-selected="true"]):not([aria-current="page"]):not([aria-current="true"]):not([aria-pressed="true"]) {
+  border-color: var(--navy-950);
+  background: var(--cream-100);
+  color: var(--navy-950);
+}
+
+.choice-chip:is([aria-selected="true"], [aria-current="page"], [aria-current="true"], [aria-pressed="true"]) {
+  border-color: var(--navy-950);
+  background: var(--navy-950);
+  color: var(--cream-50);
+  box-shadow: inset 0 -3px 0 var(--gold-500);
+}
+
+.choice-chip:focus-visible {
+  z-index: 2;
+  outline: 3px solid var(--gold-700);
+  outline-offset: 3px;
+}
+
+/* Dark-surface variant (used on /discover hero and /plan itinerary panel). */
+.choice-chip--dark {
+  border-color: color-mix(in srgb, var(--cream-50) 32%, transparent);
+  background: color-mix(in srgb, var(--navy-950) 72%, transparent);
+  color: var(--cream-50);
+}
+
+.choice-chip--dark:hover:not([aria-selected="true"]):not([aria-current="page"]):not([aria-current="true"]):not([aria-pressed="true"]) {
+  border-color: var(--gold-500);
+  background: color-mix(in srgb, var(--navy-800) 72%, var(--navy-950));
+  color: var(--cream-50);
+}
+
+.choice-chip--dark:is([aria-selected="true"], [aria-current="page"], [aria-current="true"], [aria-pressed="true"]) {
+  border-color: color-mix(in srgb, var(--gold-500) 70%, transparent);
+  background: var(--navy-800);
+  color: var(--cream-50);
+  box-shadow: inset 0 -3px 0 var(--gold-500);
+}
+
+.choice-chip--dark:has(.guide-page__tab-indicator):is([aria-selected="true"], [aria-current="page"]) {
+  box-shadow: none;
+}
+
+.choice-chip--dark:focus-visible {
+  outline-color: var(--gold-500);
+}
+
+/* Segmented two-button group (e.g. "По герой / Питай всички" on /guess). */
+.choice-group {
+  display: inline-flex;
+  width: max-content;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.choice-group > .choice-chip {
+  border-radius: 0;
+  padding-inline: 20px;
+}
+
+.choice-group > .choice-chip:first-child {
+  border-radius: 10px 0 0 10px;
+}
+
+.choice-group > .choice-chip:last-child {
+  border-radius: 0 10px 10px 0;
+}
+
+.choice-group > .choice-chip + .choice-chip {
+  margin-left: -1.5px;
+}
+
+.choice-group > .choice-chip:is([aria-selected="true"], [aria-current="page"], [aria-current="true"], [aria-pressed="true"]) {
+  z-index: 1;
+}
+
+@media (max-width: 420px) {
+  .choice-group > .choice-chip {
+    padding-inline: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choice-chip {
+    transition: none;
+  }
+}

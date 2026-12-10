@@ -27,11 +27,8 @@
 .guide-page--meet { padding-bottom: 0; }
 .meet-body { padding-top: 26px; }
 .meet-tabs-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; }
-.meet-tabs { display: flex; width: max-content; max-width: 100%; border: 1px solid var(--navy-950); }
 .meet-loading { min-height: 1.4em; color: var(--navy-800); font-size: .875rem; font-style: italic; }
-.meet-tabs a { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; color: var(--navy-950); font-weight: 600; text-decoration: none; }
-.meet-tabs a[aria-current="page"] { background: var(--navy-950); color: var(--cream-50); }
-.meet-tabs a:focus-visible, .meet-areas a:focus-visible, .meet-all__row:focus-visible, .meet-link:focus-visible, .meet-question:focus-visible, .meet-dialog__primary:focus-visible, .meet-dialog__close:focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
+.meet-areas a:focus-visible, .meet-all__row:focus-visible, .meet-link:focus-visible, .meet-question:focus-visible, .meet-dialog__primary:focus-visible, .meet-dialog__close:focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
 .meet-areas { display: flex; flex-wrap: wrap; gap: 0 26px; margin: 26px 0 0; border-bottom: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); }
 .meet-areas a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 10px 0 12px; margin-bottom: -1px; border-bottom: 2px solid transparent; color: var(--navy-950); font-size: 1rem; text-decoration: none; }
 .meet-areas a[aria-current="page"] { border-bottom-color: var(--gold-700); font-weight: 600; }

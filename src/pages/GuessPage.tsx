@@ -118,9 +118,9 @@ export function GuessPage() {
       </header>
       <div className="coast-container meet-body">
         <div className="meet-tabs-row">
-          <nav className="meet-tabs" aria-label={`${text('meet.titleLead')} ${text('meet.titleAccent')}`}>
-            <Link replace to={guessUrl('characters', area)} aria-current={tab === 'characters' ? 'page' : undefined}>{text('meet.tabCharacters')}</Link>
-            <Link replace to={guessUrl('all', area)} aria-current={tab === 'all' ? 'page' : undefined}>{text('meet.tabAll')}</Link>
+          <nav className="choice-group" aria-label={`${text('meet.titleLead')} ${text('meet.titleAccent')}`}>
+            <Link className="choice-chip" replace to={guessUrl('characters', area)} aria-current={tab === 'characters' ? 'page' : undefined}>{text('meet.tabCharacters')}</Link>
+            <Link className="choice-chip" replace to={guessUrl('all', area)} aria-current={tab === 'all' ? 'page' : undefined}>{text('meet.tabAll')}</Link>
           </nav>
           <span className="meet-loading" role="status" aria-live="polite">{isSlowLoading ? text('meet.loading') : ''}</span>
         </div>
