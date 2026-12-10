@@ -36,6 +36,11 @@ export const placeTypeImages = {
   'sea-view-cafe': manifestSrc('place-sea-view-cafe'),
   'crepes-waffles': manifestSrc('place-crepes-waffles'),
   'icecream-promenade': manifestSrc('place-icecream-promenade'),
+  'old-town-lane-cafe': manifestSrc('place-old-town-lane-cafe'),
+  'old-town-sea-terrace': manifestSrc('place-old-town-sea-terrace'),
+  'beach-sunset-dinner': manifestSrc('place-beach-sunset-dinner'),
+  'night-cocktail-neon': manifestSrc('place-night-cocktail-neon'),
+  'beach-dj-party': manifestSrc('place-beach-dj-party'),
 } as const
 
 export type PlaceType = keyof typeof placeTypeImages
@@ -47,4 +52,9 @@ export const placeTypeSrcSets: Partial<Record<PlaceType, string>> = {
   'sea-view-cafe': manifestSrcSet('place-sea-view-cafe'),
   'crepes-waffles': manifestSrcSet('place-crepes-waffles'),
   'icecream-promenade': manifestSrcSet('place-icecream-promenade'),
+  'old-town-lane-cafe': manifestSrcSet('place-old-town-lane-cafe'),
+  'old-town-sea-terrace': manifestSrcSet('place-old-town-sea-terrace'),
+  'beach-sunset-dinner': manifestSrcSet('place-beach-sunset-dinner'),
+  'night-cocktail-neon': manifestSrcSet('place-night-cocktail-neon'),
+  'beach-dj-party': manifestSrcSet('place-beach-dj-party'),
 }

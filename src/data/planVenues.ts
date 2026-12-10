@@ -19,13 +19,13 @@ export const planVenues: Record<PlanRhythm, readonly PlanCard[]> = {
     { place: 'harbor-tavern' },
     { place: 'fish-harbor' },
     { place: 'vine-tavern' },
-    { place: 'sea-view-cafe' },
-    { place: 'icecream-promenade' },
+    { place: 'old-town-lane-cafe' },
+    { place: 'old-town-sea-terrace' },
   ],
   sunset: [
     { place: 'harbor-terrace' },
     { place: 'cocktail-bar' },
-    { place: 'fish-harbor' },
+    { place: 'beach-sunset-dinner' },
     { place: 'main-street-grill' },
     { place: 'vine-tavern' },
     { place: 'beach-bar' },
@@ -33,9 +33,9 @@ export const planVenues: Record<PlanRhythm, readonly PlanCard[]> = {
   night: [
     { place: 'night-beach-bar' },
     { place: 'pub' },
-    { place: 'beach-club-pool' },
+    { place: 'night-cocktail-neon' },
+    { place: 'beach-dj-party' },
     { place: 'main-street-grill' },
     { place: 'crepes-waffles' },
-    { place: 'icecream-promenade' },
   ],
 }

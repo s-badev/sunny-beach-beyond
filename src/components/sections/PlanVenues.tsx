@@ -17,6 +17,11 @@ const placeSummaryKey: Partial<Record<PlaceType, CopyKey>> = {
   'sea-view-cafe': 'plan.place.sea-view-cafe.summary',
   'crepes-waffles': 'plan.place.crepes-waffles.summary',
   'icecream-promenade': 'plan.place.icecream-promenade.summary',
+  'old-town-lane-cafe': 'plan.place.old-town-lane-cafe.summary',
+  'old-town-sea-terrace': 'plan.place.old-town-sea-terrace.summary',
+  'beach-sunset-dinner': 'plan.place.beach-sunset-dinner.summary',
+  'night-cocktail-neon': 'plan.place.night-cocktail-neon.summary',
+  'beach-dj-party': 'plan.place.beach-dj-party.summary',
 }
 
 export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: readonly PlanCard[] }) {
