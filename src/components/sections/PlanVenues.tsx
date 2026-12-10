@@ -1,7 +1,8 @@
-import { Beer, MapPin, Martini, Music, Umbrella, Utensils, Wine } from 'lucide-react'
+import { Beer, Image as ImageIcon, MapPin, Martini, Music, Umbrella, Utensils, Wine } from 'lucide-react'
 import type { DiscoverMedia } from '../../data/discoverMedia'
 import { mediaManifest } from '../../data/mediaManifest.generated'
-import type { PlanVenue } from '../../data/planVenues'
+import { placeTypeImages } from '../../data/placeTypes'
+import type { PlanCard } from '../../data/planVenues'
 import type { CopyKey } from '../../i18n/copy'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
@@ -22,13 +23,14 @@ function publishedTypeMedia(slotId: string): DiscoverMedia | null {
     variants: published.variants, namedVenue: published.kind === 'illustrative' }
 }
 
-export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: readonly PlanVenue[] }) {
+export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: readonly PlanCard[] }) {
   const { language } = useLanguage()
   const text = useCopy()
   if (venues.length === 0) return null
   // The same image never appears twice inside one rhythm: the first card keeps it.
   const cards = venues.map((venue, index) => {
-    const repeated = venues.findIndex(other => other.photoSlot === venue.photoSlot) !== index
+    if ('place' in venue) return { venue, media: null }
+    const repeated = venues.findIndex(other => 'photoSlot' in other && other.photoSlot === venue.photoSlot) !== index
     return { venue, media: repeated ? null : publishedTypeMedia(venue.photoSlot) }
   })
 
@@ -39,11 +41,26 @@ export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: rea
       {/* Keyed by rhythm so only the latest selection's cards exist. */}
       <ul key={rhythm} className="guide-venues__list" data-count={cards.length}>
         {cards.map(({ venue, media }, index) => {
+          const delay = { animationDelay: `${320 + index * 45}ms` }
+          if ('place' in venue) return (
+            <li className="guide-venues__item" key={venue.place} style={delay}>
+              <article className="venue-card venue-card--place" data-has-image="true">
+                <div className="venue-card__media">
+                  <span className="media-slot"><img src={placeTypeImages[venue.place]} width={1200} height={800} alt={text(`plan.place.${venue.place}.alt`)} loading="lazy" decoding="async" /></span>
+                </div>
+                <div className="venue-card__body">
+                  <p className="venue-card__type"><ImageIcon size={14} aria-hidden="true" />{text('plan.placeBadge')}</p>
+                  <h3>{text(`plan.place.${venue.place}.title`)}</h3>
+                  <p className="venue-card__description">{text('plan.placeCaption')}</p>
+                </div>
+              </article>
+            </li>
+          )
           const area = localize(venue.area, language)
           const TypeIcon = typeIcon[venue.type]
           const mapsLabel = `${text('plan.openMaps')} — ${text(venue.mapsKind === 'place' ? 'plan.mapsPlace' : 'plan.mapsSearch')}: ${venue.name}, ${area}`
           return (
-            <li className="guide-venues__item" key={venue.name} style={{ animationDelay: `${320 + index * 45}ms` }}>
+            <li className="guide-venues__item" key={venue.name} style={delay}>
               <article className="venue-card" data-has-image={media ? 'true' : 'false'}>
                 {media && <div className="venue-card__media">
                   <MediaSlot media={media} slotId={venue.photoSlot}

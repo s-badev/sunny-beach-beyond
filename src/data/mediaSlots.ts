@@ -14,11 +14,16 @@ const venueTypes = [
   ['gastro-bar', 'Гастро бар', 'Gastro bar'], ['restaurant', 'Ресторант', 'Restaurant'],
   ['piano-bar', 'Пиано бар', 'Piano bar'], ['pub', 'Пъб', 'Pub'], ['beach-club', 'Плажен клуб', 'Beach club'],
 ] as const
+// Venues whose Plan card became a place-type illustration. Their photo records are still in the
+// media manifest, so the slots stay defined for the media tooling; nothing shows them.
+const retiredVenues = ['Palm Beach Bar & Grill', 'Vega', 'NOTI Piano Bar', 'The Funny Pub']
+const venueNames = [...Object.values(planVenues).flat().flatMap(card => 'name' in card ? [card.name] : []), ...retiredVenues]
+
 export const mediaSlots: readonly MediaSlot[] = [
   ...discoverEntries.map(entry => ({ ...base, id: slotIdForEntry(entry), scope: scopeFor[entry.view], recordId: entry.source.id,
     label: { bg: entryTitle(entry, 'bg'), en: entryTitle(entry, 'en') }, expectedKind: (entry.view === 'areas' || entry.view === 'beaches' && !['beach-vlas', 'beach-nessebar'].includes(entry.id) ? 'regional' : 'actual') as MediaKind,
     legacyReady: entry.view === 'areas' || entry.view === 'beaches' || legacyPlaces.has(entry.id) })),
-  ...Object.values(planVenues).flat().map(venue => ({ ...base, id: 'venue-' + slug(venue.name), scope: 'venue' as const, recordId: slug(venue.name),
-    label: { bg: venue.name, en: venue.name }, expectedKind: 'actual' as const, legacyReady: false })),
+  ...venueNames.map(name => ({ ...base, id: 'venue-' + slug(name), scope: 'venue' as const, recordId: slug(name),
+    label: { bg: name, en: name }, expectedKind: 'actual' as const, legacyReady: false })),
   ...venueTypes.map(([type, bg, en]) => ({ ...base, id: `venue-type-${type}-1`, scope: 'venue-type' as const, recordId: type + '-1', label: { bg, en }, expectedKind: 'illustrative' as const, legacyReady: false })),
 ]
