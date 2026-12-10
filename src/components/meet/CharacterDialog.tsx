@@ -1,7 +1,8 @@
 import { ArrowLeft, ArrowRight, X } from 'lucide-react'
 import { useLayoutEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { getAnswer, type MeetCharacter } from '../../data/meetCharacters'
+import { getAnswer, getCharacterQuestions, type GuessDataset } from '../../data/guessData'
+import type { MeetCharacter } from '../../data/meetCharacters'
 import { fill } from '../../i18n/fill'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
@@ -13,11 +14,17 @@ import { SaveButton } from '../../saved/SaveButton'
 import { useModalDialog } from '../ui/useModalDialog'
 import { CharacterPortrait } from './CharacterPortrait'
 
-type Props = { character: MeetCharacter; onClose: () => void; restoreFocus: () => HTMLElement | null | undefined }
+type Props = {
+  character: MeetCharacter
+  data: GuessDataset
+  isSlowLoading?: boolean
+  onClose: () => void
+  restoreFocus: () => HTMLElement | null | undefined
+}
 
-// Six questions per character; picking one shows its answer (a placeholder until answers are approved)
+// Six questions per character; picking one shows its answer + optional "Remember:" tip
 // and "Other questions" returns to the list.
-function CharacterQuestions({ character }: { character: MeetCharacter }) {
+function CharacterQuestions({ character, data, isSlowLoading }: { character: MeetCharacter; data: GuessDataset; isSlowLoading?: boolean }) {
   const text = useCopy()
   const { language } = useLanguage()
   const [selected, setSelected] = useState<number | null>(null)
@@ -26,6 +33,7 @@ function CharacterQuestions({ character }: { character: MeetCharacter }) {
   const list = useRef<HTMLUListElement>(null)
   const moveFocus = useRef(false)
   const name = character.name[language]
+  const questions = getCharacterQuestions(character.id, data)
 
   // The control that held focus is replaced by the other view, so focus follows to its counterpart.
   useLayoutEffect(() => {
@@ -35,32 +43,40 @@ function CharacterQuestions({ character }: { character: MeetCharacter }) {
     else answerHeading.current?.focus()
   }, [selected])
 
-  if (character.questions.length === 0) return null
+  if (questions.length === 0) return null
 
   if (selected === null) {
     return <>
       <h3 className="meet-dialog__label">{fill(text('meet.ask'), { n: name })} · {text('meet.sixQuestions')}</h3>
       <ul ref={list} className="meet-questions">
-        {character.questions.map((question, index) => <li key={index}>
+        {questions.map((question, index) => <li key={question.id}>
           <button type="button" className="meet-question" onClick={() => { lastAsked.current = index; moveFocus.current = true; setSelected(index) }}>
-            <span>{question.text[language]}</span><ArrowRight size={16} aria-hidden="true" />
+            <span>{question[language]}</span><ArrowRight size={16} aria-hidden="true" />
           </button>
         </li>)}
       </ul>
     </>
   }
-  const answer = getAnswer(character.id, selected)
+
+  const activeQuestion = questions[selected]
+  if (!activeQuestion) return null
+  const answer = getAnswer(activeQuestion.id, character.id, language, data)
   return <>
     <h3 className="meet-dialog__label">{name}</h3>
-    <h4 ref={answerHeading} tabIndex={-1} className="meet-answer__question">{character.questions[selected].text[language]}</h4>
-    <div className="meet-answer" data-written={answer ? '' : undefined}>{answer ? answer[language] : fill(text('meet.answerPlaceholder'), { n: name })}</div>
+    <h4 ref={answerHeading} tabIndex={-1} className="meet-answer__question">{activeQuestion[language]}</h4>
+    <div className="meet-answer" data-written={answer ? '' : undefined} aria-busy={isSlowLoading || undefined}>
+      {answer ? <>
+        <p className="meet-answer__body">{answer.text}</p>
+        {answer.tip && <p className="meet-answer__tip"><strong>{text('meet.remember')}</strong> {answer.tip}</p>}
+      </> : fill(text('meet.answerPlaceholder'), { n: name })}
+    </div>
     <button type="button" className="meet-link" onClick={() => { moveFocus.current = true; setSelected(null) }}>
       <ArrowLeft size={16} aria-hidden="true" />{text('meet.otherQuestions')}
     </button>
   </>
 }
 
-export function CharacterDialog({ character, onClose, restoreFocus }: Props) {
+export function CharacterDialog({ character, data, isSlowLoading, onClose, restoreFocus }: Props) {
   const text = useCopy()
   const { language } = useLanguage()
   const [dialogRef, dialogProps] = useModalDialog(onClose, restoreFocus)
@@ -91,7 +107,7 @@ export function CharacterDialog({ character, onClose, restoreFocus }: Props) {
             <p className="meet-where">{character.place[language]} · <Link className="meet-link" to={placeUrl}>{entryTitle(entry, language)} <ArrowRight size={14} aria-hidden="true" /></Link></p>
             <h3 className="meet-dialog__label">{text('meet.truth')}</h3>
             <p className="meet-truth">{character.truth[language]}</p>
-            <CharacterQuestions key={character.id} character={character} />
+            <CharacterQuestions key={character.id} character={character} data={data} isSlowLoading={isSlowLoading} />
           </div>
         </div>
         <footer className="meet-dialog__footer">

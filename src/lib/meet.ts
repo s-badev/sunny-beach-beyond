@@ -1,4 +1,13 @@
-import { generalQuestions, meetCharacters, type GeneralQuestion, type MeetCharacter } from '../data/meetCharacters'
+import {
+  fallbackGuessData,
+  findGeneralQuestionRow,
+  getCharacterQuestions,
+  getGeneralQuestionAnswers,
+  getGeneralQuestions,
+  type GuessDataset,
+  type GuessQuestionRow,
+} from '../data/guessData'
+import { meetCharacters, type MeetCharacter } from '../data/meetCharacters'
 import type { Language } from '../i18n/translations'
 import { areaIds, discoverEntries, type AreaId, type DiscoverEntry } from './guideContent'
 
@@ -7,25 +16,30 @@ import { areaIds, discoverEntries, type AreaId, type DiscoverEntry } from './gui
 //   /guess?char=<id>            one character's card, open
 //   /guess?area=<id>            filtered to an area
 //   /guess?tab=all              "Ask everyone": the twelve general questions
-//   /guess?tab=all&q=<id>       one general question, open (three characters side by side)
+//   /guess?tab=all&q=<id>       one general question, open (three characters stacked)
 
 export type GuessTab = 'characters' | 'all'
 
 const characterIndex = new Map(meetCharacters.map(character => [character.id, character]))
-const questionIndex = new Map(generalQuestions.map(question => [question.id, question]))
 const entryIndex = new Map(discoverEntries.map(entry => [entry.id, entry]))
 
-// The data is hand-written, so fail loudly (like guideContent's recordById) if it drifts from the guide.
+// Fail loudly if the character metadata or bundled Q&A fallback drifts from the guide.
 for (const character of meetCharacters) {
   if (!entryIndex.has(character.entryId)) throw new Error(`Character ${character.id} points at a missing guide record: ${character.entryId}`)
-  if (character.questions.length !== 0 && character.questions.length !== 6) throw new Error(`Character ${character.id} needs zero or six questions`)
+  const questions = getCharacterQuestions(character.id, fallbackGuessData)
+  if (questions.length !== 6) throw new Error(`Character ${character.id} needs six questions in guessAnswers.json, found ${questions.length}`)
 }
-for (const question of generalQuestions) {
-  for (const id of question.characterIds) if (!characterIndex.has(id)) throw new Error(`General question ${question.id} names a missing character: ${id}`)
+for (const question of getGeneralQuestions(fallbackGuessData)) {
+  const answers = getGeneralQuestionAnswers(question.id, fallbackGuessData)
+  for (const answer of answers) {
+    if (!characterIndex.has(answer.character_id)) {
+      throw new Error(`General question ${question.id} names a missing character: ${answer.character_id}`)
+    }
+  }
 }
 
 export const findCharacter = (id: string | null): MeetCharacter | null => (id ? characterIndex.get(id) ?? null : null)
-export const findGeneralQuestion = (id: string | null): GeneralQuestion | null => (id ? questionIndex.get(id) ?? null : null)
+export const findGeneralQuestion = (id: string | null, data?: GuessDataset): GuessQuestionRow | null => findGeneralQuestionRow(id, data)
 export const characterEntry = (character: MeetCharacter): DiscoverEntry => entryIndex.get(character.entryId)!
 // A night record without an area (live music) would sit in Sunny Beach, as in Discover's groups.
 export const characterAreaId = (character: MeetCharacter): AreaId => characterEntry(character).areaId ?? areaIds[0]
