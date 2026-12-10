@@ -135,7 +135,7 @@ export const meetCharacters: readonly MeetCharacter[] = [
   {
     id: 'iveta', wave: 1, tone: 'playful', age: 26, entryId: 'night-clubs',
     name: { bg: 'Ивета', en: 'Iveta' },
-    craft: { bg: 'Танцьорка в beach bar', en: 'Beach bar dancer' },
+    craft: { bg: 'Танцьорка в Beach Bar', en: 'Beach Bar dancer' },
     place: { bg: 'Бар на плажа', en: 'A beach bar' },
     truth: { bg: 'Кога почва вечерта на плажа и как е след залез.', en: 'When the evening starts on the beach and how it feels after sunset.' },
     questions: [
