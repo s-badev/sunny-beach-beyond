@@ -1,5 +1,8 @@
 .plan-back { padding-top: 12px; background: var(--cream-100); }
+.plan-back--hero { padding-top: 0; background: transparent; }
 .plan-back__link { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 8px 4px; color: var(--navy-950); font-size: .875rem; font-weight: 600; text-decoration: none; }
+.plan-back__link--hero { padding: 4px 0; color: var(--cream-50); font-size: .9375rem; }
 .plan-back__link:hover { text-decoration: underline; text-underline-offset: 5px; }
 .plan-back__link:focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
+.plan-back__link--hero:focus-visible { outline-color: var(--gold-500); }
 .plan-back + .guide-page__intro { padding-top: 16px; }

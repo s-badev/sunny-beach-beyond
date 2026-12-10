@@ -12,6 +12,7 @@ import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, type AreaId } from '../lib/guideContent'
 import { charactersInArea, findCharacter, findGeneralQuestion, readGuessArea, readGuessTab, type GuessTab } from '../lib/meet'
+import { areaMedia } from './guideMedia'
 import './GuidePages.css'
 import '../components/meet/meet.css'
 
@@ -84,19 +85,34 @@ export function GuessPage() {
   const restoreFocus = () => (opener.current ? document.getElementById(opener.current) : undefined)
   const characters = charactersInArea(area)
   const areaCount = (choice: AreaId | 'all') => charactersInArea(choice).length
+  const guessHero = areaMedia['sunny-beach']
 
   return (
     <div className="guide-page guide-page--meet" data-page-path="/guess" data-no-translate aria-busy={isSlowLoading || undefined}>
-      <BackLink />
-      <header className="guide-page__intro">
-        <div className="coast-container guide-page__intro-layout">
-          <div>
-            <p className="guide-page__eyebrow">{text('meet.kicker')}</p>
+      <header className="page-hero page-hero--guess">
+        <div className="page-hero__media">
+          <img
+            src={guessHero.small}
+            srcSet={`${guessHero.small} ${guessHero.smallWidth}w, ${guessHero.large} ${guessHero.width}w`}
+            sizes="(max-width: 767px) 150vw, 100vw"
+            width={guessHero.width}
+            height={guessHero.height}
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            fetchPriority="high"
+          />
+        </div>
+        <div className="page-hero__shade" aria-hidden="true" />
+        <div className="coast-container page-hero__grid">
+          <BackLink variant="hero" />
+          <div className="page-hero__text">
+            <p className="page-hero__eyebrow">{text('meet.kicker')}</p>
             <h1 key={text('meet.titleLead')} className="motion-rise" style={{ animationDelay: '70ms' }}>
-              <AccentText value={`${text('meet.titleLead')} ${text('meet.titleAccent')}`} word={text('meet.titleAccent')} />
+              <AccentText value={`${text('meet.titleLead')} ${text('meet.titleAccent')}`} word={text('meet.titleAccent')} tone="dark" />
             </h1>
-            <p>{text('meet.intro')}</p>
-            <p className="meet-note">{text('meet.note')}</p>
+            <p className="page-hero__lead">{text('meet.intro')}</p>
+            <p className="page-hero__note">{text('meet.note')}</p>
           </div>
         </div>
       </header>
