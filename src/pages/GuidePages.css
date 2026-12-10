@@ -131,6 +131,25 @@
   font-size: .9375rem;
   line-height: 1.5;
 }
+@media (min-width: 768px) {
+  .page-hero__shade {
+    background:
+      linear-gradient(
+        90deg,
+        color-mix(in srgb, var(--navy-950) 94%, transparent) 0%,
+        color-mix(in srgb, var(--navy-950) 90%, transparent) 46%,
+        color-mix(in srgb, var(--navy-950) 64%, transparent) 66%,
+        color-mix(in srgb, var(--navy-950) 28%, transparent) 86%,
+        color-mix(in srgb, var(--navy-950) 18%, transparent) 100%
+      ),
+      linear-gradient(
+        0deg,
+        color-mix(in srgb, var(--navy-950) 56%, transparent) 0%,
+        transparent 56%,
+        color-mix(in srgb, var(--navy-950) 30%, transparent) 100%
+      );
+  }
+}
 @media (min-width: 1024px) {
   .page-hero,
   .page-hero__grid {
