@@ -26,3 +26,6 @@ dist-ssr
 # Keep intake originals local; credits and instructions are tracked.
 media-src/inbox/
 media-src/originals/
+
+# Local Netlify CLI link state.
+.netlify/
