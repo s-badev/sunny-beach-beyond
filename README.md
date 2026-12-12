@@ -22,10 +22,9 @@
 | --- | --- |
 | ![Homepage with the coastal panorama and guide navigation](docs/screenshots/coast-home.webp) | ![Illustrated place types for the Old Town itinerary](docs/screenshots/plan-old-town.webp) |
 
-<p align="center">
-  <img src="docs/screenshots/guess-mobile-bg.webp" alt="Bulgarian Meet Sunny Beach view with illustrated character cards on mobile" width="260" /><br />
-  <sub>„Опознай Слънчака“ on mobile, in Bulgarian</sub>
-</p>
+### Mobile views · BG
+
+![Three mobile screens side by side showing Открий, Планирай and Опознай Слънчака](docs/screenshots/mobile-guide-bg.webp)
 
 ---
 
