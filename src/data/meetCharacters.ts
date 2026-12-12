@@ -170,9 +170,13 @@ export const meetCharacters: readonly MeetCharacter[] = [
   },
 ]
 
-// Portrait files are picked up by name: drop src/assets/characters/<id>.webp in and it replaces the tile.
-const portraitFiles = import.meta.glob<string>('../assets/characters/*.webp', { eager: true, query: '?url', import: 'default' })
+// Responsive portraits use the character id and preserve the original 4:5 frame.
+const portraitFiles = import.meta.glob<string>('../assets/characters/responsive/*.webp', { eager: true, query: '?url', import: 'default' })
 
-export function portraitFor(character: MeetCharacter): string | null {
-  return character.portrait ?? portraitFiles[`../assets/characters/${character.id}.webp`] ?? null
+export function portraitFor(character: MeetCharacter) {
+  if (character.portrait) return { src: character.portrait, width: 800, height: 1000 }
+  const base = '../assets/characters/responsive/' + character.id
+  const small = portraitFiles[base + '-320.webp']
+  const large = portraitFiles[base + '-640.webp']
+  return small && large ? { src: small, srcSet: small + ' 320w, ' + large + ' 640w', width: 640, height: 800 } : null
 }

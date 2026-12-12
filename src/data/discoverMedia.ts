@@ -6,6 +6,7 @@ import { areaMedia, type GuideMedia } from '../pages/guideMedia'
 import type { CopyKey } from '../i18n/copy'
 import type { DiscoverEntry } from '../lib/guideContent'
 import { mediaManifest } from './mediaManifest.generated'
+import { placeTypeVariants } from './placeTypes'
 import { approvedAiIllustrationSlots, slotIdForEntry, type MediaKind } from './mediaSlots'
 import type { MediaCredit } from './mediaTypes'
 
@@ -34,6 +35,17 @@ export const beachMedia: Record<string, DiscoverMedia> = {
 
 export function mediaForEntry(entry: DiscoverEntry): DiscoverMedia | null {
   const slotId = slotIdForEntry(entry)
+  // Use the generic sea-view bar illustration for the category, which is not a named venue.
+  if (entry.id === 'night-cocktails') {
+    const variants = placeTypeVariants('cocktail-bar')
+    const first = variants[0]
+    const last = variants.at(-1)
+    if (first && last) return {
+      small: first.src, large: last.src, smallWidth: first.width, width: last.width, height: last.height,
+      altKey: 'plan.place.cocktail-bar.alt', kind: 'ai-generated', rights: 'owner-supplied',
+      locationStatus: 'unverified', variants,
+    }
+  }
   const published = mediaManifest[slotId]
   const allowedAi = approvedAiIllustrationSlots.has(slotId)
   if (published && published.variants.length > 0 && (allowedAi || (published.kind !== 'ai-generated' && published.provenance?.aiOriginDeclaration !== 'found'))) {

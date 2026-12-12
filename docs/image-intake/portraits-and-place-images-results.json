@@ -1,0 +1,433 @@
+{
+  "report": [
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Guess grid",
+      "count": 20,
+      "eager": 4,
+      "overflow": 0,
+      "cls": 0.026949333891225894,
+      "imageCLS": 0,
+      "sample": {
+        "loaded": true,
+        "selected": "http://127.0.0.1:8083/src/assets/characters/responsive/dancho-320.webp",
+        "alt": "Данчо, Спасителят",
+        "srcset": "/src/assets/characters/responsive/dancho-320.webp 320w, /src/assets/characters/responsive/dancho-640.webp 640w",
+        "width": 272,
+        "height": 340,
+        "iw": "640",
+        "ih": "800",
+        "loading": "eager",
+        "decoding": "async"
+      }
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Guess comparison",
+      "count": 3,
+      "overflow": 0,
+      "cls": 0.09494924426439402,
+      "imageCLS": 0.061286418316684216
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Discover areas",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Discover beaches",
+      "count": 6,
+      "detailsChecked": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Discover places",
+      "count": 7,
+      "detailsChecked": 7,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Discover night",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Plan beach",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Plan old-town",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Plan sunset",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "bg",
+      "surface": "Plan night",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Guess grid",
+      "count": 20,
+      "eager": 4,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0,
+      "sample": {
+        "loaded": true,
+        "selected": "http://127.0.0.1:8083/src/assets/characters/responsive/dancho-320.webp",
+        "alt": "Dancho, The lifeguard",
+        "srcset": "/src/assets/characters/responsive/dancho-320.webp 320w, /src/assets/characters/responsive/dancho-640.webp 640w",
+        "width": 272,
+        "height": 340,
+        "iw": "640",
+        "ih": "800",
+        "loading": "eager",
+        "decoding": "async"
+      }
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Guess comparison",
+      "count": 3,
+      "overflow": 0,
+      "cls": 0.38137046915503076,
+      "imageCLS": 0.12421626488835494
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Discover areas",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Discover beaches",
+      "count": 6,
+      "detailsChecked": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Discover places",
+      "count": 7,
+      "detailsChecked": 7,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Discover night",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Plan beach",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Plan old-town",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Plan sunset",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 1280,
+      "language": "en",
+      "surface": "Plan night",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0.026877470355731226,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Guess grid",
+      "count": 20,
+      "eager": 2,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0,
+      "sample": {
+        "loaded": true,
+        "selected": "http://127.0.0.1:8083/src/assets/characters/responsive/dancho-640.webp",
+        "alt": "Данчо, Спасителят",
+        "srcset": "/src/assets/characters/responsive/dancho-320.webp 320w, /src/assets/characters/responsive/dancho-640.webp 640w",
+        "width": 166,
+        "height": 208,
+        "iw": "640",
+        "ih": "800",
+        "loading": "eager",
+        "decoding": "async"
+      }
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Guess comparison",
+      "count": 3,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Discover areas",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Discover beaches",
+      "count": 6,
+      "detailsChecked": 6,
+      "overflow": 64,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Discover places",
+      "count": 7,
+      "detailsChecked": 7,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Discover night",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Plan beach",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Plan old-town",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Plan sunset",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "bg",
+      "surface": "Plan night",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Guess grid",
+      "count": 20,
+      "eager": 2,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0,
+      "sample": {
+        "loaded": true,
+        "selected": "http://127.0.0.1:8083/src/assets/characters/responsive/dancho-640.webp",
+        "alt": "Dancho, The lifeguard",
+        "srcset": "/src/assets/characters/responsive/dancho-320.webp 320w, /src/assets/characters/responsive/dancho-640.webp 640w",
+        "width": 166,
+        "height": 208,
+        "iw": "640",
+        "ih": "800",
+        "loading": "eager",
+        "decoding": "async"
+      }
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Guess comparison",
+      "count": 3,
+      "overflow": 0,
+      "cls": 0.2802581927629658,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Discover areas",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Discover beaches",
+      "count": 6,
+      "detailsChecked": 6,
+      "overflow": 79,
+      "cls": 0.0010694347541048044,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Discover places",
+      "count": 7,
+      "detailsChecked": 7,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Discover night",
+      "count": 4,
+      "detailsChecked": 4,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Plan beach",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Plan old-town",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Plan sunset",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    },
+    {
+      "width": 390,
+      "language": "en",
+      "surface": "Plan night",
+      "count": 6,
+      "overflow": 0,
+      "cls": 0,
+      "imageCLS": 0
+    }
+  ],
+  "normalErrors": []
+}

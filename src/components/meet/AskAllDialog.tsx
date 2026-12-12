@@ -51,7 +51,7 @@ export function AskAllDialog({ question, data, isSlowLoading, onClose, restoreFo
           <div className="meet-ask__columns">
             {entries.map(({ character, answer }) => <div className="meet-column" key={character.id}>
               <div className="meet-column__head">
-                <CharacterInitial character={character} />
+                <CharacterInitial character={character} labelled />
                 <div><h3>{character.name[language]}</h3><small>{character.craft[language]}</small></div>
               </div>
               <div className="meet-answer" data-written={answer ? '' : undefined}>

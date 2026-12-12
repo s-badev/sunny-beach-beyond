@@ -96,7 +96,7 @@ export function CharacterDialog({ character, data, isSlowLoading, onClose, resto
         <div className="meet-dialog__content">
           <div className="meet-dialog__copy">
             <div className="meet-character">
-              <CharacterPortrait character={character} />
+              <CharacterPortrait character={character} sizes="190px" eager />
               <div>
                 <p className="meet-character__kicker">{character.craft[language]} · {character.age} {text('meet.ageUnit')}</p>
                 <h2 id="meet-dialog-title">{character.name[language]}</h2>

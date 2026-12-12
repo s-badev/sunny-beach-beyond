@@ -1,4 +1,4 @@
-import { useEffect, useRef, type MouseEvent } from 'react'
+import { useEffect, useRef, useSyncExternalStore, type MouseEvent } from 'react'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { AskAllDialog } from '../components/meet/AskAllDialog'
 import { CharacterCard } from '../components/meet/CharacterCard'
@@ -31,7 +31,22 @@ function guessUrl(tab: GuessTab, area: AreaId | 'all') {
 
 const isPlainClick = (event: MouseEvent) => event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey
 
+// Match the two responsive switches in .meet-grid.
+const portraitGridQueries = ['(max-width: 760px)', '(max-width: 1100px)']
+
+function subscribeToPortraitGrid(onChange: () => void) {
+  const queries = portraitGridQueries.map(query => matchMedia(query))
+  queries.forEach(query => query.addEventListener('change', onChange))
+  return () => queries.forEach(query => query.removeEventListener('change', onChange))
+}
+
+function firstRowSize() {
+  const breakpoint = portraitGridQueries.findIndex(query => matchMedia(query).matches)
+  return breakpoint === -1 ? 4 : breakpoint + 2
+}
+
 export function GuessPage() {
+  const firstRow = useSyncExternalStore(subscribeToPortraitGrid, firstRowSize, () => 4)
   const [searchParams, setSearchParams] = useSearchParams()
   const location = useLocation()
   const navigate = useNavigate()
@@ -133,7 +148,7 @@ export function GuessPage() {
           </nav>
           <h2 className="meet-sr-only">{text('meet.kicker')}</h2>
           <div className="meet-grid">
-            {characters.map(item => <CharacterCard key={item.id} character={item} context="page" headingLevel={3} onOpen={openCharacter} />)}
+            {characters.map((item, index) => <CharacterCard key={item.id} character={item} context="page" headingLevel={3} eager={index < firstRow} onOpen={openCharacter} />)}
           </div>
         </> : <section className="meet-all" aria-labelledby="meet-all-title">
           <h2 id="meet-all-title">{text('meet.allTitle')}</h2>

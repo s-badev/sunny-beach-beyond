@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { portraitFor, type MeetCharacter } from '../../data/meetCharacters'
 import { fill } from '../../i18n/fill'
 import { useCopy } from '../../i18n/useCopy'
@@ -5,15 +6,25 @@ import { useLanguage } from '../../i18n/useLanguage'
 import { characterInitial } from '../../lib/meet'
 import './portrait.css'
 
-// The portrait when a file exists (src/assets/characters/<id>.webp); until then a tile with the first letter.
-export function CharacterPortrait({ character }: { character: MeetCharacter }) {
+function usePortrait(character: MeetCharacter) {
   const { language } = useLanguage()
   const text = useCopy()
-  const portrait = portraitFor(character)
+  const [failedSrc, setFailedSrc] = useState<string>()
+  const image = portraitFor(character)
+  const portrait = image?.src === failedSrc ? null : image
+  const alt = fill(text('meet.portraitAlt'), { name: character.name[language], craft: character.craft[language] })
+  return { portrait, alt, language, markFailed: () => setFailedSrc(image?.src) }
+}
+
+type PortraitProps = { character: MeetCharacter; sizes: string; eager?: boolean }
+
+export function CharacterPortrait({ character, sizes, eager = false }: PortraitProps) {
+  const { portrait, alt, language, markFailed } = usePortrait(character)
+  const text = useCopy()
   return (
     <span className="meet-portrait" data-portrait={portrait ? 'image' : 'tile'} aria-hidden={portrait ? undefined : true}>
       {portrait
-        ? <img src={portrait} alt={fill(text('meet.portraitAlt'), { name: character.name[language], craft: character.craft[language] })} width={800} height={1000} loading="lazy" decoding="async" />
+        ? <img {...portrait} sizes={portrait.srcSet ? sizes : undefined} alt={alt} loading={eager ? 'eager' : 'lazy'} decoding="async" onError={markFailed} />
         : <><span className="meet-portrait__initial">{characterInitial(character, language)}</span><small>{text('meet.portraitSoon')}</small></>}
     </span>
   )
@@ -25,14 +36,13 @@ const faces: Record<string, readonly [number, number]> = {
 }
 
 // A small round face (or initial), for rows and columns where a whole portrait would be too much.
-// Decorative: the name is next to it.
-export function CharacterInitial({ character }: { character: MeetCharacter }) {
-  const { language } = useLanguage()
-  const portrait = portraitFor(character)
+// Decorative when the neighboring text already identifies the character.
+export function CharacterInitial({ character, labelled = false }: { character: MeetCharacter; labelled?: boolean }) {
+  const { portrait, alt, language, markFailed } = usePortrait(character)
   const [x, y] = faces[character.id] ?? [.5, .31]
   return (
-    <i className={portrait ? 'meet-initial meet-face' : 'meet-initial'} aria-hidden="true">
-      {portrait ? <img src={portrait} alt="" width={800} height={1000} loading="lazy" decoding="async" style={{ left: `${50 - 220 * x}%`, top: `${50 - 275 * y}%` }} /> : characterInitial(character, language)}
+    <i className={portrait ? 'meet-initial meet-face' : 'meet-initial'} aria-hidden={!labelled || !portrait ? true : undefined}>
+      {portrait ? <img {...portrait} sizes={portrait.srcSet ? "80px" : undefined} alt={labelled ? alt : ""} onError={markFailed} loading="lazy" decoding="async" style={{ left: `${50 - 220 * x}%`, top: `${50 - 275 * y}%` }} /> : characterInitial(character, language)}
     </i>
   )
 }

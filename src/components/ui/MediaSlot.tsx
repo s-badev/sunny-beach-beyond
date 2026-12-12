@@ -20,7 +20,7 @@ export function MediaSlot({ media, slotId, sizes = '(min-width: 1200px) 31vw, (m
   return <span className="media-slot" data-slot-id={slotId} data-kind={media?.kind} data-unavailable={unavailable ? 'true' : undefined} data-no-translate>
     {valid && !unavailable && <img key={`${source}|${attempt}`} src={media.small}
       srcSet={attempt === 0 ? media.variants ? media.variants.map(v => `${v.src} ${v.width}w`).join(', ') : `${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w` : undefined}
-      sizes={attempt === 0 ? sizes : undefined} width={media.width} height={media.height} alt={alt} loading="lazy"
+      sizes={attempt === 0 ? sizes : undefined} width={media.width} height={media.height} alt={alt} loading="lazy" decoding="async"
       onError={event => {
         const failed = event.currentTarget.currentSrc
         const base = new URL(media.small, document.baseURI).href

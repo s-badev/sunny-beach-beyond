@@ -1,5 +1,5 @@
 import { Image as ImageIcon, Martini } from 'lucide-react'
-import { placeTypeImages, placeTypeSrcSets, type PlaceType } from '../../data/placeTypes'
+import { placeTypeVariants, type PlaceType } from '../../data/placeTypes'
 import type { PlanCard } from '../../data/planVenues'
 import type { CopyKey } from '../../i18n/copy'
 import { useCopy } from '../../i18n/useCopy'
@@ -27,6 +27,8 @@ const placeSummaryKey: Partial<Record<PlaceType, CopyKey>> = {
 export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: readonly PlanCard[] }) {
   const text = useCopy()
   if (venues.length === 0) return null
+  const desktopSizes = venues.length === 3 || venues.length === 6 ? 'min(30vw, 381px)' : 'min(42vw, 580px)'
+  const sizes = '(min-width: 1024px) ' + desktopSizes + ', (min-width: 768px) 42vw, calc(100vw - 74px)'
 
   return (
     <section className="guide-page__section guide-venues" data-rhythm={rhythm} aria-labelledby="plan-venues-title" data-no-translate>
@@ -37,24 +39,26 @@ export function PlanVenues({ rhythm, venues }: { rhythm: PlanRhythm; venues: rea
         {venues.map((venue, index) => {
           const delay = { animationDelay: `${320 + index * 45}ms` }
           const summaryKey = placeSummaryKey[venue.place]
-          const srcSet = placeTypeSrcSets[venue.place]
+          const variants = placeTypeVariants(venue.place)
+          const small = variants[0]
+          const large = variants.at(-1)
           return (
             <li className="guide-venues__item" key={venue.place} style={delay}>
-              <article className="venue-card venue-card--place" data-has-image="true">
-                <div className="venue-card__media">
+              <article className="venue-card venue-card--place" data-has-image={Boolean(small && large)}>
+                {(small && large) && <div className="venue-card__media">
                   <span className="media-slot">
                     <img
-                      src={placeTypeImages[venue.place]}
-                      srcSet={srcSet}
-                      sizes={srcSet ? '(min-width: 1024px) 30vw, (min-width: 768px) 44vw, calc(100vw - 40px)' : undefined}
-                      width={1200}
-                      height={800}
+                      src={small.src}
+                      srcSet={variants.map(variant => variant.src + " " + variant.width + "w").join(", ")}
+                      sizes={sizes}
+                      width={large.width}
+                      height={large.height}
                       alt={text(`plan.place.${venue.place}.alt`)}
                       loading="lazy"
                       decoding="async"
                     />
                   </span>
-                </div>
+                </div>}
                 <div className="venue-card__body">
                   <p className="venue-card__type"><ImageIcon size={14} aria-hidden="true" />{text('plan.placeBadge')}</p>
                   <h3>{text(`plan.place.${venue.place}.title`)}</h3>
