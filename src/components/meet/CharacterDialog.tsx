@@ -7,7 +7,7 @@ import { fill } from '../../i18n/fill'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
 import { entryTitle } from '../../lib/guideContent'
-import { characterEntry, characterToneKey, characterWhereKey } from '../../lib/meet'
+import { characterEntry, characterWhereKey } from '../../lib/meet'
 import { SavedLiveRegion } from '../../saved/SavedLiveRegion'
 import { detailUrl } from '../../saved/savedPlaces'
 import { SaveButton } from '../../saved/SaveButton'
@@ -100,7 +100,6 @@ export function CharacterDialog({ character, data, isSlowLoading, onClose, resto
               <div>
                 <p className="meet-character__kicker">{character.craft[language]} · {character.age} {text('meet.ageUnit')}</p>
                 <h2 id="meet-dialog-title">{character.name[language]}</h2>
-                <span className="meet-tone">{text(characterToneKey(character))}</span>
               </div>
             </div>
             <h3 className="meet-dialog__label">{text(characterWhereKey(character))}</h3>

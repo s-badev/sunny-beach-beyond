@@ -52,8 +52,6 @@ export const readGuessArea = (value: string | null): AreaId | 'all' => (areaIds.
 
 export const characterUrl = (id: string) => `/guess?char=${id}`
 
-export const characterToneKey = (character: MeetCharacter): CopyKey =>
-  character.gender === 'f' ? `meet.tone.${character.tone}.f` : `meet.tone.${character.tone}`
 export const characterWhereKey = (character: MeetCharacter): CopyKey =>
   character.gender === 'f' ? 'meet.where.f' : 'meet.where'
 export const characterSeeKey = (character: MeetCharacter): CopyKey =>
