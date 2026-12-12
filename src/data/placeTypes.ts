@@ -1,3 +1,12 @@
+import beachBar from '../assets/illustrations/place-beach-bar.webp'
+import beachClubPool from '../assets/illustrations/place-beach-club-pool.webp'
+import cocktailBar from '../assets/illustrations/place-cocktail-bar.webp'
+import fishHarbor from '../assets/illustrations/place-fish-harbor.webp'
+import harborTavern from '../assets/illustrations/place-harbor-tavern.webp'
+import harborTerrace from '../assets/illustrations/place-harbor-terrace.webp'
+import nessebarCourtyard from '../assets/illustrations/place-nessebar-courtyard.webp'
+import nightBeachBar from '../assets/illustrations/place-night-beach-bar.webp'
+import pub from '../assets/illustrations/place-pub.webp'
 import { mediaManifest } from './mediaManifest.generated'
 
 const manifestSrc = (slotId: string) => {
@@ -12,15 +21,15 @@ const manifestSrcSet = (slotId: string) => {
 
 // Illustrations of typical places (3:2). Titles, summaries and alt texts are the 'plan.place.<type>.*' keys.
 export const placeTypeImages = {
-  'harbor-terrace': manifestSrc('place-harbor-terrace'),
-  'harbor-tavern': manifestSrc('place-harbor-tavern'),
-  'beach-bar': manifestSrc('place-beach-bar'),
-  'pub': manifestSrc('place-pub'),
-  'cocktail-bar': manifestSrc('place-cocktail-bar'),
-  'beach-club-pool': manifestSrc('place-beach-club-pool'),
-  'nessebar-courtyard': manifestSrc('place-nessebar-courtyard'),
-  'fish-harbor': manifestSrc('place-fish-harbor'),
-  'night-beach-bar': manifestSrc('place-night-beach-bar'),
+  'harbor-terrace': harborTerrace,
+  'harbor-tavern': harborTavern,
+  'beach-bar': beachBar,
+  pub,
+  'cocktail-bar': cocktailBar,
+  'beach-club-pool': beachClubPool,
+  'nessebar-courtyard': nessebarCourtyard,
+  'fish-harbor': fishHarbor,
+  'night-beach-bar': nightBeachBar,
   'beach-breakfast': manifestSrc('place-beach-breakfast'),
   'vine-tavern': manifestSrc('place-vine-tavern'),
   'main-street-grill': manifestSrc('place-main-street-grill'),
@@ -36,6 +45,16 @@ export const placeTypeImages = {
 
 export type PlaceType = keyof typeof placeTypeImages
 
-export const placeTypeSrcSets = Object.fromEntries(
-  Object.keys(placeTypeImages).map(id => [id, manifestSrcSet('place-' + id)]),
-)
+export const placeTypeSrcSets: Partial<Record<PlaceType, string>> = {
+  'beach-breakfast': manifestSrcSet('place-beach-breakfast'),
+  'vine-tavern': manifestSrcSet('place-vine-tavern'),
+  'main-street-grill': manifestSrcSet('place-main-street-grill'),
+  'sea-view-cafe': manifestSrcSet('place-sea-view-cafe'),
+  'crepes-waffles': manifestSrcSet('place-crepes-waffles'),
+  'icecream-promenade': manifestSrcSet('place-icecream-promenade'),
+  'old-town-lane-cafe': manifestSrcSet('place-old-town-lane-cafe'),
+  'old-town-sea-terrace': manifestSrcSet('place-old-town-sea-terrace'),
+  'beach-sunset-dinner': manifestSrcSet('place-beach-sunset-dinner'),
+  'night-cocktail-neon': manifestSrcSet('place-night-cocktail-neon'),
+  'beach-dj-party': manifestSrcSet('place-beach-dj-party'),
+}

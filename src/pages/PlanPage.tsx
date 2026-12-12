@@ -15,7 +15,7 @@ import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, localize, planForRhythm, planRhythms, planStopEntries, discoverEntries, readPlanRhythm } from '../lib/guideContent'
 import type { PlanRhythm } from '../lib/guideContent'
 import type { CopyKey } from '../i18n/copy'
-import { areaMedia, planHero, publishedPhoto, rhythmMedia } from './guideMedia'
+import { areaMedia, planHero, rhythmMedia } from './guideMedia'
 import './GuidePages.css'
 
 const photoSizes = '(min-width: 1024px) max(48vw, 990px), max(100vw, 460px)'
@@ -69,7 +69,7 @@ export function PlanPage() {
       const ticket = ++request
       const candidate = new Image()
       candidate.sizes = photoSizes
-      candidate.srcset = image.srcSet
+      candidate.srcset = `${image.small} ${image.smallWidth}w, ${image.large} ${image.width}w`
       const ready = () => { if (active && ticket === request) setPhotoRhythm(rhythm) }
       const failed = () => { if (active && ticket === request) setPhotoRhythm(null) }
       if (typeof candidate.decode !== 'function') {
@@ -183,12 +183,12 @@ export function PlanPage() {
               {shownPhoto && <motion.img
                 key={photoRhythm}
                 src={shownPhoto.large}
-                srcSet={shownPhoto.srcSet}
+                srcSet={`${shownPhoto.small} ${shownPhoto.smallWidth}w, ${shownPhoto.large} ${shownPhoto.width}w`}
                 sizes={photoSizes}
                 width={shownPhoto.width}
                 height={shownPhoto.height}
                 loading="eager"
-                alt={shownPhoto.alt[language]}
+                alt=""
                 onError={() => { if (photoRhythm === rhythm) setPhotoRhythm(null) }}
                 initial={reducedMotion ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -258,7 +258,7 @@ export function PlanPage() {
           </div>
           <ul className="guide-coast-links__grid">
             {areaIds.map((id) => {
-              const media = id === 'elenite' ? areaMedia[id] : publishedPhoto(`area-${id}`)
+              const media = areaMedia[id]
               return <li key={id}>
                 <Link className="guide-coast-links__link" to={`/discover?view=areas&area=${id}`}>
                   <img src={media.small} srcSet={`${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}

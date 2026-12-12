@@ -1,4 +1,4 @@
-import { discoverEntries, planStopEntries, entryTitle, type DiscoverEntry } from '../lib/guideContent'
+import { discoverEntries, entryTitle, type DiscoverEntry } from '../lib/guideContent'
 
 export type MediaKind = 'actual' | 'regional' | 'illustrative' | 'ai-generated'
 export type MediaScope = 'area' | 'beach' | 'place' | 'evening' | 'venue' | 'venue-type' | 'plan' | 'hero'
@@ -15,12 +15,8 @@ const venueTypes = [
 ] as const
 
 const photoSlots = [
-  ['discover-hero', 'Открий', 'Discover'],
   ['plan-hero', 'Планирай', 'Plan'],
-  ['route-old-town', 'Старият град', 'Old town'],
-  ['route-beach', 'Плаж', 'Beach'],
-  ['route-sunset', 'Залез', 'Sunset'],
-  ['route-night', 'Нощ', 'Night'],
+  ['meet-hero', 'Опознай Слънчака', 'Meet Sunny Beach'],
 ] as const
 
 const placeIllustrationSlots = [
@@ -62,10 +58,6 @@ export const mediaSlots: readonly MediaSlot[] = [
   ...photoSlots.map(([id, bg, en]): MediaSlot => ({
     ...base, id, scope: id.endsWith('-hero') ? 'hero' : 'plan', recordId: id,
     label: { bg, en }, expectedKind: 'actual', legacyReady: false,
-  })),
-  ...planStopEntries.filter(entry => slotIdForEntry(entry) === entry.id).map((entry): MediaSlot => ({
-    ...base, id: entry.id, scope: 'plan', recordId: entry.id, minWidth: 760,
-    label: { bg: entryTitle(entry, 'bg'), en: entryTitle(entry, 'en') }, expectedKind: 'actual', legacyReady: false,
   })),
   ...venueTypes.map(([type, bg, en]) => ({ ...base, id: `venue-type-${type}-1`, scope: 'venue-type' as const, recordId: type + '-1', label: { bg, en }, expectedKind: 'illustrative' as const, legacyReady: false })),
   ...placeIllustrationSlots.map(([id, bg, en]) => ({ ...base, id, scope: 'venue-type' as const, recordId: id, label: { bg, en }, expectedKind: 'illustrative' as const, legacyReady: false })),

@@ -2,7 +2,7 @@ import heroSmall from '../assets/optimized/hero-desktop-960.webp'
 import heroLarge from '../assets/optimized/hero-desktop-1672.webp'
 import beachSmall from '../assets/optimized/coast-beach-700.webp'
 import beachLarge from '../assets/optimized/coast-beach-1200.webp'
-import { areaMedia, publishedPhoto, type GuideMedia } from '../pages/guideMedia'
+import { areaMedia, rhythmMedia, type GuideMedia } from '../pages/guideMedia'
 import type { CopyKey } from '../i18n/copy'
 import type { DiscoverEntry } from '../lib/guideContent'
 import { mediaManifest } from './mediaManifest.generated'
@@ -23,10 +23,10 @@ function regional(media: GuideMedia, beach = true): DiscoverMedia {
   return { ...media, rights: 'unverified', locationStatus: 'unverified', kind: 'regional', altKey: beach ? 'discover.photoRegionalAlt' : 'discover.photoAreaAlt' }
 }
 
-export const discoverHero = publishedPhoto('discover-hero')
+export const discoverHero = { small: heroSmall, large: heroLarge, smallWidth: 960, width: 1672, height: 941 }
 export const beachMedia: Record<string, DiscoverMedia> = {
   // These are regional sources, not verified photographs of the named stretches.
-  'beach-central': regional({ small: heroSmall, large: heroLarge, smallWidth: 960, width: 1672, height: 941 }),
+  'beach-central': regional(discoverHero),
   'beach-north': regional(areaMedia['sunny-beach']),
   'beach-south': regional({ small: beachSmall, large: beachLarge, smallWidth: 700, width: 1200, height: 900 }),
   'beach-elenite': regional(areaMedia.elenite),
@@ -43,6 +43,9 @@ export function mediaForEntry(entry: DiscoverEntry): DiscoverMedia | null {
       alt: published.alt, kind: published.kind, rights: published.license, locationStatus: 'owner declaration',
       credit: published.credit, variants: published.variants }
   }
+  if (entry.id === 'stop-evening-promenade') return regional(rhythmMedia.night, false)
+  if (entry.id === 'stop-nessebar-parking' || entry.id === 'stop-sea-wall') return regional(areaMedia.nessebar, false)
+  if (entry.id === 'stop-sveti-vlas-view') return regional(areaMedia['sveti-vlas'], false)
   if (entry.view === 'beaches') return beachMedia[entry.id] ?? null
   if (entry.view === 'areas' && entry.areaId) return regional(areaMedia[entry.areaId], false)
   if (entry.id === 'place-north') return beachMedia['beach-north']
