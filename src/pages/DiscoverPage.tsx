@@ -310,9 +310,9 @@ export function DiscoverPage() {
     <div className="guide-page guide-page--discover" data-layout={layout} data-page-path="/discover" data-no-translate>
       <header className="discover-intro">
         <div className="discover-intro__media">
-          <img src={discoverHero.small} srcSet={`${discoverHero.small} ${discoverHero.smallWidth}w, ${discoverHero.large} ${discoverHero.width}w`}
-            sizes="(max-width: 767px) 170vw, 100vw" width={discoverHero.width} height={discoverHero.height}
-            alt={text('hero.imageAlt')} loading="eager" fetchPriority="high" />
+          <img src={discoverHero.small} srcSet={discoverHero.srcSet}
+            sizes="(max-width: 767px) max(170vw, 810px), 100vw" width={discoverHero.width} height={discoverHero.height}
+            alt={discoverHero.alt[language]} loading="eager" fetchPriority="high" />
         </div>
         <div className="discover-intro__shade" aria-hidden="true" />
         <div className="coast-container discover-intro__grid">

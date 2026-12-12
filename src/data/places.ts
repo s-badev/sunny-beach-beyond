@@ -2,8 +2,8 @@ import type { Place } from '../types'
 
 export const places: Place[] = [
   {
-    id: 'cacao-beach-area',
-    name: 'Cacao Beach Area',
+    id: 'south-beach-area',
+    name: 'South Beach Area',
     area: 'Sunny Beach',
     category: 'Clubs',
     tags: ['south beach', 'nightlife', 'summer'],

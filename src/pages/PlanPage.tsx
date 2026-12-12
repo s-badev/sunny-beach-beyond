@@ -1,6 +1,9 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import { Link, useLocation, useSearchParams } from 'react-router-dom'
+import { ChevronRight } from 'lucide-react'
+import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
+import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
+import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { BackLink } from '../components/navigation/BackLink'
 import { PlanVenues } from '../components/sections/PlanVenues'
 import { AccentText } from '../components/ui/AccentText'
@@ -9,22 +12,46 @@ import { areaStories } from '../data/areaStories'
 import { planVenues } from '../data/planVenues'
 import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
-import { areaIds, localize, planForRhythm, planRhythms, planStops, readPlanRhythm } from '../lib/guideContent'
+import { areaIds, localize, planForRhythm, planRhythms, planStopEntries, discoverEntries, readPlanRhythm } from '../lib/guideContent'
 import type { PlanRhythm } from '../lib/guideContent'
 import type { CopyKey } from '../i18n/copy'
-import { areaMedia, rhythmMedia } from './guideMedia'
+import { areaMedia, planHero, publishedPhoto, rhythmMedia } from './guideMedia'
 import './GuidePages.css'
 
-const photoSizes = '(min-width: 1024px) 48vw, calc(100vw - 40px)'
+const photoSizes = '(min-width: 1024px) max(48vw, 990px), max(100vw, 460px)'
 
 export function PlanPage() {
-  const [searchParams] = useSearchParams()
+  const [searchParams, setSearchParams] = useSearchParams()
+  const navigate = useNavigate()
+  const trigger = useRef<HTMLElement | null>(null)
+  const photoOriginRef = useRef(null)
   const location = useLocation()
   const { language } = useLanguage()
   const text = useCopy()
   const reducedMotion = useMotionPreference()
   const rhythm = readPlanRhythm(searchParams.get('rhythm'))
   const plan = planForRhythm(rhythm)
+  const stopId = searchParams.get('stop')
+  const activeEntry = plan.stops.some(stop => stop.entryId === stopId)
+    ? [...planStopEntries, ...discoverEntries].find(entry => entry.id === stopId) ?? null
+    : null
+  const base = '/plan?rhythm=' + rhythm
+  function openStop(entryId: string, button: HTMLButtonElement) {
+    trigger.current = button
+    setSearchParams({ rhythm, stop: entryId }, {
+      state: { ...location.state, ...markDialogEntry(base, entryId) },
+    })
+  }
+  function closeStop() {
+    if (isSessionDialogEntry(location.state, base, stopId)) {
+      navigate(-1)
+      return
+    }
+    const next = new URLSearchParams(searchParams)
+    next.delete('stop')
+    setSearchParams(next, { replace: true, state: location.state })
+  }
+
   const image = rhythmMedia[rhythm]
   const venues = planVenues[rhythm]
   const rootRef = useRef<HTMLDivElement>(null)
@@ -42,7 +69,7 @@ export function PlanPage() {
       const ticket = ++request
       const candidate = new Image()
       candidate.sizes = photoSizes
-      candidate.srcset = `${image.small} ${image.smallWidth}w, ${image.large} ${image.width}w`
+      candidate.srcset = image.srcSet
       const ready = () => { if (active && ticket === request) setPhotoRhythm(rhythm) }
       const failed = () => { if (active && ticket === request) setPhotoRhythm(null) }
       if (typeof candidate.decode !== 'function') {
@@ -124,20 +151,17 @@ export function PlanPage() {
     }
   }, [])
 
-  const planHero = areaMedia['sveti-vlas']
-
   return (
     <div ref={rootRef} className="guide-page guide-page--plan" data-page-path="/plan" data-no-translate>
       <header className="page-hero page-hero--plan">
         <div className="page-hero__media">
           <img
             src={planHero.small}
-            srcSet={`${planHero.small} ${planHero.smallWidth}w, ${planHero.large} ${planHero.width}w`}
-            sizes="(max-width: 767px) 150vw, 100vw"
+            srcSet={planHero.srcSet}
+            sizes="(max-width: 767px) 150vw, 104vw"
             width={planHero.width}
             height={planHero.height}
-            alt=""
-            aria-hidden="true"
+            alt={planHero.alt[language]}
             loading="eager"
             fetchPriority="high"
           />
@@ -159,13 +183,12 @@ export function PlanPage() {
               {shownPhoto && <motion.img
                 key={photoRhythm}
                 src={shownPhoto.large}
-                srcSet={`${shownPhoto.small} ${shownPhoto.smallWidth}w, ${shownPhoto.large} ${shownPhoto.width}w`}
+                srcSet={shownPhoto.srcSet}
                 sizes={photoSizes}
                 width={shownPhoto.width}
                 height={shownPhoto.height}
                 loading="eager"
-                alt=""
-                aria-hidden="true"
+                alt={shownPhoto.alt[language]}
                 onError={() => { if (photoRhythm === rhythm) setPhotoRhythm(null) }}
                 initial={reducedMotion ? false : { opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -206,9 +229,15 @@ export function PlanPage() {
                 <div ref={routeFrameRef} className="guide-route-list__frame">
                   <span className="guide-route-list__line" aria-hidden="true" />
                   <ol className="guide-route-list">
-                    {planStops(plan, language).map((stop, index) => (
-                      <li key={`${plan.route.id}-${index}`} style={{ animationDelay: `${120 + index * 70}ms` }}>
-                        <span className="guide-route-list__index">{String(index + 1).padStart(2, '0')}</span>{stop}
+                    {plan.stops.map((stop, index) => (
+                      <li key={stop.id} style={{ animationDelay: `${120 + index * 70}ms` }}>
+                        <button type="button" className="guide-route-list__stop" id={`guide-trigger-${stop.entryId}`}
+                          aria-haspopup="dialog" aria-label={`${text('discover.details')}: ${stop.label[language]}`}
+                          onClick={event => openStop(stop.entryId, event.currentTarget)}>
+                          <span className="guide-route-list__index">{String(index + 1).padStart(2, '0')}</span>
+                          {stop.label[language]}
+                          <ChevronRight size={18} aria-hidden="true" />
+                        </button>
                       </li>
                     ))}
                   </ol>
@@ -229,7 +258,7 @@ export function PlanPage() {
           </div>
           <ul className="guide-coast-links__grid">
             {areaIds.map((id) => {
-              const media = areaMedia[id]
+              const media = id === 'elenite' ? areaMedia[id] : publishedPhoto(`area-${id}`)
               return <li key={id}>
                 <Link className="guide-coast-links__link" to={`/discover?view=areas&area=${id}`}>
                   <img src={media.small} srcSet={`${media.small} ${media.smallWidth}w, ${media.large} ${media.width}w`}
@@ -246,6 +275,7 @@ export function PlanPage() {
           </ul>
         </section>
       </div>
+      <DiscoverDetailDialog entry={activeEntry} view="plan" onClose={closeStop} trigger={trigger} photoOriginRef={photoOriginRef} />
     </div>
   )
 }

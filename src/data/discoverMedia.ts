@@ -2,7 +2,7 @@ import heroSmall from '../assets/optimized/hero-desktop-960.webp'
 import heroLarge from '../assets/optimized/hero-desktop-1672.webp'
 import beachSmall from '../assets/optimized/coast-beach-700.webp'
 import beachLarge from '../assets/optimized/coast-beach-1200.webp'
-import { areaMedia, type GuideMedia } from '../pages/guideMedia'
+import { areaMedia, publishedPhoto, type GuideMedia } from '../pages/guideMedia'
 import type { CopyKey } from '../i18n/copy'
 import type { DiscoverEntry } from '../lib/guideContent'
 import { mediaManifest } from './mediaManifest.generated'
@@ -23,10 +23,10 @@ function regional(media: GuideMedia, beach = true): DiscoverMedia {
   return { ...media, rights: 'unverified', locationStatus: 'unverified', kind: 'regional', altKey: beach ? 'discover.photoRegionalAlt' : 'discover.photoAreaAlt' }
 }
 
-export const discoverHero = { small: heroSmall, large: heroLarge, smallWidth: 960, width: 1672, height: 941 }
+export const discoverHero = publishedPhoto('discover-hero')
 export const beachMedia: Record<string, DiscoverMedia> = {
   // These are regional sources, not verified photographs of the named stretches.
-  'beach-central': regional(discoverHero),
+  'beach-central': regional({ small: heroSmall, large: heroLarge, smallWidth: 960, width: 1672, height: 941 }),
   'beach-north': regional(areaMedia['sunny-beach']),
   'beach-south': regional({ small: beachSmall, large: beachLarge, smallWidth: 700, width: 1200, height: 900 }),
   'beach-elenite': regional(areaMedia.elenite),

@@ -25,7 +25,7 @@ export const beaches: Beach[] = [
     area: 'Sunny Beach',
     bestFor: 'Beach bars and Nessebar-side walks',
     description: 'A busier southern zone that connects well with beach venues and the route toward Nessebar.',
-    tags: ['south end', 'bars', 'Cacao area'],
+    tags: ['south end', 'bars', 'party area'],
     photoKey: 'south-beach-night',
   },
   {

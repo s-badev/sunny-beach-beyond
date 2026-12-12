@@ -3,9 +3,9 @@ import { LanguageContext } from './LanguageContext'
 import { LANGUAGE_STORAGE_KEY, type Language } from './translations'
 
 function storedLanguage(): Language {
-  if (typeof window === 'undefined') return 'en'
-  try { return window.localStorage.getItem(LANGUAGE_STORAGE_KEY) === 'bg' ? 'bg' : 'en' }
-  catch { return 'en' }
+  if (typeof window === 'undefined') return 'bg'
+  try { return window.localStorage.getItem(LANGUAGE_STORAGE_KEY) === 'en' ? 'en' : 'bg' }
+  catch { return 'bg' }
 }
 
 export function LanguageProvider({ children }: { children: ReactNode }) {

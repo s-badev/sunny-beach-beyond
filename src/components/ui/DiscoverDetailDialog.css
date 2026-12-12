@@ -12,6 +12,7 @@
 .discover-dialog__close svg { flex: 0 0 auto; }
 .discover-dialog__desktop-close { display: inline-flex; align-items: center; gap: 10px; }
 .discover-dialog__return { display: none; }
+.discover-dialog__back-label { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
 .discover-dialog__content { min-height: 0; overflow: auto; overscroll-behavior: contain; }
 .discover-dialog__media { margin: 0; }
 .discover-dialog__media:has(.media-slot[data-unavailable="true"]) { display: none; }
