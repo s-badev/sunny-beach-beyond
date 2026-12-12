@@ -1,60 +1,54 @@
 # 🌊 Sunny Beach & Beyond — A Coastal Field Guide to Bulgaria
 
-[![Explore the guide](https://img.shields.io/badge/Explore%20the%20Guide-10%20Views-036C7B?style=for-the-badge)](#-implemented-views)
+[![Live demo](https://img.shields.io/badge/Live%20Demo-Sunny%20Beach%20%26%20Beyond-036C7B?style=for-the-badge&logo=netlify&logoColor=white)](https://sunny-beach-beyond.netlify.app/)
 [![Run locally](https://img.shields.io/badge/Run%20Locally-Vite-646CFF?style=for-the-badge)](#-local-development)
 
 [![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript 6](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Supabase](https://img.shields.io/badge/Supabase-Optional%20Q%26A-3FCF8E?logo=supabase&logoColor=white)](#-qa-data)
 [![BG / EN](https://img.shields.io/badge/Interface-BG%20%2F%20EN-145E75)](#-highlights)
 
-> **Слънчев бряг и наоколо.** Двуезичен интерактивен пътеводител за Слънчев бряг, Несебър, Свети Влас и Елените. Избери как искаш да прекараш деня, разгледай плажовете и местата наоколо и подреди до четири спирки за свой маршрут.
+> **Слънчев бряг и отвъд.** Двуезичен пътеводител за Слънчев бряг, Несебър, Свети Влас и Елените. Разгледай брега, запази плажове и места, избери маршрут за деня и задай въпрос на някой от 20-те герои в „Опознай Слънчака“.
 
-**Sunny Beach & Beyond** is a browser-based travel guide to four destinations on Bulgaria’s southern Black Sea coast. Start with a beach day, a walk through Old Nessebar, a quiet marina evening or a night out. The guide suggests where to begin, explains how nearby areas differ and lets you put a day together from individual stops.
+**Sunny Beach & Beyond** is an interactive travel guide to four destinations on Bulgaria’s southern Black Sea coast. Explore beaches, places and evening ideas, choose an itinerary for the day, or meet fictional characters who share different perspectives on the coast.
 
 ---
 
 ## 🖼️ Screenshots
 
-| Home | Interactive map |
+| Home | Plan · Old Town |
 | --- | --- |
-| ![Homepage with the Sunny Beach coastline and guide navigation](docs/screenshots/home.webp) | ![Coastal map with area and category filters and a route panel](docs/screenshots/map.webp) |
+| ![Homepage with the coastal panorama and guide navigation](docs/screenshots/coast-home.webp) | ![Illustrated place types for the Old Town itinerary](docs/screenshots/plan-old-town.webp) |
 
 <p align="center">
-  <img src="docs/screenshots/mobile-places-bg.webp" alt="Bulgarian Places and Experiences view on a phone" width="260" /><br />
-  <sub>Places &amp; Experiences on mobile, in Bulgarian</sub>
+  <img src="docs/screenshots/guess-mobile-bg.webp" alt="Bulgarian Meet Sunny Beach view with illustrated character cards on mobile" width="260" /><br />
+  <sub>„Опознай Слънчака“ on mobile, in Bulgarian</sub>
 </p>
 
 ---
 
 ## ✨ Highlights
 
-- **Mood-based recommendations** suggest an area, a first stop and a route idea.
-- **Local search** opens with `Ctrl+K` or `⌘K` and finds places by name or by intent, such as a family evening, water sports or dinner with a view.
-- **Places & Experiences** groups venues and activities by audience, budget and time of day. A detail panel shows context for the selected place.
-- **Interactive map** filters pins by area and category, draws a route from selected stops and links out to Google Maps for directions.
-- **Route builder** shares a list of up to four stops across search, map and route views while the app stays open.
-- **Then & Now archive** puts the resort’s development in context with photos and short editorial notes.
-- **Bulgarian and English interface** remembers the selected language in the browser.
+- **Home** introduces the four coastal areas through a photographic story and a choice of day plans.
+- **Discover** brings together Areas, Beaches, Places and Evening. Search the guide, filter by area in the relevant views and open detail panels with shareable URLs.
+- **Saved places** keeps beaches and places in a browser-local list that survives a reload. Open it from the navigation.
+- **Plan** offers four example itineraries: Beach, Old Town, Sunset and Night. Each has suggested stops, a return tip and six illustrated cards showing types of places to look for.
+- **Meet Sunny Beach** introduces 20 fictional characters with portraits, area filters and six prepared questions per character. **Ask everyone** offers 12 general questions, each answered by three characters.
+- **Bulgarian and English** share the same pages. The language preference is stored in the browser.
 
----
-
-## 🧭 Application Flow
+### 🧭 How the Guide Fits Together
 
 ```mermaid
 flowchart TD
-  A[Open the guide] --> B{Where to start?}
-  B --> C[Choose a vibe]
-  B --> D[Search for a place]
-  B --> E[Filter map pins]
-  C --> F[Get an area and first stop]
-  D --> G[Open place details]
-  E --> H[Select a pin]
-  F --> E
-  G --> I[Add a stop]
-  H --> I
-  I --> J[Review stops on the map]
+  A["Explore the coast"] --> B["Discover an area or place"]
+  A --> C["Choose a day plan"]
+  B --> D["Open place details"]
+  D --> E["Save a beach or place"]
+  D --> F["Meet linked characters"]
+  C --> G["Browse stops and illustrated ideas"]
+  F --> H["Ask a character a question"]
 ```
 
 ---
@@ -63,25 +57,21 @@ flowchart TD
 
 | Area | What the guide covers |
 | --- | --- |
-| **Sunny Beach** | Beach zones, the main resort strip, bars and nightlife |
+| **Sunny Beach** | Beach zones, the main resort strip and evening options |
 | **Nessebar** | Old-town streets, seaside walks and historical stops |
 | **Sveti Vlas** | Marina walks, bay views and quieter evenings |
 | **Elenite** | The northern end of the bay and slower beach days |
 
 ## 🖥️ Implemented Views
 
-| View | Path | What you can do |
+| Page | Live link | What you can do |
 | --- | --- | --- |
-| Home | `/` | Pick a starting point for the guide |
-| Vibes | `/vibes` | Get a tailored area, first stop and route idea |
-| Areas | `/areas` | Compare the four destinations |
-| Beaches | `/beaches` | Browse beach zones and open their details |
-| Nightlife | `/nightlife` | Explore beach bars, clubs and late-night food |
-| Local Notes | `/notes` | Read practical tips for getting around the coast |
-| Map | `/map` | Filter pins and assemble a route |
-| Places & Experiences | `/places` | Filter venues and activities and see place details |
-| Routes | `/routes` | Browse suggested itineraries and see how many custom stops you have |
-| Archive | `/archive` | Explore the coast’s Then & Now stories |
+| Home | [`/`](https://sunny-beach-beyond.netlify.app/) | Explore the coast and choose how to spend the day |
+| Discover | [`/discover`](https://sunny-beach-beyond.netlify.app/discover) | Browse, search and save beaches or places |
+| Plan | [`/plan`](https://sunny-beach-beyond.netlify.app/plan) | Compare four itineraries and their illustrated place types |
+| Meet Sunny Beach | [`/guess`](https://sunny-beach-beyond.netlify.app/guess) | Meet characters and compare answers to general questions |
+
+Shareable views include [beaches](https://sunny-beach-beyond.netlify.app/discover?view=beaches), [the sunset itinerary](https://sunny-beach-beyond.netlify.app/plan?rhythm=sunset) and [Ask everyone](https://sunny-beach-beyond.netlify.app/guess?tab=all). Older URLs such as `/beaches`, `/map` and `/routes` redirect into the current guide.
 
 ---
 
@@ -89,15 +79,20 @@ flowchart TD
 
 | Path | Responsibility |
 | --- | --- |
-| [`src/App.tsx`](src/App.tsx) | Lazy-loaded page routes and the shared route planner state |
-| [`src/pages/`](src/pages) | The ten guide pages |
-| [`src/components/`](src/components) | Layout, page sections, guide search and detail panels |
-| [`src/data/`](src/data) and [`src/types/`](src/types) | Typed guide content, place metadata and route definitions |
-| [`src/lib/guideSearch.ts`](src/lib/guideSearch.ts) | Client-side ranking, synonyms and quick-search intents |
-| [`src/i18n/`](src/i18n) | Translations and language preference |
-| [`src/assets/`](src/assets) | Imagery for the coast, places and archive |
+| [`src/App.tsx`](src/App.tsx) and [`src/lib/legacyRoutes.ts`](src/lib/legacyRoutes.ts) | Lazy-loaded page routes and redirects for old links |
+| [`src/lib/guideContent.ts`](src/lib/guideContent.ts) and [`src/data/`](src/data) | Typed guide content, route rhythms and character records |
+| [`src/saved/`](src/saved) | Saved beaches and places, stored as IDs in `localStorage` |
+| [`src/data/guessData.ts`](src/data/guessData.ts) | Read-only Supabase REST client and bundled Q&A fallback |
+| [`src/i18n/`](src/i18n) | Interface copy and language preference |
+| [`src/motion/`](src/motion) and [`src/components/`](src/components) | Scroll scenes, responsive media and dialogs |
 
-The app runs in the browser using data bundled with the site. The map uses schematic pin positions to help compare areas and sketch an itinerary. Selected stops live in React state and reset after a full page reload.
+### Q&A Data
+
+The [bundled dataset](src/data/guessAnswers.json) contains 20 characters, 132 questions and 156 answers in Bulgarian and English. Answers can include a short **Remember** tip. When configured, the browser reads updated content from Supabase via REST. It uses the bundled JSON when configuration is absent or the remote data is unavailable.
+
+### Media
+
+The guide uses responsive WebP variants and illustrated character portraits. The route cards show representative place types, such as a pastry shop or a beach bar. Media intake and attribution are documented in [Media slots](docs/MEDIA-SLOTS.md), [Media credits](docs/media-credits.md) and [the media workflow](media-src/README.md).
 
 ## 🧰 Technology Stack
 
@@ -105,9 +100,9 @@ The app runs in the browser using data bundled with the site. The map uses schem
 | --- | --- |
 | Interface and routing | React 19, React Router 7 |
 | Language and build | TypeScript 6, Vite 8 |
-| Styling | Tailwind CSS 4 |
-| Motion and icons | Framer Motion, Lucide |
-| Code checks | ESLint, TypeScript |
+| Styling, motion and icons | Tailwind CSS 4, Framer Motion, Lucide |
+| Q&A | Supabase REST with bundled JSON fallback |
+| Media tooling | Sharp and a generated media manifest |
 
 ---
 
@@ -130,33 +125,26 @@ npm run build
 npm run preview
 ```
 
+For remote Q&A, copy [`.env.example`](.env.example) to `.env.local` and supply `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`. Use a public anonymous key with read access to the Q&A tables. The bundled dataset works with no environment variables.
+
 ## 🌍 Deployment
 
 | Setting | Value |
 | --- | --- |
-| Hosting | Static host with a single-page app fallback |
-| Install command | `npm ci` |
-| Build command | `npm run build` |
+| Live site | [sunny-beach-beyond.netlify.app](https://sunny-beach-beyond.netlify.app/) |
+| Install and build | `npm ci` and `npm run build` |
 | Publish directory | `dist` |
-| Environment variables | None required |
+| Optional configuration | Public Supabase variables for remote Q&A |
 
-Netlify reads [`public/_redirects`](public/_redirects) from the build output so that direct visits to paths such as `/map` work. On another static host, configure the equivalent fallback to `index.html`.
+Netlify reads [`public/_redirects`](public/_redirects) from the build output for direct visits to routes such as `/guess`. Other static hosts need the equivalent fallback to `index.html`.
 
 ## 🧪 Quick Test Guide
 
-1. Open Vibes and switch between two moods. Check that the recommended area and first stop change.
-2. Press `Ctrl+K` or `⌘K`, open a place from the results and add it to the route.
-3. Open Map, try both filters and add another stop. Review the route on the map and check the stop count on `/routes`.
-4. Switch to Bulgarian and reload the page. Check that Bulgarian stays selected.
-5. Open Archive and toggle between Then and Now.
+1. In Discover, open Beaches, save one and reload. Open **Saved** and return to the beach’s details from the list.
+2. In Plan, switch among Beach, Old Town, Sunset and Night. Each itinerary shows six illustrated place cards.
+3. In Meet Sunny Beach, open a character and select one of their questions. Then try **Ask everyone** for three answers to one question.
+4. Switch to Bulgarian, reload and verify that the language and saved places are retained.
 
 ---
 
-## 👤 Project Information
-
-| Field | Value |
-| --- | --- |
-| Project | Sunny Beach & Beyond |
-| Type | Bilingual coastal guide and route planner |
-| Author | Stefan Badev |
-| GitHub | [@s-badev](https://github.com/s-badev) |
+**Author** · [Stefan Badev](https://github.com/s-badev)
