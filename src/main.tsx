@@ -4,8 +4,10 @@ import { BrowserRouter } from 'react-router-dom'
 import './index.css'
 import App from './App.tsx'
 import { LanguageProvider } from './i18n/LanguageProvider.tsx'
+import { installRouteRecovery } from './lib/routeRecovery'
 import { trackInputModality } from './lib/inputModality.ts'
 
+installRouteRecovery()
 trackInputModality()
 
 createRoot(document.getElementById('root')!).render(
