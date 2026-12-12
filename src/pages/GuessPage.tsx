@@ -12,7 +12,7 @@ import { useCopy } from '../i18n/useCopy'
 import { useLanguage } from '../i18n/useLanguage'
 import { areaIds, type AreaId } from '../lib/guideContent'
 import { charactersInArea, findCharacter, findGeneralQuestion, readGuessArea, readGuessTab, type GuessTab } from '../lib/meet'
-import { areaMedia } from './guideMedia'
+import { meetHero } from './guideMedia'
 import './GuidePages.css'
 import '../components/meet/meet.css'
 
@@ -85,7 +85,7 @@ export function GuessPage() {
   const restoreFocus = () => (opener.current ? document.getElementById(opener.current) : undefined)
   const characters = charactersInArea(area)
   const areaCount = (choice: AreaId | 'all') => charactersInArea(choice).length
-  const guessHero = areaMedia['sunny-beach']
+  const guessHero = meetHero
 
   return (
     <div className="guide-page guide-page--meet" data-page-path="/guess" data-no-translate aria-busy={isSlowLoading || undefined}>
@@ -93,12 +93,11 @@ export function GuessPage() {
         <div className="page-hero__media">
           <img
             src={guessHero.small}
-            srcSet={`${guessHero.small} ${guessHero.smallWidth}w, ${guessHero.large} ${guessHero.width}w`}
+            srcSet={guessHero.srcSet}
             sizes="(max-width: 767px) 150vw, 100vw"
             width={guessHero.width}
             height={guessHero.height}
-            alt=""
-            aria-hidden="true"
+            alt={guessHero.alt[language]}
             loading="eager"
             fetchPriority="high"
           />

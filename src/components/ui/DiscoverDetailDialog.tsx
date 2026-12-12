@@ -4,6 +4,8 @@ import { useLayoutEffect, useRef, useState, type CSSProperties, type PointerEven
 import { Link } from 'react-router-dom'
 import { presentationMedia } from './discoverPresentation'
 import { slotIdForEntry } from '../../data/mediaSlots'
+import { richKeys } from '../../data/placeDescriptions'
+import { detailUrl } from '../../saved/savedPlaces'
 import { MediaSlot } from './MediaSlot'
 import { AreaStoryDetails } from './AreaStoryDetails'
 import { useMotionPreference } from './useMotionPreference'
@@ -18,7 +20,15 @@ import { openAreaDetail, type AreaPhotoOrigin } from '../../motion/areaDetailOpe
 import { closeCompactDetail, openCompactDetail } from '../../motion/compactDetailMotion'
 import './DiscoverDetailDialog.css'
 
-type Props = { entry: DiscoverEntry | null; view: DiscoverView; onClose: () => void; onPlanNavigate: (to: string, focusId?: string) => void; trigger: RefObject<HTMLElement | null>; photoOriginRef: RefObject<AreaPhotoOrigin | null> }
+type Props = {
+  entry: DiscoverEntry | null
+  onClose: () => void
+  trigger: RefObject<HTMLElement | null>
+  photoOriginRef: RefObject<AreaPhotoOrigin | null>
+} & (
+  | { view: DiscoverView; onPlanNavigate: (to: string, focusId?: string) => void }
+  | { view: 'plan'; onPlanNavigate?: never }
+)
 
 export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, trigger, photoOriginRef }: Props) {
   const [scope, animate] = useAnimate<HTMLDialogElement>()
@@ -128,8 +138,8 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
   }, [entry, reducedMotion, animate, scope, trigger, photoOriginRef, visibleEntry, language])
 
   const media = visibleEntry ? presentationMedia(visibleEntry) : null
-  // Up to three characters are tied to a place; each opens their card.
-  const characters = visibleEntry && !visibleEntry.areaStory ? charactersForEntry(visibleEntry.id).slice(0, 3) : []
+  const characters = visibleEntry && !visibleEntry.areaStory ? charactersForEntry(visibleEntry.id) : []
+  const rich = visibleEntry?.rich
   const title = visibleEntry ? entryTitle(visibleEntry, language) : ''
   // Two depths: an area opens a 900 px reading surface with its photograph first, at most its native width
   // on a 2x screen (never stretched or cropped tall); compact details use a responsive desktop panel.
@@ -177,10 +187,10 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
       <div className="discover-dialog__backdrop" aria-hidden="true" />
       <section className="discover-dialog__panel">
         <div className="discover-dialog__bar">
-          <span>{visibleEntry?.areaId ? text(`area.${visibleEntry.areaId}`) : text('discover.night')}</span>
+          <span>{visibleEntry?.areaId ? text(`area.${visibleEntry.areaId}`) : text(visibleEntry?.planOnly ? 'plan.example' : 'discover.night')}</span>
           <button type="button" className="discover-dialog__close" onClick={requestClose}>
             <span className="discover-dialog__desktop-close">{text('discover.closeDetails')} <X size={20} aria-hidden="true" /></span>
-            <span className="discover-dialog__return"><ArrowLeft size={20} aria-hidden="true" /><span className="discover-sr-only">{text('nav.backTo')} </span>{text(`discover.${view}`)}</span>
+            <span className="discover-dialog__return"><ArrowLeft size={20} aria-hidden="true" /><span className="discover-dialog__back-label">{text('nav.backTo')} </span>{view === 'plan' ? text('nav.plan') : text(`discover.${view}`)}</span>
           </button>
         </div>
         <div className="discover-dialog__content" style={frame}>
@@ -190,8 +200,11 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         <div className="discover-dialog__copy">
           <h2 id="discover-dialog-title" tabIndex={-1}>{title}</h2>
           {visibleEntry?.areaStory ? <AreaStoryDetails key={visibleEntry.id} story={visibleEntry.areaStory} active={!!entry} /> : visibleEntry && <>
-            {visibleEntry.id !== 'night-late-food' && <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>}
-            <p>{localize(visibleEntry.detail, language)}</p>
+            <p className="discover-dialog__lead">{localize(visibleEntry.summary, language)}</p>
+            {rich && richKeys.map(key => <section key={key}>
+              <h3>{text(`detail.${key}`)}</h3>
+              <p>{localize(rich[key], language)}</p>
+            </section>)}
             {characters.length > 0 && <div className="discover-dialog__meet">
               <span>{text('meet.talkTo')}</span>
               {characters.map(character => <Link key={character.id} to={characterUrl(character.id)}><CharacterInitial character={character} />{character.name[language]}</Link>)}
@@ -199,13 +212,15 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
           </>}
         </div>
         </div>
-        {visibleEntry && <footer className="discover-dialog__footer">
+        {visibleEntry && !visibleEntry.planOnly && <footer className="discover-dialog__footer">
             <SaveButton entry={visibleEntry} variant="dialog" />
-            <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
+            {view === 'plan' ? <Link className="discover-dialog__plan" to={detailUrl(visibleEntry)}>
+              {text('detail.inDiscover')} <ArrowRight size={18} aria-hidden="true" />
+            </Link> : <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
               if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
                 event.preventDefault(); onPlanNavigate(`/plan?rhythm=${rhythm}`, visibleEntry ? `guide-trigger-${visibleEntry.id}` : undefined)
               }
-            }}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>
+            }}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>}
             <SavedLiveRegion />
         </footer>}
       </section>

@@ -106,7 +106,7 @@ export const meetCharacters: readonly MeetCharacter[] = [
     truth: { bg: 'Чадър и шезлонг: цена и къде е зоната без наем.', en: 'Umbrella and sunbed: price and where the no-rental zone is.' },
   },
   {
-    id: 'neli', gender: 'f', wave: 1, age: 24, entryId: 'place-simple-food',
+    id: 'neli', gender: 'f', wave: 1, age: 24, entryId: 'beach-central',
     name: { bg: 'Нели', en: 'Neli' },
     craft: { bg: 'Сезонна работничка', en: 'Seasonal worker' },
     place: { bg: 'Таверна на сянка', en: 'A shaded tavern' },

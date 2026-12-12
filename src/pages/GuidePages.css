@@ -840,13 +840,30 @@
   align-items: center;
   gap: 16px;
   border: 0;
-  padding: 6px 0;
+  padding: 0;
   color: var(--cream-50);
   font-family: "Cormorant Garamond", Georgia, serif;
   font-size: clamp(1.35rem, 1.8vw, 1.75rem);
   font-weight: 600;
   line-height: 1.2;
 }
+.guide-route-list__stop {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  align-items: center;
+  gap: 16px;
+  padding: 6px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.guide-route-list__stop svg { margin-left: auto; flex: none; color: var(--gold-500); }
+.guide-route-list__stop:is(:hover, :focus-visible) { color: var(--gold-500); }
+.guide-route-list__stop:focus-visible { outline: 3px solid var(--gold-500); outline-offset: 3px; }
 .guide-itinerary .guide-route-list li span {
   display: grid;
   width: 34px;

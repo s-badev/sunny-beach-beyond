@@ -15,7 +15,7 @@ export const nightlife: NightlifeItem[] = [
     description: 'The high-volume side of Sunny Beach, mostly clustered around the busier resort and beach-party zones.',
     bestTime: 'After midnight',
     tags: ['clubs', 'dancing', 'late night'],
-    photoKey: 'cacao-beach-area',
+    photoKey: 'south-beach-area',
   },
   {
     id: 'pool-parties',

@@ -10,6 +10,7 @@ import nessebarLarge from '../assets/optimized/coast-nessebar-1500.webp'
 import nessebarSmall from '../assets/optimized/coast-nessebar-700.webp'
 import nightLarge from '../assets/optimized/coast-night-1300.webp'
 import nightSmall from '../assets/optimized/coast-night-700.webp'
+import { mediaManifest } from '../data/mediaManifest.generated'
 import type { AreaId, PlanRhythm } from '../lib/guideContent'
 
 export type GuideMedia = {
@@ -33,3 +34,16 @@ export const rhythmMedia: Record<PlanRhythm, GuideMedia> = {
   sunset: areaMedia['sveti-vlas'],
   night: { large: nightLarge, small: nightSmall, width: 1300, height: 732, smallWidth: 700 },
 }
+
+export function publishedPhoto(slot: string) {
+  const { variants, alt } = mediaManifest[slot]
+  const first = variants[0]
+  const last = variants[variants.length - 1]
+  return {
+    small: first.src, smallWidth: first.width, large: last.src, width: last.width, height: last.height, alt,
+    srcSet: variants.map(v => `${v.src} ${v.width}w`).join(', '),
+  }
+}
+
+export const planHero = publishedPhoto('plan-hero')
+export const meetHero = publishedPhoto('meet-hero')

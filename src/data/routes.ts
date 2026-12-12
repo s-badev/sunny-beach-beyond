@@ -19,7 +19,6 @@ export const routes: LocalRoute[] = [
     area: 'Sunny Beach',
     idealFor: 'Groups planning a loud night without complicated transfers',
     transportNote: 'Decide the return route before the first stop, especially if staying outside Sunny Beach.',
-    stops: ['Dinner near the center', 'Beach Bars', 'Cacao Beach Area', 'Late Night Food'],
   },
   {
     id: 'chill-day-in-sveti-vlas',
@@ -39,7 +38,6 @@ export const routes: LocalRoute[] = [
     area: 'Nessebar',
     idealFor: 'History, photos, and a slower walk away from the resort strip',
     transportNote: 'Traffic into Nessebar builds in season, so leave extra time.',
-    stops: ['Road to Nessebar Parking', 'Nessebar Old Town Pier', 'Old Nessebar lanes', 'Sea wall viewpoint'],
   },
   {
     id: 'family-beach-day',
@@ -49,7 +47,6 @@ export const routes: LocalRoute[] = [
     area: 'Sunny Beach',
     idealFor: 'Families who want easy access and fewer moving parts',
     transportNote: 'Choose one beach zone and keep the day simple instead of crossing the resort repeatedly.',
-    stops: ['North Beach', 'Shaded lunch stop', 'Central Sunny Beach', 'Early evening promenade'],
   },
   {
     id: 'sunset-and-dinner-route',
@@ -59,6 +56,5 @@ export const routes: LocalRoute[] = [
     area: 'Multiple areas',
     idealFor: 'Couples or friends who want views before dinner',
     transportNote: 'Works best with a taxi between areas unless you are already staying in Sveti Vlas.',
-    stops: ['Sveti Vlas Viewpoint', 'Marina Dinevi', 'Waterfront dinner', 'Quiet cocktail bar'],
   },
 ]

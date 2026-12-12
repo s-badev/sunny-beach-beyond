@@ -23,8 +23,8 @@ export const mediaRegistry: Record<LocalMediaKey, LocalMediaAsset> = {
     tone: 'nightlife',
     caption: 'South-side nightlife edge',
   },
-  'cacao-beach-area': {
-    alt: 'Cacao Beach and south Sunny Beach party area',
+  'south-beach-area': {
+    alt: 'Party area at the south end of Sunny Beach',
     tone: 'nightlife',
     caption: 'Party zone',
   },
@@ -78,8 +78,8 @@ export const mediaRegistry: Record<LocalMediaKey, LocalMediaAsset> = {
     tone: 'food',
     caption: 'Stay-put dinner',
   },
-  'luna-park-evening': {
-    alt: 'Sunny Beach Luna Park evening amusement lights',
+  'amusement-park-evening': {
+    alt: 'Seaside amusement park evening amusement lights',
     tone: 'attraction',
     caption: 'Amusement lights',
   },
@@ -103,7 +103,7 @@ export const mediaRegistry: Record<LocalMediaKey, LocalMediaAsset> = {
     tone: 'attraction',
     caption: 'Family promenade',
   },
-  'action-aquapark-day': {
+  'water-park-day': {
     alt: 'Sunny Beach waterpark-style day activity',
     tone: 'water',
     caption: 'Waterpark day',
@@ -132,11 +132,6 @@ export const mediaRegistry: Record<LocalMediaKey, LocalMediaAsset> = {
     alt: 'Main beach activity desk for daytime water sports decisions',
     tone: 'water',
     caption: 'Activity desk',
-  },
-  'central-food-window': {
-    alt: 'Simple central Sunny Beach food stop for budget and late plans',
-    tone: 'budget',
-    caption: 'Simple food stop',
   },
   'central-casual-dinner': {
     alt: 'Central Sunny Beach casual dinner area for mixed groups',

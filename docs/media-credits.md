@@ -1,5 +1,55 @@
 # Media credits and release status
 
+## Current photo scope · 2026-12-12
+
+Owner correction supersedes the earlier mass photo replacement. The image baseline is `origin/main` at `e4200aa79d6e94d0ab1f56c199dbd3d5850921d8`. All existing Discover area, beach, place and evening images, the Discover hero, the four Plan route images and the 20 type-card images match its rendered source bytes except the four approved photographs below. Regional fallback images keep the baseline alternative text and badge behavior. The sunset-related alternative-text corrections remain approved exceptions to the old wording.
+
+### Four owner photographs
+
+Owner declaration, author Stefan Badev, license field `own`, local source marker `local-photograph`. No downloads. Each original is preserved under `media-src/originals/`. Exact authorship, rights and location are owner declarations rather than independent certification. The pipeline normalizes orientation, center crops to 3:2, resizes without enlargement, converts to WebP at quality 82 and strips EXIF/GPS. The manifest contains the actual bilingual alternatives and source hashes. These four actual photographs show no badge.
+
+| Slot / surface | Album | Frame | Source file in owner album | Original width | Preserved original |
+|---|---|---|---|---:|---|
+| beach-nessebar-beach | nessebar | Плаж под стария град | nessebar-beach-below-old-town.webp | 2000 | own-nessebar-beach.webp |
+| place-nessebar-old-town-pier | nessebar | Къщи и лодки край водата | nessebar-015.webp | 2000 | own-nessebar-harbor.webp |
+| plan-hero | nessebar | Старият град отвъд залива | nessebar-old-town-across-bay.webp | 2000 | own-nessebar-bay.webp |
+| meet-hero | sunny-beach | Заливът от високо | sunny-beach-011.webp | 2000 | own-sunny-beach-blue-bay.webp |
+
+The two hero frames are different daytime photographs, visually inspected, with open sky and water behind the headline. Their largest published derivatives are 1600 px, which limits detail at greater physical display widths. CSS cannot recover additional resolution.
+
+### Plan-only reuse
+
+| Entry | Source |
+|---|---|
+| stop-evening-promenade | Baseline Plan Night route, coast-night-700/1300.webp |
+| stop-nessebar-parking | Baseline Nessebar area, coast-nessebar-700/1500.webp |
+| stop-sea-wall | Same baseline Nessebar area |
+| stop-sveti-vlas-view | Baseline Sveti Vlas area, coast-marina-700/1300.webp |
+| stop-lunch-shade | Registered place-lunch-stop-boulevard AI illustration |
+| stop-waterfront-dinner | Existing place-beach-sunset-dinner illustration |
+| stop-dinner-center | Existing place-main-street-grill illustration |
+| stop-beach-bars | Existing place-beach-bar illustration |
+
+These are reused regional or generic illustrations, without a claim that the picture documents the particular itinerary action. AI illustrations show Илюстрация / Illustration. The lunch source's C2PA/JUMBF label was observed without validating signatures.
+
+The nine added type-illustration credits remain registered. Their type cards use the exact original published images from main, with the original unconditional illustration label. All approved rich texts, clickable stops, Neli's Central Beach association and sunset wording corrections remain.
+
+### Retirement and limitations
+
+Unused own-photo registrations and generated derivatives have been removed. All unused own-* originals remain on disk as unregistered source files. The food placeholder, its credits record and Pexels derivatives remain removed. The old pier Pexels and Nessebar AI publications remain retired, with original source files preserved.
+
+Live music remains the only illustrative Pexels publication, with the baseline row intact. Its photographer and original URL are unknown, academic-demo scope only, public release blocked. Elenite and other legacy photographs retain their baseline unverified provenance and rights. Media validation does not establish publication rights.
+
+### Repeatable verification
+
+Run `node scripts/verify-photo-scope.mjs`. It compares SHA-256 of both selected small and large files with Git source bytes from origin/main. The 20 type illustrations are compared using their actual displayed file. It fails on an unapproved image change, checks the four regional Plan-only sources against main, and checks existing manifest alternatives/kinds with the approved sunset wording exceptions. It also checks retained baseline credit rows and manifest records.
+
+The full table and actual browser results are in [photo-scope results](verification/photo-scope/results.md). Four review frames are alongside that report.
+
+## Historical records
+
+The following sections describe previous versions and their checks.
+
 Checked **2026-09-29** against the local source tree and production build. This is a provenance audit, not a grant of publication rights. A filename, visual resemblance, or missing EXIF does not establish authorship, rights, authenticity, or exact geography.
 
 The table covers every raster file referenced by the three active pages. Usage was rechecked on 2026-09-30 after the local Discover and Plan visual changes. The favicon is included because all pages request it. These new placements do not add provenance or publication permission.

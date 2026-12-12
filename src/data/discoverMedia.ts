@@ -2,7 +2,7 @@ import heroSmall from '../assets/optimized/hero-desktop-960.webp'
 import heroLarge from '../assets/optimized/hero-desktop-1672.webp'
 import beachSmall from '../assets/optimized/coast-beach-700.webp'
 import beachLarge from '../assets/optimized/coast-beach-1200.webp'
-import { areaMedia, type GuideMedia } from '../pages/guideMedia'
+import { areaMedia, rhythmMedia, type GuideMedia } from '../pages/guideMedia'
 import type { CopyKey } from '../i18n/copy'
 import type { DiscoverEntry } from '../lib/guideContent'
 import { mediaManifest } from './mediaManifest.generated'
@@ -43,6 +43,9 @@ export function mediaForEntry(entry: DiscoverEntry): DiscoverMedia | null {
       alt: published.alt, kind: published.kind, rights: published.license, locationStatus: 'owner declaration',
       credit: published.credit, variants: published.variants }
   }
+  if (entry.id === 'stop-evening-promenade') return regional(rhythmMedia.night, false)
+  if (entry.id === 'stop-nessebar-parking' || entry.id === 'stop-sea-wall') return regional(areaMedia.nessebar, false)
+  if (entry.id === 'stop-sveti-vlas-view') return regional(areaMedia['sveti-vlas'], false)
   if (entry.view === 'beaches') return beachMedia[entry.id] ?? null
   if (entry.view === 'areas' && entry.areaId) return regional(areaMedia[entry.areaId], false)
   if (entry.id === 'place-north') return beachMedia['beach-north']

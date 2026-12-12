@@ -77,7 +77,7 @@ export type LocalRoute = {
   area: AreaName | 'Multiple areas'
   idealFor: string
   transportNote: string
-  stops: string[]
+  stops?: string[]
 }
 
 export type ArchiveEntry = {
@@ -94,7 +94,7 @@ export type LocalMediaKey =
   | 'central-beach-day'
   | 'north-sunny-beach'
   | 'south-beach-night'
-  | 'cacao-beach-area'
+  | 'south-beach-area'
   | 'old-nessebar-walk'
   | 'old-nessebar-dinner'
   | 'old-nessebar-coffee'
@@ -105,18 +105,17 @@ export type LocalMediaKey =
   | 'sveti-vlas-viewpoint'
   | 'elenite-bay'
   | 'elenite-dinner'
-  | 'luna-park-evening'
+  | 'amusement-park-evening'
   | 'ferris-wheel-evening'
   | 'slingshot-attraction'
   | 'mini-train-family'
   | 'family-promenade-evening'
-  | 'action-aquapark-day'
+  | 'water-park-day'
   | 'water-sports-zone'
   | 'parasailing-main-beach'
   | 'jet-ski-zone'
   | 'banana-boat-rides'
   | 'beach-activity-desk'
-  | 'central-food-window'
   | 'central-casual-dinner'
   | 'family-food-strip'
   | 'calm-dinner-view'
