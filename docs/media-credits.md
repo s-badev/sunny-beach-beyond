@@ -1,5 +1,58 @@
 # Media credits and release status
 
+## Current Discover and Plan media · 2026-12-12
+
+This inventory supersedes the older Discover and Plan usage tables below. The 48 published slots include 22 owner photograph records, 25 declared AI illustrations and one Pexels illustration. The [credits CSV](../media-src/credits.csv) and [generated manifest](../src/data/mediaManifest.generated.ts) contain bilingual alternatives, source hashes and derivative filenames. The three Elenite entries still use the same regional image outside the manifest.
+
+### Photographs by Stefan Badev
+
+Owner declaration, license field `own`, local source marker `local-photograph`. The titles refer to the owner’s Chefo Visual Worlds albums. Files came from `public/photos/<album>/` in the local archive of that project. Exact beach boundaries, authorship and rights are not independently certified. Repeated frames have separate slot records. No downloads. Originals remain local under `media-src/originals/`. The pipeline normalizes orientation, center crops to 3:2, resizes without enlargement, converts to WebP at quality 82 and strips EXIF/GPS. These actual photographs carry no badge.
+
+| Slot | Album | Frame | Source file | Source width | Local original | Largest WebP |
+|---|---|---|---|---:|---|---:|
+| place-nessebar-old-town-pier | nessebar | Къщи и лодки край водата | nessebar-015.webp | 2000 | own-nessebar-harbor.webp | 1600 |
+| area-nessebar | nessebar | Старият град отвъд залива | nessebar-old-town-across-bay.webp | 2000 | own-nessebar-bay.webp | 1600 |
+| route-old-town | nessebar | Каменна и тухлена църква | nessebar-brick-church.webp | 2000 | own-nessebar-church.webp | 1600 |
+| place-old-nessebar | nessebar | Къща на калдъръмената улица | nessebar-023.webp | 1126 | own-nessebar-house.webp | 960 |
+| beach-nessebar-beach | nessebar | Плаж под стария град | nessebar-beach-below-old-town.webp | 2000 | own-nessebar-beach.webp | 1600 |
+| stop-nessebar-parking | nessebar | Крайбрежна мелница | nessebar-windmill-by-water.webp | 1500 | own-nessebar-windmill.webp | 1280 |
+| stop-sea-wall | nessebar | Скалите край морето | nessebar-020.webp | 2000 | own-nessebar-rocks.webp | 1600 |
+| beach-south-sunny-beach | sunny-beach | Широк плаж отвъд дюните | sunny-beach-010.webp | 2000 | own-sunny-beach-dunes.webp | 1600 |
+| route-beach | sunny-beach | Чадъри по широкия плаж | sunny-beach-umbrellas-toward-nessebar.webp | 2000 | own-sunny-beach-umbrellas.webp | 1600 |
+| beach-north-sunny-beach | sunny-beach | Чадъри по широкия плаж | sunny-beach-umbrellas-toward-nessebar.webp | 2000 | own-sunny-beach-shore.webp | 1600 |
+| place-north-beach | sunny-beach | Заливът от високо | sunny-beach-011.webp | 2000 | own-sunny-beach-blue-bay.webp | 1600 |
+| area-sunny-beach | sunny-beach | Заливът от високо | sunny-beach-011.webp | 2000 | own-sunny-beach-bay.webp | 1600 |
+| beach-central-sunny-beach | sunny-beach | Поглед над оживения плаж | sunny-beach-007.webp | 2000 | own-sunny-beach-busy-beach.webp | 1600 |
+| place-central-sunny-beach | sunny-beach | Поглед над оживения плаж | sunny-beach-007.webp | 2000 | own-sunny-beach-central.webp | 1600 |
+| discover-hero | sunny-beach | Плаж, пълен с чадъри | sunny-beach-006.webp | 2000 | own-sunny-beach-panorama.webp | 1600 |
+| stop-evening-promenade | sunny-beach | Нощни отражения край морската алея | night-reflections-by-the-promenade.webp | 941 | own-sunny-beach-reflections.webp | 640 |
+| route-night | sunny-beach | Спокоен бряг привечер | sunny-beach-021.webp | 2000 | own-sunny-beach-quiet-shore.webp | 1600 |
+| area-sveti-vlas | sveti-vlas | Яхти под крайбрежните хълмове | sveti-vlas-yachts-beneath-hills.webp | 2000 | own-sveti-vlas-hills.webp | 1600 |
+| place-marina-dinevi | sveti-vlas | Осветени лодки в пристанището | sveti-vlas-006.webp | 2000 | own-sveti-vlas-boats.webp | 1600 |
+| stop-sveti-vlas-view | sveti-vlas | Панорама към морето | vlas (2).jpg | 2252 | own-sveti-vlas-panorama.jpg | 1600 |
+| plan-hero | sveti-vlas | Вечерни отражения в марината | sveti-vlas-005.webp | 2000 | own-sveti-vlas-reflections.webp | 1600 |
+| route-sunset | sveti-vlas | Яхти във вечерната светлина | sveti-vlas-007.webp | 2000 | own-sveti-vlas-evening.webp | 1600 |
+
+The Plan coast links reuse the three new area photos plus the existing Elenite image. The homepage and Guess hero retain their earlier images. The 1126 px house, 1500 px windmill and 941 px promenade are for compact surfaces only. The promenade has a single 640 px derivative. A full-width hero above 1600 physical pixels or a high-density screen may exceed the available derivative resolution.
+
+### Selection exclusions
+
+- Nessebar · Брегът отвъд вълнолома and Лодки при вълнолома show more distant structures or boats. Скалите край морето has clearer foreground rocks.
+- Sunny Beach · Редове чадъри по пясъка gives less context for the dunes. Слънчев бряг край морето is a narrow 941 px portrait with little location context. Нощни отражения край морската алея is too narrow for a route image and used only in the dialog.
+- Sveti Vlas · Панорама към морето uses the 2252 px JPG instead of the smaller 009 WebP. Люлка с изглед към морето and Бяла яхта край брега emphasize a single object. Плаж под сградите на хълма, Каменист бряг към плажа, Бяла лодка на плажа, Брегът откъм водата and Моторни лодки в марината are 788–1183 px wide. The wider marina views give more context and room to crop.
+- Excluded by owner instruction before selection · Слънчев тропически плажен курорт, Тропически коктейли в нощен плажен клуб, Слоесто студено кафе край морето, Освежаващи напитки в плажно кафене, Тропически вкус на морето, Нощен плажен бар с коктейли и лунна светлина, Нощни коктейли край морето, Коктейли под лунна светлина.
+
+### Illustrations and exceptions
+
+- The nine newly registered AI type illustrations are `place-harbor-terrace`, `place-harbor-tavern`, `place-beach-bar`, `place-pub`, `place-cocktail-bar`, `place-beach-club-pool`, `place-nessebar-courtyard`, `place-fish-harbor`, `place-night-beach-bar`. Originals copied from `src/assets/illustrations/`. Like the other eleven type illustrations, they are credited to Sunny Beach & Beyond (AI illustration), license field `own`, source `local-illustration`. All 20 type cards retain their illustration badge and explanatory caption.
+- The lunch stop uses `place-lunch-stop-boulevard.webp` with the same AI declaration. Its C2PA/JUMBF label was observed without signature validation. The importer preserved the supplied file and archived the intake copy with a hash suffix. Waterfront dinner, dinner near the center and beach bars reuse `place-beach-sunset-dinner`, `place-main-street-grill` and `place-beach-bar` respectively. The dinner and cocktail alternatives no longer specify sunset.
+- Sveti Vlas beach, night clubs, late-night food and quiet cocktail bars remain AI illustrations. All AI slots show Илюстрация / Illustration. The Nessebar beach AI and two Pexels publications (food and pier) were retired, including their 12 generated variants. All original files remain local.
+- Live music is the only remaining illustrative Pexels record. `discover-evening-live-music.jpg` shows Илюстративна снимка / Illustrative photo. Owner download 2026-10-02, photographer and original URL unknown, academic demo only. Public release remains blocked. Elenite provenance, location and publication rights remain unresolved, as do the separate legacy sources. Media validation alone cannot establish publication rights.
+
+## Historical records
+
+The following sections describe previous versions and their checks.
+
 Checked **2026-09-29** against the local source tree and production build. This is a provenance audit, not a grant of publication rights. A filename, visual resemblance, or missing EXIF does not establish authorship, rights, authenticity, or exact geography.
 
 The table covers every raster file referenced by the three active pages. Usage was rechecked on 2026-09-30 after the local Discover and Plan visual changes. The favicon is included because all pages request it. These new placements do not add provenance or publication permission.
