@@ -1,5 +1,8 @@
 export const copy = {
   en: {
+    'route.errorTitle': 'This page could not load',
+    'route.errorBody': 'Please try loading the page again.',
+    'route.retry': 'Try again',
     'hero.title': 'Sunny Beach.',
     'hero.titleAccent': 'And beyond.',
     'hero.accentWord': 'beyond',
@@ -255,6 +258,9 @@ export const copy = {
     'saved.removeAria': 'Remove “{n}”',
   },
   bg: {
+    'route.errorTitle': 'Страницата не успя да се зареди',
+    'route.errorBody': 'Моля, опитайте да заредите страницата отново.',
+    'route.retry': 'Опитай отново',
     'hero.title': 'Слънчев бряг.',
     'hero.titleAccent': 'И отвъд.',
     'hero.accentWord': 'отвъд',

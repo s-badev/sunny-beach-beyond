@@ -1,5 +1,7 @@
 import { lazy, Suspense } from 'react'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { importWithRecovery } from './lib/routeRecovery'
+import { RouteErrorBoundary } from './components/layout/RouteErrorBoundary'
 import { Footer } from './components/layout/Footer'
 import { BackToTop } from './components/navigation/BackToTop'
 import { Nav } from './components/layout/Nav'
@@ -10,10 +12,10 @@ import { areaIds, planRhythms } from './lib/guideContent'
 import { legacyRouteDestinations } from './lib/legacyRoutes'
 import { SavedPlacesProvider } from './saved/SavedPlacesProvider'
 
-const HomePage = lazy(() => import('./pages/HomePage').then((module) => ({ default: module.HomePage })))
-const DiscoverPage = lazy(() => import('./pages/DiscoverPage').then((module) => ({ default: module.DiscoverPage })))
-const PlanPage = lazy(() => import('./pages/PlanPage').then((module) => ({ default: module.PlanPage })))
-const GuessPage = lazy(() => import('./pages/GuessPage').then((module) => ({ default: module.GuessPage })))
+const HomePage = lazy(() => importWithRecovery(() => import('./pages/HomePage').then((module) => ({ default: module.HomePage }))))
+const DiscoverPage = lazy(() => importWithRecovery(() => import('./pages/DiscoverPage').then((module) => ({ default: module.DiscoverPage }))))
+const PlanPage = lazy(() => importWithRecovery(() => import('./pages/PlanPage').then((module) => ({ default: module.PlanPage }))))
+const GuessPage = lazy(() => importWithRecovery(() => import('./pages/GuessPage').then((module) => ({ default: module.GuessPage }))))
 
 function LegacyRedirect({ destination }: { destination: string }) {
   const { search } = useLocation()
@@ -34,6 +36,7 @@ function LegacyRedirect({ destination }: { destination: string }) {
 
 function App() {
   const { language } = useLanguage()
+  const { pathname } = useLocation()
 
   return (
     <SavedPlacesProvider>
@@ -41,18 +44,20 @@ function App() {
       <ScrollToTop />
       <Nav />
       <main id="main-content" tabIndex={-1}>
-        <RouteTransition>
-          <Suspense fallback={<div className="coast-container app-loading" role="status">{language === 'bg' ? 'Зареждане…' : 'Loading…'}</div>}>
-            <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/discover" element={<DiscoverPage />} />
-              <Route path="/plan" element={<PlanPage />} />
-              <Route path="/guess" element={<GuessPage />} />
-              {Object.entries(legacyRouteDestinations).map(([path, destination]) => <Route key={path} path={path} element={<LegacyRedirect destination={destination} />} />)}
-              <Route path="*" element={<Navigate to="/" replace />} />
-            </Routes>
-          </Suspense>
-        </RouteTransition>
+        <RouteErrorBoundary key={pathname}>
+          <RouteTransition>
+            <Suspense fallback={<div className="coast-container app-loading" role="status">{language === 'bg' ? 'Зареждане…' : 'Loading…'}</div>}>
+              <Routes>
+                <Route path="/" element={<HomePage />} />
+                <Route path="/discover" element={<DiscoverPage />} />
+                <Route path="/plan" element={<PlanPage />} />
+                <Route path="/guess" element={<GuessPage />} />
+                {Object.entries(legacyRouteDestinations).map(([path, destination]) => <Route key={path} path={path} element={<LegacyRedirect destination={destination} />} />)}
+                <Route path="*" element={<Navigate to="/" replace />} />
+              </Routes>
+            </Suspense>
+          </RouteTransition>
+        </RouteErrorBoundary>
       </main>
       <Footer />
       <BackToTop />
