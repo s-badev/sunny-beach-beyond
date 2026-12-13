@@ -381,10 +381,15 @@ export function DiscoverPage() {
               <ul className="discover-list discover-beach-list" role="list">{results.map(entry =>
                 <li key={entry.id}>{renderBeachResult(entry)}</li>)}</ul>
             </div>}
-            {(layout === 'places' || layout === 'night') && placeGroups(results).map(group => <section key={group.areaId ?? 'evening'} className="discover-place-group" aria-labelledby={'place-group-' + (group.areaId ?? 'evening')}>
-              <h2 id={'place-group-' + (group.areaId ?? 'evening')}>{group.areaId ? text(`area.${group.areaId}`) : text('discover.eveningView')}</h2>
-              {list(group.entries, 3, false)}
-            </section>)}
+            {(layout === 'places' || layout === 'night') && placeGroups(results).map(group => {
+              const unlabelled = layout === 'night' && !group.areaId
+              const headingId = 'place-group-' + (group.areaId ?? 'evening')
+              return <section key={group.areaId ?? 'evening'} className="discover-place-group"
+                data-unlabelled={unlabelled || undefined} aria-labelledby={unlabelled ? undefined : headingId}>
+                {!unlabelled && <h2 id={headingId}>{group.areaId ? text(`area.${group.areaId}`) : text('discover.eveningView')}</h2>}
+                {list(group.entries, unlabelled ? 2 : 3, false)}
+              </section>
+            })}
             {layout === 'search' && list(results, 2, true)}
           </div>}
         </div>

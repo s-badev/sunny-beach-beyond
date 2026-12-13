@@ -270,6 +270,7 @@
 }
 @media (min-width: 1200px) {
   .discover-results:is([data-view="places"], [data-view="night"]) .discover-place-group { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 32px; }
+  .discover-results[data-view="night"] .discover-place-group[data-unlabelled] > .discover-list { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) {
   .guide-page--discover *, .guide-page--discover *::before, .guide-page--discover *::after { transition: none !important; animation: none !important; }
