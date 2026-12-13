@@ -1,5 +1,9 @@
 /* Shared pill action control: "Подробности →", "Отвори подробностите →", "Говори с… →", and outline "Запази". */
 .sbb-pill-button {
+  --sbb-pill-hover-bg: var(--gold-700);
+  --sbb-pill-sand-hover: #f1e4c3;
+  --sbb-pill-outline-hover-border: color-mix(in srgb, var(--navy-950) 75%, #000);
+  --sbb-pill-arrow-shift: 3px;
   box-sizing: border-box;
   display: inline-flex;
   align-items: center;
@@ -29,9 +33,8 @@
   flex: 0 0 auto;
 }
 
-.sbb-pill-button:hover {
-  border-color: var(--navy-800);
-  background: var(--navy-800);
+.sbb-pill-button:not(.sbb-pill-button--outline) svg {
+  transition: transform var(--motion-fast) var(--ease-out);
 }
 
 .sbb-pill-button:active {
@@ -49,26 +52,44 @@
   color: var(--navy-950);
 }
 
-.sbb-pill-button--outline:hover {
-  border-color: var(--navy-950);
-  background: color-mix(in srgb, var(--navy-950) 8%, transparent);
-}
-
 .sbb-pill-button--outline[aria-pressed="true"] {
   border-color: var(--navy-950);
   background: var(--navy-950);
   color: var(--cream-50);
 }
 
-.sbb-pill-button--outline[aria-pressed="true"]:hover {
-  border-color: var(--navy-800);
-  background: var(--navy-800);
+/* Hover only on fine-pointer hover-capable devices so touch taps never stick. */
+@media (hover: hover) and (pointer: fine) {
+  .sbb-pill-button:hover {
+    border-color: var(--sbb-pill-hover-bg);
+    background: var(--sbb-pill-hover-bg);
+  }
+
+  .sbb-pill-button:not(.sbb-pill-button--outline):hover svg {
+    transform: translateX(var(--sbb-pill-arrow-shift));
+  }
+
+  .sbb-pill-button--outline:hover {
+    border-color: var(--sbb-pill-outline-hover-border);
+    background: var(--sbb-pill-sand-hover);
+    color: var(--navy-950);
+  }
+
+  .sbb-pill-button--outline[aria-pressed="true"]:hover {
+    border-color: var(--sbb-pill-hover-bg);
+    background: var(--sbb-pill-hover-bg);
+    color: var(--cream-50);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .sbb-pill-button,
-  .sbb-pill-button:active {
+  .sbb-pill-button:not(.sbb-pill-button--outline) svg {
     transition: none;
+  }
+
+  .sbb-pill-button:active,
+  .sbb-pill-button:not(.sbb-pill-button--outline):hover svg {
     transform: none;
   }
 }
