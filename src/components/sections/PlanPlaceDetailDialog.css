@@ -1,0 +1,12 @@
+.plan-place-dialog .plan-place-dialog__ask { margin: 0; padding: 0; list-style: none; }
+.plan-place-dialog__ask > li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 8px 14px; margin: 0; padding: 20px 0; border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); }
+.plan-place-dialog__ask .meet-initial { display: grid; width: 52px; height: 52px; flex: none; place-items: center; border-radius: 50%; background: var(--navy-950); color: var(--gold-500); font: normal 1.5rem/1 "Cormorant Garamond", Georgia, serif; }
+.plan-place-dialog__ask h4 { margin: 0 0 4px; font: 600 1.5rem/1.1 "Cormorant Garamond", Georgia, serif; }
+.plan-place-dialog__ask li > div > p { margin: 0; font-size: .875rem; line-height: 1.5; }
+.plan-place-dialog__ask blockquote { grid-column: 2; margin: 0; font-size: 1rem; line-height: 1.7; }
+.plan-place-dialog__ask a { grid-column: 2; justify-self: start; display: inline-flex; min-height: 44px; align-items: center; gap: 12px; padding-block: 8px; border-bottom: 1px solid var(--gold-700); color: inherit; text-decoration: none; font-weight: 600; }
+@media (max-width: 767px) {
+  .plan-place-dialog__ask blockquote, .plan-place-dialog__ask a { grid-column: 1 / -1; }
+}
+
+.plan-place-dialog .discover-dialog__copy > section > ul:not(.plan-place-dialog__ask) { list-style: disc; }
