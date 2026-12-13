@@ -132,7 +132,6 @@ export function PlanPlaceDetailDialog({ place, onClose, trigger }: Props) {
                         <p>{character.craft[language]}</p>
                       </div>
                     </div>
-                    <span className="plan-place-dialog__quote-mark" aria-hidden="true">“</span>
                     <blockquote className="plan-place-dialog__quote">{text(item.quote)}</blockquote>
                     <Link
                       className="plan-place-dialog__talk"
