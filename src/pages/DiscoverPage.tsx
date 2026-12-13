@@ -39,11 +39,11 @@ function subscribeToDesktop(update: () => void) {
 }
 const useDesktopDiscover = () => useSyncExternalStore(subscribeToDesktop, () => matchMedia(shorelineDesktopQuery).matches, () => true)
 
-// Places are compared within their area: consecutive records of one area form a group, in record order.
+// Peer rows share area groups, preserving record order. Unassigned evening records have their own heading.
 function placeGroups(entries: DiscoverEntry[]) {
-  const groups: { areaId: AreaId; entries: DiscoverEntry[] }[] = []
+  const groups: { areaId: AreaId | null; entries: DiscoverEntry[] }[] = []
   for (const entry of entries) {
-    const areaId = entry.areaId ?? areaIds[0]
+    const areaId = entry.areaId
     if (groups.at(-1)?.areaId === areaId) groups.at(-1)!.entries.push(entry)
     else groups.push({ areaId, entries: [entry] })
   }
@@ -57,7 +57,7 @@ const photoSizes: Record<Layout, string> = {
   // One 16:9 editorial frame; the hint includes the shallow Elenite source's cover crop.
   beaches: '(min-width: 1024px) 600px, (min-width: 768px) 520px, calc(100vw - 40px)',
   places: '(min-width: 1200px) 400px, (min-width: 768px) 38vw, calc(100vw - 40px)',
-  night: '(min-width: 1024px) 276px, 78vw',
+  night: '(min-width: 1200px) 400px, (min-width: 768px) 38vw, calc(100vw - 40px)',
   search: '(min-width: 768px) 360px, 240px',
 }
 const placeFrameRatio = 3 / 2
@@ -247,7 +247,7 @@ export function DiscoverPage() {
     links[(next + links.length) % links.length].focus()
   }
 
-  // "Details" is the visual end of the card's one trigger; "Save" (beaches and places only) is its own button above it.
+  // "Details" is the visual end of the card's one trigger; "Save" is its own button above it when allowed.
   function resultActions(entry: DiscoverEntry) {
     return <div className="discover-result__actions">
       <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
@@ -265,7 +265,7 @@ export function DiscoverPage() {
     return <article className={'discover-result' + (media ? '' : ' discover-result--text-only')} style={frame}
       data-area={entry.view === 'areas' ? entry.areaId : undefined} data-place={entry.view === 'places' ? entry.id : undefined}>
       {media && <span className="discover-result__media"><MediaSlot media={media} slotId={slotIdForEntry(entry)}
-        sizes={layout === 'places' ? placePhotoSizes(media) : photoSizes[layout]} /></span>}
+        sizes={layout === 'places' || layout === 'night' ? placePhotoSizes(media) : photoSizes[layout]} /></span>}
       <div className="discover-result__body">
         {showLabel && <span className="discover-result__label">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')}</span>}
         <Heading className="discover-result__title"><button type="button" id={'guide-trigger-' + entry.id} className="discover-result__trigger"
@@ -302,7 +302,6 @@ export function DiscoverPage() {
     </article>
   }
 
-  const labelled = area === 'all' || !!query
   const list = (entries: DiscoverEntry[], headingLevel: 2 | 3, showLabel: boolean) =>
     <ul className="discover-list" role="list">{entries.map(entry => <li key={entry.id}>{renderResult(entry, headingLevel, showLabel)}</li>)}</ul>
 
@@ -382,11 +381,15 @@ export function DiscoverPage() {
               <ul className="discover-list discover-beach-list" role="list">{results.map(entry =>
                 <li key={entry.id}>{renderBeachResult(entry)}</li>)}</ul>
             </div>}
-            {layout === 'places' && placeGroups(results).map(group => <section key={group.areaId} className="discover-place-group" aria-labelledby={'place-group-' + group.areaId}>
-              <h2 id={'place-group-' + group.areaId}>{text(`area.${group.areaId}`)}</h2>
-              {list(group.entries, 3, false)}
-            </section>)}
-            {layout === 'night' && list(results, 2, labelled)}
+            {(layout === 'places' || layout === 'night') && placeGroups(results).map(group => {
+              const unlabelled = layout === 'night' && !group.areaId
+              const headingId = 'place-group-' + (group.areaId ?? 'evening')
+              return <section key={group.areaId ?? 'evening'} className="discover-place-group"
+                data-unlabelled={unlabelled || undefined} aria-labelledby={unlabelled ? undefined : headingId}>
+                {!unlabelled && <h2 id={headingId}>{group.areaId ? text(`area.${group.areaId}`) : text('discover.eveningView')}</h2>}
+                {list(group.entries, unlabelled ? 2 : 3, false)}
+              </section>
+            })}
             {layout === 'search' && list(results, 2, true)}
           </div>}
         </div>

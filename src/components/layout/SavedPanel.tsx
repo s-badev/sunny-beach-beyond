@@ -91,7 +91,7 @@ export function SavedPanel({ onClose, returnFocusTo }: Props) {
                 <span className="saved-panel__thumb">{media && <img src={media.small} width={media.width} height={media.height} alt="" loading="lazy" />}</span>
                 <div>
                   <h3>{title}</h3>
-                  <p className="saved-panel__meta">{entry.areaId ? text(`area.${entry.areaId}`) : text('discover.night')} · {text(`discover.${entry.view}`)}</p>
+                  <p className="saved-panel__meta">{entry.areaId && <>{text(`area.${entry.areaId}`)} · </>}{text(entry.view === 'night' ? 'discover.eveningView' : `discover.${entry.view}`)}</p>
                   <Link className="saved-panel__open" to={detailUrl(entry)} aria-label={`${text('saved.open')}: ${title}`} onClick={leave}>{text('saved.open')} <ArrowRight size={14} aria-hidden="true" /></Link>
                 </div>
                 <button type="button" className="saved-panel__remove" aria-label={fill(text('saved.removeAria'), { n: title })}
