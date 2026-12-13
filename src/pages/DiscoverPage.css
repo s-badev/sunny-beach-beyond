@@ -84,14 +84,9 @@
 .discover-result__trigger { max-width: 100%; margin: 0; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
 .discover-result__summary { display: block; max-width: 46ch; margin: 10px 0 0; color: var(--field-ink); font-size: 1rem; line-height: 1.6; }
 .discover-result__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 14px; }
-.discover-result__action { pointer-events: none; }
-/* The page's one hover: the photograph eases forward, the pill turns golden, and the arrow nudges 3 px. */
+.discover-result__action { position: relative; z-index: 2; }
+/* The page's card hover: the photograph eases forward and the title underlines; pill hover lives on .sbb-pill-button itself. */
 .discover-result:hover .discover-result__media img, .discover-result:focus-visible .discover-result__media img, html:not([data-input-modality="pointer"]) .discover-result:focus-within .discover-result__media img { transform: scale(1.025); }
-@media (hover: hover) and (pointer: fine) {
-  .discover-result:hover:not(:has(.save-button:hover)) .discover-result__action { border-color: var(--sbb-pill-hover-bg); background: var(--sbb-pill-hover-bg); }
-  .discover-result:hover:not(:has(.save-button:hover)) .discover-result__action svg { transform: translateX(var(--sbb-pill-arrow-shift)); }
-}
-.discover-result:active:not(:has(.save-button:active)) .discover-result__action { transform: translateY(1px) scale(.985); }
 .discover-result:hover .discover-result__title, html:not([data-input-modality="pointer"]) .discover-result:focus-within .discover-result__title { text-decoration: underline; text-decoration-color: var(--field-accent); text-decoration-thickness: 1px; text-underline-offset: 6px; }
 
 /* ---------- Areas: four equal rows with one landscape frame ---------- */
@@ -273,5 +268,5 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .guide-page--discover *, .guide-page--discover *::before, .guide-page--discover *::after { transition: none !important; animation: none !important; }
-  .discover-result:hover .discover-result__media img, .discover-result:focus-visible .discover-result__media img, .discover-result:hover:not(:has(.save-button:hover)) .discover-result__action svg, .discover-result:focus-visible .discover-result__action svg, .discover-result:active:not(:has(.save-button:active)) .discover-result__action { transform: none; }
+  .discover-result:hover .discover-result__media img, .discover-result:focus-visible .discover-result__media img { transform: none; }
 }
