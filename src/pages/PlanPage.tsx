@@ -5,6 +5,9 @@ import { DiscoverDetailDialog } from '../components/ui/DiscoverDetailDialog'
 import { isSessionDialogEntry, markDialogEntry } from '../lib/navigationContext'
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom'
 import { BackLink } from '../components/navigation/BackLink'
+import { PlanPlaceDetailDialog } from '../components/sections/PlanPlaceDetailDialog'
+import { isPlaceType } from '../data/planPlaceDetails'
+import type { PlaceType } from '../data/placeTypes'
 import { PlanVenues } from '../components/sections/PlanVenues'
 import { AccentText } from '../components/ui/AccentText'
 import { useMotionPreference } from '../components/ui/useMotionPreference'
@@ -35,7 +38,25 @@ export function PlanPage() {
   const activeEntry = plan.stops.some(stop => stop.entryId === stopId)
     ? [...planStopEntries, ...discoverEntries].find(entry => entry.id === stopId) ?? null
     : null
+  const placeId = searchParams.get('place')
+  const activePlace = !activeEntry && isPlaceType(placeId) ? placeId : null
+  const placeTrigger = useRef<HTMLElement | null>(null)
   const base = '/plan?rhythm=' + rhythm
+  function openPlace(place: PlaceType, button: HTMLButtonElement) {
+    placeTrigger.current = button
+    setSearchParams({ rhythm, place }, {
+      state: { ...location.state, ...markDialogEntry(base, 'place:' + place) },
+    })
+  }
+  function closePlace() {
+    if (isSessionDialogEntry(location.state, base, placeId ? 'place:' + placeId : null)) {
+      navigate(-1)
+      return
+    }
+    const next = new URLSearchParams(searchParams)
+    next.delete('place')
+    setSearchParams(next, { replace: true, state: location.state })
+  }
   function openStop(entryId: string, button: HTMLButtonElement) {
     trigger.current = button
     setSearchParams({ rhythm, stop: entryId }, {
@@ -249,7 +270,7 @@ export function PlanPage() {
           </div>
         </section>
 
-        <PlanVenues rhythm={rhythm} venues={venues} />
+        <PlanVenues rhythm={rhythm} venues={venues} activePlace={activePlace} onOpen={openPlace} />
 
         <section id="map" tabIndex={-1} className="guide-page__section guide-coast-links" aria-labelledby="plan-coast-title">
           <div className="guide-coast-links__heading">
@@ -275,6 +296,7 @@ export function PlanPage() {
           </ul>
         </section>
       </div>
+      {activePlace && <PlanPlaceDetailDialog key={activePlace} place={activePlace} onClose={closePlace} trigger={placeTrigger} />}
       <DiscoverDetailDialog entry={activeEntry} view="plan" onClose={closeStop} trigger={trigger} photoOriginRef={photoOriginRef} />
     </div>
   )

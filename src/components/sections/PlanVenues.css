@@ -12,15 +12,15 @@
 .guide-venues__item { min-width: 0; }
 .guide-page--plan[data-plan-animating] .guide-venues__item { animation: coast-rise 330ms var(--ease-out) both; }
 
-.venue-card { display: flex; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid color-mix(in srgb, var(--gold-500) 24%, transparent); border-radius: 8px; background: var(--navy-800); transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out); }
+.venue-card { position: relative; display: flex; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid color-mix(in srgb, var(--gold-500) 24%, transparent); border-radius: 8px; background: var(--navy-800); transition: transform 220ms var(--ease-out), box-shadow 220ms var(--ease-out); }
 .guide-venues[data-rhythm="night"] .venue-card { background: color-mix(in srgb, var(--navy-800) 72%, var(--navy-950)); }
 .venue-card:focus-within { transform: translateY(-4px); box-shadow: 0 18px 36px color-mix(in srgb, var(--navy-950) 60%, transparent); }
 .venue-card__media { flex: none; overflow: hidden; }
 .venue-card__media:has(.media-slot[data-unavailable="true"]) { display: none; }
 .venue-card .media-slot { aspect-ratio: 16 / 10; background: var(--navy-950); }
-.venue-card__body { display: flex; min-width: 0; flex: 1; flex-direction: column; align-items: flex-start; padding: 22px 22px 24px; }
-.venue-card h3 { margin: 0; color: var(--cream-50); font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.85rem, 2.4vw, 2.4rem); font-weight: 600; line-height: 1.08; overflow-wrap: anywhere; }
-.venue-card__summary { margin: 12px 0 0; color: var(--cream-50); font-size: 1rem; line-height: 1.55; }
+.venue-card__body { display: flex; min-width: 0; flex: 1; flex-direction: column; align-items: flex-start; padding: 22px 22px 48px; }
+.venue-card h3 { margin: 0; color: var(--cream-50); font-family: "Cormorant Garamond", Georgia, serif; min-height: 2.3em; font-size: 1.5rem; font-weight: 600; line-height: 1.15; overflow-wrap: break-word; }
+.venue-card__summary { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; min-height: 4.65em; margin: 12px 0 0; color: var(--cream-50); font-size: 1rem; line-height: 1.55; }
 
 @media (hover: hover) and (pointer: fine) {
   .venue-card:hover { transform: translateY(-4px); box-shadow: 0 18px 36px color-mix(in srgb, var(--navy-950) 60%, transparent); }
@@ -57,3 +57,9 @@
 }
 
 .guide-venues__note { max-width: 65ch; margin: -12px 0 24px; color: var(--cream-100); font-size: .875rem; line-height: 1.5; }
+
+.venue-card__trigger { display: block; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.venue-card__trigger::after { position: absolute; z-index: 2; inset: 0; border-radius: 8px; content: ""; }
+.venue-card__trigger:focus-visible { outline: none; }
+.venue-card__trigger:focus-visible::after { outline: 3px solid var(--gold-500); outline-offset: -4px; }
+.venue-card__open { position: absolute; right: 20px; bottom: 18px; color: var(--gold-500); pointer-events: none; }

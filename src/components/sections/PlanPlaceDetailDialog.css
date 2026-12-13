@@ -1,0 +1,389 @@
+/* Guidebook ("Пътеводител") visual presentation for Plan place-type detail dialog. */
+.plan-place-dialog {
+  --ppd-sand-rule: color-mix(in srgb, var(--gold-500) 30%, transparent);
+  --ppd-gold-icon: #9e7832;
+  --ppd-amber-bg: #f1e4c3;
+  --ppd-amber-border: #d9c28a;
+  --ppd-amber-ink: #52390b;
+  --ppd-warn-bg: #fbebd0;
+  --ppd-warn-border: #e2b867;
+  --ppd-warn-accent: #c98a1b;
+  --ppd-warn-heading: #5a3a06;
+  --ppd-warn-icon: #8a5a0b;
+  --ppd-warn-ink: #4a3207;
+  --ppd-card-bg: #fffdf7;
+  --ppd-card-border: #e3d7bc;
+  --ppd-role-ink: #526577;
+}
+
+.plan-place-dialog[data-presentation="compact"] {
+  padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+
+.plan-place-dialog[data-presentation="compact"] .plan-place-dialog__panel {
+  width: min(680px, 100%);
+  max-height: calc(100dvh - 32px);
+  border: 0.5px solid color-mix(in srgb, var(--gold-500) 35%, transparent);
+  border-radius: 18px;
+  background: var(--cream-50);
+  color: var(--navy-950);
+  overflow: hidden;
+  box-shadow: 0 26px 70px color-mix(in srgb, var(--navy-950) 34%, transparent);
+}
+
+/* ---------- 1. Sticky top bar ---------- */
+.plan-place-dialog .plan-place-dialog__bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 6px 20px;
+  border-bottom: 0.5px solid var(--ppd-sand-rule);
+  background: var(--cream-50);
+}
+
+.plan-place-dialog__eyebrow {
+  color: var(--navy-800);
+  font-size: .75rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.plan-place-dialog .plan-place-dialog__close {
+  order: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 4px 8px 10px;
+  color: var(--navy-950);
+  font-size: .9375rem;
+  font-weight: 500;
+}
+
+.plan-place-dialog .plan-place-dialog__close:hover {
+  color: var(--navy-800);
+}
+
+/* ---------- 2. Cover photo + solid navy title band ---------- */
+.plan-place-dialog .plan-place-dialog__cover {
+  position: relative;
+  margin: 18px 20px 0;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--navy-950);
+}
+
+.plan-place-dialog[data-presentation="compact"] .plan-place-dialog__cover .media-slot {
+  width: 100%;
+  max-width: none;
+  height: 250px;
+  max-height: none;
+  margin: 0;
+  aspect-ratio: auto;
+}
+
+.plan-place-dialog__title-band {
+  position: absolute;
+  inset: auto 0 0 0;
+  z-index: 3;
+  padding: 12px 18px 14px;
+  background: color-mix(in srgb, var(--navy-950) 78%, transparent);
+}
+
+.plan-place-dialog__title-band h2 {
+  margin: 0;
+  color: var(--cream-50);
+  font: 600 1.875rem/1.12 "Cormorant Garamond", Georgia, serif;
+  overflow-wrap: break-word;
+}
+
+.plan-place-dialog__title-band h2:focus {
+  outline: none;
+}
+
+/* ---------- 3. Summary + Amber Best-time pill ---------- */
+.plan-place-dialog__body {
+  padding-bottom: 24px;
+}
+
+.plan-place-dialog__intro {
+  padding: 16px 20px 0;
+}
+
+.plan-place-dialog__lead {
+  margin: 0;
+  color: var(--ink);
+  font-size: .9375rem;
+  line-height: 1.58;
+}
+
+.plan-place-dialog__best-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  max-width: 100%;
+  margin-top: 14px;
+  padding: 8px 15px;
+  border: 1px solid var(--ppd-amber-border);
+  border-radius: 999px;
+  background: var(--ppd-amber-bg);
+  color: var(--ppd-amber-ink);
+  font-size: .875rem;
+  line-height: 1.45;
+}
+
+.plan-place-dialog__best-icon {
+  flex: 0 0 auto;
+  color: var(--ppd-amber-ink);
+}
+
+.plan-place-dialog__best-pill strong {
+  font-weight: 600;
+}
+
+/* ---------- Sections & headings ---------- */
+.plan-place-dialog__section {
+  margin-top: 24px;
+  padding: 22px 20px 0;
+  border-top: 0.5px solid var(--ppd-sand-rule);
+}
+
+.plan-place-dialog__heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 14px;
+  color: var(--navy-950);
+  font: 600 1.375rem/1.2 "Cormorant Garamond", Georgia, serif;
+}
+
+.plan-place-dialog__heading-icon {
+  flex: 0 0 auto;
+  color: var(--ppd-gold-icon);
+}
+
+/* ---------- 4. "Как да избереш" numbered steps ---------- */
+.plan-place-dialog__steps {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan-place-dialog__steps > li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  align-items: start;
+  gap: 12px;
+  margin: 0;
+}
+
+.plan-place-dialog__step-num {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--navy-950);
+  color: var(--cream-50);
+  font-size: .8125rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.plan-place-dialog__step-text {
+  color: var(--ink);
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+/* ---------- 5. "Внимавай за" warm warning block ---------- */
+.plan-place-dialog__watch {
+  margin: 24px 20px 0;
+  padding: 14px 16px;
+  border: 0.5px solid var(--ppd-warn-border);
+  border-left: 3px solid var(--ppd-warn-accent);
+  border-radius: 0;
+  background: var(--ppd-warn-bg);
+}
+
+.plan-place-dialog__heading--watch {
+  margin-bottom: 10px;
+  color: var(--ppd-warn-heading);
+}
+
+.plan-place-dialog__watch-icon {
+  flex: 0 0 auto;
+  color: var(--ppd-warn-icon);
+}
+
+.plan-place-dialog__watch-list {
+  margin: 0;
+  padding-left: 18px;
+  list-style: disc;
+}
+
+.plan-place-dialog__watch-list > li {
+  margin: 0;
+  color: var(--ppd-warn-ink);
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.plan-place-dialog__watch-list > li + li {
+  margin-top: 6px;
+}
+
+/* ---------- 6. "Питай" character cards ---------- */
+.plan-place-dialog__ask {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.plan-place-dialog__ask-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 16px;
+  border: 0.5px solid var(--ppd-card-border);
+  border-radius: 14px;
+  background: var(--ppd-card-bg);
+}
+
+.plan-place-dialog__ask-person {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.plan-place-dialog__ask-person .meet-initial {
+  display: grid;
+  width: 64px;
+  height: 64px;
+  flex: 0 0 64px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--navy-950);
+  color: var(--gold-500);
+  font: normal 1.65rem/1 "Cormorant Garamond", Georgia, serif;
+}
+
+.plan-place-dialog__ask-person h4 {
+  margin: 0 0 2px;
+  color: var(--navy-950);
+  font: 600 1.25rem/1.15 "Cormorant Garamond", Georgia, serif;
+}
+
+.plan-place-dialog__ask-person p {
+  margin: 0;
+  color: var(--ppd-role-ink);
+  font-size: .75rem;
+  line-height: 1.4;
+}
+
+.plan-place-dialog__quote {
+  margin: 0 0 16px;
+  color: var(--navy-950);
+  font: italic 500 1.125rem/1.4 "Cormorant Garamond", Georgia, serif;
+}
+
+.plan-place-dialog__talk {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: var(--navy-950);
+  color: var(--cream-50);
+  font-size: .875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: background-color var(--motion-fast) var(--ease-out);
+}
+
+.plan-place-dialog__talk:hover {
+  background: var(--navy-800);
+}
+
+.plan-place-dialog :is(.plan-place-dialog__talk, .plan-place-dialog__close):focus-visible {
+  outline: 3px solid var(--gold-700);
+  outline-offset: 3px;
+}
+
+/* ---------- Phone (<= 640 px) ---------- */
+@media (max-width: 640px) {
+  .plan-place-dialog[data-presentation="compact"] .plan-place-dialog__panel {
+    width: 100%;
+    border-radius: 16px;
+  }
+
+  .plan-place-dialog .plan-place-dialog__bar {
+    padding-inline: 16px;
+  }
+
+  .plan-place-dialog .plan-place-dialog__cover {
+    margin: 14px 16px 0;
+  }
+
+  .plan-place-dialog[data-presentation="compact"] .plan-place-dialog__cover .media-slot {
+    height: 200px;
+  }
+
+  .plan-place-dialog__title-band {
+    padding: 10px 14px 12px;
+  }
+
+  .plan-place-dialog__title-band h2 {
+    font-size: 1.5rem;
+    line-height: 1.16;
+  }
+
+  .plan-place-dialog__intro {
+    padding: 14px 16px 0;
+  }
+
+  .plan-place-dialog__best-pill {
+    align-items: flex-start;
+    border-radius: 20px;
+  }
+
+  .plan-place-dialog__best-icon {
+    margin-top: 2px;
+  }
+
+  .plan-place-dialog__section {
+    padding-inline: 16px;
+  }
+
+  .plan-place-dialog__watch {
+    margin-inline: 16px;
+  }
+
+  .plan-place-dialog__ask {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-place-dialog__ask-person .meet-initial {
+    width: 56px;
+    height: 56px;
+    flex-basis: 56px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan-place-dialog__talk {
+    transition: none;
+  }
+}
