@@ -1,0 +1,7 @@
+# HTML and SPA entry points must revalidate after a deploy.
+/*
+  Cache-Control: no-cache
+
+# Content-hashed build assets are immutable.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
