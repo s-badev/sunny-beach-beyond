@@ -93,7 +93,7 @@ export function SavedPanel({ onClose, returnFocusTo }: Props) {
                 <div>
                   <h3>{title}</h3>
                   <p className="saved-panel__meta">{entry.areaId && <>{text(`area.${entry.areaId}`)} · </>}{text(entry.view === 'night' ? 'discover.eveningView' : `discover.${entry.view}`)}</p>
-                  <Link className="saved-panel__open" to={detailUrl(entry)} aria-label={`${text('saved.open')}: ${title}`} onClick={leave}>{text('saved.open')} <ArrowRight size={14} aria-hidden="true" /></Link>
+                  <Link className="sbb-pill-button saved-panel__open" to={detailUrl(entry)} aria-label={`${text('saved.open')}: ${title}`} onClick={leave}>{text('saved.open')} <ArrowRight size={16} aria-hidden="true" /></Link>
                 </div>
                 <button type="button" className="saved-panel__remove" aria-label={fill(text('saved.removeAria'), { n: title })}
                   onClick={() => { nextFocus.current = { kind: 'item', index }; removeSaved(entry.id) }}><X size={18} aria-hidden="true" /></button>

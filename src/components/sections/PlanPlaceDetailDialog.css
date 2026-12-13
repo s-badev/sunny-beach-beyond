@@ -298,26 +298,11 @@
 .plan-place-dialog__talk {
   margin-top: auto;
   align-self: flex-start;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 8px 14px;
-  border-radius: 999px;
-  background: var(--navy-950);
-  color: var(--cream-50);
-  font-size: .875rem;
+  padding: 7px 13px;
   font-weight: 600;
-  line-height: 1.2;
-  text-decoration: none;
-  transition: background-color var(--motion-fast) var(--ease-out);
 }
 
-.plan-place-dialog__talk:hover {
-  background: var(--navy-800);
-}
-
-.plan-place-dialog :is(.plan-place-dialog__talk, .plan-place-dialog__close):focus-visible {
+.plan-place-dialog .plan-place-dialog__close:focus-visible {
   outline: 3px solid var(--gold-700);
   outline-offset: 3px;
 }
@@ -379,11 +364,5 @@
     width: 56px;
     height: 56px;
     flex-basis: 56px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .plan-place-dialog__talk {
-    transition: none;
   }
 }

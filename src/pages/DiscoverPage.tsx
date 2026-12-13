@@ -247,10 +247,15 @@ export function DiscoverPage() {
     links[(next + links.length) % links.length].focus()
   }
 
-  // "Details" is the visual end of the card's one trigger; "Save" is its own button above it when allowed.
+  // "Details" sits above the card's stretched trigger so its pill hover only fires on the pill itself,
+  // while clicking anywhere on the card (or the pill) opens the same detail dialog.
   function resultActions(entry: DiscoverEntry) {
     return <div className="discover-result__actions">
-      <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+      <span className="sbb-pill-button discover-result__action" aria-hidden="true" onClick={event => {
+        const card = event.currentTarget.closest<HTMLElement>('.discover-result')
+        const trigger = card?.querySelector<HTMLElement>('.discover-result__trigger') ?? event.currentTarget
+        openDetails(entry, trigger, card ?? event.currentTarget)
+      }}>{text('discover.details')} <ArrowRight size={16} /></span>
       <SaveButton entry={entry} variant="row" />
     </div>
   }
