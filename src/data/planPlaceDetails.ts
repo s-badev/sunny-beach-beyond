@@ -448,10 +448,6 @@ export const planPlaceDetails = {
       {
         "characterId": "mitko",
         "quote": "plan.placeDetail.beach-dj-party.quote.mitko"
-      },
-      {
-        "characterId": "diana",
-        "quote": "plan.placeDetail.beach-dj-party.quote.diana"
       }
     ]
   },
