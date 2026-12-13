@@ -250,7 +250,7 @@ export function DiscoverPage() {
   // "Details" is the visual end of the card's one trigger; "Save" is its own button above it when allowed.
   function resultActions(entry: DiscoverEntry) {
     return <div className="discover-result__actions">
-      <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>
+      <span className="sbb-pill-button discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={16} /></span>
       <SaveButton entry={entry} variant="row" />
     </div>
   }

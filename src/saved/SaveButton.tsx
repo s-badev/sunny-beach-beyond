@@ -21,11 +21,11 @@ export function SaveButton({ entry, variant }: Props) {
   const title = entryTitle(entry, language)
   const Icon = saved ? BookmarkCheck : Bookmark
   return (
-    <button type="button" className={`save-button save-button--${variant}`} aria-pressed={saved} data-popped={popped || undefined}
+    <button type="button" className={`sbb-pill-button sbb-pill-button--outline save-button save-button--${variant}`} aria-pressed={saved} data-popped={popped || undefined}
       aria-label={fill(text(saved ? 'saved.unsaveAria' : 'saved.saveAria'), { n: title })}
       onAnimationEnd={() => setPopped(false)}
       onClick={() => { setPopped(!saved); toggleSaved(entry.id) }}>
-      <Icon size={18} aria-hidden="true" />
+      <Icon size={16} aria-hidden="true" />
       <span>{text(saved ? 'saved.saved' : 'saved.save')}</span>
     </button>
   )
