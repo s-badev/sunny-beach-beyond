@@ -134,7 +134,7 @@ export function PlanPlaceDetailDialog({ place, onClose, trigger }: Props) {
                     </div>
                     <blockquote className="plan-place-dialog__quote">{text(item.quote)}</blockquote>
                     <Link
-                      className="plan-place-dialog__talk"
+                      className="sbb-pill-button plan-place-dialog__talk"
                       to={`/guess?char=${character.id}`}
                       onClick={event => {
                         if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) leaving.current = true

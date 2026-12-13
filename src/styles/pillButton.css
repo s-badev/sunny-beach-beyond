@@ -1,0 +1,74 @@
+/* Shared pill action control: "Подробности →", "Отвори подробностите →", "Говори с… →", and outline "Запази". */
+.sbb-pill-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 16px;
+  border: 1px solid var(--navy-950);
+  border-radius: 999px;
+  background: var(--navy-950);
+  color: var(--cream-50);
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out),
+    transform var(--motion-fast) var(--ease-out);
+}
+
+.sbb-pill-button svg {
+  flex: 0 0 auto;
+}
+
+.sbb-pill-button:hover {
+  border-color: var(--navy-800);
+  background: var(--navy-800);
+}
+
+.sbb-pill-button:active {
+  transform: translateY(1px) scale(.985);
+}
+
+.sbb-pill-button:focus-visible {
+  outline: 3px solid var(--gold-700);
+  outline-offset: 3px;
+}
+
+/* Outline pill modifier (e.g. "Запази" beside "Подробности"). */
+.sbb-pill-button--outline {
+  background: transparent;
+  color: var(--navy-950);
+}
+
+.sbb-pill-button--outline:hover {
+  border-color: var(--navy-950);
+  background: color-mix(in srgb, var(--navy-950) 8%, transparent);
+}
+
+.sbb-pill-button--outline[aria-pressed="true"] {
+  border-color: var(--navy-950);
+  background: var(--navy-950);
+  color: var(--cream-50);
+}
+
+.sbb-pill-button--outline[aria-pressed="true"]:hover {
+  border-color: var(--navy-800);
+  background: var(--navy-800);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sbb-pill-button,
+  .sbb-pill-button:active {
+    transition: none;
+    transform: none;
+  }
+}
