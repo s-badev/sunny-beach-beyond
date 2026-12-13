@@ -10,7 +10,7 @@ import './SaveButton.css'
 
 type Props = { entry: DiscoverEntry; variant: 'row' | 'dialog' }
 
-// "Save" for a beach or a place. Areas and Evening records have none.
+// The shared save control follows isSavable for rows and dialogs.
 export function SaveButton({ entry, variant }: Props) {
   const { isSaved, toggleSaved } = useSavedPlaces()
   const text = useCopy()

@@ -247,7 +247,7 @@ export function DiscoverPage() {
     links[(next + links.length) % links.length].focus()
   }
 
-  // "Details" is the visual end of the card's one trigger; "Save" (beaches and places only) is its own button above it.
+  // "Details" is the visual end of the card's one trigger; "Save" is its own button above it when allowed.
   function resultActions(entry: DiscoverEntry) {
     return <div className="discover-result__actions">
       <span className="discover-result__action" aria-hidden="true">{text('discover.details')} <ArrowRight size={18} /></span>

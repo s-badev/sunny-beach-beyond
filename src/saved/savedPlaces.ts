@@ -3,8 +3,8 @@ import { discoverEntries, type DiscoverEntry } from '../lib/guideContent'
 // Only the ids of saved records are stored, newest first. Nothing else is written.
 export const SAVED_PLACES_KEY = 'sbb.savedPlaces.v1'
 
-// Beaches and places are somewhere to go. Areas are regions and Evening records are kinds of evening.
-export const isSavable = (entry: Pick<DiscoverEntry, 'view' | 'planOnly'>) => !entry.planOnly && (entry.view === 'beaches' || entry.view === 'places')
+// Discover beaches, places and evening records can be saved. Plan-only stops remain excluded.
+export const isSavable = (entry: Pick<DiscoverEntry, 'view' | 'planOnly'>) => !entry.planOnly && (entry.view === 'beaches' || entry.view === 'places' || entry.view === 'night')
 
 const entryIndex = new Map<string, DiscoverEntry>(discoverEntries.map(entry => [entry.id, entry]))
 const savableIds = new Set(discoverEntries.filter(isSavable).map(entry => entry.id))
