@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useCopy } from '../../i18n/useCopy'
 import { useLanguage } from '../../i18n/useLanguage'
 import type { DiscoverMedia } from '../../data/discoverMedia'
+import { IllustrationMarker } from './IllustrationMarker'
 import './MediaSlot.css'
 
 type Props = { media: DiscoverMedia; slotId: string; sizes?: string }
@@ -29,8 +30,6 @@ export function MediaSlot({ media, slotId, sizes = '(min-width: 1200px) 31vw, (m
           return { source, attempt: current === 0 && failed !== base ? 1 : 2 }
         })
       }} />}
-    {valid && !unavailable && (media.kind === 'illustrative' || media.kind === 'ai-generated') && (
-      <span className="media-slot__kind">{text(media.kind === 'ai-generated' ? 'plan.placeBadge' : 'discover.photoIllustrative')}</span>
-    )}
+    {valid && !unavailable && <IllustrationMarker kind={media.kind} />}
   </span>
 }

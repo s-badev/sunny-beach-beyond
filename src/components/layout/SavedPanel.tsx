@@ -10,6 +10,7 @@ import { entryTitle, type DiscoverEntry } from '../../lib/guideContent'
 import { SavedLiveRegion } from '../../saved/SavedLiveRegion'
 import { detailUrl, findEntry } from '../../saved/savedPlaces'
 import { useSavedPlaces } from '../../saved/useSavedPlaces'
+import { IllustrationMarker } from '../ui/IllustrationMarker'
 import './SavedPanel.css'
 
 type Props = { onClose: () => void; returnFocusTo: RefObject<HTMLElement | null> }
@@ -88,7 +89,7 @@ export function SavedPanel({ onClose, returnFocusTo }: Props) {
               const title = entryTitle(entry, language)
               const media = presentationMedia(entry)
               return <li key={entry.id}>
-                <span className="saved-panel__thumb">{media && <img src={media.small} width={media.width} height={media.height} alt="" loading="lazy" />}</span>
+                <span className="saved-panel__thumb">{media && <img src={media.small} width={media.width} height={media.height} alt="" loading="lazy" />}{media && <IllustrationMarker kind={media.kind} />}</span>
                 <div>
                   <h3>{title}</h3>
                   <p className="saved-panel__meta">{entry.areaId && <>{text(`area.${entry.areaId}`)} · </>}{text(entry.view === 'night' ? 'discover.eveningView' : `discover.${entry.view}`)}</p>

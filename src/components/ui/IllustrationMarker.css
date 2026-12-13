@@ -1,0 +1,2 @@
+.illustration-marker { position: absolute; z-index: 4; top: 10px; left: 10px; display: block; width: 26px; height: 26px; color: var(--cream-50); pointer-events: none; user-select: none; -webkit-touch-callout: none; }
+.illustration-marker__disc { display: grid; width: 26px; height: 26px; box-sizing: border-box; place-items: center; border: 1px solid color-mix(in srgb, var(--cream-50) 55%, transparent); border-radius: 50%; background: color-mix(in srgb, var(--navy-950) 90%, transparent); }

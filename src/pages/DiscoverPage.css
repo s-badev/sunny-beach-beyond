@@ -90,8 +90,6 @@
 .discover-result:hover .discover-result__media img, .discover-result:focus-visible .discover-result__media img, html:not([data-input-modality="pointer"]) .discover-result:focus-within .discover-result__media img { transform: scale(1.025); }
 .discover-result:hover .discover-result__action svg, .discover-result:focus-visible .discover-result__action svg, html:not([data-input-modality="pointer"]) .discover-result:focus-within .discover-result__action svg { transform: translateX(4px); }
 .discover-result:hover .discover-result__title, html:not([data-input-modality="pointer"]) .discover-result:focus-within .discover-result__title { text-decoration: underline; text-decoration-color: var(--field-accent); text-decoration-thickness: 1px; text-underline-offset: 6px; }
-/* Illustrative-photo label: a small navy chip on the photograph; text never sits on the image otherwise. */
-.discover-results .media-slot__kind { top: 10px; left: 10px; padding: 4px 10px; background: var(--navy-950); color: var(--cream-50); font-size: .875rem; line-height: 1.4; }
 
 /* ---------- Areas: four equal rows with one landscape frame ---------- */
 .discover-results[data-view="areas"] .discover-list > li + li { border-top: 1px solid var(--field-rule); }
