@@ -14,6 +14,7 @@ export function Footer() {
           <div className="coast-footer__identity">
             <Link className="coast-footer__brand" to="/">{text('nav.brand')}</Link>
             <p>{text('footer.coast')}</p>
+            <p className="coast-footer__media-note">{text('footer.mediaNote')}</p>
           </div>
           <small>© {new Date().getFullYear()} {text('nav.brand')}</small>
         </div>

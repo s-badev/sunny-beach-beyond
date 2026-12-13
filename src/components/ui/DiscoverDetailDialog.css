@@ -60,7 +60,6 @@
 .discover-dialog[data-presentation="compact"] .discover-dialog__panel { width: min(620px, 100%); height: auto; overflow: hidden; box-shadow: 0 24px 64px color-mix(in srgb, var(--navy-950) 32%, transparent); }
 /* The photograph at its own proportions, cropped only past 420 px tall. */
 .discover-dialog[data-presentation="compact"] .discover-dialog__media .media-slot { max-height: 420px; }
-.discover-dialog[data-presentation="compact"] .media-slot__kind { top: 10px; left: 10px; padding: 4px 10px; background: var(--navy-950); color: var(--cream-50); font-size: .875rem; }
 .discover-dialog[data-presentation="compact"] .discover-dialog__copy { padding: 22px 20px 24px; }
 /* Evening: the same card on raised navy. */
 .discover-dialog[data-mood="night"] .discover-dialog__panel { background: var(--navy-800); color: var(--cream-50); box-shadow: 0 0 0 1px color-mix(in srgb, var(--cream-50) 16%, transparent), 0 24px 64px color-mix(in srgb, #000 40%, transparent); }

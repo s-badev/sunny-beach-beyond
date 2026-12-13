@@ -43,3 +43,5 @@
   .coast-footer__lower { grid-template-columns: 1fr; gap: 12px; }
   .coast-footer small { justify-self: start; }
 }
+
+.coast-footer p.coast-footer__media-note { max-width: 70ch; margin-top: 8px; line-height: 1.5; }
