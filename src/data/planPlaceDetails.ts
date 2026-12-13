@@ -2,7 +2,10 @@ import type { PlaceType } from './placeTypes'
 import type { CopyKey } from '../i18n/copy'
 import type { MeetCharacter } from './meetCharacters'
 
+export type PlaceTimeOfDay = 'sunrise' | 'sun' | 'sunset' | 'evening' | 'night'
+
 export type PlanPlaceDetail = {
+  timeOfDay: PlaceTimeOfDay
   choose: readonly [CopyKey, CopyKey, CopyKey]
   watch: readonly [CopyKey, CopyKey]
   best: CopyKey
@@ -12,6 +15,7 @@ export type PlanPlaceDetail = {
 // Approved owner copy lives in i18n/copy.ts; the same record is used in every rhythm.
 export const planPlaceDetails = {
   "beach-breakfast": {
+    "timeOfDay": "sunrise",
     "choose": [
       "plan.placeDetail.beach-breakfast.choose1",
       "plan.placeDetail.beach-breakfast.choose2",
@@ -34,6 +38,7 @@ export const planPlaceDetails = {
     ]
   },
   "beach-bar": {
+    "timeOfDay": "sun",
     "choose": [
       "plan.placeDetail.beach-bar.choose1",
       "plan.placeDetail.beach-bar.choose2",
@@ -56,6 +61,7 @@ export const planPlaceDetails = {
     ]
   },
   "beach-club-pool": {
+    "timeOfDay": "sun",
     "choose": [
       "plan.placeDetail.beach-club-pool.choose1",
       "plan.placeDetail.beach-club-pool.choose2",
@@ -78,6 +84,7 @@ export const planPlaceDetails = {
     ]
   },
   "sea-view-cafe": {
+    "timeOfDay": "sunrise",
     "choose": [
       "plan.placeDetail.sea-view-cafe.choose1",
       "plan.placeDetail.sea-view-cafe.choose2",
@@ -100,6 +107,7 @@ export const planPlaceDetails = {
     ]
   },
   "icecream-promenade": {
+    "timeOfDay": "evening",
     "choose": [
       "plan.placeDetail.icecream-promenade.choose1",
       "plan.placeDetail.icecream-promenade.choose2",
@@ -122,6 +130,7 @@ export const planPlaceDetails = {
     ]
   },
   "cocktail-bar": {
+    "timeOfDay": "sunset",
     "choose": [
       "plan.placeDetail.cocktail-bar.choose1",
       "plan.placeDetail.cocktail-bar.choose2",
@@ -144,6 +153,7 @@ export const planPlaceDetails = {
     ]
   },
   "nessebar-courtyard": {
+    "timeOfDay": "evening",
     "choose": [
       "plan.placeDetail.nessebar-courtyard.choose1",
       "plan.placeDetail.nessebar-courtyard.choose2",
@@ -166,6 +176,7 @@ export const planPlaceDetails = {
     ]
   },
   "harbor-tavern": {
+    "timeOfDay": "sun",
     "choose": [
       "plan.placeDetail.harbor-tavern.choose1",
       "plan.placeDetail.harbor-tavern.choose2",
@@ -188,6 +199,7 @@ export const planPlaceDetails = {
     ]
   },
   "fish-harbor": {
+    "timeOfDay": "sunset",
     "choose": [
       "plan.placeDetail.fish-harbor.choose1",
       "plan.placeDetail.fish-harbor.choose2",
@@ -210,6 +222,7 @@ export const planPlaceDetails = {
     ]
   },
   "vine-tavern": {
+    "timeOfDay": "sun",
     "choose": [
       "plan.placeDetail.vine-tavern.choose1",
       "plan.placeDetail.vine-tavern.choose2",
@@ -232,6 +245,7 @@ export const planPlaceDetails = {
     ]
   },
   "old-town-lane-cafe": {
+    "timeOfDay": "sun",
     "choose": [
       "plan.placeDetail.old-town-lane-cafe.choose1",
       "plan.placeDetail.old-town-lane-cafe.choose2",
@@ -254,6 +268,7 @@ export const planPlaceDetails = {
     ]
   },
   "old-town-sea-terrace": {
+    "timeOfDay": "sunset",
     "choose": [
       "plan.placeDetail.old-town-sea-terrace.choose1",
       "plan.placeDetail.old-town-sea-terrace.choose2",
@@ -276,6 +291,7 @@ export const planPlaceDetails = {
     ]
   },
   "harbor-terrace": {
+    "timeOfDay": "sunset",
     "choose": [
       "plan.placeDetail.harbor-terrace.choose1",
       "plan.placeDetail.harbor-terrace.choose2",
@@ -298,6 +314,7 @@ export const planPlaceDetails = {
     ]
   },
   "beach-sunset-dinner": {
+    "timeOfDay": "sunset",
     "choose": [
       "plan.placeDetail.beach-sunset-dinner.choose1",
       "plan.placeDetail.beach-sunset-dinner.choose2",
@@ -320,6 +337,7 @@ export const planPlaceDetails = {
     ]
   },
   "main-street-grill": {
+    "timeOfDay": "evening",
     "choose": [
       "plan.placeDetail.main-street-grill.choose1",
       "plan.placeDetail.main-street-grill.choose2",
@@ -342,6 +360,7 @@ export const planPlaceDetails = {
     ]
   },
   "night-beach-bar": {
+    "timeOfDay": "night",
     "choose": [
       "plan.placeDetail.night-beach-bar.choose1",
       "plan.placeDetail.night-beach-bar.choose2",
@@ -364,6 +383,7 @@ export const planPlaceDetails = {
     ]
   },
   "pub": {
+    "timeOfDay": "evening",
     "choose": [
       "plan.placeDetail.pub.choose1",
       "plan.placeDetail.pub.choose2",
@@ -386,6 +406,7 @@ export const planPlaceDetails = {
     ]
   },
   "night-cocktail-neon": {
+    "timeOfDay": "evening",
     "choose": [
       "plan.placeDetail.night-cocktail-neon.choose1",
       "plan.placeDetail.night-cocktail-neon.choose2",
@@ -408,6 +429,7 @@ export const planPlaceDetails = {
     ]
   },
   "beach-dj-party": {
+    "timeOfDay": "night",
     "choose": [
       "plan.placeDetail.beach-dj-party.choose1",
       "plan.placeDetail.beach-dj-party.choose2",
@@ -434,6 +456,7 @@ export const planPlaceDetails = {
     ]
   },
   "crepes-waffles": {
+    "timeOfDay": "evening",
     "choose": [
       "plan.placeDetail.crepes-waffles.choose1",
       "plan.placeDetail.crepes-waffles.choose2",
