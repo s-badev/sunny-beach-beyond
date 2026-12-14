@@ -65,8 +65,7 @@
 .meet-dialog__copy { width: min(600px, 100%); margin: 0 auto; padding: 22px 20px 0; }
 .meet-dialog h2 { margin: 10px 0 8px; font: 500 clamp(2.375rem, 6vw, 2.875rem)/1.05 "Cormorant Garamond", Georgia, serif; overflow-wrap: anywhere; }
 .meet-dialog__label { margin: 20px 0 6px; color: var(--navy-800); font-size: .75rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
-.meet-dialog__footer { position: relative; display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 12px; padding: 12px 24px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); }
-.meet-dialog__primary { display: flex; flex: 1 1 200px; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 0 22px; border-radius: 3px; background: var(--navy-950); color: var(--cream-50); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+.meet-dialog__footer { position: relative; display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: stretch; gap: 12px; padding: 12px 24px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); }
 .meet-character { display: grid; grid-template-columns: minmax(96px, 190px) minmax(0, 1fr); align-items: end; gap: 22px; }
 .meet-character .meet-portrait .meet-portrait__initial { font-size: clamp(3.5rem, 9vw, 5.75rem); }
 .meet-character__kicker { margin: 0; color: var(--gold-700); font-size: .75rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }

@@ -72,6 +72,21 @@
   color: var(--navy-950);
 }
 
+/* Full-width / flex-fill pill modifier for dialog footer primary actions. */
+.sbb-pill-button--block {
+  display: flex;
+  flex: 1 1 180px;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 16px;
+}
+
+:is([data-mood="night"] .sbb-pill-button--block, .sbb-pill-button--block.sbb-pill-button--on-dark) {
+  border-color: var(--cream-50);
+  background: var(--cream-50);
+  color: var(--navy-950);
+}
+
 :is([data-mood="night"] .sbb-pill-button, .sbb-pill-button.sbb-pill-button--on-dark):focus-visible {
   outline-color: var(--gold-500);
 }
@@ -106,6 +121,12 @@
   }
 
   :is([data-mood="night"] .sbb-pill-button--outline, .sbb-pill-button--outline.sbb-pill-button--on-dark)[aria-pressed="true"]:hover {
+    border-color: var(--sbb-pill-hover-bg);
+    background: var(--sbb-pill-hover-bg);
+    color: var(--cream-50);
+  }
+
+  :is([data-mood="night"] .sbb-pill-button--block, .sbb-pill-button--block.sbb-pill-button--on-dark):hover {
     border-color: var(--sbb-pill-hover-bg);
     background: var(--sbb-pill-hover-bg);
     color: var(--cream-50);

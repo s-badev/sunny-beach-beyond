@@ -31,10 +31,8 @@
 .discover-dialog__meet a:hover { background: color-mix(in srgb, currentColor 8%, transparent); }
 .discover-dialog__meet i { display: grid; width: 28px; height: 28px; place-items: center; border-radius: 50%; background: var(--navy-950); color: var(--gold-500); font: normal 1.125rem/1 "Cormorant Garamond", Georgia, serif; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--gold-500) 45%, transparent); }
 .discover-dialog__lead { font-size: 1.0625rem !important; }
-.discover-dialog__footer { position: relative; z-index: 3; display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 12px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; }
-.discover-dialog__plan { display: flex; flex: 1 1 200px; align-items: center; justify-content: space-between; gap: 24px; min-height: 48px; padding: 12px 18px; background: var(--navy-950); color: var(--cream-50); text-decoration: none; font-size: 1rem; font-weight: 600; }
+.discover-dialog__footer { position: relative; z-index: 3; display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: stretch; gap: 12px; padding: 12px 20px calc(12px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid color-mix(in srgb, var(--gold-700) 27%, transparent); background: inherit; }
 .discover-dialog :is(a, button):focus-visible { outline: 3px solid var(--gold-700); outline-offset: 3px; }
-.discover-dialog__plan:focus-visible { outline-offset: 4px; }
 
 /* Photo travel layers (unchanged mechanics). */
 .discover-dialog__flight { position: absolute; z-index: 2; overflow: hidden; pointer-events: none; }
@@ -65,7 +63,6 @@
 .discover-dialog[data-mood="night"] .discover-dialog__panel { background: var(--navy-800); color: var(--cream-50); box-shadow: 0 0 0 1px color-mix(in srgb, var(--cream-50) 16%, transparent), 0 24px 64px color-mix(in srgb, #000 40%, transparent); }
 .discover-dialog[data-mood="night"] :is(.discover-dialog__bar, .discover-dialog__footer) { border-color: color-mix(in srgb, var(--cream-50) 18%, transparent); }
 .discover-dialog[data-mood="night"] .discover-dialog__media .media-slot { background: var(--navy-950); }
-.discover-dialog[data-mood="night"] .discover-dialog__plan { background: var(--cream-50); color: var(--navy-950); }
 .discover-dialog[data-mood="night"] :is(a, button):focus-visible { outline-color: var(--gold-500); }
 
 @media (max-width: 1023px) {
