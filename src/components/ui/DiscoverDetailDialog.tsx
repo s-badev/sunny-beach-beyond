@@ -214,13 +214,13 @@ export function DiscoverDetailDialog({ entry, view, onClose, onPlanNavigate, tri
         </div>
         {visibleEntry && !visibleEntry.planOnly && <footer className="discover-dialog__footer">
             <SaveButton entry={visibleEntry} variant="dialog" />
-            {view === 'plan' ? <Link className="discover-dialog__plan" to={detailUrl(visibleEntry)}>
-              {text('detail.inDiscover')} <ArrowRight size={18} aria-hidden="true" />
-            </Link> : <Link className="discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
+            {view === 'plan' ? <Link className="sbb-pill-button sbb-pill-button--block discover-dialog__plan" to={detailUrl(visibleEntry)}>
+              <span>{text('detail.inDiscover')}</span> <ArrowRight size={16} aria-hidden="true" />
+            </Link> : <Link className="sbb-pill-button sbb-pill-button--block discover-dialog__plan" to={`/plan?rhythm=${rhythm}`} onClick={event => {
               if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) {
                 event.preventDefault(); onPlanNavigate(`/plan?rhythm=${rhythm}`, visibleEntry ? `guide-trigger-${visibleEntry.id}` : undefined)
               }
-            }}>{text('discover.openPlan')} <ArrowRight size={18} aria-hidden="true" /></Link>}
+            }}><span>{text('discover.openPlan')}</span> <ArrowRight size={16} aria-hidden="true" /></Link>}
             <SavedLiveRegion />
         </footer>}
       </section>

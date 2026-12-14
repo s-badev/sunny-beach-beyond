@@ -111,7 +111,7 @@ export function CharacterDialog({ character, data, isSlowLoading, onClose, resto
         </div>
         <footer className="meet-dialog__footer">
           <SaveButton entry={entry} variant="dialog" />
-          <Link className="meet-dialog__primary" to={placeUrl}>{text('meet.seePlace')} <ArrowRight size={18} aria-hidden="true" /></Link>
+          <Link className="sbb-pill-button sbb-pill-button--block meet-dialog__primary" to={placeUrl}><span>{text('meet.seePlace')}</span> <ArrowRight size={16} aria-hidden="true" /></Link>
           <SavedLiveRegion />
         </footer>
       </section>
